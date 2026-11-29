@@ -91,13 +91,13 @@
                 "DB",
                 "SK"
               ],
-              "isYoungHorse": true,
-              "taktik_durumu": "ILK_3_KOSU_SERBEST",
-              "kosu_stili": "Taktik Serbest (İlk 3 Koşusu)",
-              "stil_ikon": "🌱",
-              "stil_renk": "#38bdf8",
-              "stil_bg": "#38bdf81f",
-              "stil_border": "#38bdf859",
+              "isYoungHorse": false,
+              "taktik_durumu": "DEGISKEN",
+              "kosu_stili": "Orta Grup",
+              "stil_ikon": "🛡️",
+              "stil_renk": "#3b82f6",
+              "stil_bg": "rgba(59, 130, 246, 0.12)",
+              "stil_border": "rgba(59, 130, 246, 0.35)",
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
@@ -115,17 +115,17 @@
                 "d_200": "",
                 "durum_kodu": "Bursa Kum"
               },
-              "taktik_yorum": "Kariyerinde 3 veya daha az koşusu bulunan safkan (Genç Safkanlar Kuralı 1). Karakter henüz oturmadığı için serbest gelişim stili atanır (0 Puan Nötr).",
-              "tempo_delta": 0,
+              "taktik_yorum": "Orta grupta yıpranmadan dengeli seyreder, viraj üzeri hücum pozisyonu alır.",
+              "tempo_delta": 1,
               "kulvar_yorumu": "Orta kulvar dengeli",
               "sahip": "FIRAT KÖKSAL",
               "antrenor": "EK.TURAN",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🌱 Pist Deneyimi: İlk 3 Koşusu (Taktik & Pist Nötr)",
+                "badge": "🏟️ Kaba Kum Deneyimli (2 Koşuda 0 Tabela)",
                 "delta": 0,
-                "color": "#38bdf8",
-                "desc": "Safkan kariyerinin başında (≤3 yarış). Pist adaptasyonu ve gidişatı henüz oturmadığı için puanı nötr tutulur.",
+                "color": "#f3e5ab",
+                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
                 "dirtStats": {
                   "runs": 2,
                   "wins": 0,
@@ -147,6 +147,17 @@
                 "score": 65,
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
+              },
+              "speed_rating": 96,
+              "jokey_kazanma_orani": 3.5,
+              "jokey_tabela_orani": 24.3,
+              "antrenor_kazanma_orani": 6.8,
+              "wetTrack": {
+                "runs": 3,
+                "wins": 0,
+                "top3": 1,
+                "isMudMonster": false,
+                "isMudHater": false
               }
             },
             {
@@ -226,7 +237,11 @@
                 "score": 65,
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
-              }
+              },
+              "speed_rating": 94,
+              "jokey_kazanma_orani": 19.3,
+              "jokey_tabela_orani": 49.2,
+              "antrenor_kazanma_orani": 9.4
             },
             {
               "no": 8,
@@ -313,6 +328,17 @@
                 "score": 65,
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
+              },
+              "speed_rating": 84,
+              "jokey_kazanma_orani": 9.3,
+              "jokey_tabela_orani": 29.6,
+              "antrenor_kazanma_orani": 8.3,
+              "wetTrack": {
+                "runs": 2,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
               }
             },
             {
@@ -396,7 +422,11 @@
                 "totalWins": 0,
                 "text": "Anne Kardeşleri: KNOW WORTH (0 Koşu tecrübesi)",
                 "badge": ""
-              }
+              },
+              "speed_rating": 98,
+              "jokey_kazanma_orani": 10,
+              "jokey_tabela_orani": 32.9,
+              "antrenor_kazanma_orani": 11.5
             },
             {
               "no": 10,
@@ -464,11 +494,6 @@
                   "top4": 0
                 },
                 "turfStats": {
-                  "runs": 1,
-                  "wins": 0,
-                  "top4": 0
-                },
-                "turfStats": {
                   "runs": 0,
                   "wins": 0,
                   "top4": 0
@@ -481,9 +506,9 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 96,
-              "jokey_kazanma_orani": 3.5,
-              "jokey_tabela_orani": 24.3,
-              "antrenor_kazanma_orani": 11.5
+              "jokey_kazanma_orani": 5.6,
+              "jokey_tabela_orani": 26.2,
+              "antrenor_kazanma_orani": 11.6
             },
             {
               "no": 2,
@@ -505,13 +530,13 @@
                 "KG",
                 "SK"
               ],
-              "isYoungHorse": true,
-              "taktik_durumu": "ILK_3_KOSU_SERBEST",
-              "kosu_stili": "Taktik Serbest (İlk 3 Koşusu)",
-              "stil_ikon": "🌱",
-              "stil_renk": "#38bdf8",
-              "stil_bg": "#38bdf81f",
-              "stil_border": "#38bdf859",
+              "isYoungHorse": false,
+              "taktik_durumu": "DEGISKEN",
+              "kosu_stili": "Orta Grup",
+              "stil_ikon": "🛡️",
+              "stil_renk": "#3b82f6",
+              "stil_bg": "rgba(59, 130, 246, 0.12)",
+              "stil_border": "rgba(59, 130, 246, 0.35)",
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
@@ -529,17 +554,17 @@
                 "d_200": "",
                 "durum_kodu": "Bursa Kum-İç"
               },
-              "taktik_yorum": "Kariyerinde 3 veya daha az koşusu bulunan safkan (Genç Safkanlar Kuralı 1). Karakter henüz oturmadığı için serbest gelişim stili atanır (0 Puan Nötr).",
-              "tempo_delta": 0,
+              "taktik_yorum": "Orta grupta yıpranmadan dengeli seyreder, viraj üzeri hücum pozisyonu alır.",
+              "tempo_delta": 1,
               "kulvar_yorumu": "Orta kulvar dengeli",
               "sahip": "DEMİRHAN YILMAZ",
               "antrenor": "E.ÇİLEK",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🌱 Pist Deneyimi: İlk 3 Koşusu (Taktik & Pist Nötr)",
+                "badge": "🏟️ Kaba Kum Deneyimli (Dengeli Hat)",
                 "delta": 0,
-                "color": "#38bdf8",
-                "desc": "Safkan kariyerinin başında (≤3 yarış). Pist adaptasyonu ve gidişatı henüz oturmadığı için puanı nötr tutulur.",
+                "color": "#f3e5ab",
+                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
                 "dirtStats": {
                   "runs": 0,
                   "wins": 0,
@@ -653,7 +678,14 @@
               "speed_rating": 81,
               "jokey_kazanma_orani": 6.8,
               "jokey_tabela_orani": 27.8,
-              "antrenor_kazanma_orani": 7.5
+              "antrenor_kazanma_orani": 7.5,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 4,
@@ -735,7 +767,14 @@
               "speed_rating": 81,
               "jokey_kazanma_orani": 16.7,
               "jokey_tabela_orani": 45.7,
-              "antrenor_kazanma_orani": 13.9
+              "antrenor_kazanma_orani": 13.9,
+              "wetTrack": {
+                "runs": 2,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 5,
@@ -817,7 +856,14 @@
               "speed_rating": 75,
               "jokey_kazanma_orani": 16.9,
               "jokey_tabela_orani": 42.3,
-              "antrenor_kazanma_orani": 12.5
+              "antrenor_kazanma_orani": 12.5,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 6,
@@ -1074,7 +1120,14 @@
               "speed_rating": 84,
               "jokey_kazanma_orani": 9.3,
               "jokey_tabela_orani": 29.6,
-              "antrenor_kazanma_orani": 8.3
+              "antrenor_kazanma_orani": 8.3,
+              "wetTrack": {
+                "runs": 2,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 9,
@@ -1159,7 +1212,7 @@
                 "badge": ""
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 10.0,
+              "jokey_kazanma_orani": 10,
               "jokey_tabela_orani": 32.9,
               "antrenor_kazanma_orani": 16.3
             },
@@ -1265,13 +1318,13 @@
                 "K",
                 "DB"
               ],
-              "isYoungHorse": true,
-              "taktik_durumu": "ILK_3_KOSU_SERBEST",
-              "kosu_stili": "Taktik Serbest (İlk 3 Koşusu)",
-              "stil_ikon": "🌱",
-              "stil_renk": "#38bdf8",
-              "stil_bg": "#38bdf81f",
-              "stil_border": "#38bdf859",
+              "isYoungHorse": false,
+              "taktik_durumu": "DEGISKEN",
+              "kosu_stili": "Orta Grup",
+              "stil_ikon": "🛡️",
+              "stil_renk": "#3b82f6",
+              "stil_bg": "rgba(59, 130, 246, 0.12)",
+              "stil_border": "rgba(59, 130, 246, 0.35)",
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
@@ -1289,17 +1342,17 @@
                 "d_200": "",
                 "durum_kodu": "Bursa Kum"
               },
-              "taktik_yorum": "Kariyerinde 3 veya daha az koşusu bulunan safkan (Genç Safkanlar Kuralı 1). Karakter henüz oturmadığı için serbest gelişim stili atanır (0 Puan Nötr).",
-              "tempo_delta": 0,
+              "taktik_yorum": "Orta grupta yıpranmadan dengeli seyreder, viraj üzeri hücum pozisyonu alır.",
+              "tempo_delta": 1,
               "kulvar_yorumu": "Orta kulvar dengeli",
               "sahip": "AYŞE ALTIN",
               "antrenor": "E.TURAN",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🌱 Pist Deneyimi: İlk 3 Koşusu (Taktik & Pist Nötr)",
+                "badge": "🏟️ Kaba Kum Deneyimli (Dengeli Hat)",
                 "delta": 0,
-                "color": "#38bdf8",
-                "desc": "Safkan kariyerinin başında (≤3 yarış). Pist adaptasyonu ve gidişatı henüz oturmadığı için puanı nötr tutulur.",
+                "color": "#f3e5ab",
+                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
                 "dirtStats": {
                   "runs": 0,
                   "wins": 0,
@@ -1446,7 +1499,14 @@
               "speed_rating": 98,
               "jokey_kazanma_orani": 9.3,
               "jokey_tabela_orani": 29.6,
-              "antrenor_kazanma_orani": 13.3
+              "antrenor_kazanma_orani": 13.3,
+              "wetTrack": {
+                "runs": 6,
+                "wins": 2,
+                "top3": 4,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 2,
@@ -1542,7 +1602,14 @@
               "speed_rating": 98,
               "jokey_kazanma_orani": 4.5,
               "jokey_tabela_orani": 17.3,
-              "antrenor_kazanma_orani": 7.9
+              "antrenor_kazanma_orani": 7.9,
+              "wetTrack": {
+                "runs": 11,
+                "wins": 1,
+                "top3": 3,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 3,
@@ -1625,7 +1692,14 @@
               "speed_rating": 98,
               "jokey_kazanma_orani": 10.6,
               "jokey_tabela_orani": 27.4,
-              "antrenor_kazanma_orani": 3.8
+              "antrenor_kazanma_orani": 3.8,
+              "wetTrack": {
+                "runs": 11,
+                "wins": 0,
+                "top3": 1,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 4,
@@ -1796,7 +1870,14 @@
               "speed_rating": 92,
               "jokey_kazanma_orani": 9.4,
               "jokey_tabela_orani": 26.7,
-              "antrenor_kazanma_orani": 16.3
+              "antrenor_kazanma_orani": 16.3,
+              "wetTrack": {
+                "runs": 6,
+                "wins": 0,
+                "top3": 4,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 6,
@@ -1886,8 +1967,15 @@
               },
               "speed_rating": 98,
               "jokey_kazanma_orani": 10.3,
-              "jokey_tabela_orani": 23.0,
-              "antrenor_kazanma_orani": 9.5
+              "jokey_tabela_orani": 23,
+              "antrenor_kazanma_orani": 9.5,
+              "wetTrack": {
+                "runs": 11,
+                "wins": 3,
+                "top3": 8,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 7,
@@ -1968,7 +2056,14 @@
               "speed_rating": 98,
               "jokey_kazanma_orani": 5.6,
               "jokey_tabela_orani": 27.8,
-              "antrenor_kazanma_orani": 8.9
+              "antrenor_kazanma_orani": 8.9,
+              "wetTrack": {
+                "runs": 9,
+                "wins": 2,
+                "top3": 6,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 8,
@@ -2050,7 +2145,14 @@
               "speed_rating": 94,
               "jokey_kazanma_orani": 14.6,
               "jokey_tabela_orani": 31.2,
-              "antrenor_kazanma_orani": 11.5
+              "antrenor_kazanma_orani": 11.5,
+              "wetTrack": {
+                "runs": 6,
+                "wins": 0,
+                "top3": 4,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 9,
@@ -2133,7 +2235,14 @@
               "speed_rating": 98,
               "jokey_kazanma_orani": 6.8,
               "jokey_tabela_orani": 27.8,
-              "antrenor_kazanma_orani": 9.9
+              "antrenor_kazanma_orani": 9.9,
+              "wetTrack": {
+                "runs": 2,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             }
           ]
         },
@@ -2275,7 +2384,14 @@
               "speed_rating": 57,
               "jokey_kazanma_orani": 12.5,
               "jokey_tabela_orani": 41.3,
-              "antrenor_kazanma_orani": 12.8
+              "antrenor_kazanma_orani": 12.8,
+              "wetTrack": {
+                "runs": 4,
+                "wins": 1,
+                "top3": 2,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 2,
@@ -2366,7 +2482,14 @@
               "speed_rating": 67,
               "jokey_kazanma_orani": 11.5,
               "jokey_tabela_orani": 35.5,
-              "antrenor_kazanma_orani": 6.2
+              "antrenor_kazanma_orani": 6.2,
+              "wetTrack": {
+                "runs": 3,
+                "wins": 0,
+                "top3": 2,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 3,
@@ -2447,7 +2570,7 @@
                 "grup_tabela_sayisi": 0,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (G 1 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 2 kez elit açık/grup (G 1, KV-7) koşularda boy göstermiştir (0 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 2 kez elit açık/grup (KV-7, G 1) koşularda boy göstermiştir (0 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
@@ -2457,7 +2580,14 @@
               "speed_rating": 45,
               "jokey_kazanma_orani": 15.5,
               "jokey_tabela_orani": 44.1,
-              "antrenor_kazanma_orani": 13.0
+              "antrenor_kazanma_orani": 13,
+              "wetTrack": {
+                "runs": 2,
+                "wins": 1,
+                "top3": 1,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 4,
@@ -2540,7 +2670,14 @@
               "speed_rating": 53,
               "jokey_kazanma_orani": 8.8,
               "jokey_tabela_orani": 33.5,
-              "antrenor_kazanma_orani": 16.7
+              "antrenor_kazanma_orani": 16.7,
+              "wetTrack": {
+                "runs": 3,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": true
+              }
             },
             {
               "no": 5,
@@ -2622,7 +2759,7 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 22.3,
               "jokey_tabela_orani": 52.3,
-              "antrenor_kazanma_orani": 13.0
+              "antrenor_kazanma_orani": 13
             },
             {
               "no": 6,
@@ -2701,7 +2838,7 @@
                 "grup_tabela_sayisi": 0,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (G 1 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 2 kez elit açık/grup (G 1, KV-7) koşularda boy göstermiştir (0 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 2 kez elit açık/grup (KV-7, G 1) koşularda boy göstermiştir (0 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 95,
@@ -2717,7 +2854,14 @@
               "speed_rating": 57,
               "jokey_kazanma_orani": 16.7,
               "jokey_tabela_orani": 45.7,
-              "antrenor_kazanma_orani": 15.7
+              "antrenor_kazanma_orani": 15.7,
+              "wetTrack": {
+                "runs": 3,
+                "wins": 1,
+                "top3": 1,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 7,
@@ -2983,7 +3127,14 @@
               "speed_rating": 43,
               "jokey_kazanma_orani": 12.1,
               "jokey_tabela_orani": 39.5,
-              "antrenor_kazanma_orani": 14.6
+              "antrenor_kazanma_orani": 14.6,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 1,
+                "top3": 1,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 10,
@@ -3070,7 +3221,14 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 6.8,
               "jokey_tabela_orani": 27.8,
-              "antrenor_kazanma_orani": 9.4
+              "antrenor_kazanma_orani": 9.4,
+              "wetTrack": {
+                "runs": 2,
+                "wins": 1,
+                "top3": 1,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 11,
@@ -3149,7 +3307,7 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "jokey_kazanma_orani": 10.0,
+              "jokey_kazanma_orani": 10,
               "jokey_tabela_orani": 32.9,
               "antrenor_kazanma_orani": 9.1
             },
@@ -3239,7 +3397,14 @@
               "speed_rating": 48,
               "jokey_kazanma_orani": 5.9,
               "jokey_tabela_orani": 27.1,
-              "antrenor_kazanma_orani": 11.2
+              "antrenor_kazanma_orani": 11.2,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             }
           ]
         },
@@ -3766,7 +3931,11 @@
                 "score": 65,
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
-              }
+              },
+              "speed_rating": 98,
+              "jokey_kazanma_orani": 10,
+              "jokey_tabela_orani": 32.9,
+              "antrenor_kazanma_orani": 7.4
             },
             {
               "no": 4,
@@ -3845,7 +4014,10 @@
                 "score": 65,
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
-              }
+              },
+              "jokey_kazanma_orani": 5.9,
+              "jokey_tabela_orani": 27.1,
+              "antrenor_kazanma_orani": 8.6
             },
             {
               "no": 5,
@@ -3920,7 +4092,11 @@
                 "score": 65,
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
-              }
+              },
+              "speed_rating": 98,
+              "jokey_kazanma_orani": 16.7,
+              "jokey_tabela_orani": 45.7,
+              "antrenor_kazanma_orani": 16.7
             },
             {
               "no": 6,
@@ -4001,7 +4177,7 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 10.0,
+              "jokey_kazanma_orani": 10,
               "jokey_tabela_orani": 32.9,
               "antrenor_kazanma_orani": 7.4
             },
@@ -4025,13 +4201,13 @@
                 "DB",
                 "SK"
               ],
-              "isYoungHorse": true,
-              "taktik_durumu": "ILK_3_KOSU_SERBEST",
-              "kosu_stili": "Taktik Serbest (İlk 3 Koşusu)",
-              "stil_ikon": "🌱",
-              "stil_renk": "#38bdf8",
-              "stil_bg": "#38bdf81f",
-              "stil_border": "#38bdf859",
+              "isYoungHorse": false,
+              "taktik_durumu": "DEGISKEN",
+              "kosu_stili": "Orta Grup",
+              "stil_ikon": "🛡️",
+              "stil_renk": "#3b82f6",
+              "stil_bg": "rgba(59, 130, 246, 0.12)",
+              "stil_border": "rgba(59, 130, 246, 0.35)",
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
@@ -4049,17 +4225,17 @@
                 "d_200": "",
                 "durum_kodu": "Bursa Kum"
               },
-              "taktik_yorum": "Kariyerinde 3 veya daha az koşusu bulunan safkan (Genç Safkanlar Kuralı 1). Karakter henüz oturmadığı için serbest gelişim stili atanır (0 Puan Nötr).",
-              "tempo_delta": 0,
+              "taktik_yorum": "Orta grupta yıpranmadan dengeli seyreder, viraj üzeri hücum pozisyonu alır.",
+              "tempo_delta": 1,
               "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
               "sahip": "SİNAN EVREN ÇİÇEKÇİ",
               "antrenor": "O.DEMİR",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🌱 Pist Deneyimi: İlk 3 Koşusu (Taktik & Pist Nötr)",
-                "delta": 0,
-                "color": "#38bdf8",
-                "desc": "Safkan kariyerinin başında (≤3 yarış). Pist adaptasyonu ve gidişatı henüz oturmadığı için puanı nötr tutulur.",
+                "badge": "🔥 KABA KUM DENEYİMLİ (0G / 2T)",
+                "delta": 1,
+                "color": "#10b981",
+                "desc": "Kaba kumda 3 koşuda 0G/2T elde etti, zemin şartlarına aşinadır.",
                 "dirtStats": {
                   "runs": 3,
                   "wins": 0,
@@ -4085,7 +4261,14 @@
               "speed_rating": 98,
               "jokey_kazanma_orani": 14.6,
               "jokey_tabela_orani": 42.5,
-              "antrenor_kazanma_orani": 12.9
+              "antrenor_kazanma_orani": 12.9,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 8,
@@ -4168,7 +4351,14 @@
               "speed_rating": 98,
               "jokey_kazanma_orani": 19.3,
               "jokey_tabela_orani": 49.2,
-              "antrenor_kazanma_orani": 7.4
+              "antrenor_kazanma_orani": 7.4,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 9,
@@ -4250,7 +4440,14 @@
               "speed_rating": 96,
               "jokey_kazanma_orani": 11.6,
               "jokey_tabela_orani": 27.3,
-              "antrenor_kazanma_orani": 13.3
+              "antrenor_kazanma_orani": 13.3,
+              "wetTrack": {
+                "runs": 2,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 10,
@@ -4271,13 +4468,13 @@
               "takilar": [
                 "SK"
               ],
-              "isYoungHorse": true,
-              "taktik_durumu": "ILK_3_KOSU_SERBEST",
-              "kosu_stili": "Taktik Serbest (İlk 3 Koşusu)",
-              "stil_ikon": "🌱",
-              "stil_renk": "#38bdf8",
-              "stil_bg": "#38bdf81f",
-              "stil_border": "#38bdf859",
+              "isYoungHorse": false,
+              "taktik_durumu": "DEGISKEN",
+              "kosu_stili": "Orta Grup",
+              "stil_ikon": "🛡️",
+              "stil_renk": "#3b82f6",
+              "stil_bg": "rgba(59, 130, 246, 0.12)",
+              "stil_border": "rgba(59, 130, 246, 0.35)",
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
@@ -4295,17 +4492,17 @@
                 "d_200": "",
                 "durum_kodu": "Kocaeli Kum"
               },
-              "taktik_yorum": "Kariyerinde 3 veya daha az koşusu bulunan safkan (Genç Safkanlar Kuralı 1). Karakter henüz oturmadığı için serbest gelişim stili atanır (0 Puan Nötr).",
-              "tempo_delta": 0,
+              "taktik_yorum": "Orta grupta yıpranmadan dengeli seyreder, viraj üzeri hücum pozisyonu alır.",
+              "tempo_delta": 1,
               "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
               "sahip": "NURAY GÖZOĞLU",
               "antrenor": "F.ARICI",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🌱 Pist Deneyimi: İlk 3 Koşusu (Taktik & Pist Nötr)",
+                "badge": "🏟️ Kaba Kum Deneyimli (3 Koşuda 1 Tabela)",
                 "delta": 0,
-                "color": "#38bdf8",
-                "desc": "Safkan kariyerinin başında (≤3 yarış). Pist adaptasyonu ve gidişatı henüz oturmadığı için puanı nötr tutulur.",
+                "color": "#f3e5ab",
+                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
                 "dirtStats": {
                   "runs": 3,
                   "wins": 0,
@@ -4330,7 +4527,14 @@
               },
               "speed_rating": 98,
               "jokey_kazanma_orani": 11.5,
-              "jokey_tabela_orani": 35.5
+              "jokey_tabela_orani": 35.5,
+              "wetTrack": {
+                "runs": 2,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 11,
@@ -4798,7 +5002,14 @@
               "speed_rating": 82,
               "jokey_kazanma_orani": 16.7,
               "jokey_tabela_orani": 45.7,
-              "antrenor_kazanma_orani": 21.6
+              "antrenor_kazanma_orani": 21.6,
+              "wetTrack": {
+                "runs": 7,
+                "wins": 1,
+                "top3": 3,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 4,
@@ -4890,7 +5101,14 @@
               "speed_rating": 64,
               "jokey_kazanma_orani": 12.5,
               "jokey_tabela_orani": 41.3,
-              "antrenor_kazanma_orani": 11.6
+              "antrenor_kazanma_orani": 11.6,
+              "wetTrack": {
+                "runs": 6,
+                "wins": 1,
+                "top3": 4,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 5,
@@ -5062,7 +5280,14 @@
               "speed_rating": 71,
               "jokey_kazanma_orani": 10.7,
               "jokey_tabela_orani": 35.5,
-              "antrenor_kazanma_orani": 8.0
+              "antrenor_kazanma_orani": 8,
+              "wetTrack": {
+                "runs": 9,
+                "wins": 1,
+                "top3": 5,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 7,
@@ -5145,7 +5370,14 @@
               "speed_rating": 66,
               "jokey_kazanma_orani": 16.9,
               "jokey_tabela_orani": 42.3,
-              "antrenor_kazanma_orani": 13.9
+              "antrenor_kazanma_orani": 13.9,
+              "wetTrack": {
+                "runs": 2,
+                "wins": 1,
+                "top3": 1,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 8,
@@ -5225,7 +5457,7 @@
                 "grup_tabela_sayisi": 3,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (G 1 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 7 kez elit açık/grup (G 3, G 1, KV-7, KV-8/9) koşularda boy göstermiştir (3 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 7 kez elit açık/grup (KV-7, KV-8/9, G 1, G 3) koşularda boy göstermiştir (3 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
@@ -5235,7 +5467,14 @@
               "speed_rating": 65,
               "jokey_kazanma_orani": 14.6,
               "jokey_tabela_orani": 42.5,
-              "antrenor_kazanma_orani": 16.5
+              "antrenor_kazanma_orani": 16.5,
+              "wetTrack": {
+                "runs": 3,
+                "wins": 2,
+                "top3": 2,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             }
           ]
         },
@@ -5355,7 +5594,7 @@
                 "grup_tabela_sayisi": 3,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (G 3 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 6 kez elit açık/grup (G 3, KV-7, KV-8/9) koşularda boy göstermiştir (3 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 6 kez elit açık/grup (KV-7, KV-8/9, G 3) koşularda boy göstermiştir (3 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
@@ -5365,7 +5604,14 @@
               "speed_rating": 98,
               "jokey_kazanma_orani": 12.1,
               "jokey_tabela_orani": 39.5,
-              "antrenor_kazanma_orani": 20.7
+              "antrenor_kazanma_orani": 20.7,
+              "wetTrack": {
+                "runs": 11,
+                "wins": 2,
+                "top3": 4,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 2,
@@ -5445,7 +5691,7 @@
                 "grup_tabela_sayisi": 6,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (G 2 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 9 kez elit açık/grup (G 3, KV-7, KV-8/9, G 2) koşularda boy göstermiştir (6 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 9 kez elit açık/grup (KV-7, KV-8/9, G 3, G 2) koşularda boy göstermiştir (6 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
@@ -5455,7 +5701,14 @@
               "speed_rating": 98,
               "jokey_kazanma_orani": 19.3,
               "jokey_tabela_orani": 49.2,
-              "antrenor_kazanma_orani": 12.1
+              "antrenor_kazanma_orani": 12.1,
+              "wetTrack": {
+                "runs": 2,
+                "wins": 0,
+                "top3": 1,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 3,
@@ -5616,7 +5869,7 @@
                 "grup_tabela_sayisi": 1,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (G 2 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 5 kez elit açık/grup (G 3, KV-8/9, G 2) koşularda boy göstermiştir (1 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 5 kez elit açık/grup (G 2, KV-8/9, G 3) koşularda boy göstermiştir (1 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
@@ -5626,7 +5879,14 @@
               "speed_rating": 96,
               "jokey_kazanma_orani": 12.5,
               "jokey_tabela_orani": 41.3,
-              "antrenor_kazanma_orani": 12.5
+              "antrenor_kazanma_orani": 12.5,
+              "wetTrack": {
+                "runs": 8,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": true
+              }
             },
             {
               "no": 5,
@@ -5796,7 +6056,14 @@
               "speed_rating": 96,
               "jokey_kazanma_orani": 6.4,
               "jokey_tabela_orani": 30.5,
-              "antrenor_kazanma_orani": 13.9
+              "antrenor_kazanma_orani": 13.9,
+              "wetTrack": {
+                "runs": 2,
+                "wins": 1,
+                "top3": 1,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             }
           ]
         },
@@ -5916,7 +6183,14 @@
               "speed_rating": 57,
               "jokey_kazanma_orani": 10.6,
               "jokey_tabela_orani": 27.4,
-              "antrenor_kazanma_orani": 10.4
+              "antrenor_kazanma_orani": 10.4,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 0,
+                "top3": 1,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 2,
@@ -6002,8 +6276,15 @@
               },
               "speed_rating": 52,
               "jokey_kazanma_orani": 16.5,
-              "jokey_tabela_orani": 41.0,
-              "antrenor_kazanma_orani": 16.4
+              "jokey_tabela_orani": 41,
+              "antrenor_kazanma_orani": 16.4,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 3,
@@ -6085,7 +6366,14 @@
               "speed_rating": 54,
               "jokey_kazanma_orani": 16.9,
               "jokey_tabela_orani": 42.3,
-              "antrenor_kazanma_orani": 13.9
+              "antrenor_kazanma_orani": 13.9,
+              "wetTrack": {
+                "runs": 10,
+                "wins": 1,
+                "top3": 4,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 4,
@@ -6247,9 +6535,16 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 53,
-              "jokey_kazanma_orani": 10.0,
+              "jokey_kazanma_orani": 10,
               "jokey_tabela_orani": 32.9,
-              "antrenor_kazanma_orani": 13.9
+              "antrenor_kazanma_orani": 13.9,
+              "wetTrack": {
+                "runs": 2,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 6,
@@ -6338,7 +6633,14 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 46,
-              "antrenor_kazanma_orani": 6.2
+              "antrenor_kazanma_orani": 6.2,
+              "wetTrack": {
+                "runs": 5,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": true
+              }
             },
             {
               "no": 7,
@@ -6425,8 +6727,15 @@
               },
               "speed_rating": 42,
               "jokey_kazanma_orani": 10.3,
-              "jokey_tabela_orani": 23.0,
-              "antrenor_kazanma_orani": 6.2
+              "jokey_tabela_orani": 23,
+              "antrenor_kazanma_orani": 6.2,
+              "wetTrack": {
+                "runs": 2,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 8,
@@ -6620,19 +6929,22 @@
                   "top4": 14
                 }
               },
-              "sinif_analizi": {
-                "sinif_dususu": true,
-                "ust_grup_sayisi": 1,
-                "en_ust_grup": "KV-8/9",
-                "grup_tabela_sayisi": 1,
-                "class_bonus": 0,
-                "badge": "💎 ÜST GRUP TECRÜBELİ (KV-8/9 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 1 kez elit açık/grup (KV-8/9) koşularda boy göstermiştir (1 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
-              },
+              "sinif_analizi": null,
               "anne_kardesleri": {
                 "score": 65,
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
+              },
+              "speed_rating": 85,
+              "jokey_kazanma_orani": 9.4,
+              "jokey_tabela_orani": 26.7,
+              "antrenor_kazanma_orani": 15.7,
+              "wetTrack": {
+                "runs": 6,
+                "wins": 0,
+                "top3": 4,
+                "isMudMonster": true,
+                "isMudHater": false
               }
             },
             {
@@ -6714,12 +7026,23 @@
                 "grup_tabela_sayisi": 6,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (KV-8/9 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 6 kez elit açık/grup (KV-8/9, KV-7) koşularda boy göstermiştir (6 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 6 kez elit açık/grup (KV-7, KV-8/9) koşularda boy göstermiştir (6 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
+              },
+              "speed_rating": 82,
+              "jokey_kazanma_orani": 16.7,
+              "jokey_tabela_orani": 45.7,
+              "antrenor_kazanma_orani": 21.6,
+              "wetTrack": {
+                "runs": 7,
+                "wins": 1,
+                "top3": 3,
+                "isMudMonster": true,
+                "isMudHater": false
               }
             },
             {
@@ -6808,6 +7131,17 @@
                 "score": 65,
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
+              },
+              "speed_rating": 64,
+              "jokey_kazanma_orani": 12.5,
+              "jokey_tabela_orani": 41.3,
+              "antrenor_kazanma_orani": 11.6,
+              "wetTrack": {
+                "runs": 6,
+                "wins": 1,
+                "top3": 4,
+                "isMudMonster": true,
+                "isMudHater": false
               }
             },
             {
@@ -6881,20 +7215,16 @@
                   "top4": 1
                 }
               },
-              "sinif_analizi": {
-                "sinif_dususu": true,
-                "ust_grup_sayisi": 2,
-                "en_ust_grup": "KV-7",
-                "grup_tabela_sayisi": 2,
-                "class_bonus": 0,
-                "badge": "💎 ÜST GRUP TECRÜBELİ (KV-7 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 2 kez elit açık/grup (KV-7) koşularda boy göstermiştir (2 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
-              },
+              "sinif_analizi": null,
               "anne_kardesleri": {
                 "score": 65,
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
-              }
+              },
+              "speed_rating": 69,
+              "jokey_kazanma_orani": 22.3,
+              "jokey_tabela_orani": 52.3,
+              "antrenor_kazanma_orani": 12.5
             },
             {
               "no": 6,
@@ -6974,10 +7304,17 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 85,
-              "jokey_kazanma_orani": 9.4,
-              "jokey_tabela_orani": 26.7,
-              "antrenor_kazanma_orani": 3.8
+              "speed_rating": 71,
+              "jokey_kazanma_orani": 10.7,
+              "jokey_tabela_orani": 35.5,
+              "antrenor_kazanma_orani": 3.8,
+              "wetTrack": {
+                "runs": 9,
+                "wins": 1,
+                "top3": 5,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 2,
@@ -7059,7 +7396,14 @@
               "speed_rating": 98,
               "jokey_kazanma_orani": 22.3,
               "jokey_tabela_orani": 52.3,
-              "antrenor_kazanma_orani": 10.4
+              "antrenor_kazanma_orani": 10.4,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 3,
@@ -7196,10 +7540,10 @@
               "antrenor": "R.KILIÇ",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🔥 KABA KUM DENEYİMLİ (1G / 7T)",
-                "delta": 1,
-                "color": "#34d399",
-                "desc": "Her iki zeminde de tabela ve galibiyet başarısı var, ağır kumda da etkili koşması beklenir.",
+                "badge": "⚠️ PİST UYARISI: Kaba Kumda 0 Tabela (Sentetik/Çim Atı)",
+                "delta": -2,
+                "color": "#ef4444",
+                "desc": "Kaba kumdaki önceki yarışlarında tabelaya giremedi; safkanın sentetik veya çim performansı kaba kuma göre belirgin şekilde üstündür.",
                 "dirtStats": {
                   "runs": 6,
                   "wins": 0,
@@ -7225,7 +7569,14 @@
               "speed_rating": 98,
               "jokey_kazanma_orani": 12.1,
               "jokey_tabela_orani": 39.5,
-              "antrenor_kazanma_orani": 7.5
+              "antrenor_kazanma_orani": 7.5,
+              "wetTrack": {
+                "runs": 8,
+                "wins": 1,
+                "top3": 1,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 5,
@@ -7287,25 +7638,33 @@
                   "wins": 2,
                   "top4": 9
                 },
+                "synStats": {
+                  "runs": 0,
+                  "wins": 0,
+                  "top4": 0
+                },
                 "turfStats": {
                   "runs": 1,
                   "wins": 0,
                   "top4": 0
                 }
               },
-              "sinif_analizi": {
-                "sinif_dususu": true,
-                "ust_grup_sayisi": 1,
-                "en_ust_grup": "KV-7",
-                "grup_tabela_sayisi": 1,
-                "class_bonus": 0,
-                "badge": "💎 ÜST GRUP TECRÜBELİ (KV-7 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 1 kez elit açık/grup (KV-7) koşularda boy göstermiştir (1 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
-              },
+              "sinif_analizi": null,
               "anne_kardesleri": {
                 "score": 65,
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
+              },
+              "speed_rating": 98,
+              "jokey_kazanma_orani": 10.3,
+              "jokey_tabela_orani": 23,
+              "antrenor_kazanma_orani": 13,
+              "wetTrack": {
+                "runs": 6,
+                "wins": 0,
+                "top3": 1,
+                "isMudMonster": false,
+                "isMudHater": false
               }
             },
             {
@@ -7354,7 +7713,7 @@
                 "durum_kodu": "Bursa Kum"
               },
               "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 5 tanesinde (%72.2) yarış içi ara-pozisyon ölçümleri Düzlük Sprinteri stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
-              "tempo_delta": -2,
+              "tempo_delta": 1,
               "kulvar_yorumu": "Orta kulvar dengeli",
               "sahip": "İSMET UZUN",
               "antrenor": "K.ŞENGEL",
@@ -7393,10 +7752,17 @@
                 "text": "Anne Kardeşleri: İŞİN ASLI, IMAGINE OF YAZ(7) (54 Koşu tecrübesi)",
                 "badge": ""
               },
-              "speed_rating": 98,
-              "jokey_kazanma_orani": 10.3,
-              "jokey_tabela_orani": 23.0,
-              "antrenor_kazanma_orani": 13.0
+              "speed_rating": 53,
+              "jokey_kazanma_orani": 10,
+              "jokey_tabela_orani": 32.9,
+              "antrenor_kazanma_orani": 13.9,
+              "wetTrack": {
+                "runs": 2,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 6,
@@ -7558,7 +7924,7 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "jokey_kazanma_orani": 10.0,
+              "jokey_kazanma_orani": 10,
               "jokey_tabela_orani": 32.9,
               "antrenor_kazanma_orani": 8.9
             },
@@ -7649,7 +8015,14 @@
               "speed_rating": 81,
               "jokey_kazanma_orani": 8.5,
               "jokey_tabela_orani": 31.5,
-              "antrenor_kazanma_orani": 9.4
+              "antrenor_kazanma_orani": 9.4,
+              "wetTrack": {
+                "runs": 7,
+                "wins": 0,
+                "top3": 1,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 9,
@@ -7738,7 +8111,14 @@
               "speed_rating": 98,
               "jokey_kazanma_orani": 9.3,
               "jokey_tabela_orani": 29.6,
-              "antrenor_kazanma_orani": 3.8
+              "antrenor_kazanma_orani": 3.8,
+              "wetTrack": {
+                "runs": 12,
+                "wins": 1,
+                "top3": 3,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 10,
@@ -7826,7 +8206,14 @@
               "speed_rating": 98,
               "jokey_kazanma_orani": 6.4,
               "jokey_tabela_orani": 30.5,
-              "antrenor_kazanma_orani": 8.9
+              "antrenor_kazanma_orani": 8.9,
+              "wetTrack": {
+                "runs": 5,
+                "wins": 0,
+                "top3": 2,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 11,
@@ -7893,11 +8280,6 @@
                   "runs": 0,
                   "wins": 0,
                   "top4": 0
-                },
-                "turfStats": {
-                  "runs": 0,
-                  "wins": 0,
-                  "top4": 2
                 },
                 "turfStats": {
                   "runs": 10,
@@ -7995,7 +8377,14 @@
               "speed_rating": 97,
               "jokey_kazanma_orani": 11.6,
               "jokey_tabela_orani": 27.3,
-              "antrenor_kazanma_orani": 8.6
+              "antrenor_kazanma_orani": 8.6,
+              "wetTrack": {
+                "runs": 3,
+                "wins": 0,
+                "top3": 2,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 13,
@@ -8074,9 +8463,16 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 5.0,
-              "jokey_tabela_orani": 15.0,
-              "antrenor_kazanma_orani": 6.2
+              "jokey_kazanma_orani": 5,
+              "jokey_tabela_orani": 15,
+              "antrenor_kazanma_orani": 6.2,
+              "wetTrack": {
+                "runs": 5,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": true
+              }
             },
             {
               "no": 14,
@@ -8241,7 +8637,14 @@
               "speed_rating": 76,
               "jokey_kazanma_orani": 5.7,
               "jokey_tabela_orani": 18.9,
-              "antrenor_kazanma_orani": 5.7
+              "antrenor_kazanma_orani": 5.7,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             }
           ]
         }
@@ -8383,6 +8786,17 @@
                 "score": 65,
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
+              },
+              "speed_rating": 35,
+              "jokey_kazanma_orani": 7.5,
+              "jokey_tabela_orani": 27.8,
+              "antrenor_kazanma_orani": 9.9,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 0,
+                "top3": 1,
+                "isMudMonster": false,
+                "isMudHater": false
               }
             },
             {
@@ -8431,7 +8845,7 @@
                 "durum_kodu": "Bursa Kum"
               },
               "taktik_yorum": "Son 5 sınıflandırılabilir geçmiş koşunun 4 tanesinde (%66.7) yarış içi ara-pozisyon ölçümleri Orta Grup stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
-              "tempo_delta": 1,
+              "tempo_delta": 0,
               "kulvar_yorumu": "Orta kulvar dengeli",
               "sahip": "ERAY ORHUN",
               "antrenor": "S.BAYDAN",
@@ -8462,7 +8876,10 @@
                 "score": 65,
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
-              }
+              },
+              "jokey_kazanma_orani": 10,
+              "jokey_tabela_orani": 32.9,
+              "antrenor_kazanma_orani": 8.9
             },
             {
               "no": 8,
@@ -8541,10 +8958,17 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 35,
-              "jokey_kazanma_orani": 7.5,
-              "jokey_tabela_orani": 27.8,
-              "antrenor_kazanma_orani": 10.9
+              "speed_rating": 81,
+              "jokey_kazanma_orani": 8.5,
+              "jokey_tabela_orani": 31.5,
+              "antrenor_kazanma_orani": 10.9,
+              "wetTrack": {
+                "runs": 7,
+                "wins": 0,
+                "top3": 1,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 2,
@@ -8790,8 +9214,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "jokey_kazanma_orani": 6.2,
-              "jokey_tabela_orani": 18.0,
-              "antrenor_kazanma_orani": 9.0
+              "jokey_tabela_orani": 18,
+              "antrenor_kazanma_orani": 9
             },
             {
               "no": 5,
@@ -8872,7 +9296,7 @@
               },
               "speed_rating": 35,
               "jokey_kazanma_orani": 5.6,
-              "jokey_tabela_orani": 23.0,
+              "jokey_tabela_orani": 23,
               "antrenor_kazanma_orani": 17.5
             },
             {
@@ -8956,7 +9380,14 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 8.9,
               "jokey_tabela_orani": 27.8,
-              "antrenor_kazanma_orani": 9.9
+              "antrenor_kazanma_orani": 9.9,
+              "wetTrack": {
+                "runs": 4,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": true
+              }
             },
             {
               "no": 7,
@@ -8978,13 +9409,13 @@
                 "KG",
                 "SK"
               ],
-              "isYoungHorse": true,
-              "taktik_durumu": "ILK_3_KOSU_SERBEST",
-              "kosu_stili": "Taktik Serbest (İlk 3 Koşusu)",
-              "stil_ikon": "🌱",
-              "stil_renk": "#38bdf8",
-              "stil_bg": "#38bdf81f",
-              "stil_border": "#38bdf859",
+              "isYoungHorse": false,
+              "taktik_durumu": "DEGISKEN",
+              "kosu_stili": "Orta Grup",
+              "stil_ikon": "🛡️",
+              "stil_renk": "#3b82f6",
+              "stil_bg": "rgba(59, 130, 246, 0.12)",
+              "stil_border": "rgba(59, 130, 246, 0.35)",
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
@@ -9002,17 +9433,17 @@
                 "d_200": "",
                 "durum_kodu": "Şanlıurfa Kum-İç"
               },
-              "taktik_yorum": "Son 3 sınıflandırılabilir geçmiş koşunun 3 tanesinde (%100.0) yarış içi ara-pozisyon ölçümleri Presçi stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
+              "taktik_yorum": "Orta grupta yıpranmadan dengeli seyreder, viraj üzeri hücum pozisyonu alır.",
               "tempo_delta": 0,
               "kulvar_yorumu": "Orta kulvar dengeli",
               "sahip": "MÜSLÜM SÖZEN",
               "antrenor": "M.ASLAN",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🌱 Pist Deneyimi: İlk 3 Koşusu (Taktik & Pist Nötr)",
-                "delta": 0,
-                "color": "#38bdf8",
-                "desc": "Safkan kariyerinin başında (≤3 yarış). Pist adaptasyonu ve gidişatı henüz oturmadığı için puanı nötr tutulur.",
+                "badge": "🔥 KABA KUM DENEYİMLİ (0G / 3T)",
+                "delta": 1,
+                "color": "#10b981",
+                "desc": "Kaba kumda 4 koşuda 0G/3T elde etti, zemin şartlarına aşinadır.",
                 "dirtStats": {
                   "runs": 4,
                   "wins": 0,
@@ -9036,7 +9467,7 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 36,
-              "jokey_kazanma_orani": 19.0,
+              "jokey_kazanma_orani": 19,
               "jokey_tabela_orani": 47.3,
               "antrenor_kazanma_orani": 9.5
             },
@@ -9286,7 +9717,7 @@
               "speed_rating": 41,
               "jokey_kazanma_orani": 8.1,
               "jokey_tabela_orani": 25.1,
-              "antrenor_kazanma_orani": 9.0
+              "antrenor_kazanma_orani": 9
             },
             {
               "no": 11,
@@ -9451,7 +9882,14 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 20.3,
               "jokey_tabela_orani": 56.1,
-              "antrenor_kazanma_orani": 13.2
+              "antrenor_kazanma_orani": 13.2,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 13,
@@ -9532,7 +9970,7 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 6.3,
               "jokey_tabela_orani": 33.6,
-              "antrenor_kazanma_orani": 9.0
+              "antrenor_kazanma_orani": 9
             },
             {
               "no": 14,
@@ -9620,7 +10058,7 @@
               },
               "jokey_kazanma_orani": 10.5,
               "jokey_tabela_orani": 23.6,
-              "antrenor_kazanma_orani": 9.0
+              "antrenor_kazanma_orani": 9
             },
             {
               "no": 15,
@@ -9708,7 +10146,14 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 10.7,
               "jokey_tabela_orani": 40.5,
-              "antrenor_kazanma_orani": 14.5
+              "antrenor_kazanma_orani": 14.5,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             }
           ]
         },
@@ -9793,10 +10238,10 @@
               "antrenor": "C.SUBAY",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🌱 Pist Deneyimi: İlk 3 Koşusu (Taktik & Pist Nötr)",
+                "badge": "🏟️ Kaba Kum Deneyimli (2 Koşuda 0 Tabela)",
                 "delta": 0,
-                "color": "#38bdf8",
-                "desc": "Safkan kariyerinin başında (≤3 yarış). Pist adaptasyonu ve gidişatı henüz oturmadığı için puanı nötr tutulur.",
+                "color": "#f3e5ab",
+                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
                 "dirtStats": {
                   "runs": 2,
                   "wins": 0,
@@ -9906,7 +10351,10 @@
                 "totalWins": 0,
                 "text": "Anne Kardeşleri: LUNA (0 Koşu tecrübesi)",
                 "badge": ""
-              }
+              },
+              "jokey_kazanma_orani": 10.5,
+              "jokey_tabela_orani": 23.6,
+              "antrenor_kazanma_orani": 9
             },
             {
               "no": 2,
@@ -9988,7 +10436,14 @@
               "speed_rating": 61,
               "jokey_kazanma_orani": 7.5,
               "jokey_tabela_orani": 27.8,
-              "antrenor_kazanma_orani": 9.0
+              "antrenor_kazanma_orani": 9,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 3,
@@ -10010,13 +10465,13 @@
                 "KG",
                 "SK"
               ],
-              "isYoungHorse": true,
-              "taktik_durumu": "ILK_3_KOSU_SERBEST",
-              "kosu_stili": "Taktik Serbest (İlk 3 Koşusu)",
-              "stil_ikon": "🌱",
-              "stil_renk": "#38bdf8",
-              "stil_bg": "#38bdf81f",
-              "stil_border": "#38bdf859",
+              "isYoungHorse": false,
+              "taktik_durumu": "DEGISKEN",
+              "kosu_stili": "Orta Grup",
+              "stil_ikon": "🛡️",
+              "stil_renk": "#3b82f6",
+              "stil_bg": "rgba(59, 130, 246, 0.12)",
+              "stil_border": "rgba(59, 130, 246, 0.35)",
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
@@ -10034,17 +10489,17 @@
                 "d_200": "",
                 "durum_kodu": "Şanlıurfa Kum"
               },
-              "taktik_yorum": "Kariyerinde 3 veya daha az koşusu bulunan safkan (Genç Safkanlar Kuralı 1). Karakter henüz oturmadığı için serbest gelişim stili atanır (0 Puan Nötr).",
-              "tempo_delta": 0,
+              "taktik_yorum": "Orta grupta yıpranmadan dengeli seyreder, viraj üzeri hücum pozisyonu alır.",
+              "tempo_delta": 1,
               "kulvar_yorumu": "Orta kulvar dengeli",
               "sahip": "EYYÜP AYDINLIKTA",
               "antrenor": "S.BECENE",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🌱 Pist Deneyimi: İlk 3 Koşusu (Taktik & Pist Nötr)",
-                "delta": 0,
-                "color": "#38bdf8",
-                "desc": "Safkan kariyerinin başında (≤3 yarış). Pist adaptasyonu ve gidişatı henüz oturmadığı için puanı nötr tutulur.",
+                "badge": "🔥 KABA KUM DENEYİMLİ (1G / 1T)",
+                "delta": 1,
+                "color": "#10b981",
+                "desc": "Kaba kumda 3 koşuda 1G/1T elde etti, zemin şartlarına aşinadır.",
                 "dirtStats": {
                   "runs": 3,
                   "wins": 1,
@@ -10070,7 +10525,14 @@
               "speed_rating": 76,
               "jokey_kazanma_orani": 10.7,
               "jokey_tabela_orani": 40.5,
-              "antrenor_kazanma_orani": 14.5
+              "antrenor_kazanma_orani": 14.5,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 4,
@@ -10093,13 +10555,13 @@
                 "SKG",
                 "SK"
               ],
-              "isYoungHorse": true,
-              "taktik_durumu": "ILK_3_KOSU_SERBEST",
-              "kosu_stili": "Taktik Serbest (İlk 3 Koşusu)",
-              "stil_ikon": "🌱",
-              "stil_renk": "#38bdf8",
-              "stil_bg": "#38bdf81f",
-              "stil_border": "#38bdf859",
+              "isYoungHorse": false,
+              "taktik_durumu": "DEGISKEN",
+              "kosu_stili": "Orta Grup",
+              "stil_ikon": "🛡️",
+              "stil_renk": "#3b82f6",
+              "stil_bg": "rgba(59, 130, 246, 0.12)",
+              "stil_border": "rgba(59, 130, 246, 0.35)",
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
@@ -10117,17 +10579,17 @@
                 "d_200": "",
                 "durum_kodu": "Elazığ Kum"
               },
-              "taktik_yorum": "Kariyerinde 3 veya daha az koşusu bulunan safkan (Genç Safkanlar Kuralı 1). Karakter henüz oturmadığı için serbest gelişim stili atanır (0 Puan Nötr).",
-              "tempo_delta": 0,
+              "taktik_yorum": "Orta grupta yıpranmadan dengeli seyreder, viraj üzeri hücum pozisyonu alır.",
+              "tempo_delta": 1,
               "kulvar_yorumu": "Orta kulvar dengeli",
               "sahip": "AHMET DEMİR",
               "antrenor": "B.H.TOSUN",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🌱 Pist Deneyimi: İlk 3 Koşusu (Taktik & Pist Nötr)",
+                "badge": "🏟️ Kaba Kum Deneyimli (1 Koşuda 0 Tabela)",
                 "delta": 0,
-                "color": "#38bdf8",
-                "desc": "Safkan kariyerinin başında (≤3 yarış). Pist adaptasyonu ve gidişatı henüz oturmadığı için puanı nötr tutulur.",
+                "color": "#f3e5ab",
+                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
                 "dirtStats": {
                   "runs": 1,
                   "wins": 0,
@@ -10157,9 +10619,16 @@
                 "badge": "💎 KAZANAN ANNE HATTI (Anne Kardeşleri: SÜPER ELOŞ (4 Galibiyet))"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 19.0,
+              "jokey_kazanma_orani": 19,
               "jokey_tabela_orani": 47.3,
-              "antrenor_kazanma_orani": 10.4
+              "antrenor_kazanma_orani": 10.4,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 1,
+                "top3": 1,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 5,
@@ -10213,7 +10682,7 @@
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
                 "badge": "🏟️ Kaba Kum Deneyimli (Dengeli Hat)",
-                "delta": 0,
+                "delta": 1,
                 "color": "#f3e5ab",
                 "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
                 "dirtStats": {
@@ -10239,8 +10708,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "jokey_kazanma_orani": 6.2,
-              "jokey_tabela_orani": 18.0,
-              "antrenor_kazanma_orani": 9.0
+              "jokey_tabela_orani": 18,
+              "antrenor_kazanma_orani": 9
             },
             {
               "no": 6,
@@ -10323,7 +10792,14 @@
               "speed_rating": 68,
               "jokey_kazanma_orani": 8.9,
               "jokey_tabela_orani": 27.8,
-              "antrenor_kazanma_orani": 7.9
+              "antrenor_kazanma_orani": 7.9,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 0,
+                "top3": 1,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 7,
@@ -10387,11 +10863,6 @@
                   "top4": 0
                 },
                 "synStats": {
-                  "runs": 0,
-                  "wins": 0,
-                  "top4": 0
-                },
-                "turfStats": {
                   "runs": 0,
                   "wins": 0,
                   "top4": 0
@@ -10625,7 +11096,14 @@
               "speed_rating": 36,
               "jokey_kazanma_orani": 7.5,
               "jokey_tabela_orani": 27.8,
-              "antrenor_kazanma_orani": 9.4
+              "antrenor_kazanma_orani": 9.4,
+              "wetTrack": {
+                "runs": 10,
+                "wins": 0,
+                "top3": 2,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 3,
@@ -10708,7 +11186,14 @@
               "speed_rating": 37,
               "jokey_kazanma_orani": 13.8,
               "jokey_tabela_orani": 41.8,
-              "antrenor_kazanma_orani": 3.9
+              "antrenor_kazanma_orani": 3.9,
+              "wetTrack": {
+                "runs": 4,
+                "wins": 1,
+                "top3": 1,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 4,
@@ -10799,7 +11284,14 @@
               "speed_rating": 36,
               "jokey_kazanma_orani": 8.9,
               "jokey_tabela_orani": 31.8,
-              "antrenor_kazanma_orani": 9.9
+              "antrenor_kazanma_orani": 9.9,
+              "wetTrack": {
+                "runs": 9,
+                "wins": 1,
+                "top3": 3,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 5,
@@ -11040,7 +11532,10 @@
                 "score": 65,
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
-              }
+              },
+              "jokey_kazanma_orani": 20.3,
+              "jokey_tabela_orani": 56.1,
+              "antrenor_kazanma_orani": 8.1
             },
             {
               "no": 10,
@@ -11112,11 +11607,6 @@
                   "runs": 0,
                   "wins": 0,
                   "top4": 0
-                },
-                "turfStats": {
-                  "runs": 0,
-                  "wins": 0,
-                  "top4": 0
                 }
               },
               "sinif_analizi": null,
@@ -11124,6 +11614,17 @@
                 "score": 65,
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
+              },
+              "speed_rating": 35,
+              "jokey_kazanma_orani": 5.6,
+              "jokey_tabela_orani": 23,
+              "antrenor_kazanma_orani": 9,
+              "wetTrack": {
+                "runs": 11,
+                "wins": 2,
+                "top3": 3,
+                "isMudMonster": true,
+                "isMudHater": false
               }
             },
             {
@@ -11203,7 +11704,11 @@
                 "score": 65,
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
-              }
+              },
+              "speed_rating": 36,
+              "jokey_kazanma_orani": 19,
+              "jokey_tabela_orani": 47.3,
+              "antrenor_kazanma_orani": 11.3
             },
             {
               "no": 5,
@@ -11282,6 +11787,17 @@
                 "score": 65,
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
+              },
+              "speed_rating": 35,
+              "jokey_kazanma_orani": 7.5,
+              "jokey_tabela_orani": 27.8,
+              "antrenor_kazanma_orani": 7.6,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
               }
             },
             {
@@ -11360,7 +11876,11 @@
                 "score": 65,
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
-              }
+              },
+              "speed_rating": 35,
+              "jokey_kazanma_orani": 20.3,
+              "jokey_tabela_orani": 56.1,
+              "antrenor_kazanma_orani": 17.5
             },
             {
               "no": 7,
@@ -11440,9 +11960,10 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "jokey_kazanma_orani": 20.3,
-              "jokey_tabela_orani": 56.1,
-              "antrenor_kazanma_orani": 9.0
+              "jokey_kazanma_orani": 10.9,
+              "jokey_tabela_orani": 32.3,
+              "antrenor_kazanma_orani": 9,
+              "speed_rating": 35
             },
             {
               "no": 8,
@@ -11522,7 +12043,7 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "jokey_kazanma_orani": 19.0,
+              "jokey_kazanma_orani": 19,
               "jokey_tabela_orani": 47.3,
               "antrenor_kazanma_orani": 14.5
             },
@@ -11607,7 +12128,14 @@
               "speed_rating": 45,
               "jokey_kazanma_orani": 8.3,
               "jokey_tabela_orani": 26.1,
-              "antrenor_kazanma_orani": 8.1
+              "antrenor_kazanma_orani": 8.1,
+              "wetTrack": {
+                "runs": 5,
+                "wins": 2,
+                "top3": 3,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 10,
@@ -11695,8 +12223,15 @@
               },
               "speed_rating": 35,
               "jokey_kazanma_orani": 5.6,
-              "jokey_tabela_orani": 23.0,
-              "antrenor_kazanma_orani": 8.2
+              "jokey_tabela_orani": 23,
+              "antrenor_kazanma_orani": 8.2,
+              "wetTrack": {
+                "runs": 11,
+                "wins": 2,
+                "top3": 3,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 11,
@@ -11784,7 +12319,14 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 8.1,
               "jokey_tabela_orani": 25.1,
-              "antrenor_kazanma_orani": 8.4
+              "antrenor_kazanma_orani": 8.4,
+              "wetTrack": {
+                "runs": 4,
+                "wins": 0,
+                "top3": 2,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             }
           ]
         },
@@ -11907,7 +12449,14 @@
               "speed_rating": 45,
               "jokey_kazanma_orani": 5.6,
               "jokey_tabela_orani": 23.4,
-              "antrenor_kazanma_orani": 11.3
+              "antrenor_kazanma_orani": 11.3,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 2,
@@ -11990,7 +12539,14 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 13.8,
               "jokey_tabela_orani": 41.8,
-              "antrenor_kazanma_orani": 9.0
+              "antrenor_kazanma_orani": 9,
+              "wetTrack": {
+                "runs": 2,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 3,
@@ -12073,7 +12629,14 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 8.9,
               "jokey_tabela_orani": 31.8,
-              "antrenor_kazanma_orani": 7.9
+              "antrenor_kazanma_orani": 7.9,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 4,
@@ -12154,7 +12717,7 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 36,
-              "jokey_kazanma_orani": 19.0,
+              "jokey_kazanma_orani": 19,
               "jokey_tabela_orani": 47.3,
               "antrenor_kazanma_orani": 11.3
             },
@@ -12239,7 +12802,14 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 7.5,
               "jokey_tabela_orani": 27.8,
-              "antrenor_kazanma_orani": 7.6
+              "antrenor_kazanma_orani": 7.6,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 6,
@@ -12404,7 +12974,7 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 10.9,
               "jokey_tabela_orani": 32.3,
-              "antrenor_kazanma_orani": 9.0
+              "antrenor_kazanma_orani": 9
             },
             {
               "no": 8,
@@ -12484,8 +13054,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "jokey_kazanma_orani": 5.6,
-              "jokey_tabela_orani": 23.0,
-              "antrenor_kazanma_orani": 9.0
+              "jokey_tabela_orani": 23,
+              "antrenor_kazanma_orani": 9
             },
             {
               "no": 9,
@@ -12507,13 +13077,13 @@
                 "KG",
                 "DB"
               ],
-              "isYoungHorse": true,
-              "taktik_durumu": "ILK_3_KOSU_SERBEST",
-              "kosu_stili": "Taktik Serbest (İlk 3 Koşusu)",
-              "stil_ikon": "🌱",
-              "stil_renk": "#38bdf8",
-              "stil_bg": "#38bdf81f",
-              "stil_border": "#38bdf859",
+              "isYoungHorse": false,
+              "taktik_durumu": "DEGISKEN",
+              "kosu_stili": "Orta Grup",
+              "stil_ikon": "🛡️",
+              "stil_renk": "#3b82f6",
+              "stil_bg": "rgba(59, 130, 246, 0.12)",
+              "stil_border": "rgba(59, 130, 246, 0.35)",
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
@@ -12531,17 +13101,17 @@
                 "d_200": "",
                 "durum_kodu": "Şanlıurfa Kum-İç"
               },
-              "taktik_yorum": "Kariyerinde 3 veya daha az koşusu bulunan safkan (Genç Safkanlar Kuralı 1). Karakter henüz oturmadığı için serbest gelişim stili atanır (0 Puan Nötr).",
+              "taktik_yorum": "Orta grupta yıpranmadan dengeli seyreder, viraj üzeri hücum pozisyonu alır.",
               "tempo_delta": 0,
               "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
               "sahip": "RECEP KANDEMİR",
               "antrenor": "Y.TEKİNALP",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🌱 Pist Deneyimi: İlk 3 Koşusu (Taktik & Pist Nötr)",
+                "badge": "🏟️ Kaba Kum Deneyimli (3 Koşuda 0 Tabela)",
                 "delta": 0,
-                "color": "#38bdf8",
-                "desc": "Safkan kariyerinin başında (≤3 yarış). Pist adaptasyonu ve gidişatı henüz oturmadığı için puanı nötr tutulur.",
+                "color": "#f3e5ab",
+                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
                 "dirtStats": {
                   "runs": 3,
                   "wins": 0,
@@ -12567,7 +13137,7 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 6.7,
               "jokey_tabela_orani": 23.2,
-              "antrenor_kazanma_orani": 15.0
+              "antrenor_kazanma_orani": 15
             },
             {
               "no": 10,
@@ -12649,7 +13219,14 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 6.3,
               "jokey_tabela_orani": 33.6,
-              "antrenor_kazanma_orani": 9.9
+              "antrenor_kazanma_orani": 9.9,
+              "wetTrack": {
+                "runs": 3,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": true
+              }
             },
             {
               "no": 11,
@@ -12730,7 +13307,14 @@
               },
               "speed_rating": 36,
               "jokey_kazanma_orani": 10.7,
-              "jokey_tabela_orani": 40.5
+              "jokey_tabela_orani": 40.5,
+              "wetTrack": {
+                "runs": 2,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 12,
@@ -12812,7 +13396,14 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 11.6,
               "jokey_tabela_orani": 34.6,
-              "antrenor_kazanma_orani": 11.3
+              "antrenor_kazanma_orani": 11.3,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 13,
@@ -12890,7 +13481,7 @@
               },
               "jokey_kazanma_orani": 8.3,
               "jokey_tabela_orani": 26.1,
-              "antrenor_kazanma_orani": 15.0
+              "antrenor_kazanma_orani": 15
             },
             {
               "no": 14,
@@ -12994,13 +13585,13 @@
                 "K",
                 "DB"
               ],
-              "isYoungHorse": true,
-              "taktik_durumu": "ILK_3_KOSU_SERBEST",
-              "kosu_stili": "Taktik Serbest (İlk 3 Koşusu)",
-              "stil_ikon": "🌱",
-              "stil_renk": "#38bdf8",
-              "stil_bg": "#38bdf81f",
-              "stil_border": "#38bdf859",
+              "isYoungHorse": false,
+              "taktik_durumu": "DEGISKEN",
+              "kosu_stili": "Orta Grup",
+              "stil_ikon": "🛡️",
+              "stil_renk": "#3b82f6",
+              "stil_bg": "rgba(59, 130, 246, 0.12)",
+              "stil_border": "rgba(59, 130, 246, 0.35)",
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
@@ -13018,17 +13609,17 @@
                 "d_200": "",
                 "durum_kodu": "Şanlıurfa Kum-İç"
               },
-              "taktik_yorum": "Kariyerinde 3 veya daha az koşusu bulunan safkan (Genç Safkanlar Kuralı 1). Karakter henüz oturmadığı için serbest gelişim stili atanır (0 Puan Nötr).",
+              "taktik_yorum": "Orta grupta yıpranmadan dengeli seyreder, viraj üzeri hücum pozisyonu alır.",
               "tempo_delta": 0,
               "kulvar_yorumu": "Orta kulvar dengeli",
               "sahip": "İZZETTİN SUNKAR",
               "antrenor": "MEHM.KAYA",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🌱 Pist Deneyimi: İlk 3 Koşusu (Taktik & Pist Nötr)",
+                "badge": "🏟️ Kaba Kum Deneyimli (3 Koşuda 0 Tabela)",
                 "delta": 0,
-                "color": "#38bdf8",
-                "desc": "Safkan kariyerinin başında (≤3 yarış). Pist adaptasyonu ve gidişatı henüz oturmadığı için puanı nötr tutulur.",
+                "color": "#f3e5ab",
+                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
                 "dirtStats": {
                   "runs": 3,
                   "wins": 0,
@@ -13054,7 +13645,7 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 10.5,
               "jokey_tabela_orani": 23.6,
-              "antrenor_kazanma_orani": 9.0
+              "antrenor_kazanma_orani": 9
             }
           ]
         },
@@ -13178,7 +13769,14 @@
               "speed_rating": 36,
               "jokey_kazanma_orani": 7.5,
               "jokey_tabela_orani": 27.8,
-              "antrenor_kazanma_orani": 8.4
+              "antrenor_kazanma_orani": 8.4,
+              "wetTrack": {
+                "runs": 10,
+                "wins": 1,
+                "top3": 3,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 2,
@@ -13261,7 +13859,14 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 10.5,
               "jokey_tabela_orani": 23.6,
-              "antrenor_kazanma_orani": 7.9
+              "antrenor_kazanma_orani": 7.9,
+              "wetTrack": {
+                "runs": 8,
+                "wins": 0,
+                "top3": 3,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 3,
@@ -13350,9 +13955,16 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 35,
-              "jokey_kazanma_orani": 19.0,
+              "jokey_kazanma_orani": 19,
               "jokey_tabela_orani": 47.3,
-              "antrenor_kazanma_orani": 11.3
+              "antrenor_kazanma_orani": 11.3,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 4,
@@ -13433,7 +14045,14 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 10.7,
               "jokey_tabela_orani": 40.5,
-              "antrenor_kazanma_orani": 10.2
+              "antrenor_kazanma_orani": 10.2,
+              "wetTrack": {
+                "runs": 8,
+                "wins": 2,
+                "top3": 3,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 5,
@@ -13501,11 +14120,6 @@
                   "top4": 0
                 },
                 "turfStats": {
-                  "runs": 1,
-                  "wins": 0,
-                  "top4": 2
-                },
-                "turfStats": {
                   "runs": 0,
                   "wins": 0,
                   "top4": 0
@@ -13519,8 +14133,15 @@
               },
               "speed_rating": 36,
               "jokey_kazanma_orani": 5.6,
-              "jokey_tabela_orani": 23.0,
-              "antrenor_kazanma_orani": 17.5
+              "jokey_tabela_orani": 23,
+              "antrenor_kazanma_orani": 17.5,
+              "wetTrack": {
+                "runs": 3,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": true
+              }
             },
             {
               "no": 6,
@@ -13609,7 +14230,14 @@
               "speed_rating": 43,
               "jokey_kazanma_orani": 13.8,
               "jokey_tabela_orani": 41.8,
-              "antrenor_kazanma_orani": 9.9
+              "antrenor_kazanma_orani": 9.9,
+              "wetTrack": {
+                "runs": 5,
+                "wins": 1,
+                "top3": 3,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 7,
@@ -13690,7 +14318,7 @@
                 "grup_tabela_sayisi": 0,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (G 3 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 2 kez elit açık/grup (G 3, KV-8/9) koşularda boy göstermiştir (0 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 2 kez elit açık/grup (KV-8/9, G 3) koşularda boy göstermiştir (0 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
@@ -13699,8 +14327,15 @@
               },
               "speed_rating": 35,
               "jokey_kazanma_orani": 6.2,
-              "jokey_tabela_orani": 18.0,
-              "antrenor_kazanma_orani": 9.0
+              "jokey_tabela_orani": 18,
+              "antrenor_kazanma_orani": 9,
+              "wetTrack": {
+                "runs": 3,
+                "wins": 0,
+                "top3": 1,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 8,
@@ -13869,7 +14504,14 @@
               "speed_rating": 37,
               "jokey_kazanma_orani": 20.3,
               "jokey_tabela_orani": 56.1,
-              "antrenor_kazanma_orani": 8.4
+              "antrenor_kazanma_orani": 8.4,
+              "wetTrack": {
+                "runs": 6,
+                "wins": 1,
+                "top3": 1,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 10,
@@ -13951,7 +14593,14 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 6.7,
               "jokey_tabela_orani": 23.2,
-              "antrenor_kazanma_orani": 9.0
+              "antrenor_kazanma_orani": 9,
+              "wetTrack": {
+                "runs": 4,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": true
+              }
             },
             {
               "no": 11,
@@ -14203,7 +14852,14 @@
               "speed_rating": 40,
               "jokey_kazanma_orani": 8.3,
               "jokey_tabela_orani": 26.1,
-              "antrenor_kazanma_orani": 8.2
+              "antrenor_kazanma_orani": 8.2,
+              "wetTrack": {
+                "runs": 4,
+                "wins": 1,
+                "top3": 2,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 14,
@@ -14420,8 +15076,15 @@
               },
               "speed_rating": 98,
               "jokey_kazanma_orani": 10.7,
-              "jokey_tabela_orani": 32.0,
-              "antrenor_kazanma_orani": 3.9
+              "jokey_tabela_orani": 32,
+              "antrenor_kazanma_orani": 3.9,
+              "wetTrack": {
+                "runs": 3,
+                "wins": 0,
+                "top3": 1,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 2,
@@ -14504,7 +15167,14 @@
               "speed_rating": 58,
               "jokey_kazanma_orani": 6.7,
               "jokey_tabela_orani": 23.2,
-              "antrenor_kazanma_orani": 9.0
+              "antrenor_kazanma_orani": 9,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 3,
@@ -14674,7 +15344,14 @@
               "speed_rating": 50,
               "jokey_kazanma_orani": 10.9,
               "jokey_tabela_orani": 32.3,
-              "antrenor_kazanma_orani": 9.0
+              "antrenor_kazanma_orani": 9,
+              "wetTrack": {
+                "runs": 3,
+                "wins": 0,
+                "top3": 1,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 5,
@@ -14757,7 +15434,14 @@
               "speed_rating": 77,
               "jokey_kazanma_orani": 20.3,
               "jokey_tabela_orani": 56.1,
-              "antrenor_kazanma_orani": 9.0
+              "antrenor_kazanma_orani": 9,
+              "wetTrack": {
+                "runs": 7,
+                "wins": 1,
+                "top3": 2,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 6,
@@ -14837,9 +15521,16 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 82,
-              "jokey_kazanma_orani": 19.0,
+              "jokey_kazanma_orani": 19,
               "jokey_tabela_orani": 47.3,
-              "antrenor_kazanma_orani": 14.5
+              "antrenor_kazanma_orani": 14.5,
+              "wetTrack": {
+                "runs": 8,
+                "wins": 0,
+                "top3": 2,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 7,
@@ -14922,7 +15613,14 @@
               "speed_rating": 94,
               "jokey_kazanma_orani": 10.7,
               "jokey_tabela_orani": 40.5,
-              "antrenor_kazanma_orani": 10.2
+              "antrenor_kazanma_orani": 10.2,
+              "wetTrack": {
+                "runs": 6,
+                "wins": 0,
+                "top3": 3,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 8,
@@ -15106,8 +15804,15 @@
               },
               "speed_rating": 60,
               "jokey_kazanma_orani": 5.6,
-              "jokey_tabela_orani": 23.0,
-              "antrenor_kazanma_orani": 10.0
+              "jokey_tabela_orani": 23,
+              "antrenor_kazanma_orani": 10,
+              "wetTrack": {
+                "runs": 3,
+                "wins": 1,
+                "top3": 2,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 10,
@@ -15441,8 +16146,15 @@
               },
               "speed_rating": 71,
               "jokey_kazanma_orani": 6.2,
-              "jokey_tabela_orani": 18.0,
-              "antrenor_kazanma_orani": 11.3
+              "jokey_tabela_orani": 18,
+              "antrenor_kazanma_orani": 11.3,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 14,
@@ -15612,7 +16324,14 @@
               "speed_rating": 88,
               "jokey_kazanma_orani": 13.8,
               "jokey_tabela_orani": 41.8,
-              "antrenor_kazanma_orani": 3.9
+              "antrenor_kazanma_orani": 3.9,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             }
           ]
         },
@@ -15750,13 +16469,13 @@
                 "SK",
                 "GKR"
               ],
-              "isYoungHorse": true,
-              "taktik_durumu": "ILK_3_KOSU_SERBEST",
-              "kosu_stili": "Taktik Serbest (İlk 3 Koşusu)",
-              "stil_ikon": "🌱",
-              "stil_renk": "#38bdf8",
-              "stil_bg": "#38bdf81f",
-              "stil_border": "#38bdf859",
+              "isYoungHorse": false,
+              "taktik_durumu": "DEGISKEN",
+              "kosu_stili": "Orta Grup",
+              "stil_ikon": "🛡️",
+              "stil_renk": "#3b82f6",
+              "stil_bg": "rgba(59, 130, 246, 0.12)",
+              "stil_border": "rgba(59, 130, 246, 0.35)",
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
@@ -15774,17 +16493,17 @@
                 "d_200": "",
                 "durum_kodu": "Şanlıurfa Kum"
               },
-              "taktik_yorum": "Son 2 ölçümlü koşunun ikisinde de ara-pozisyonlar Düzlük Sprinteri stilini gösterdi. Sınırlı örneklem (2 koşu); tempo etkisi yarı ağırlıkla uygulanır. Kaynak: Accurace (resmî olmayan ölçüm).",
-              "tempo_delta": 0,
+              "taktik_yorum": "Orta grupta yıpranmadan dengeli seyreder, viraj üzeri hücum pozisyonu alır.",
+              "tempo_delta": 1,
               "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
               "sahip": "ABDİ YAVUZ",
               "antrenor": "E.H.ŞEKER",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🌱 Pist Deneyimi: İlk 3 Koşusu (Taktik & Pist Nötr)",
+                "badge": "🏟️ Kaba Kum Deneyimli (4 Koşuda 0 Tabela)",
                 "delta": 0,
-                "color": "#38bdf8",
-                "desc": "Safkan kariyerinin başında (≤3 yarış). Pist adaptasyonu ve gidişatı henüz oturmadığı için puanı nötr tutulur.",
+                "color": "#f3e5ab",
+                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
                 "dirtStats": {
                   "runs": 4,
                   "wins": 0,
@@ -15838,13 +16557,13 @@
                 "SKG",
                 "SK"
               ],
-              "isYoungHorse": true,
-              "taktik_durumu": "ILK_3_KOSU_SERBEST",
-              "kosu_stili": "Taktik Serbest (İlk 3 Koşusu)",
-              "stil_ikon": "🌱",
-              "stil_renk": "#38bdf8",
-              "stil_bg": "#38bdf81f",
-              "stil_border": "#38bdf859",
+              "isYoungHorse": false,
+              "taktik_durumu": "DEGISKEN",
+              "kosu_stili": "Orta Grup",
+              "stil_ikon": "🛡️",
+              "stil_renk": "#3b82f6",
+              "stil_bg": "rgba(59, 130, 246, 0.12)",
+              "stil_border": "rgba(59, 130, 246, 0.35)",
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
@@ -15862,17 +16581,17 @@
                 "d_200": "",
                 "durum_kodu": "Şanlıurfa Kum-İç"
               },
-              "taktik_yorum": "Kariyerinde 3 veya daha az koşusu bulunan safkan (Genç Safkanlar Kuralı 1). Karakter henüz oturmadığı için serbest gelişim stili atanır (0 Puan Nötr).",
-              "tempo_delta": 0,
+              "taktik_yorum": "Orta grupta yıpranmadan dengeli seyreder, viraj üzeri hücum pozisyonu alır.",
+              "tempo_delta": 1,
               "kulvar_yorumu": "Orta kulvar dengeli",
               "sahip": "BİLAL TUMBUL",
               "antrenor": "Y.BAYSAL",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🌱 Pist Deneyimi: İlk 3 Koşusu (Taktik & Pist Nötr)",
+                "badge": "🏟️ Kaba Kum Deneyimli (Dengeli Hat)",
                 "delta": 0,
-                "color": "#38bdf8",
-                "desc": "Safkan kariyerinin başında (≤3 yarış). Pist adaptasyonu ve gidişatı henüz oturmadığı için puanı nötr tutulur.",
+                "color": "#f3e5ab",
+                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
                 "dirtStats": {
                   "runs": 0,
                   "wins": 0,
@@ -15985,7 +16704,7 @@
               },
               "speed_rating": 35,
               "jokey_kazanma_orani": 6.2,
-              "jokey_tabela_orani": 18.0,
+              "jokey_tabela_orani": 18,
               "antrenor_kazanma_orani": 8.4
             },
             {
@@ -16153,9 +16872,9 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "jokey_kazanma_orani": 19.0,
+              "jokey_kazanma_orani": 19,
               "jokey_tabela_orani": 47.3,
-              "antrenor_kazanma_orani": 15.0
+              "antrenor_kazanma_orani": 15
             },
             {
               "no": 7,
@@ -16237,7 +16956,14 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 7.5,
               "jokey_tabela_orani": 27.8,
-              "antrenor_kazanma_orani": 13.2
+              "antrenor_kazanma_orani": 13.2,
+              "wetTrack": {
+                "runs": 2,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 8,
@@ -16259,13 +16985,13 @@
                 "KG",
                 "SK"
               ],
-              "isYoungHorse": true,
-              "taktik_durumu": "ILK_3_KOSU_SERBEST",
-              "kosu_stili": "Taktik Serbest (İlk 3 Koşusu)",
-              "stil_ikon": "🌱",
-              "stil_renk": "#38bdf8",
-              "stil_bg": "#38bdf81f",
-              "stil_border": "#38bdf859",
+              "isYoungHorse": false,
+              "taktik_durumu": "DEGISKEN",
+              "kosu_stili": "Orta Grup",
+              "stil_ikon": "🛡️",
+              "stil_renk": "#3b82f6",
+              "stil_bg": "rgba(59, 130, 246, 0.12)",
+              "stil_border": "rgba(59, 130, 246, 0.35)",
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
@@ -16283,17 +17009,17 @@
                 "d_200": "",
                 "durum_kodu": "Şanlıurfa Kum-İç"
               },
-              "taktik_yorum": "Son 4 sınıflandırılabilir geçmiş koşunun 3 tanesinde (%90.0) yarış içi ara-pozisyon ölçümleri Orta Grup stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
-              "tempo_delta": 0,
+              "taktik_yorum": "Orta grupta yıpranmadan dengeli seyreder, viraj üzeri hücum pozisyonu alır.",
+              "tempo_delta": 1,
               "kulvar_yorumu": "Bariyer dibi avantajlı (Erken yer tutma kolaylığı)",
               "sahip": "SUPHİ AKPİRİNÇ",
               "antrenor": "N.CAMUZ",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🌱 Pist Deneyimi: İlk 3 Koşusu (Taktik & Pist Nötr)",
+                "badge": "🏟️ Kaba Kum Deneyimli (4 Koşuda 1 Tabela)",
                 "delta": 0,
-                "color": "#38bdf8",
-                "desc": "Safkan kariyerinin başında (≤3 yarış). Pist adaptasyonu ve gidişatı henüz oturmadığı için puanı nötr tutulur.",
+                "color": "#f3e5ab",
+                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
                 "dirtStats": {
                   "runs": 4,
                   "wins": 0,
@@ -16400,7 +17126,14 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 10.9,
               "jokey_tabela_orani": 32.3,
-              "antrenor_kazanma_orani": 9.4
+              "antrenor_kazanma_orani": 9.4,
+              "wetTrack": {
+                "runs": 5,
+                "wins": 0,
+                "top3": 1,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 10,
@@ -16646,7 +17379,7 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "jokey_kazanma_orani": 10.7,
-              "jokey_tabela_orani": 32.0,
+              "jokey_tabela_orani": 32,
               "antrenor_kazanma_orani": 14.5
             },
             {
@@ -16729,7 +17462,14 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 7.6,
               "jokey_tabela_orani": 22.8,
-              "antrenor_kazanma_orani": 11.3
+              "antrenor_kazanma_orani": 11.3,
+              "wetTrack": {
+                "runs": 2,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 14,
@@ -16810,7 +17550,7 @@
               },
               "speed_rating": 35,
               "jokey_kazanma_orani": 5.6,
-              "jokey_tabela_orani": 23.0,
+              "jokey_tabela_orani": 23,
               "antrenor_kazanma_orani": 5.3
             },
             {
@@ -16893,7 +17633,7 @@
               "speed_rating": 52,
               "jokey_kazanma_orani": 13.8,
               "jokey_tabela_orani": 41.8,
-              "antrenor_kazanma_orani": 10.0
+              "antrenor_kazanma_orani": 10
             }
           ]
         },
@@ -17014,7 +17754,14 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 20.3,
               "jokey_tabela_orani": 56.1,
-              "antrenor_kazanma_orani": 9.9
+              "antrenor_kazanma_orani": 9.9,
+              "wetTrack": {
+                "runs": 4,
+                "wins": 1,
+                "top3": 2,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 2,
@@ -17094,7 +17841,7 @@
               },
               "jokey_kazanma_orani": 6.3,
               "jokey_tabela_orani": 33.6,
-              "antrenor_kazanma_orani": 9.0
+              "antrenor_kazanma_orani": 9
             },
             {
               "no": 3,
@@ -17175,8 +17922,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "jokey_kazanma_orani": 6.2,
-              "jokey_tabela_orani": 18.0,
-              "antrenor_kazanma_orani": 9.0
+              "jokey_tabela_orani": 18,
+              "antrenor_kazanma_orani": 9
             },
             {
               "no": 4,
@@ -17257,7 +18004,14 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 6.7,
               "jokey_tabela_orani": 23.2,
-              "antrenor_kazanma_orani": 9.9
+              "antrenor_kazanma_orani": 9.9,
+              "wetTrack": {
+                "runs": 5,
+                "wins": 0,
+                "top3": 1,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 5,
@@ -17339,7 +18093,14 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 13.8,
               "jokey_tabela_orani": 41.8,
-              "antrenor_kazanma_orani": 20.4
+              "antrenor_kazanma_orani": 20.4,
+              "wetTrack": {
+                "runs": 2,
+                "wins": 1,
+                "top3": 2,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 6,
@@ -17502,7 +18263,14 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 7.5,
               "jokey_tabela_orani": 27.8,
-              "antrenor_kazanma_orani": 11.0
+              "antrenor_kazanma_orani": 11,
+              "wetTrack": {
+                "runs": 6,
+                "wins": 0,
+                "top3": 1,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 8,
@@ -17584,8 +18352,15 @@
               },
               "speed_rating": 37,
               "jokey_kazanma_orani": 5.6,
-              "jokey_tabela_orani": 23.0,
-              "antrenor_kazanma_orani": 9.9
+              "jokey_tabela_orani": 23,
+              "antrenor_kazanma_orani": 9.9,
+              "wetTrack": {
+                "runs": 6,
+                "wins": 0,
+                "top3": 2,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 9,
@@ -17773,7 +18548,14 @@
               "speed_rating": 36,
               "jokey_kazanma_orani": 8.9,
               "jokey_tabela_orani": 31.8,
-              "antrenor_kazanma_orani": 9.0
+              "antrenor_kazanma_orani": 9,
+              "wetTrack": {
+                "runs": 6,
+                "wins": 0,
+                "top3": 2,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 11,
@@ -17861,7 +18643,14 @@
               "speed_rating": 37,
               "jokey_kazanma_orani": 9.1,
               "jokey_tabela_orani": 31.1,
-              "antrenor_kazanma_orani": 10.2
+              "antrenor_kazanma_orani": 10.2,
+              "wetTrack": {
+                "runs": 2,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 12,
@@ -17939,9 +18728,9 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "jokey_kazanma_orani": 19.0,
+              "jokey_kazanma_orani": 19,
               "jokey_tabela_orani": 47.3,
-              "antrenor_kazanma_orani": 9.0
+              "antrenor_kazanma_orani": 9
             },
             {
               "no": 13,
@@ -18107,7 +18896,14 @@
               "speed_rating": 37,
               "jokey_kazanma_orani": 7.6,
               "jokey_tabela_orani": 22.8,
-              "antrenor_kazanma_orani": 17.5
+              "antrenor_kazanma_orani": 17.5,
+              "wetTrack": {
+                "runs": 4,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": true
+              }
             },
             {
               "no": 15,
@@ -18272,7 +19068,14 @@
               "speed_rating": 38,
               "jokey_kazanma_orani": 10.5,
               "jokey_tabela_orani": 23.6,
-              "antrenor_kazanma_orani": 11.4
+              "antrenor_kazanma_orani": 11.4,
+              "wetTrack": {
+                "runs": 3,
+                "wins": 1,
+                "top3": 1,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             }
           ]
         }

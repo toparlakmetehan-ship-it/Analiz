@@ -3635,11 +3635,40 @@ function calculateMudTrackDelta(horse, kosu, condition = currentTrackCondition) 
 
   const isMudSire = mudEliteSires.some(s => text.includes(s));
   const isDrySire = dryOnlySires.some(s => text.includes(s));
-  const hasMudRecord = horse.wetTrack && horse.wetTrack.isMudMonster;
-  const hasDryRecord = horse.wetTrack && horse.wetTrack.isMudHater;
+  const wt = horse.wetTrack || null;
+  const hasMudRecord = wt && wt.isMudMonster;
+  const hasDryRecord = wt && wt.isMudHater;
 
-  if (condition === 'AGIR_CAMUR_CIM') {
-    if (isMudSire || hasMudRecord) {
+  // Canlı modda resmi TJK pist bilgisi nemli/ıslak/ağır ise otomatik olarak ıslak zemin analizini aç
+  let effCondition = condition;
+  if (effCondition === 'CANLI') {
+    const hipObj = (typeof bulten !== 'undefined' && bulten && bulten.hipodromlar) ? bulten.hipodromlar[currentHipIdx] : null;
+    const rawCond = `${(kosu && kosu.pist_durumu) || ''} ${(hipObj && hipObj.rawTrackInfo) || ''}`.toLowerCase();
+    const kPist = (kosu && kosu.pist ? kosu.pist : '').toLowerCase();
+    if (/ağır|agir|ıslak|islak|sulu|nemli|çok yumuşak|yumuşak/.test(rawCond)) {
+      if (kPist.includes('çim') || kPist.includes('cim')) effCondition = 'AGIR_CAMUR_CIM';
+      else if (kPist.includes('kum') && !kPist.includes('sentetik')) effCondition = 'ISLAK_SULU_KUM';
+    }
+  }
+
+  if (effCondition === 'AGIR_CAMUR_CIM') {
+    if (hasMudRecord) {
+      return {
+        delta: +5,
+        badge: `🐗 ISLAK/AĞIR PİST USTASI (+5 · ${wt.wins}/${wt.runs})`,
+        desc: `Gerçek DB kaydı: Nemli/ıslak/ağır pistte ${wt.runs} koşuda ${wt.wins} birincilik, ${wt.top3} tabela.`,
+        color: '#34d399',
+        type: 'MUD_PRO'
+      };
+    } else if (hasDryRecord) {
+      return {
+        delta: -5,
+        badge: `☀️ ISLAK/AĞIRDA ZAYIF (-5 · 0/${wt.runs})`,
+        desc: `Gerçek DB kaydı: Nemli/ağır pistte ${wt.runs} koşuda hiç tabela yapamadı.`,
+        color: '#f87171',
+        type: 'MUD_CON'
+      };
+    } else if (isMudSire) {
       return {
         delta: +4,
         badge: '🐗 ÇAMUR CANAVARI (+4)',
@@ -3647,7 +3676,7 @@ function calculateMudTrackDelta(horse, kosu, condition = currentTrackCondition) 
         color: '#34d399',
         type: 'MUD_PRO'
       };
-    } else if (isDrySire || hasDryRecord) {
+    } else if (isDrySire) {
       return {
         delta: -5,
         badge: '☀️ ÇAMURDA ADIMI KISALIR (-5)',
@@ -3665,9 +3694,25 @@ function calculateMudTrackDelta(horse, kosu, condition = currentTrackCondition) 
     };
   }
 
-  if (condition === 'ISLAK_SULU_KUM') {
+  if (effCondition === 'ISLAK_SULU_KUM') {
     const wetDirtSires = ['DAREDEVIL', 'MENDIP', 'BODEMEISTER', 'LION HEART', 'CORINTHIAN', 'KAIZBERT', 'TÜMÖZ BEY', 'ÖZHABER'];
-    if (wetDirtSires.some(s => text.includes(s)) || hasMudRecord) {
+    if (hasMudRecord) {
+      return {
+        delta: +5,
+        badge: `🌊 SULU/NEMLİ KUM USTASI (+5 · ${wt.wins}/${wt.runs})`,
+        desc: `Gerçek DB kaydı: Nemli/ıslak/sulu pistte ${wt.runs} koşuda ${wt.wins} birincilik, ${wt.top3} tabela.`,
+        color: '#38bdf8',
+        type: 'WET_DIRT_PRO'
+      };
+    } else if (hasDryRecord) {
+      return {
+        delta: -5,
+        badge: `⚠️ SULU KUMDA ZAYIF (-5 · 0/${wt.runs})`,
+        desc: `Gerçek DB kaydı: Islak/nemli pistte ${wt.runs} koşuda hiç tabela yapamadı.`,
+        color: '#f87171',
+        type: 'WET_DIRT_CON'
+      };
+    } else if (wetDirtSires.some(s => text.includes(s))) {
       return {
         delta: +4,
         badge: '🌊 ISLAK KUM UZMANI (+4)',
