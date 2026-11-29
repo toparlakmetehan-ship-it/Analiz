@@ -4195,6 +4195,12 @@ function calculatePowerIndex(horse, raceHorses = [], kosu = null) {
     formScore = Math.min(99, formScore + 4);
   }
 
+  // [Kronometrik Hız Endeksi (Speed Rating) Entegrasyonu]
+  // Sadece kaçıncı olduğuna değil, pist & mesafe standardına göre kaç saniyede koştuğuna bakar!
+  if (typeof horse.speed_rating === 'number' && horse.speed_rating > 0) {
+    formScore = Math.min(99, Math.max(30, Math.round(formScore * 0.65 + horse.speed_rating * 0.35)));
+  }
+
   // [Faktör 2: Pedigri & Anne Kardeşleri Başarısı + PİST YATKINLIĞI - %22]
   let sireScore = 65;
   const eliteSires = ['NATIVE KHAN', 'TOROK', 'LUXOR', 'VICTORY GALLOP', 'PAPA CLEM', 'KANEKO', 'DAREDEVIL', 'BODEMEISTER', 'KAIZBERT', 'ÖZHABER', 'SERHANTAY', 'MYBOYCHARLIE', 'TİZWAY', 'LION HEART', 'MENDIP', "FAST 'N' FAMOUS", 'JOKER'];
@@ -4248,6 +4254,11 @@ function calculatePowerIndex(horse, raceHorses = [], kosu = null) {
   if (isHandicap) {
     if (rawSiklet >= 61) handikapScore = Math.max(35, handikapScore - (isLongDist ? 10 : 7));
     else if (rawSiklet <= 53) handikapScore = Math.min(99, handikapScore + (isLongDist ? 6 : 4));
+  }
+
+  // Yüksek Handikap Koruması: Koşunun en üst handikap grubundaki (%85+) atlar pist uyumluysa tek kötü koşuyla dibe çökmez
+  if (handikapScore >= 85 && surfaceDelta >= 0 && formScore < 46) {
+    formScore = 46;
   }
 
   // [Faktör 4: Fiziksel Dinlenme & KGS - %10] (5 Yıllık TJK Optimum Dinlenme Aralığı)
@@ -4324,6 +4335,9 @@ function calculatePowerIndex(horse, raceHorses = [], kosu = null) {
   } else {
     jokeyScore = Math.round(48 + Math.min(30, jWinRate * 1.2));
   }
+  const tWinRate = horse.antrenor_kazanma_orani || 0;
+  if (tWinRate >= 15) jokeyScore = Math.min(99, jokeyScore + 3);
+  else if (tWinRate > 0 && tWinRate < 7) jokeyScore = Math.max(40, jokeyScore - 2);
 
   // [Faktör 8: Pist Geometrisi & Kulvar - %3] (10 YILLIK TJK MAKRO VERİSİ 2016-2026)
   const drawBias = calculate10YearDrawBiasScore(horse, kosu, raceHorses);
@@ -4355,7 +4369,7 @@ function calculatePowerIndex(horse, raceHorses = [], kosu = null) {
     wForm = 0.32; wPed = 0.08; wHp = 0.14; wSiklet = 0.14;
   }
 
-  const royalScore = Math.round(
+  const baseRoyal = (
     (formScore * wForm) +
     (pedScore * wPed) +
     (handikapScore * wHp) +
@@ -4366,6 +4380,20 @@ function calculatePowerIndex(horse, raceHorses = [], kosu = null) {
     (trackScore * 0.03) +
     (takiScore * 0.03)
   );
+
+  // [Canlı AGF / Akıllı Para Sinyali - Sadece Gerçek AGF Açıldığında %12]
+  const realAgfList = activeRaceHorses
+    .filter(h => h.agf_orani && !(Number(h.agf_orani) === 10 && String(h.ganyan) === '3.50'))
+    .map(h => parseFloat(h.agf_orani) || 0);
+  let royalScore = Math.round(baseRoyal);
+  if (activeRaceHorses.length > 0 && realAgfList.length >= activeRaceHorses.length * 0.7) {
+    const maxAgf = Math.max(1, ...realAgfList);
+    const myAgf = (horse.agf_orani && !(Number(horse.agf_orani) === 10 && String(horse.ganyan) === '3.50'))
+      ? (parseFloat(horse.agf_orani) || 0)
+      : 0;
+    const agfScore = Math.min(98, Math.max(42, Math.round(42 + (myAgf / maxAgf) * 56)));
+    royalScore = Math.round((baseRoyal * 0.88) + (agfScore * 0.12));
+  }
 
   return {
     royalScore: Math.min(99, Math.max(35, royalScore)),

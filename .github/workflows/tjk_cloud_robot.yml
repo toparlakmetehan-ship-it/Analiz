@@ -45,6 +45,7 @@ jobs:
         run: |
           python -m tjk_scraper.main --target both --export-json || echo "TJK Scraper tamamlandı."
           python tools/enrich_class_drop.py || echo "Class Drop Enrich tamamlandı."
+          python tools/enrich_real_stats_and_speed.py || echo "Speed & Jockey Enrich tamamlandı."
           node tools/enrich_race_pace_and_scenarios.js || echo "Pace Enrich tamamlandı."
           node tools/enrich_surface_kaba_kum_sentetik.js || echo "Surface Enrich tamamlandı."
           node tools/calibrate_tempo_deltas.js || echo "Tempo Calibrate tamamlandı."
