@@ -6,8 +6,8 @@
     "Bursa",
     "Şanlıurfa"
   ],
-  "guncellemeZamani": "2026-11-28T23:12:51.359142",
-  "sonSenkronizasyon": "23:12:51",
+  "guncellemeZamani": "2026-11-29T00:27:48.868627",
+  "sonSenkronizasyon": "00:27:48",
   "kaynak": "TJK Resmî Yarış Programı ve İstatistik Veritabanı (Canlı Resmî Veri Akışı)",
   "hipodromlar": [
     {
@@ -66,7 +66,7 @@
               "Ön Grup Presçileri (🏹)",
               "Bariyer Tutanlar"
             ],
-            "senaryo_yorumu": "Yarışta belirgin bir kaçak safkan bulunmuyor. 1 presçi ön grupta yer tutsa da liderlik için sert bir erken hız çekişmesi yok; tempo ilk metrelerden itibaren ağır kalabilir. Koşunun son 400 metrede taktiksel bir sprinte dönüşmesi ve ön grupta yer tutan safkanların virajı yıpranmadan dönmesi beklenir. Taktik kanıtı: 2 at tam (3+ ölçüm), 3 at sınırlı (1-2 ölçüm) ara-pozisyon verisine dayanıyor.",
+            "senaryo_yorumu": "Yarışta belirgin bir kaçak safkan bulunmuyor. 1 presçi ön grupta yer tutsa da liderlik için sert bir erken hız çekişmesi yok; tempo ilk metrelerden itibaren ağır kalabilir. Koşunun son 400 metrede taktiksel bir sprinte dönüşmesi ve ön grupta yer tutan safkanların virajı yıpranmadan dönmesi beklenir. Taktik kanıtı: 3 at tam (3+ ölçüm), 2 at sınırlı (1-2 ölçüm) ara-pozisyon verisine dayanıyor.",
             "olasi_kacanlar": []
           },
           "atlar": [
@@ -231,7 +231,7 @@
               "no": 3,
               "isim": "ALBORA KHAN",
               "yas": 2,
-              "cinsiyet": "2y d  e",
+              "cinsiyet": "2 y  de",
               "irk": "İngiliz",
               "baba": "ELARQAM (GB)",
               "anne": "HIPNOZ (USA)",
@@ -284,7 +284,7 @@
                 "color": "#38bdf8",
                 "desc": "Safkan kariyerinin başında (≤3 yarış). Pist adaptasyonu ve gidişatı henüz oturmadığı için puanı nötr tutulur.",
                 "dirtStats": {
-                  "runs": 1,
+                  "runs": 2,
                   "wins": 0,
                   "top4": 0
                 },
@@ -630,7 +630,7 @@
               "no": 8,
               "isim": "TRUST MY POWER",
               "yas": 2,
-              "cinsiyet": "2y d  e",
+              "cinsiyet": "2 y  de",
               "irk": "İngiliz",
               "baba": "MENDIP (USA)",
               "anne": "MARQUISE",
@@ -671,19 +671,19 @@
                 "d_200": "",
                 "durum_kodu": "Bursa Kum"
               },
-              "taktik_yorum": "Son 6 sınıflandırılabilir geçmiş koşunun 3 tanesinde (%61.9) yarış içi ara-pozisyon ölçümleri Presçi stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
+              "taktik_yorum": "Son 7 sınıflandırılabilir geçmiş koşunun 4 tanesinde (%71.4) yarış içi ara-pozisyon ölçümleri Presçi stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
               "tempo_delta": 2,
               "kulvar_yorumu": "👑 Altın Kulvar (Bariyer dibi pususu, viraja en kısa yoldan girer)",
               "sahip": "SABRİ AVCI",
               "antrenor": "A.E.AVCI",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🏟️ Kaba Kum Deneyimli (3 Koşuda 1 Tabela)",
+                "badge": "🏟️ Kaba Kum Deneyimli (4 Koşuda 1 Tabela)",
                 "delta": 0,
                 "color": "#f3e5ab",
                 "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
                 "dirtStats": {
-                  "runs": 3,
+                  "runs": 4,
                   "wins": 0,
                   "top4": 1
                 },
@@ -717,7 +717,7 @@
               "no": 9,
               "isim": "HOLD ON TO LIFE",
               "yas": 2,
-              "cinsiyet": "2y d  d",
+              "cinsiyet": "2 y  dd",
               "irk": "İngiliz",
               "baba": "GENERAL QUARTERS (USA)",
               "anne": "EFSANE KIZ",
@@ -733,7 +733,7 @@
                 "SK"
               ],
               "isYoungHorse": false,
-              "taktik_durumu": "DEGISKEN",
+              "taktik_durumu": "GUNCEL",
               "kosu_stili": "Orta Grup",
               "stil_ikon": "🛡️",
               "stil_renk": "#3b82f6",
@@ -756,21 +756,21 @@
                 "d_200": "",
                 "durum_kodu": "Bursa Kum"
               },
-              "taktik_yorum": "Son 6 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Orta Grup (%47.6). Baskın taktik Orta Grup kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
+              "taktik_yorum": "Son 7 sınıflandırılabilir geçmiş koşunun 3 tanesinde (%60.7) yarış içi ara-pozisyon ölçümleri Orta Grup stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
               "tempo_delta": 1,
               "kulvar_yorumu": "Bariyer dibi avantajlı (Erken yer tutma kolaylığı)",
               "sahip": "SEYFİ ALTIN",
               "antrenor": "FER.ALTIN",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🔥 KABA KUM DENEYİMLİ (0G / 3T)",
+                "badge": "🔥 KABA KUM DENEYİMLİ (0G / 4T)",
                 "delta": 1,
                 "color": "#10b981",
-                "desc": "Kaba kumda 3 koşuda 0G/3T elde etti, zemin şartlarına aşinadır.",
+                "desc": "Kaba kumda 4 koşuda 0G/4T elde etti, zemin şartlarına aşinadır.",
                 "dirtStats": {
-                  "runs": 3,
+                  "runs": 4,
                   "wins": 0,
-                  "top4": 3
+                  "top4": 4
                 },
                 "synStats": {
                   "runs": 0,
@@ -1774,7 +1774,7 @@
               "Pusu Presçisi (🏹), Sabırlı Orta Grup (🛡️)",
               "Sprinter (🚀)"
             ],
-            "senaryo_yorumu": "Önde liderlik mücadelesine girişecek 2 kaçak safkan (#1 BALKIBEY, #12 MANGAL DAĞI) ve arkalarında 1 presçi bulunuyor. Erken temponun ilk metrelerden itibaren çok süratli olması ve ön grubun yıpranması beklenir. Öndeki kapışmaya girmeden pusuda bekleyen Presçiler (3.-4. sıra) ve sabırlı Orta Grup safkanları viraj çıkışında büyük avantaja sahiptir. Taktik kanıtı: 7 at tam (3+ ölçüm), 5 at sınırlı (1-2 ölçüm) ara-pozisyon verisine dayanıyor.",
+            "senaryo_yorumu": "Önde liderlik mücadelesine girişecek 2 kaçak safkan (#1 BALKIBEY, #12 MANGAL DAĞI) ve arkalarında 1 presçi bulunuyor. Erken temponun ilk metrelerden itibaren çok süratli olması ve ön grubun yıpranması beklenir. Öndeki kapışmaya girmeden pusuda bekleyen Presçiler (3.-4. sıra) ve sabırlı Orta Grup safkanları viraj çıkışında büyük avantaja sahiptir. Taktik kanıtı: 6 at tam (3+ ölçüm), 6 at sınırlı (1-2 ölçüm) ara-pozisyon verisine dayanıyor.",
             "olasi_kacanlar": [
               {
                 "no": 1,
@@ -2059,7 +2059,7 @@
               "no": 4,
               "isim": "ZİRVE BEYİ",
               "yas": 3,
-              "cinsiyet": "3 y  ke",
+              "cinsiyet": "3y k  e",
               "irk": "İngiliz",
               "baba": "ANKA",
               "anne": "MAHYACI",
@@ -2077,7 +2077,7 @@
                 "SK"
               ],
               "isYoungHorse": false,
-              "taktik_durumu": "GUNCEL",
+              "taktik_durumu": "DEGISKEN",
               "kosu_stili": "Orta Grup",
               "stil_ikon": "🛡️",
               "stil_renk": "#3b82f6",
@@ -2100,31 +2100,31 @@
                 "d_200": "",
                 "durum_kodu": "Bursa Kum"
               },
-              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 6 tanesinde (%69.4) yarış içi ara-pozisyon ölçümleri Orta Grup stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
+              "taktik_yorum": "Geçmiş ara-pozisyon ölçümü olmadığı için dengeli 'Orta Grup' taktiği atandı.",
               "tempo_delta": 1,
               "kulvar_yorumu": "Bariyer dibi avantajlı (Erken yer tutma kolaylığı)",
               "sahip": "ALİ ARI",
               "antrenor": "EM.KAYA",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🔥 KABA KUM DENEYİMLİ (0G / 4T)",
-                "delta": 1,
-                "color": "#10b981",
-                "desc": "Kaba kumda 5 koşuda 0G/4T elde etti, zemin şartlarına aşinadır.",
+                "badge": "🏟️ Kaba Kum Deneyimli (Dengeli Hat)",
+                "delta": 0,
+                "color": "#f3e5ab",
+                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
                 "dirtStats": {
-                  "runs": 5,
+                  "runs": 0,
                   "wins": 0,
-                  "top4": 4
+                  "top4": 0
                 },
                 "synStats": {
-                  "runs": 1,
+                  "runs": 0,
                   "wins": 0,
                   "top4": 0
                 },
                 "turfStats": {
-                  "runs": 6,
-                  "wins": 1,
-                  "top4": 2
+                  "runs": 0,
+                  "wins": 0,
+                  "top4": 0
                 }
               },
               "sinif_analizi": null,
@@ -2307,7 +2307,7 @@
               "no": 7,
               "isim": "ROSİCAN",
               "yas": 3,
-              "cinsiyet": "3 y  ad",
+              "cinsiyet": "3y a  d",
               "irk": "Arap",
               "baba": "GELİBOLU",
               "anne": "BİLANA",
@@ -2347,21 +2347,21 @@
                 "d_200": "",
                 "durum_kodu": "Bursa Kum"
               },
-              "taktik_yorum": "Son 8 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Orta Grup (%58.3). Baskın taktik Orta Grup kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
+              "taktik_yorum": "Geçmiş ara-pozisyon ölçümü olmadığı için dengeli 'Orta Grup' taktiği atandı.",
               "tempo_delta": 1,
               "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
               "sahip": "MURAT ALTIN",
               "antrenor": "FER.ALTIN",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🔥 KABA KUM UZMANI (Kumda 2G / 6 Tabela)",
-                "delta": 2,
-                "color": "#10b981",
-                "desc": "Kaba kumda 6 koşuda 2 galibiyet, 6 tabela elde etti. Ağır kum ve kickback altında mücadele gücü çok yüksektir.",
+                "badge": "🏟️ Kaba Kum Deneyimli (Dengeli Hat)",
+                "delta": 0,
+                "color": "#f3e5ab",
+                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
                 "dirtStats": {
-                  "runs": 6,
-                  "wins": 2,
-                  "top4": 6
+                  "runs": 0,
+                  "wins": 0,
+                  "top4": 0
                 },
                 "synStats": {
                   "runs": 0,
@@ -2369,20 +2369,12 @@
                   "top4": 0
                 },
                 "turfStats": {
-                  "runs": 2,
+                  "runs": 0,
                   "wins": 0,
                   "top4": 0
                 }
               },
-              "sinif_analizi": {
-                "sinif_dususu": true,
-                "ust_grup_sayisi": 1,
-                "en_ust_grup": "KV-7",
-                "grup_tabela_sayisi": 0,
-                "class_bonus": 0,
-                "badge": "💎 ÜST GRUP TECRÜBELİ (KV-7 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 1 kez elit açık/grup (KV-7) koşularda boy göstermiştir (0 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
-              },
+              "sinif_analizi": null,
               "anne_kardesleri": {
                 "score": 65,
                 "hasSiblings": false,
@@ -2824,30 +2816,24 @@
             }
           ],
           "tempo_senaryosu": {
-            "tempo_sinifi": "Süratli / Tempolu",
-            "tempo_kodu": "SURATLI",
-            "tempo_skoru": 84,
-            "liderlik_baskisi_sayisi": 1,
-            "on_grup_baskisi_sayisi": 3,
+            "tempo_sinifi": "Ağır / Yavaş",
+            "tempo_kodu": "YAVAS",
+            "tempo_skoru": 44,
+            "liderlik_baskisi_sayisi": 0,
+            "on_grup_baskisi_sayisi": 2,
             "avantajli_stiller": [
-              "Diri Presçi (🏹)",
-              "Sabırlı Orta Grup (🛡️)"
+              "Ön Grup Presçileri (🏹)",
+              "Bariyer Tutanlar"
             ],
-            "senaryo_yorumu": "Önde #7 LIVES IN THE SKY tempolu başlayacak ve hemen arkasında #2 SHADOW GENIUS, #3 ANGEL FASTWING, #10 TONCHI pusu pozisyonu alacaktır. Tempolu akışta ön gruptan hemen sonra yer tutan Presçi ve Orta Grup safkanları viraj üstünde liderliği devralmaya en yakındır. Taktik kanıtı: 9 at tam (3+ ölçüm), 1 at sınırlı (1-2 ölçüm) ara-pozisyon verisine dayanıyor.",
-            "olasi_kacanlar": [
-              {
-                "no": 7,
-                "isim": "LIVES IN THE SKY",
-                "st": 11
-              }
-            ]
+            "senaryo_yorumu": "Yarışta belirgin bir kaçak safkan bulunmuyor. 2 presçi ön grupta yer tutsa da liderlik için sert bir erken hız çekişmesi yok; tempo ilk metrelerden itibaren ağır kalabilir. Koşunun son 400 metrede taktiksel bir sprinte dönüşmesi ve ön grupta yer tutan safkanların virajı yıpranmadan dönmesi beklenir. Taktik kanıtı: 6 at tam (3+ ölçüm), 2 at sınırlı (1-2 ölçüm) ara-pozisyon verisine dayanıyor.",
+            "olasi_kacanlar": []
           },
           "atlar": [
             {
               "no": 1,
               "isim": "STEEL WINGS",
               "yas": 2,
-              "cinsiyet": "2 y  ke",
+              "cinsiyet": "2y k  e",
               "irk": "İngiliz",
               "baba": "GENERAL QUARTERS (USA)",
               "anne": "SİNKIZI",
@@ -2864,11 +2850,11 @@
               ],
               "isYoungHorse": false,
               "taktik_durumu": "DEGISKEN",
-              "kosu_stili": "Düzlük Sprinteri",
-              "stil_ikon": "🚀",
-              "stil_renk": "#a855f7",
-              "stil_bg": "#a855f71f",
-              "stil_border": "#a855f759",
+              "kosu_stili": "Orta Grup",
+              "stil_ikon": "🛡️",
+              "stil_renk": "#3b82f6",
+              "stil_bg": "#3b82f61f",
+              "stil_border": "#3b82f659",
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
@@ -2886,41 +2872,41 @@
                 "d_200": "",
                 "durum_kodu": "Kocaeli Kum"
               },
-              "taktik_yorum": "Son 7 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Düzlük Sprinteri (%39.3). Baskın taktik Düzlük Sprinteri kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
+              "taktik_yorum": "Geçmiş koşular için doğrulanmış ara-pozisyon ölçümü bulunamadı; dengeli 'Orta Grup' taktiği atandı.",
               "tempo_delta": 1,
               "kulvar_yorumu": "Orta kulvar dengeli",
               "sahip": "NAFİZ ÇELİK",
               "antrenor": "G.TAŞDELEN",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🔥 KABA KUM DENEYİMLİ (0G / 6T)",
-                "delta": 1,
-                "color": "#10b981",
-                "desc": "Kaba kumda 6 koşuda 0G/6T elde etti, zemin şartlarına aşinadır.",
+                "badge": "🏟️ Kaba Kum Deneyimli (Dengeli Hat)",
+                "delta": 0,
+                "color": "#f3e5ab",
+                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
                 "dirtStats": {
-                  "runs": 6,
+                  "runs": 0,
                   "wins": 0,
-                  "top4": 6
+                  "top4": 0
                 },
                 "synStats": {
-                  "runs": 1,
+                  "runs": 0,
                   "wins": 0,
-                  "top4": 1
+                  "top4": 0
                 },
                 "turfStats": {
-                  "runs": 2,
+                  "runs": 1,
                   "wins": 0,
                   "top4": 0
                 }
               },
               "sinif_analizi": {
                 "sinif_dususu": true,
-                "ust_grup_sayisi": 2,
+                "ust_grup_sayisi": 1,
                 "en_ust_grup": "G 2",
                 "grup_tabela_sayisi": 0,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (G 2 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 2 kez elit açık/grup (G 2) koşularda boy göstermiştir (0 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 1 kez elit açık/grup (G 2) koşularda boy göstermiştir (0 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
@@ -2973,7 +2959,7 @@
                 "durum_kodu": "Bursa Kum"
               },
               "taktik_yorum": "Son 5 sınıflandırılabilir geçmiş koşunun 4 tanesinde (%93.3) yarış içi ara-pozisyon ölçümleri Presçi stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
-              "tempo_delta": 1,
+              "tempo_delta": 2,
               "kulvar_yorumu": "Orta kulvar dengeli",
               "sahip": "NEDİM AKAGÜNDÜZ",
               "antrenor": "M.ÖZGÜL",
@@ -3052,7 +3038,7 @@
                 "durum_kodu": "İstanbul Kum-İç"
               },
               "taktik_yorum": "Son 4 sınıflandırılabilir geçmiş koşunun 3 tanesinde (%70.0) yarış içi ara-pozisyon ölçümleri Presçi stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
-              "tempo_delta": 1,
+              "tempo_delta": 2,
               "kulvar_yorumu": "Orta kulvar dengeli",
               "sahip": "İBRAHİM TAŞEL",
               "antrenor": "T.AVCI",
@@ -3131,7 +3117,7 @@
                 "durum_kodu": "Bursa Kum"
               },
               "taktik_yorum": "Son 7 sınıflandırılabilir geçmiş koşunun 5 tanesinde (%89.3) yarış içi ara-pozisyon ölçümleri Düzlük Sprinteri stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
-              "tempo_delta": 1,
+              "tempo_delta": -2,
               "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
               "sahip": "AHMET AYTEKİN",
               "antrenor": "İ.KIZILDAĞ",
@@ -3168,7 +3154,7 @@
               "no": 5,
               "isim": "EZ ÇEKVARIM",
               "yas": 2,
-              "cinsiyet": "2 y  de",
+              "cinsiyet": "2y d  e",
               "irk": "İngiliz",
               "baba": "SATONO ARES (JPN)",
               "anne": "LADY MARIA",
@@ -3182,7 +3168,7 @@
               "dinlenme_gunu": 10,
               "takilar": [],
               "isYoungHorse": false,
-              "taktik_durumu": "GUNCEL",
+              "taktik_durumu": "TEK_OLCUM",
               "kosu_stili": "Orta Grup",
               "stil_ikon": "🛡️",
               "stil_renk": "#3b82f6",
@@ -3205,21 +3191,21 @@
                 "d_200": "",
                 "durum_kodu": "Bursa Kum"
               },
-              "taktik_yorum": "Son 5 sınıflandırılabilir geçmiş koşunun 3 tanesinde (%80.0) yarış içi ara-pozisyon ölçümleri Orta Grup stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
+              "taktik_yorum": "Yalnızca 1 ölçümlü koşuda ara-pozisyonlar Orta Grup stilini gösterdi. Taktik yön göstergesidir; tempo etkisi yarı ağırlıkla uygulanır. Kaynak: Accurace (resmî olmayan ölçüm).",
               "tempo_delta": 1,
               "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
               "sahip": "BOZAN KAYA",
               "antrenor": "EM.KAYA",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🏟️ Kaba Kum Deneyimli (6 Koşuda 1 Tabela)",
+                "badge": "🏟️ Kaba Kum Deneyimli (2 Koşuda 0 Tabela)",
                 "delta": 0,
                 "color": "#f3e5ab",
                 "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
                 "dirtStats": {
-                  "runs": 6,
+                  "runs": 2,
                   "wins": 0,
-                  "top4": 1
+                  "top4": 0
                 },
                 "synStats": {
                   "runs": 0,
@@ -3322,7 +3308,7 @@
               "no": 7,
               "isim": "LIVES IN THE SKY",
               "yas": 2,
-              "cinsiyet": "2 y  de",
+              "cinsiyet": "2y d  e",
               "irk": "İngiliz",
               "baba": "KLIMT (USA)",
               "anne": "FROZEN",
@@ -3362,9 +3348,9 @@
                 "d_200": "",
                 "durum_kodu": "Bursa Kum"
               },
-              "taktik_yorum": "Son 3 sınıflandırılabilir geçmiş koşunun 3 tanesinde (%100.0) yarış içi ara-pozisyon ölçümleri Kaçak / Lider stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
+              "taktik_yorum": "Kariyerinde 3 veya daha az koşusu bulunan safkan (Genç Safkanlar Kuralı 1). Karakter henüz oturmadığı için serbest gelişim stili atanır (0 Puan Nötr).",
               "tempo_delta": 0,
-              "kulvar_yorumu": "⚠️ Dış Kulvar Riski (Kafayı almak için viraja kadar fazladan enerji sarfiyatı)",
+              "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
               "sahip": "SİNAN EVREN ÇİÇEKÇİ",
               "antrenor": "O.DEMİR",
               "ekuriGrup": "",
@@ -3374,9 +3360,9 @@
                 "color": "#38bdf8",
                 "desc": "Safkan kariyerinin başında (≤3 yarış). Pist adaptasyonu ve gidişatı henüz oturmadığı için puanı nötr tutulur.",
                 "dirtStats": {
-                  "runs": 4,
+                  "runs": 3,
                   "wins": 0,
-                  "top4": 3
+                  "top4": 2
                 },
                 "synStats": {
                   "runs": 0,
@@ -3557,7 +3543,7 @@
               "no": 10,
               "isim": "TONCHI",
               "yas": 2,
-              "cinsiyet": "2 y  dd",
+              "cinsiyet": "2y d  d",
               "irk": "İngiliz",
               "baba": "SİNCLAR",
               "anne": "SECRET TO SECRET",
@@ -3596,7 +3582,7 @@
                 "d_200": "",
                 "durum_kodu": "Kocaeli Kum"
               },
-              "taktik_yorum": "Son 4 sınıflandırılabilir geçmiş koşunun 4 tanesinde (%100.0) yarış içi ara-pozisyon ölçümleri Presçi stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
+              "taktik_yorum": "Kariyerinde 3 veya daha az koşusu bulunan safkan (Genç Safkanlar Kuralı 1). Karakter henüz oturmadığı için serbest gelişim stili atanır (0 Puan Nötr).",
               "tempo_delta": 0,
               "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
               "sahip": "NURAY GÖZOĞLU",
@@ -3608,7 +3594,7 @@
                 "color": "#38bdf8",
                 "desc": "Safkan kariyerinin başında (≤3 yarış). Pist adaptasyonu ve gidişatı henüz oturmadığı için puanı nötr tutulur.",
                 "dirtStats": {
-                  "runs": 4,
+                  "runs": 3,
                   "wins": 0,
                   "top4": 1
                 },
@@ -4514,7 +4500,7 @@
                 "grup_tabela_sayisi": 2,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (G 1 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 6 kez elit açık/grup (KV-8/9, G 3, G 1, KV-7) koşularda boy göstermiştir (2 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 6 kez elit açık/grup (G 3, G 1, KV-8/9, KV-7) koşularda boy göstermiştir (2 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
@@ -4726,7 +4712,7 @@
                 "grup_tabela_sayisi": 6,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (G 2 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 9 kez elit açık/grup (G 3, KV-8/9, G 2, KV-7) koşularda boy göstermiştir (6 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 9 kez elit açık/grup (G 2, G 3, KV-8/9, KV-7) koşularda boy göstermiştir (6 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
@@ -4889,7 +4875,7 @@
                 "grup_tabela_sayisi": 1,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (G 2 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 5 kez elit açık/grup (G 3, KV-8/9, G 2) koşularda boy göstermiştir (1 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 5 kez elit açık/grup (G 2, KV-8/9, G 3) koşularda boy göstermiştir (1 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
@@ -10529,7 +10515,7 @@
               "no": 10,
               "isim": "NERGİS SULTAN",
               "yas": 3,
-              "cinsiyet": "3 y  kd",
+              "cinsiyet": "3y k  d",
               "irk": "İngiliz",
               "baba": "TÜMÖZ BEY",
               "anne": "SERVERMEZ",
@@ -10569,7 +10555,7 @@
                 "d_200": "",
                 "durum_kodu": "Şanlıurfa Kum"
               },
-              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 5 tanesinde (%58.3) yarış içi ara-pozisyon ölçümleri Presçi stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
+              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 5 tanesinde (%72.2) yarış içi ara-pozisyon ölçümleri Presçi stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
               "tempo_delta": 1,
               "kulvar_yorumu": "👑 Altın Kulvar (Bariyer dibi pususu, viraja en kısa yoldan girer)",
               "sahip": "ĞEMDİN ULUCAN",
@@ -10586,9 +10572,9 @@
                   "top4": 1
                 },
                 "synStats": {
-                  "runs": 4,
+                  "runs": 3,
                   "wins": 0,
-                  "top4": 1
+                  "top4": 0
                 },
                 "turfStats": {
                   "runs": 0,
@@ -11595,7 +11581,7 @@
                 "grup_tabela_sayisi": 0,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (G 3 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 2 kez elit açık/grup (G 3, KV-8/9) koşularda boy göstermiştir (0 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 2 kez elit açık/grup (KV-8/9, G 3) koşularda boy göstermiştir (0 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
