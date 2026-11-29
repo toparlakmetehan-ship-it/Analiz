@@ -17,11 +17,15 @@ Kullanim:
   python -X utf8 tools/gercek_karne.py --retro    -> data/retro_tahminler (sizinti riskli), sadece ekrana
 """
 import json
+import math
 import sqlite3
 import sys
 from collections import defaultdict
 from datetime import datetime
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import olasilik_kupon as ok  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 RETRO = "--retro" in sys.argv
@@ -81,7 +85,7 @@ def main():
                 "tarih": store["tarih"], "sehir": rec["sehir"], "kosuNo": rec["kosuNo"],
                 "atSayisi": rec["atSayisi"], "kazanan": sorted(w), "birimFiyat": rec.get("birimFiyat") or 1.0,
                 "paketler": rec.get("altiliPaketleri", []), "modelVersiyon": rec.get("modelVersiyon"),
-                "orders": o,
+                "orders": o, "rec": rec,
                 "sira": {k: rank_of(v, w) for k, v in o.items()},
             })
 
@@ -122,6 +126,45 @@ def main():
             cost = sum(a["strateji"][k]["maliyetTL"] for a in altili)
             strat_summary[k] = {"tutan": hits, "paket": len(altili), "toplamMaliyetTL": round(cost, 2)}
 
+    # ── Olasilik motoru + akilli kupon: ileriye donuk (walk-forward) degerlendirme ──
+    # Her gun icin agirliklar sadece O GUNDEN ONCEKI sonuclarla ogrenilir; o gunun sonucu kullanilmaz.
+    fits = {}
+    def params_for(day):
+        if day not in fits:
+            prior = [(r["tarih"], r["rec"], set(r["kazanan"])) for r in races if r["tarih"] < day]
+            fits[day] = ok.fit(prior)
+        return fits[day]
+
+    ll = {"agf": 0.0, "motor": 0.0, "n": 0}
+    for r in races:
+        rec, _ = ok.clean(r["rec"])
+        _, market = ok.features(rec)
+        if market is None:
+            continue
+        p, _ = ok.probs(rec, params_for(r["tarih"]))
+        win = [a["no"] in r["kazanan"] for a in rec["atlar"]]
+        ll["agf"] -= math.log(max(sum(m for m, w in zip(market, win) if w), 1e-9))
+        ll["motor"] -= math.log(max(sum(q for q, w in zip(p, win) if w), 1e-9))
+        ll["n"] += 1
+    olasilik = {"kosu": ll["n"],
+                "logLossSadeceAgf": round(ll["agf"] / ll["n"], 4) if ll["n"] else None,
+                "logLossMotor": round(ll["motor"] / ll["n"], 4) if ll["n"] else None}
+
+    akilli = {B: {"tutan": 0, "paket": 0, "toplamMaliyetTL": 0.0, "beklenenTutma": 0.0} for B in ok.BUTCELER}
+    for a in altili:
+        legs = [pk[(a["tarih"], a["sehir"], a["paketNo"])][i] for i in range(1, 7)]
+        pkg = ok.build_coupons({(a["tarih"], a["sehir"], a["paketNo"]): [l["rec"] for l in legs]}, params_for(a["tarih"]))[0]
+        if pkg.get("veriHatasi"):
+            continue
+        a["akilliKupon"] = {}
+        for kup in pkg["kuponlar"]:
+            hit = all(any(no in l["kazanan"] for no in secim) for l, secim in zip(legs, kup["ayaklar"]))
+            s = akilli[kup["butceTL"]]
+            s["paket"] += 1; s["tutan"] += int(hit); s["toplamMaliyetTL"] += kup["maliyetTL"]; s["beklenenTutma"] += kup["tutmaOlasiligi"]
+            a["akilliKupon"][str(kup["butceTL"])] = {"tuttu": hit, "maliyetTL": kup["maliyetTL"], "tutmaOlasiligi": kup["tutmaOlasiligi"]}
+    akilli_ozet = {str(B): {"tutan": s["tutan"], "paket": s["paket"], "toplamMaliyetTL": round(s["toplamMaliyetTL"], 2),
+                            "beklenenTutan": round(s["beklenenTutma"], 2)} for B, s in akilli.items()}
+
     result = {
         "aciklama": "Kosudan once kaydedilmis tahminlerin resmi TJK sonuclariyla karsilastirilmasi. Elle girilmis veri yoktur.",
         "sizintiRiski": RETRO,
@@ -132,8 +175,10 @@ def main():
         "modelVsAgf": {"modelDahaIyi": model_better, "agfDahaIyi": agf_better, "esit": n - model_better - agf_better},
         "altiliPaketSayisi": len(altili),
         "altiliStratejiOzeti": strat_summary,
+        "olasilikMotoru": olasilik,
+        "akilliKuponOzeti": akilli_ozet,
         "altililar": altili,
-        "kosular": [{k: v for k, v in r.items() if k not in ("orders", "paketler")} for r in races],
+        "kosular": [{k: v for k, v in r.items() if k not in ("orders", "paketler", "rec")} for r in races],
     }
 
     print(f"Gercek karne {'(RETRO - SIZINTI RISKLI)' if RETRO else ''}: {n} kosu, {result['gunSayisi']} gun, {len(altili)} altili paketi")
@@ -147,6 +192,11 @@ def main():
         for N in range(1, 7):
             m, a = strat_summary[f"model_top{N}"], strat_summary[f"agf_top{N}"]
             print(f"  N={N}: model {m['tutan']}/{m['paket']} ({m['toplamMaliyetTL']:.0f} TL) | agf {a['tutan']}/{a['paket']} ({a['toplamMaliyetTL']:.0f} TL)")
+        print("Akilli kupon (butce: tutan/paket, toplam maliyet, beklenen tutan):")
+        for B, s in akilli_ozet.items():
+            print(f"  {B} TL: {s['tutan']}/{s['paket']} ({s['toplamMaliyetTL']:.0f} TL) beklenen {s['beklenenTutan']}")
+    if olasilik["kosu"]:
+        print(f"Olasilik log-loss ({olasilik['kosu']} kosu, dusuk=iyi): sadece AGF {olasilik['logLossSadeceAgf']} | motor {olasilik['logLossMotor']}")
 
     if not RETRO:
         OUT.write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")

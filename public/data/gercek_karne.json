@@ -1,7 +1,7 @@
 {
  "aciklama": "Kosudan once kaydedilmis tahminlerin resmi TJK sonuclariyla karsilastirilmasi. Elle girilmis veri yoktur.",
  "sizintiRiski": false,
- "guncellemeZamani": "2026-11-29T15:48:54",
+ "guncellemeZamani": "2026-11-29T15:59:38",
  "kosuSayisi": 0,
  "gunSayisi": 0,
  "ayakIsabet": {
@@ -96,6 +96,43 @@
    "tutan": 0,
    "paket": 0,
    "toplamMaliyetTL": 0
+  }
+ },
+ "olasilikMotoru": {
+  "kosu": 0,
+  "logLossSadeceAgf": null,
+  "logLossMotor": null
+ },
+ "akilliKuponOzeti": {
+  "100": {
+   "tutan": 0,
+   "paket": 0,
+   "toplamMaliyetTL": 0.0,
+   "beklenenTutan": 0.0
+  },
+  "250": {
+   "tutan": 0,
+   "paket": 0,
+   "toplamMaliyetTL": 0.0,
+   "beklenenTutan": 0.0
+  },
+  "500": {
+   "tutan": 0,
+   "paket": 0,
+   "toplamMaliyetTL": 0.0,
+   "beklenenTutan": 0.0
+  },
+  "1000": {
+   "tutan": 0,
+   "paket": 0,
+   "toplamMaliyetTL": 0.0,
+   "beklenenTutan": 0.0
+  },
+  "2500": {
+   "tutan": 0,
+   "paket": 0,
+   "toplamMaliyetTL": 0.0,
+   "beklenenTutan": 0.0
   }
  },
  "altililar": [],

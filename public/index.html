@@ -928,6 +928,7 @@ footer strong { font-family: 'Cinzel', serif; color: var(--gold-pure); }
        EKRAN 2: BÜTÇEYE GÖRE MANTIKLI 6'LI GANYAN ROBOTU (RESMİ ŞEHİR BİRİM FİYATLARIYLA)
   ══════════════════════════════════════════════════════════ -->
   <div class="view-pane" id="robot-view">
+    <div id="akilli-kupon-container" style="margin-bottom:1.6rem;"></div>
     <div class="budget-console">
 
       <!-- 📅 ROBOT PROGRAM GÜNÜ & ARŞİV SEÇİCİ ÇUBUĞU -->
@@ -2189,6 +2190,7 @@ function switchView(viewId) {
 
   // 5. Görünüme özel dinamik render fonksiyonlarını tetikle
   if (viewId === 'robot-view') {
+    renderAkilliKupon();
     optimizeCoupon();
   } else if (viewId === 'backtest-view') {
     renderBacktest();
@@ -5873,10 +5875,80 @@ async function renderGercekKarne() {
       ${k.altiliPaketSayisi ? `<table style="${tbl}"><tr style="color:#94a3b8;"><td style="padding:6px 10px;">Strateji</td><td style="padding:6px 10px; text-align:right;">Model tuttu</td><td style="padding:6px 10px; text-align:right;">AGF tuttu</td><td style="padding:6px 10px; text-align:right;">Toplam maliyet</td></tr>${strat}</table>` : '<div style="color:#94a3b8;">Henüz 6 ayağı da sonuçlanmış paket yok.</div>'}
     </div>
     <div style="${card}">
+      <div style="font-weight:800; color:var(--gold-champagne); margin-bottom:0.6rem;">Akıllı kupon (olasılık motoru, ${k.altiliPaketSayisi} paket)</div>
+      ${k.akilliKuponOzeti && Object.values(k.akilliKuponOzeti).some(s => s.paket) ? `<table style="${tbl}"><tr style="color:#94a3b8;"><td style="padding:6px 10px;">Bütçe</td><td style="padding:6px 10px; text-align:right;">Tuttu</td><td style="padding:6px 10px; text-align:right;">Beklenen tutan</td><td style="padding:6px 10px; text-align:right;">Toplam maliyet</td></tr>${Object.entries(k.akilliKuponOzeti).map(([B, s]) => `<tr><td style="padding:6px 10px;">${Number(B).toLocaleString('tr-TR')} ₺</td><td style="padding:6px 10px; text-align:right;">${s.tutan}/${s.paket}</td><td style="padding:6px 10px; text-align:right;">${s.beklenenTutan}</td><td style="padding:6px 10px; text-align:right;">${Math.round(s.toplamMaliyetTL).toLocaleString('tr-TR')} ₺</td></tr>`).join('')}</table>
+      <div style="font-size:0.8rem; color:#94a3b8; margin-top:0.5rem;">Her gün için ağırlıklar yalnızca o günden önceki sonuçlarla öğrenildi. "Beklenen tutan" motorun kendi tahmini; gerçek "tuttu" sayısı buna yakın çıkıyorsa olasılıklar güvenilir demektir.</div>` : '<div style="color:#94a3b8;">Henüz 6 ayağı da sonuçlanmış paket yok.</div>'}
+      ${k.olasilikMotoru && k.olasilikMotoru.kosu ? `<div style="font-size:0.82rem; color:#cbd5e1; margin-top:0.6rem;">Olasılık kalitesi (${k.olasilikMotoru.kosu} koşu, log-loss, düşük = iyi): sadece AGF <strong>${k.olasilikMotoru.logLossSadeceAgf}</strong> · AGF + model <strong>${k.olasilikMotoru.logLossMotor}</strong></div>` : ''}
+    </div>
+    <div style="${card}">
       <div style="font-weight:800; color:var(--gold-champagne); margin-bottom:0.6rem;">Koşu koşu: kazananın sırası</div>
       <table style="${tbl}"><tr style="color:#94a3b8;"><td style="padding:5px 10px;">Tarih</td><td style="padding:5px 10px;">Koşu</td><td style="padding:5px 10px; text-align:right;">Kazanan no</td><td style="padding:5px 10px; text-align:right;">Model sırası</td><td style="padding:5px 10px; text-align:right;">AGF sırası</td></tr>${kosuRows}</table>
     </div>
     <div style="font-size:0.75rem; color:#94a3b8; text-align:center;">Son güncelleme: ${karneEsc(k.guncellemeZamani)}</div>`;
+}
+
+let akilliKuponCache = null;
+let akilliKuponButce = 500;
+
+function setAkilliKuponButce(b) {
+  akilliKuponButce = b;
+  renderAkilliKupon();
+}
+
+async function renderAkilliKupon() {
+  const box = document.getElementById('akilli-kupon-container');
+  if (!box) return;
+  try {
+    const res = await fetch('data/akilli_kupon.json?t=' + Date.now());
+    if (res.ok) akilliKuponCache = await res.json();
+  } catch (e) { console.warn('Akıllı kupon alınamadı:', e); }
+  const d = akilliKuponCache;
+  const card = 'background:rgba(8,8,10,0.75); border:1px solid rgba(212,175,55,0.4); border-radius:14px; padding:1rem 1.1rem; margin-bottom:1rem;';
+  if (!d || !Array.isArray(d.paketler) || !d.paketler.length) {
+    box.innerHTML = `<div style="${card} color:#94a3b8;">🧮 Akıllı kupon: bugün ve yarın için kayıtlı altılı paketi yok.</div>`;
+    return;
+  }
+  const butceler = (d.paketler.find(p => p.kuponlar && p.kuponlar.length)?.kuponlar || []).map(k => k.butceTL);
+  if (butceler.length && !butceler.includes(akilliKuponButce)) akilliKuponButce = butceler[Math.min(2, butceler.length - 1)];
+  const pills = butceler.map(b => `<button class="filter-chip ${b === akilliKuponButce ? 'active' : ''}" onclick="setAkilliKuponButce(${b})">${b.toLocaleString('tr-TR')} ₺</button>`).join('');
+  const prm = d.parametreler || {};
+  const paketHtml = d.paketler.map(p => {
+    const baslik = `${karneEsc(p.tarih)} · ${karneEsc(p.sehir)} · ${p.paketNo}. altılı (koşu ${p.kosular[0]}–${p.kosular[p.kosular.length - 1]})`;
+    if (p.veriHatasi) {
+      return `<div style="${card}"><div style="font-weight:800; color:#fcf6ba;">${baslik}</div>
+        <div style="color:#f87171; font-size:0.85rem; margin-top:0.4rem;">⚠️ Bültende veri hatası var, kupon üretilmedi: ${p.veriHatasi.map(karneEsc).join(' · ')}</div></div>`;
+    }
+    const k = p.kuponlar.find(x => x.butceTL === akilliKuponButce) || p.kuponlar[0];
+    const ayaklar = k.ayaklar.map((secim, i) => {
+      const olas = p.ayakOlasiliklari[i] || [];
+      const kapsanan = olas.filter(o => secim.includes(o.no)).reduce((s, o) => s + o.p, 0);
+      const pMap = Object.fromEntries(olas.map(o => [o.no, o.p]));
+      return `<tr>
+        <td style="padding:5px 8px; color:#94a3b8; white-space:nowrap;">${i + 1}. ayak</td>
+        <td style="padding:5px 8px;">${secim.map(no => `<span style="display:inline-block; margin:1px 3px; padding:1px 7px; border-radius:8px; background:rgba(212,175,55,0.15); border:1px solid rgba(212,175,55,0.35);">${no}${pMap[no] != null ? ` <span style="color:#94a3b8; font-size:0.75em;">%${(pMap[no] * 100).toFixed(0)}</span>` : ''}</span>`).join('')}</td>
+        <td style="padding:5px 8px; text-align:right; white-space:nowrap; color:#cbd5e1;">%${(kapsanan * 100).toFixed(0)}</td>
+        <td style="padding:5px 8px; text-align:right; color:#94a3b8; font-size:0.75rem;">${p.olasilikKaynagi[i] === 'model' ? 'AGF yok' : ''}</td></tr>`;
+    }).join('');
+    return `<div style="${card}">
+      <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.5rem;">
+        <div style="font-weight:800; color:#fcf6ba;">${baslik}</div>
+        <div style="font-size:0.85rem; color:#cbd5e1;">Maliyet <strong>${k.maliyetTL.toLocaleString('tr-TR')} ₺</strong> · Tutma ihtimali <strong style="color:#34d399;">%${(k.tutmaOlasiligi * 100).toFixed(1)}</strong></div>
+      </div>
+      <table style="width:100%; border-collapse:collapse; font-size:0.85rem; color:#e2e8f0; margin-top:0.5rem;">
+        <tr style="color:#94a3b8; font-size:0.75rem;"><td style="padding:3px 8px;"></td><td style="padding:3px 8px;">Seçilen atlar (kazanma olasılığı)</td><td style="padding:3px 8px; text-align:right;">Kapsanan</td><td></td></tr>
+        ${ayaklar}</table></div>`;
+  }).join('');
+  box.innerHTML = `
+    <div style="${card} border-color:var(--gold-pure);">
+      <div style="font-family:'Cinzel',serif; font-weight:900; color:var(--gold-pure); font-size:1.1rem;">🧮 AKILLI KUPON (OLASILIK MOTORU)</div>
+      <div style="font-size:0.82rem; color:#cbd5e1; margin:0.4rem 0 0.7rem; line-height:1.5;">
+        Her atın kazanma olasılığı AGF ve model puanından hesaplanır. Kupon, seçilen bütçeyle altılıyı tutturma ihtimalini en yükseğe çıkaracak şekilde kurulur: net ayakta tek at, belirsiz ayakta çok at.
+        AGF açıklanmamış koşularda yalnızca model kullanılır ve olasılıklar daha belirsizdir. Garanti değildir.
+        <span style="color:#94a3b8;">(Ağırlıklar: AGF ${prm.a ?? '-'} · model ${prm.b ?? '-'}; ${prm.agfliKosu ?? 0} gerçek koşudan öğrenildi.)</span>
+      </div>
+      <div class="preset-pills" style="margin:0; flex-wrap:wrap;">${pills}</div>
+    </div>
+    ${paketHtml}`;
 }
 
 function renderBacktest() {
