@@ -881,6 +881,20 @@ class TJKScraper:
                     if at_id and (at_id, at_adi) not in horses_in_program:
                         horses_in_program.append((at_id, at_adi))
 
+                # Bu koşu için TJK'nın güncel listesinde olmayan eski satırları sil. Upsert eski
+                # satırları kendiliğinden kaldırmadığı için yanlış koşuya yazılmış ya da listeden
+                # çıkmış atlar aksi halde kalıcı olur (bkz. 29.11.2026 bülten hatası).
+                current_nos = [a.get("at_no") for a in k.get("atlar", []) if a.get("at_no") is not None]
+                if current_nos:
+                    placeholders = ",".join("?" for _ in current_nos)
+                    with conn:
+                        removed = conn.execute(
+                            f"DELETE FROM program_kayitlari WHERE kosu_id = ? AND at_no NOT IN ({placeholders})",
+                            (kosu_id, *current_nos),
+                        ).rowcount
+                    if removed:
+                        logger.warning(f"🧹 {sehir_adi} {k['kosu_no']}. koşu: TJK listesinde olmayan {removed} eski kayıt silindi.")
+
         logger.info(f"✅ {day_label.capitalize()} programı kaydedildi: {kosu_count} koşu, {len(horses_in_program)} tekil safkan.")
         return {
             "tarih": iso_str,

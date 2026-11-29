@@ -6,8 +6,8 @@
     "Bursa",
     "Şanlıurfa"
   ],
-  "guncellemeZamani": "2026-11-29T12:41:54.622028",
-  "sonSenkronizasyon": "12:41:54",
+  "guncellemeZamani": "2026-11-29T16:02:01.961794",
+  "sonSenkronizasyon": "16:02:01",
   "kaynak": "TJK Resmî Yarış Programı ve İstatistik Veritabanı (Canlı Resmî Veri Akışı)",
   "hipodromlar": [
     {
@@ -96,275 +96,6 @@
               "kosu_stili": "Orta Grup",
               "stil_ikon": "🛡️",
               "stil_renk": "#3b82f6",
-              "stil_bg": "rgba(59, 130, 246, 0.12)",
-              "stil_border": "rgba(59, 130, 246, 0.35)",
-              "agf_orani": null,
-              "ganyan": null,
-              "son_galop": {
-                "tarih": "27.11.2026",
-                "pist": "Kum",
-                "sehir": "Bursa",
-                "tur": "Galop",
-                "derece": "1000: 1.03.60 / 400: 0.24.00",
-                "son400hiz": 60,
-                "d_1200": "",
-                "d_1000": "1.03.60",
-                "d_800": "",
-                "d_600": "",
-                "d_400": "0.24.00",
-                "d_200": "",
-                "durum_kodu": "Bursa Kum"
-              },
-              "taktik_yorum": "Orta grupta yıpranmadan dengeli seyreder, viraj üzeri hücum pozisyonu alır.",
-              "tempo_delta": 1,
-              "kulvar_yorumu": "Orta kulvar dengeli",
-              "sahip": "FIRAT KÖKSAL",
-              "antrenor": "EK.TURAN",
-              "ekuriGrup": "",
-              "pist_aptitude_analizi": {
-                "badge": "🏟️ Kaba Kum Deneyimli (2 Koşuda 0 Tabela)",
-                "delta": 0,
-                "color": "#f3e5ab",
-                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
-                "dirtStats": {
-                  "runs": 2,
-                  "wins": 0,
-                  "top4": 0
-                },
-                "synStats": {
-                  "runs": 0,
-                  "wins": 0,
-                  "top4": 0
-                },
-                "turfStats": {
-                  "runs": 0,
-                  "wins": 0,
-                  "top4": 0
-                }
-              },
-              "sinif_analizi": null,
-              "anne_kardesleri": {
-                "score": 65,
-                "hasSiblings": false,
-                "text": "Arşivde koşan anne kardeşi kaydı yok"
-              },
-              "speed_rating": 96,
-              "jokey_kazanma_orani": 3.5,
-              "jokey_tabela_orani": 24.3,
-              "antrenor_kazanma_orani": 6.8,
-              "wetTrack": {
-                "runs": 3,
-                "wins": 0,
-                "top3": 1,
-                "isMudMonster": false,
-                "isMudHater": false
-              }
-            },
-            {
-              "no": 7,
-              "isim": "SKY JACK",
-              "yas": 2,
-              "cinsiyet": "2 y  dg",
-              "irk": "İngiliz",
-              "baba": "MAVİ KUMSAL",
-              "anne": "LA VUELTA",
-              "kisrak_babasi": "HALICARNASSUS (IRE)",
-              "jokey": "M.M.BİLGİN",
-              "siklet": 57,
-              "apranti_indirimi": false,
-              "kulvar": 8,
-              "handikap_puani": 0,
-              "son_yarislar": "7",
-              "dinlenme_gunu": 61,
-              "takilar": [
-                "KG",
-                "DB",
-                "SK"
-              ],
-              "isYoungHorse": true,
-              "taktik_durumu": "ILK_3_KOSU_SERBEST",
-              "kosu_stili": "Taktik Serbest (İlk 3 Koşusu)",
-              "stil_ikon": "🌱",
-              "stil_renk": "#38bdf8",
-              "stil_bg": "#38bdf81f",
-              "stil_border": "#38bdf859",
-              "agf_orani": null,
-              "ganyan": null,
-              "son_galop": {
-                "tarih": "28.11.2026",
-                "pist": "Kum",
-                "sehir": "Kocaeli",
-                "tur": "Galop",
-                "derece": "800: 0.49.60 / 400: 0.24.40",
-                "son400hiz": 59,
-                "d_1200": "",
-                "d_1000": "",
-                "d_800": "0.49.60",
-                "d_600": "",
-                "d_400": "0.24.40",
-                "d_200": "",
-                "durum_kodu": "Kocaeli Kum"
-              },
-              "taktik_yorum": "Kariyerinde 3 veya daha az koşusu bulunan safkan (Genç Safkanlar Kuralı 1). Karakter henüz oturmadığı için serbest gelişim stili atanır (0 Puan Nötr).",
-              "tempo_delta": 0,
-              "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
-              "sahip": "BİHTERCAN ATAÇ",
-              "antrenor": "Z.B.DURGUN",
-              "ekuriGrup": "",
-              "pist_aptitude_analizi": {
-                "badge": "🌱 Pist Deneyimi: İlk 3 Koşusu (Taktik & Pist Nötr)",
-                "delta": 0,
-                "color": "#38bdf8",
-                "desc": "Safkan kariyerinin başında (≤3 yarış). Pist adaptasyonu ve gidişatı henüz oturmadığı için puanı nötr tutulur.",
-                "dirtStats": {
-                  "runs": 0,
-                  "wins": 0,
-                  "top4": 0
-                },
-                "synStats": {
-                  "runs": 1,
-                  "wins": 0,
-                  "top4": 0
-                },
-                "turfStats": {
-                  "runs": 0,
-                  "wins": 0,
-                  "top4": 0
-                }
-              },
-              "sinif_analizi": null,
-              "anne_kardesleri": {
-                "score": 65,
-                "hasSiblings": false,
-                "text": "Arşivde koşan anne kardeşi kaydı yok"
-              },
-              "speed_rating": 94,
-              "jokey_kazanma_orani": 19.3,
-              "jokey_tabela_orani": 49.2,
-              "antrenor_kazanma_orani": 9.4
-            },
-            {
-              "no": 8,
-              "isim": "TRUST MY POWER",
-              "yas": 2,
-              "cinsiyet": "2 y  de",
-              "irk": "İngiliz",
-              "baba": "MENDIP (USA)",
-              "anne": "MARQUISE",
-              "kisrak_babasi": "COMMON GROUNDS (GB)",
-              "jokey": "Y.GÖKÇE",
-              "siklet": 54,
-              "apranti_indirimi": false,
-              "kulvar": 1,
-              "handikap_puani": 33,
-              "son_yarislar": "426576",
-              "dinlenme_gunu": 14,
-              "takilar": [
-                "KG",
-                "DB",
-                "SK"
-              ],
-              "isYoungHorse": false,
-              "taktik_durumu": "GUNCEL",
-              "kosu_stili": "Presçi",
-              "stil_ikon": "🏹",
-              "stil_renk": "#f97316",
-              "stil_bg": "#f973161f",
-              "stil_border": "#f9731659",
-              "agf_orani": null,
-              "ganyan": null,
-              "son_galop": {
-                "tarih": "27.11.2026",
-                "pist": "Kum",
-                "sehir": "Bursa",
-                "tur": "Galop",
-                "derece": "1000: 1.05.70 / 400: 0.25.00",
-                "son400hiz": 57.6,
-                "d_1200": "",
-                "d_1000": "1.05.70",
-                "d_800": "",
-                "d_600": "",
-                "d_400": "0.25.00",
-                "d_200": "",
-                "durum_kodu": "Bursa Kum"
-              },
-              "taktik_yorum": "Son 7 sınıflandırılabilir geçmiş koşunun 4 tanesinde (%71.4) yarış içi ara-pozisyon ölçümleri Presçi stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
-              "tempo_delta": 2,
-              "kulvar_yorumu": "👑 Altın Kulvar (Bariyer dibi pususu, viraja en kısa yoldan girer)",
-              "sahip": "SABRİ AVCI",
-              "antrenor": "A.E.AVCI",
-              "ekuriGrup": "",
-              "pist_aptitude_analizi": {
-                "badge": "🏟️ Kaba Kum Deneyimli (4 Koşuda 1 Tabela)",
-                "delta": 0,
-                "color": "#f3e5ab",
-                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
-                "dirtStats": {
-                  "runs": 4,
-                  "wins": 0,
-                  "top4": 1
-                },
-                "synStats": {
-                  "runs": 0,
-                  "wins": 0,
-                  "top4": 0
-                },
-                "turfStats": {
-                  "runs": 3,
-                  "wins": 0,
-                  "top4": 1
-                }
-              },
-              "sinif_analizi": {
-                "sinif_dususu": true,
-                "ust_grup_sayisi": 1,
-                "en_ust_grup": "KV-8/9",
-                "grup_tabela_sayisi": 0,
-                "class_bonus": 0,
-                "badge": "💎 ÜST GRUP TECRÜBELİ (KV-8/9 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 1 kez elit açık/grup (KV-8/9) koşularda boy göstermiştir (0 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
-              },
-              "anne_kardesleri": {
-                "score": 65,
-                "hasSiblings": false,
-                "text": "Arşivde koşan anne kardeşi kaydı yok"
-              },
-              "speed_rating": 84,
-              "jokey_kazanma_orani": 9.3,
-              "jokey_tabela_orani": 29.6,
-              "antrenor_kazanma_orani": 8.3,
-              "wetTrack": {
-                "runs": 2,
-                "wins": 0,
-                "top3": 0,
-                "isMudMonster": false,
-                "isMudHater": false
-              }
-            },
-            {
-              "no": 9,
-              "isim": "HOLD ON TO LIFE",
-              "yas": 2,
-              "cinsiyet": "2 y  dd",
-              "irk": "İngiliz",
-              "baba": "GENERAL QUARTERS (USA)",
-              "anne": "EFSANE KIZ",
-              "kisrak_babasi": "KANEKO",
-              "jokey": "A.İNCİ",
-              "siklet": 58,
-              "apranti_indirimi": false,
-              "kulvar": 3,
-              "handikap_puani": 36,
-              "son_yarislar": "246232",
-              "dinlenme_gunu": 14,
-              "takilar": [
-                "SK"
-              ],
-              "isYoungHorse": false,
-              "taktik_durumu": "DEGISKEN",
-              "kosu_stili": "Orta Grup",
-              "stil_ikon": "🛡️",
-              "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
               "agf_orani": null,
@@ -401,95 +132,7 @@
                   "top4": 8
                 },
                 "synStats": {
-                  "runs": 0,
-                  "wins": 0,
-                  "top4": 0
-                },
-                "turfStats": {
-                  "runs": 5,
-                  "wins": 0,
-                  "top4": 3
-                }
-              },
-              "sinif_analizi": null,
-              "anne_kardesleri": {
-                "score": 68,
-                "hasSiblings": true,
-                "grupGalibi": false,
-                "siblings": [
-                  "KNOW WORTH"
-                ],
-                "totalWins": 0,
-                "text": "Anne Kardeşleri: KNOW WORTH (0 Koşu tecrübesi)",
-                "badge": ""
-              },
-              "speed_rating": 98,
-              "jokey_kazanma_orani": 10,
-              "jokey_tabela_orani": 32.9,
-              "antrenor_kazanma_orani": 11.5
-            },
-            {
-              "no": 10,
-              "isim": "PİSA BY PİSANO",
-              "yas": 2,
-              "cinsiyet": "2 y  ad",
-              "irk": "Arap",
-              "baba": "VICTOIRE PISA (JPN)",
-              "anne": "PRINCESS BERYL",
-              "kisrak_babasi": "YONAGUSKA (USA)",
-              "jokey": "H.ŞİMŞEK",
-              "siklet": 57,
-              "apranti_indirimi": false,
-              "kulvar": 11,
-              "handikap_puani": 33,
-              "son_yarislar": "727503",
-              "dinlenme_gunu": 17,
-              "takilar": [
-                "KG",
-                "K"
-              ],
-              "isYoungHorse": false,
-              "taktik_durumu": "DEGISKEN",
-              "kosu_stili": "Düzlük Sprinteri",
-              "stil_ikon": "🚀",
-              "stil_renk": "#a855f7",
-              "stil_bg": "#a855f71f",
-              "stil_border": "#a855f759",
-              "agf_orani": null,
-              "ganyan": null,
-              "son_galop": {
-                "tarih": "28.11.2026",
-                "pist": "Kum",
-                "sehir": "İzmir",
-                "tur": "Galop",
-                "derece": "800: 0.52.20 / 400: 0.24.20",
-                "son400hiz": 59.5,
-                "d_1200": "",
-                "d_1000": "",
-                "d_800": "0.52.20",
-                "d_600": "",
-                "d_400": "0.24.20",
-                "d_200": "",
-                "durum_kodu": "İzmir Kum"
-              },
-              "taktik_yorum": "Son 7 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Düzlük Sprinteri (%53.6). Baskın taktik Düzlük Sprinteri kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
-              "tempo_delta": -1,
-              "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
-              "sahip": "GÖKHAN BİRLİKÇİ",
-              "antrenor": "C.YILDIRIM",
-              "ekuriGrup": "",
-              "pist_aptitude_analizi": {
-                "badge": "🏟️ Kaba Kum Deneyimli (9 Koşuda 4 Tabela)",
-                "delta": 1,
-                "color": "#f3e5ab",
-                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
-                "dirtStats": {
-                  "runs": 9,
-                  "wins": 0,
-                  "top4": 4
-                },
-                "synStats": {
-                  "runs": 0,
+                  "runs": 1,
                   "wins": 0,
                   "top4": 0
                 },
@@ -506,9 +149,16 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 96,
-              "jokey_kazanma_orani": 5.6,
-              "jokey_tabela_orani": 26.2,
-              "antrenor_kazanma_orani": 11.6
+              "jokey_kazanma_orani": 3.5,
+              "jokey_tabela_orani": 24.3,
+              "antrenor_kazanma_orani": 11.5,
+              "wetTrack": {
+                "runs": 3,
+                "wins": 0,
+                "top3": 1,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 2,
@@ -3916,250 +3566,6 @@
                   "top4": 0
                 },
                 "synStats": {
-                  "runs": 2,
-                  "wins": 0,
-                  "top4": 1
-                },
-                "turfStats": {
-                  "runs": 2,
-                  "wins": 0,
-                  "top4": 0
-                }
-              },
-              "sinif_analizi": null,
-              "anne_kardesleri": {
-                "score": 65,
-                "hasSiblings": false,
-                "text": "Arşivde koşan anne kardeşi kaydı yok"
-              },
-              "speed_rating": 98,
-              "jokey_kazanma_orani": 10,
-              "jokey_tabela_orani": 32.9,
-              "antrenor_kazanma_orani": 7.4
-            },
-            {
-              "no": 4,
-              "isim": "DERNIERE STAR",
-              "yas": 2,
-              "cinsiyet": "2 y  de",
-              "irk": "İngiliz",
-              "baba": "NOBEL PRIZE (IRE)",
-              "anne": "TEKAT",
-              "kisrak_babasi": "KANEKO",
-              "jokey": "T.ALICI",
-              "siklet": 57,
-              "apranti_indirimi": false,
-              "kulvar": 12,
-              "handikap_puani": 27,
-              "son_yarislar": "463668",
-              "dinlenme_gunu": 40,
-              "takilar": [
-                "KG",
-                "DB",
-                "SK"
-              ],
-              "isYoungHorse": false,
-              "taktik_durumu": "GUNCEL",
-              "kosu_stili": "Düzlük Sprinteri",
-              "stil_ikon": "🚀",
-              "stil_renk": "#a855f7",
-              "stil_bg": "#a855f71f",
-              "stil_border": "#a855f759",
-              "agf_orani": null,
-              "ganyan": null,
-              "son_galop": {
-                "tarih": "27.11.2026",
-                "pist": "Kum",
-                "sehir": "Bursa",
-                "tur": "Galop",
-                "derece": "800: 0.51.40 / 400: 0.25.00",
-                "son400hiz": 57.6,
-                "d_1200": "",
-                "d_1000": "",
-                "d_800": "0.51.40",
-                "d_600": "",
-                "d_400": "0.25.00",
-                "d_200": "",
-                "durum_kodu": "Bursa Kum"
-              },
-              "taktik_yorum": "Son 7 sınıflandırılabilir geçmiş koşunun 5 tanesinde (%89.3) yarış içi ara-pozisyon ölçümleri Düzlük Sprinteri stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
-              "tempo_delta": -2,
-              "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
-              "sahip": "AHMET AYTEKİN",
-              "antrenor": "İ.KIZILDAĞ",
-              "ekuriGrup": "",
-              "pist_aptitude_analizi": {
-                "badge": "🔥 KABA KUM DENEYİMLİ (0G / 2T)",
-                "delta": 1,
-                "color": "#10b981",
-                "desc": "Kaba kumda 4 koşuda 0G/2T elde etti, zemin şartlarına aşinadır.",
-                "dirtStats": {
-                  "runs": 4,
-                  "wins": 0,
-                  "top4": 2
-                },
-                "synStats": {
-                  "runs": 0,
-                  "wins": 0,
-                  "top4": 0
-                },
-                "turfStats": {
-                  "runs": 3,
-                  "wins": 0,
-                  "top4": 0
-                }
-              },
-              "sinif_analizi": null,
-              "anne_kardesleri": {
-                "score": 65,
-                "hasSiblings": false,
-                "text": "Arşivde koşan anne kardeşi kaydı yok"
-              },
-              "jokey_kazanma_orani": 5.9,
-              "jokey_tabela_orani": 27.1,
-              "antrenor_kazanma_orani": 8.6
-            },
-            {
-              "no": 5,
-              "isim": "EZ ÇEKVARIM",
-              "yas": 2,
-              "cinsiyet": "2y d  e",
-              "irk": "İngiliz",
-              "baba": "SATONO ARES (JPN)",
-              "anne": "LADY MARIA",
-              "kisrak_babasi": "",
-              "jokey": "M.KAYA",
-              "siklet": 57,
-              "apranti_indirimi": false,
-              "kulvar": 8,
-              "handikap_puani": 24,
-              "son_yarislar": "5385",
-              "dinlenme_gunu": 10,
-              "takilar": [],
-              "isYoungHorse": false,
-              "taktik_durumu": "TEK_OLCUM",
-              "kosu_stili": "Orta Grup",
-              "stil_ikon": "🛡️",
-              "stil_renk": "#3b82f6",
-              "stil_bg": "#3b82f61f",
-              "stil_border": "#3b82f659",
-              "agf_orani": null,
-              "ganyan": null,
-              "son_galop": {
-                "tarih": "27.11.2026",
-                "pist": "Kum",
-                "sehir": "Bursa",
-                "tur": "Galop",
-                "derece": "1000: 1.05.50 / 400: 0.24.20",
-                "son400hiz": 59.5,
-                "d_1200": "",
-                "d_1000": "1.05.50",
-                "d_800": "",
-                "d_600": "",
-                "d_400": "0.24.20",
-                "d_200": "",
-                "durum_kodu": "Bursa Kum"
-              },
-              "taktik_yorum": "Yalnızca 1 ölçümlü koşuda ara-pozisyonlar Orta Grup stilini gösterdi. Taktik yön göstergesidir; tempo etkisi yarı ağırlıkla uygulanır. Kaynak: Accurace (resmî olmayan ölçüm).",
-              "tempo_delta": 1,
-              "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
-              "sahip": "BOZAN KAYA",
-              "antrenor": "EM.KAYA",
-              "ekuriGrup": "",
-              "pist_aptitude_analizi": {
-                "badge": "🏟️ Kaba Kum Deneyimli (2 Koşuda 0 Tabela)",
-                "delta": 0,
-                "color": "#f3e5ab",
-                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
-                "dirtStats": {
-                  "runs": 2,
-                  "wins": 0,
-                  "top4": 0
-                },
-                "synStats": {
-                  "runs": 0,
-                  "wins": 0,
-                  "top4": 0
-                },
-                "turfStats": {
-                  "runs": 0,
-                  "wins": 0,
-                  "top4": 0
-                }
-              },
-              "sinif_analizi": null,
-              "anne_kardesleri": {
-                "score": 65,
-                "hasSiblings": false,
-                "text": "Arşivde koşan anne kardeşi kaydı yok"
-              },
-              "speed_rating": 98,
-              "jokey_kazanma_orani": 16.7,
-              "jokey_tabela_orani": 45.7,
-              "antrenor_kazanma_orani": 16.7
-            },
-            {
-              "no": 6,
-              "isim": "LAMPO NERO",
-              "yas": 2,
-              "cinsiyet": "2 y  de",
-              "irk": "İngiliz",
-              "baba": "AUTHORIZED (IRE)",
-              "anne": "BRIGHT QUEEN",
-              "kisrak_babasi": "DR FONG (USA)",
-              "jokey": "A.İNCİ",
-              "siklet": 57,
-              "apranti_indirimi": false,
-              "kulvar": 1,
-              "handikap_puani": 11,
-              "son_yarislar": "7586",
-              "dinlenme_gunu": 94,
-              "takilar": [
-                "KG",
-                "K",
-                "DB"
-              ],
-              "isYoungHorse": false,
-              "taktik_durumu": "GUNCEL",
-              "kosu_stili": "Orta Grup",
-              "stil_ikon": "🛡️",
-              "stil_renk": "#3b82f6",
-              "stil_bg": "#3b82f61f",
-              "stil_border": "#3b82f659",
-              "agf_orani": null,
-              "ganyan": null,
-              "son_galop": {
-                "tarih": "28.11.2026",
-                "pist": "Kum",
-                "sehir": "Bursa",
-                "tur": "Galop",
-                "derece": "600: 0.37.30 / 400: 0.24.40",
-                "son400hiz": 59,
-                "d_1200": "",
-                "d_1000": "",
-                "d_800": "",
-                "d_600": "0.37.30",
-                "d_400": "0.24.40",
-                "d_200": "",
-                "durum_kodu": "Bursa Kum"
-              },
-              "taktik_yorum": "Son 4 sınıflandırılabilir geçmiş koşunun 2 tanesinde (%70.0) yarış içi ara-pozisyon ölçümleri Orta Grup stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
-              "tempo_delta": 1,
-              "kulvar_yorumu": "Bariyer dibi avantajlı (Erken yer tutma kolaylığı)",
-              "sahip": "ERKAN BAL",
-              "antrenor": "Y.AKBULUT",
-              "ekuriGrup": "",
-              "pist_aptitude_analizi": {
-                "badge": "🏟️ Kaba Kum Deneyimli (2 Koşuda 0 Tabela)",
-                "delta": 0,
-                "color": "#f3e5ab",
-                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
-                "dirtStats": {
-                  "runs": 2,
-                  "wins": 0,
-                  "top4": 0
-                },
-                "synStats": {
                   "runs": 0,
                   "wins": 0,
                   "top4": 0
@@ -4540,7 +3946,7 @@
               "no": 11,
               "isim": "TOUCH THE LEONI",
               "yas": 2,
-              "cinsiyet": "2y d  d",
+              "cinsiyet": "2 y  dd",
               "irk": "İngiliz",
               "baba": "TOUCH THE WOLF",
               "anne": "İGNİS",
@@ -4648,7 +4054,7 @@
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
-                "tarih": "27.11.2026",
+                "tarih": "26.11.2026",
                 "pist": "Kum",
                 "sehir": "Bursa",
                 "tur": "Galop",
@@ -5869,7 +5275,7 @@
                 "grup_tabela_sayisi": 1,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (G 2 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 5 kez elit açık/grup (G 2, KV-8/9, G 3) koşularda boy göstermiştir (1 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 5 kez elit açık/grup (KV-8/9, G 3, G 2) koşularda boy göstermiştir (1 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
@@ -6879,375 +6285,6 @@
                 "GKR"
               ],
               "isYoungHorse": false,
-              "taktik_durumu": "DEGISKEN",
-              "kosu_stili": "Presçi",
-              "stil_ikon": "🏹",
-              "stil_renk": "#f97316",
-              "stil_bg": "#f973161f",
-              "stil_border": "#f9731659",
-              "agf_orani": null,
-              "ganyan": null,
-              "son_galop": {
-                "tarih": "28.11.2026",
-                "pist": "Kum",
-                "sehir": "Ankara",
-                "tur": "Galop",
-                "derece": "800: 0.55.40 / 400: 0.27.00",
-                "son400hiz": 53.3,
-                "d_1200": "",
-                "d_1000": "",
-                "d_800": "0.55.40",
-                "d_600": "",
-                "d_400": "0.27.00",
-                "d_200": "",
-                "durum_kodu": "Ankara Kum"
-              },
-              "taktik_yorum": "Son 8 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Presçi (%38.9). Baskın taktik Presçi kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
-              "tempo_delta": 1,
-              "kulvar_yorumu": "Orta kulvar dengeli",
-              "sahip": "ÜMİT ARSLAN",
-              "antrenor": "Ü.ARSLAN",
-              "ekuriGrup": "",
-              "pist_aptitude_analizi": {
-                "badge": "⭐ DUAL-PİST USTASI (Kum: 6G/21T · Sentetik: 1G/3T)",
-                "delta": 2,
-                "color": "#34d399",
-                "desc": "Hem Kaba Kumda hem Sentetikte galibiyet yapmış çok yönlü safkan; pist şartı seçmeksizin yüksek performans sergiler.",
-                "dirtStats": {
-                  "runs": 27,
-                  "wins": 6,
-                  "top4": 21
-                },
-                "synStats": {
-                  "runs": 5,
-                  "wins": 1,
-                  "top4": 3
-                },
-                "turfStats": {
-                  "runs": 18,
-                  "wins": 6,
-                  "top4": 14
-                }
-              },
-              "sinif_analizi": null,
-              "anne_kardesleri": {
-                "score": 65,
-                "hasSiblings": false,
-                "text": "Arşivde koşan anne kardeşi kaydı yok"
-              },
-              "speed_rating": 85,
-              "jokey_kazanma_orani": 9.4,
-              "jokey_tabela_orani": 26.7,
-              "antrenor_kazanma_orani": 15.7,
-              "wetTrack": {
-                "runs": 6,
-                "wins": 0,
-                "top3": 4,
-                "isMudMonster": true,
-                "isMudHater": false
-              }
-            },
-            {
-              "no": 3,
-              "isim": "UÇAN YAPRAK",
-              "yas": 6,
-              "cinsiyet": "6 y  a a",
-              "irk": "Arap",
-              "baba": "UÇANOĞLU",
-              "anne": "TUMBUL YAPRAK",
-              "kisrak_babasi": "HABERBATUR",
-              "jokey": "M.KAYA",
-              "siklet": 60,
-              "apranti_indirimi": false,
-              "kulvar": 7,
-              "handikap_puani": 99,
-              "son_yarislar": "2-11333",
-              "dinlenme_gunu": 27,
-              "takilar": [
-                "KG",
-                "K",
-                "DB"
-              ],
-              "isYoungHorse": false,
-              "taktik_durumu": "DEGISKEN",
-              "kosu_stili": "Orta Grup",
-              "stil_ikon": "🛡️",
-              "stil_renk": "#3b82f6",
-              "stil_bg": "#3b82f61f",
-              "stil_border": "#3b82f659",
-              "agf_orani": null,
-              "ganyan": null,
-              "son_galop": {
-                "tarih": "27.11.2026",
-                "pist": "Kum",
-                "sehir": "Bursa",
-                "tur": "Galop",
-                "derece": "1000: 1.11.30 / 400: 0.28.30",
-                "son400hiz": 50.9,
-                "d_1200": "",
-                "d_1000": "1.11.30",
-                "d_800": "",
-                "d_600": "",
-                "d_400": "0.28.30",
-                "d_200": "",
-                "durum_kodu": "Bursa Kum"
-              },
-              "taktik_yorum": "Son 8 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Orta Grup (%44.4). Baskın taktik Orta Grup kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
-              "tempo_delta": 1,
-              "kulvar_yorumu": "Orta kulvar dengeli",
-              "sahip": "İSMET ALTIN",
-              "antrenor": "H.ALTIN",
-              "ekuriGrup": "",
-              "pist_aptitude_analizi": {
-                "badge": "⭐ DUAL-PİST USTASI (Kum: 16G/33T · Sentetik: 1G/1T)",
-                "delta": 2,
-                "color": "#34d399",
-                "desc": "Hem Kaba Kumda hem Sentetikte galibiyet yapmış çok yönlü safkan; pist şartı seçmeksizin yüksek performans sergiler.",
-                "dirtStats": {
-                  "runs": 38,
-                  "wins": 16,
-                  "top4": 33
-                },
-                "synStats": {
-                  "runs": 3,
-                  "wins": 1,
-                  "top4": 1
-                },
-                "turfStats": {
-                  "runs": 5,
-                  "wins": 0,
-                  "top4": 2
-                }
-              },
-              "sinif_analizi": {
-                "sinif_dususu": true,
-                "ust_grup_sayisi": 6,
-                "en_ust_grup": "KV-8/9",
-                "grup_tabela_sayisi": 6,
-                "class_bonus": 0,
-                "badge": "💎 ÜST GRUP TECRÜBELİ (KV-8/9 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 6 kez elit açık/grup (KV-7, KV-8/9) koşularda boy göstermiştir (6 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
-              },
-              "anne_kardesleri": {
-                "score": 65,
-                "hasSiblings": false,
-                "text": "Arşivde koşan anne kardeşi kaydı yok"
-              },
-              "speed_rating": 82,
-              "jokey_kazanma_orani": 16.7,
-              "jokey_tabela_orani": 45.7,
-              "antrenor_kazanma_orani": 21.6,
-              "wetTrack": {
-                "runs": 7,
-                "wins": 1,
-                "top3": 3,
-                "isMudMonster": true,
-                "isMudHater": false
-              }
-            },
-            {
-              "no": 4,
-              "isim": "AZERİ DAMAT",
-              "yas": 6,
-              "cinsiyet": "6 y  a a",
-              "irk": "Arap",
-              "baba": "UÇARLIM",
-              "anne": "ÖZBEYSTAR",
-              "kisrak_babasi": "HABERBATUR",
-              "jokey": "A.SÖZEN",
-              "siklet": 59,
-              "apranti_indirimi": false,
-              "kulvar": 8,
-              "handikap_puani": 90,
-              "son_yarislar": "541147",
-              "dinlenme_gunu": 26,
-              "takilar": [
-                "KG",
-                "K",
-                "DB",
-                "GKR"
-              ],
-              "isYoungHorse": false,
-              "taktik_durumu": "GUNCEL",
-              "kosu_stili": "Presçi",
-              "stil_ikon": "🏹",
-              "stil_renk": "#f97316",
-              "stil_bg": "#f973161f",
-              "stil_border": "#f9731659",
-              "agf_orani": null,
-              "ganyan": null,
-              "son_galop": {
-                "tarih": "28.11.2026",
-                "pist": "Sentetik",
-                "sehir": "İstanbul",
-                "tur": "Galop",
-                "derece": "800: 0.59.00 / 400: 0.29.70",
-                "son400hiz": 48.5,
-                "d_1200": "",
-                "d_1000": "",
-                "d_800": "0.59.00",
-                "d_600": "",
-                "d_400": "0.29.70",
-                "d_200": "",
-                "durum_kodu": "İstanbul Sentetik"
-              },
-              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 6 tanesinde (%72.2) yarış içi ara-pozisyon ölçümleri Presçi stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
-              "tempo_delta": 1,
-              "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
-              "sahip": "YURDAL KARGIN",
-              "antrenor": "MUR.AKKILIÇ",
-              "ekuriGrup": "",
-              "pist_aptitude_analizi": {
-                "badge": "⭐ DUAL-PİST USTASI (Kum: 6G/12T · Sentetik: 1G/10T)",
-                "delta": 2,
-                "color": "#34d399",
-                "desc": "Hem Kaba Kumda hem Sentetikte galibiyet yapmış çok yönlü safkan; pist şartı seçmeksizin yüksek performans sergiler.",
-                "dirtStats": {
-                  "runs": 18,
-                  "wins": 6,
-                  "top4": 12
-                },
-                "synStats": {
-                  "runs": 17,
-                  "wins": 1,
-                  "top4": 10
-                },
-                "turfStats": {
-                  "runs": 15,
-                  "wins": 0,
-                  "top4": 9
-                }
-              },
-              "sinif_analizi": {
-                "sinif_dususu": true,
-                "ust_grup_sayisi": 1,
-                "en_ust_grup": "KV-7",
-                "grup_tabela_sayisi": 1,
-                "class_bonus": 0,
-                "badge": "💎 ÜST GRUP TECRÜBELİ (KV-7 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 1 kez elit açık/grup (KV-7) koşularda boy göstermiştir (1 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
-              },
-              "anne_kardesleri": {
-                "score": 65,
-                "hasSiblings": false,
-                "text": "Arşivde koşan anne kardeşi kaydı yok"
-              },
-              "speed_rating": 64,
-              "jokey_kazanma_orani": 12.5,
-              "jokey_tabela_orani": 41.3,
-              "antrenor_kazanma_orani": 11.6,
-              "wetTrack": {
-                "runs": 6,
-                "wins": 1,
-                "top3": 4,
-                "isMudMonster": true,
-                "isMudHater": false
-              }
-            },
-            {
-              "no": 5,
-              "isim": "NEVERLAND",
-              "yas": 6,
-              "cinsiyet": "6 y  a a",
-              "irk": "Arap",
-              "baba": "CANKARDEŞLER",
-              "anne": "MELTEMCAN",
-              "kisrak_babasi": "",
-              "jokey": "N.AVCİ",
-              "siklet": 59,
-              "apranti_indirimi": false,
-              "kulvar": 1,
-              "handikap_puani": 98,
-              "son_yarislar": "314223",
-              "dinlenme_gunu": 10,
-              "takilar": [
-                "DB",
-                "SK"
-              ],
-              "isYoungHorse": false,
-              "taktik_durumu": "DEGISKEN",
-              "kosu_stili": "Orta Grup",
-              "stil_ikon": "🛡️",
-              "stil_renk": "#3b82f6",
-              "stil_bg": "#3b82f61f",
-              "stil_border": "#3b82f659",
-              "agf_orani": null,
-              "ganyan": null,
-              "son_galop": {
-                "tarih": "30.04.2026",
-                "pist": "Kum",
-                "sehir": "İzmir",
-                "tur": "Galop",
-                "derece": "600: 0.41.30 / 400: 0.27.70",
-                "son400hiz": 52,
-                "d_1200": "",
-                "d_1000": "",
-                "d_800": "",
-                "d_600": "0.41.30",
-                "d_400": "0.27.70",
-                "d_200": "",
-                "durum_kodu": "İzmir Kum"
-              },
-              "taktik_yorum": "Son 8 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Orta Grup (%50.0). Baskın taktik Orta Grup kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
-              "tempo_delta": 1,
-              "kulvar_yorumu": "Bariyer dibi avantajlı (Erken yer tutma kolaylığı)",
-              "sahip": "CEREN AKTEPE",
-              "antrenor": "Ş.GÜMÜŞ",
-              "ekuriGrup": "",
-              "pist_aptitude_analizi": {
-                "badge": "🔥 KABA KUM UZMANI (Kumda 10G / 30 Tabela)",
-                "delta": 2,
-                "color": "#10b981",
-                "desc": "Kaba kumda 33 koşuda 10 galibiyet, 30 tabela elde etti. Ağır kum ve kickback altında mücadele gücü çok yüksektir.",
-                "dirtStats": {
-                  "runs": 33,
-                  "wins": 10,
-                  "top4": 30
-                },
-                "synStats": {
-                  "runs": 2,
-                  "wins": 0,
-                  "top4": 1
-                },
-                "turfStats": {
-                  "runs": 1,
-                  "wins": 0,
-                  "top4": 1
-                }
-              },
-              "sinif_analizi": null,
-              "anne_kardesleri": {
-                "score": 65,
-                "hasSiblings": false,
-                "text": "Arşivde koşan anne kardeşi kaydı yok"
-              },
-              "speed_rating": 69,
-              "jokey_kazanma_orani": 22.3,
-              "jokey_tabela_orani": 52.3,
-              "antrenor_kazanma_orani": 12.5
-            },
-            {
-              "no": 6,
-              "isim": "BAD REFTAR",
-              "yas": 5,
-              "cinsiyet": "5 y  k a",
-              "irk": "Arap",
-              "baba": "EMBİR HAN",
-              "anne": "EMİRHATUN",
-              "kisrak_babasi": "KURTEL",
-              "jokey": "C.ALTUN",
-              "siklet": 57,
-              "apranti_indirimi": false,
-              "kulvar": 3,
-              "handikap_puani": 84,
-              "son_yarislar": "147521",
-              "dinlenme_gunu": 14,
-              "takilar": [
-                "K",
-                "DB",
-                "ÖG"
-              ],
-              "isYoungHorse": false,
               "taktik_durumu": "GUNCEL",
               "kosu_stili": "Kaçak / Lider",
               "stil_ikon": "⚡",
@@ -7304,14 +6341,14 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 71,
-              "jokey_kazanma_orani": 10.7,
-              "jokey_tabela_orani": 35.5,
+              "speed_rating": 85,
+              "jokey_kazanma_orani": 9.4,
+              "jokey_tabela_orani": 26.7,
               "antrenor_kazanma_orani": 3.8,
               "wetTrack": {
-                "runs": 9,
-                "wins": 1,
-                "top3": 5,
+                "runs": 6,
+                "wins": 0,
+                "top3": 4,
                 "isMudMonster": true,
                 "isMudHater": false
               }
@@ -7540,14 +6577,14 @@
               "antrenor": "R.KILIÇ",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "⚠️ PİST UYARISI: Kaba Kumda 0 Tabela (Sentetik/Çim Atı)",
-                "delta": -2,
-                "color": "#ef4444",
-                "desc": "Kaba kumdaki önceki yarışlarında tabelaya giremedi; safkanın sentetik veya çim performansı kaba kuma göre belirgin şekilde üstündür.",
+                "badge": "⚖️ ÇİFT PİST UYUMLU (Kum & Sentetik Formu Yüksek)",
+                "delta": 1,
+                "color": "#34d399",
+                "desc": "Her iki zeminde de tabela ve galibiyet başarısı var, ağır kumda da etkili koşması beklenir.",
                 "dirtStats": {
                   "runs": 6,
                   "wins": 0,
-                  "top4": 0
+                  "top4": 2
                 },
                 "synStats": {
                   "runs": 16,
@@ -7557,7 +6594,7 @@
                 "turfStats": {
                   "runs": 19,
                   "wins": 2,
-                  "top4": 7
+                  "top4": 5
                 }
               },
               "sinif_analizi": null,
@@ -7596,7 +6633,8 @@
               "dinlenme_gunu": 14,
               "takilar": [
                 "KG",
-                "DB"
+                "DB",
+                "SK"
               ],
               "isYoungHorse": false,
               "taktik_durumu": "GUNCEL",
@@ -7639,96 +6677,6 @@
                   "top4": 9
                 },
                 "synStats": {
-                  "runs": 0,
-                  "wins": 0,
-                  "top4": 0
-                },
-                "turfStats": {
-                  "runs": 1,
-                  "wins": 0,
-                  "top4": 0
-                }
-              },
-              "sinif_analizi": null,
-              "anne_kardesleri": {
-                "score": 65,
-                "hasSiblings": false,
-                "text": "Arşivde koşan anne kardeşi kaydı yok"
-              },
-              "speed_rating": 98,
-              "jokey_kazanma_orani": 10.3,
-              "jokey_tabela_orani": 23,
-              "antrenor_kazanma_orani": 13,
-              "wetTrack": {
-                "runs": 6,
-                "wins": 0,
-                "top3": 1,
-                "isMudMonster": false,
-                "isMudHater": false
-              }
-            },
-            {
-              "no": 5,
-              "isim": "AÇAKIZ",
-              "yas": 4,
-              "cinsiyet": "4 y  dk",
-              "irk": "İngiliz",
-              "baba": "ALTINCI HİS",
-              "anne": "ARTUKNAZ",
-              "kisrak_babasi": "BERKSOY",
-              "jokey": "A.İNCİ",
-              "siklet": 56,
-              "apranti_indirimi": false,
-              "kulvar": 5,
-              "handikap_puani": 57,
-              "son_yarislar": "901802",
-              "dinlenme_gunu": 9,
-              "takilar": [
-                "KG",
-                "K",
-                "DB"
-              ],
-              "isYoungHorse": false,
-              "taktik_durumu": "GUNCEL",
-              "kosu_stili": "Düzlük Sprinteri",
-              "stil_ikon": "🚀",
-              "stil_renk": "#a855f7",
-              "stil_bg": "#a855f71f",
-              "stil_border": "#a855f759",
-              "agf_orani": null,
-              "ganyan": null,
-              "son_galop": {
-                "tarih": "27.11.2026",
-                "pist": "Kum",
-                "sehir": "Bursa",
-                "tur": "Galop",
-                "derece": "600: 0.42.70 / 400: 0.27.40",
-                "son400hiz": 52.6,
-                "d_1200": "",
-                "d_1000": "",
-                "d_800": "",
-                "d_600": "0.42.70",
-                "d_400": "0.27.40",
-                "d_200": "",
-                "durum_kodu": "Bursa Kum"
-              },
-              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 5 tanesinde (%72.2) yarış içi ara-pozisyon ölçümleri Düzlük Sprinteri stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
-              "tempo_delta": 1,
-              "kulvar_yorumu": "Orta kulvar dengeli",
-              "sahip": "İSMET UZUN",
-              "antrenor": "K.ŞENGEL",
-              "ekuriGrup": "",
-              "pist_aptitude_analizi": {
-                "badge": "🔥 KABA KUM DENEYİMLİ (2G / 4T)",
-                "delta": 1,
-                "color": "#10b981",
-                "desc": "Kaba kumda 11 koşuda 2G/4T elde etti, zemin şartlarına aşinadır.",
-                "dirtStats": {
-                  "runs": 11,
-                  "wins": 2,
-                  "top4": 4
-                },
-                "synStats": {
                   "runs": 7,
                   "wins": 0,
                   "top4": 1
@@ -7752,14 +6700,14 @@
                 "text": "Anne Kardeşleri: İŞİN ASLI, IMAGINE OF YAZ(7) (54 Koşu tecrübesi)",
                 "badge": ""
               },
-              "speed_rating": 53,
-              "jokey_kazanma_orani": 10,
-              "jokey_tabela_orani": 32.9,
-              "antrenor_kazanma_orani": 13.9,
+              "speed_rating": 98,
+              "jokey_kazanma_orani": 10.3,
+              "jokey_tabela_orani": 23,
+              "antrenor_kazanma_orani": 13,
               "wetTrack": {
-                "runs": 2,
+                "runs": 6,
                 "wins": 0,
-                "top3": 0,
+                "top3": 1,
                 "isMudMonster": false,
                 "isMudHater": false
               }
@@ -8282,7 +7230,7 @@
                   "top4": 0
                 },
                 "turfStats": {
-                  "runs": 10,
+                  "runs": 0,
                   "wins": 0,
                   "top4": 0
                 }
@@ -8732,182 +7680,11 @@
               ],
               "isYoungHorse": false,
               "taktik_durumu": "GUNCEL",
-              "kosu_stili": "Presçi",
-              "stil_ikon": "🏹",
-              "stil_renk": "#f97316",
-              "stil_bg": "#f973161f",
-              "stil_border": "#f9731659",
-              "agf_orani": null,
-              "ganyan": null,
-              "son_galop": {
-                "tarih": "27.11.2026",
-                "pist": "Kum",
-                "sehir": "Bursa",
-                "tur": "Galop",
-                "derece": "800: 0.50.40 / 400: 0.24.80",
-                "son400hiz": 58.1,
-                "d_1200": "",
-                "d_1000": "",
-                "d_800": "0.50.40",
-                "d_600": "",
-                "d_400": "0.24.80",
-                "d_200": "",
-                "durum_kodu": "Bursa Kum"
-              },
-              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 4 tanesinde (%61.1) yarış içi ara-pozisyon ölçümleri Presçi stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
-              "tempo_delta": 1,
-              "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
-              "sahip": "CAFER KEÇECİOĞLU",
-              "antrenor": "F.KIRAN",
-              "ekuriGrup": "",
-              "pist_aptitude_analizi": {
-                "badge": "🏟️ Kaba Kum Deneyimli (4 Koşuda 1 Tabela)",
-                "delta": 0,
-                "color": "#f3e5ab",
-                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
-                "dirtStats": {
-                  "runs": 4,
-                  "wins": 0,
-                  "top4": 1
-                },
-                "synStats": {
-                  "runs": 6,
-                  "wins": 0,
-                  "top4": 1
-                },
-                "turfStats": {
-                  "runs": 19,
-                  "wins": 2,
-                  "top4": 9
-                }
-              },
-              "sinif_analizi": null,
-              "anne_kardesleri": {
-                "score": 65,
-                "hasSiblings": false,
-                "text": "Arşivde koşan anne kardeşi kaydı yok"
-              },
-              "speed_rating": 35,
-              "jokey_kazanma_orani": 7.5,
-              "jokey_tabela_orani": 27.8,
-              "antrenor_kazanma_orani": 9.9,
-              "wetTrack": {
-                "runs": 1,
-                "wins": 0,
-                "top3": 1,
-                "isMudMonster": false,
-                "isMudHater": false
-              }
-            },
-            {
-              "no": 7,
-              "isim": "MY SON ATEŞ",
-              "yas": 3,
-              "cinsiyet": "3 y  ae",
-              "irk": "Arap",
-              "baba": "VOODOO SONG (USA)",
-              "anne": "VOW TO KITTEN (USA)",
-              "kisrak_babasi": "KITTEN'S JOY (USA)",
-              "jokey": "A.İNCİ",
-              "siklet": 56.5,
-              "apranti_indirimi": false,
-              "kulvar": 4,
-              "handikap_puani": 42,
-              "son_yarislar": "16643-2",
-              "dinlenme_gunu": 328,
-              "takilar": [
-                "KG",
-                "K",
-                "DB"
-              ],
-              "isYoungHorse": false,
-              "taktik_durumu": "GUNCEL",
               "kosu_stili": "Orta Grup",
               "stil_ikon": "🛡️",
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
-              "agf_orani": null,
-              "ganyan": null,
-              "son_galop": {
-                "tarih": "28.11.2026",
-                "pist": "Kum",
-                "sehir": "Bursa",
-                "tur": "Galop",
-                "derece": "600: 0.38.70 / 400: 0.25.70",
-                "son400hiz": 56,
-                "d_1200": "",
-                "d_1000": "",
-                "d_800": "",
-                "d_600": "0.38.70",
-                "d_400": "0.25.70",
-                "d_200": "",
-                "durum_kodu": "Bursa Kum"
-              },
-              "taktik_yorum": "Son 5 sınıflandırılabilir geçmiş koşunun 4 tanesinde (%66.7) yarış içi ara-pozisyon ölçümleri Orta Grup stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
-              "tempo_delta": 0,
-              "kulvar_yorumu": "Orta kulvar dengeli",
-              "sahip": "ERAY ORHUN",
-              "antrenor": "S.BAYDAN",
-              "ekuriGrup": "",
-              "pist_aptitude_analizi": {
-                "badge": "🔥 KABA KUM DENEYİMLİ (1G / 2T)",
-                "delta": 1,
-                "color": "#10b981",
-                "desc": "Kaba kumda 4 koşuda 1G/2T elde etti, zemin şartlarına aşinadır.",
-                "dirtStats": {
-                  "runs": 4,
-                  "wins": 1,
-                  "top4": 2
-                },
-                "synStats": {
-                  "runs": 1,
-                  "wins": 0,
-                  "top4": 1
-                },
-                "turfStats": {
-                  "runs": 1,
-                  "wins": 0,
-                  "top4": 1
-                }
-              },
-              "sinif_analizi": null,
-              "anne_kardesleri": {
-                "score": 65,
-                "hasSiblings": false,
-                "text": "Arşivde koşan anne kardeşi kaydı yok"
-              },
-              "jokey_kazanma_orani": 10,
-              "jokey_tabela_orani": 32.9,
-              "antrenor_kazanma_orani": 8.9
-            },
-            {
-              "no": 8,
-              "isim": "İŞİN ASLI",
-              "yas": 10,
-              "cinsiyet": "10 y  dk",
-              "irk": "İngiliz",
-              "baba": "AGRESIVO (USA)",
-              "anne": "DONT MAKE ME CRY",
-              "kisrak_babasi": "OKAWANGO (USA)",
-              "jokey": "MAH.TURAN",
-              "siklet": 58,
-              "apranti_indirimi": false,
-              "kulvar": 7,
-              "handikap_puani": 41,
-              "son_yarislar": "396550",
-              "dinlenme_gunu": 7,
-              "takilar": [
-                "K",
-                "DB"
-              ],
-              "isYoungHorse": false,
-              "taktik_durumu": "GUNCEL",
-              "kosu_stili": "Düzlük Sprinteri",
-              "stil_ikon": "🚀",
-              "stil_renk": "#a855f7",
-              "stil_bg": "#a855f71f",
-              "stil_border": "#a855f759",
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
@@ -8958,12 +7735,12 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 81,
-              "jokey_kazanma_orani": 8.5,
-              "jokey_tabela_orani": 31.5,
+              "speed_rating": 35,
+              "jokey_kazanma_orani": 7.5,
+              "jokey_tabela_orani": 27.8,
               "antrenor_kazanma_orani": 10.9,
               "wetTrack": {
-                "runs": 7,
+                "runs": 1,
                 "wins": 0,
                 "top3": 1,
                 "isMudMonster": false,
@@ -10238,12 +9015,12 @@
               "antrenor": "C.SUBAY",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🏟️ Kaba Kum Deneyimli (2 Koşuda 0 Tabela)",
+                "badge": "🏟️ Kaba Kum Deneyimli (Dengeli Hat)",
                 "delta": 0,
                 "color": "#f3e5ab",
                 "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
                 "dirtStats": {
-                  "runs": 2,
+                  "runs": 0,
                   "wins": 0,
                   "top4": 0
                 },
@@ -10267,94 +9044,6 @@
               "jokey_kazanma_orani": 8.9,
               "jokey_tabela_orani": 31.8,
               "antrenor_kazanma_orani": 7.9
-            },
-            {
-              "no": 14,
-              "isim": "SAHRAP HATUN",
-              "yas": 3,
-              "cinsiyet": "3 y  ad",
-              "irk": "Arap",
-              "baba": "KAYAYÜREKLİ",
-              "anne": "MAHSİMA",
-              "kisrak_babasi": "TURBO",
-              "jokey": "M.ŞAKİR",
-              "siklet": 55,
-              "apranti_indirimi": false,
-              "kulvar": 9,
-              "handikap_puani": 0,
-              "son_yarislar": "",
-              "dinlenme_gunu": 20,
-              "takilar": [
-                "KG",
-                "K",
-                "DB"
-              ],
-              "isYoungHorse": true,
-              "taktik_durumu": "ILK_3_KOSU_SERBEST",
-              "kosu_stili": "Taktik Serbest (İlk 3 Koşusu)",
-              "stil_ikon": "🌱",
-              "stil_renk": "#38bdf8",
-              "stil_bg": "#38bdf81f",
-              "stil_border": "#38bdf859",
-              "agf_orani": null,
-              "ganyan": null,
-              "son_galop": {
-                "tarih": "28.11.2026",
-                "pist": "Kum",
-                "sehir": "Şanlıurfa",
-                "tur": "Galop",
-                "derece": "800: 1.01.60 / 400: 0.31.40",
-                "son400hiz": 45.9,
-                "d_1200": "",
-                "d_1000": "",
-                "d_800": "1.01.60",
-                "d_600": "",
-                "d_400": "0.31.40",
-                "d_200": "",
-                "durum_kodu": "Şanlıurfa Kum"
-              },
-              "taktik_yorum": "Kariyerinde 3 veya daha az koşusu bulunan safkan (Genç Safkanlar Kuralı 1). Karakter henüz oturmadığı için serbest gelişim stili atanır (0 Puan Nötr).",
-              "tempo_delta": 0,
-              "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
-              "sahip": "BİŞAR ÇELİK",
-              "antrenor": "S.KARAKEÇİLİ",
-              "ekuriGrup": "",
-              "pist_aptitude_analizi": {
-                "badge": "🌱 Pist Deneyimi: İlk 3 Koşusu (Taktik & Pist Nötr)",
-                "delta": 0,
-                "color": "#38bdf8",
-                "desc": "Safkan kariyerinin başında (≤3 yarış). Pist adaptasyonu ve gidişatı henüz oturmadığı için puanı nötr tutulur.",
-                "dirtStats": {
-                  "runs": 0,
-                  "wins": 0,
-                  "top4": 0
-                },
-                "synStats": {
-                  "runs": 0,
-                  "wins": 0,
-                  "top4": 0
-                },
-                "turfStats": {
-                  "runs": 0,
-                  "wins": 0,
-                  "top4": 0
-                }
-              },
-              "sinif_analizi": null,
-              "anne_kardesleri": {
-                "score": 68,
-                "hasSiblings": true,
-                "grupGalibi": false,
-                "siblings": [
-                  "LUNA"
-                ],
-                "totalWins": 0,
-                "text": "Anne Kardeşleri: LUNA (0 Koşu tecrübesi)",
-                "badge": ""
-              },
-              "jokey_kazanma_orani": 10.5,
-              "jokey_tabela_orani": 23.6,
-              "antrenor_kazanma_orani": 9
             },
             {
               "no": 2,
@@ -10682,13 +9371,13 @@
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
                 "badge": "🏟️ Kaba Kum Deneyimli (Dengeli Hat)",
-                "delta": 1,
+                "delta": 0,
                 "color": "#f3e5ab",
                 "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
                 "dirtStats": {
                   "runs": 0,
                   "wins": 0,
-                  "top4": 3
+                  "top4": 0
                 },
                 "synStats": {
                   "runs": 0,
@@ -11477,89 +10166,7 @@
                 "GKR"
               ],
               "isYoungHorse": false,
-              "taktik_durumu": "GUNCEL",
-              "kosu_stili": "Kaçak / Lider",
-              "stil_ikon": "⚡",
-              "stil_renk": "#eab308",
-              "stil_bg": "#eab3081f",
-              "stil_border": "#eab30859",
-              "agf_orani": null,
-              "ganyan": null,
-              "son_galop": {
-                "tarih": "",
-                "pist": "",
-                "sehir": "",
-                "tur": "Resmî Galop Yok",
-                "derece": "Resmî Galop Kaydı Yok",
-                "son400hiz": null,
-                "d_1200": "",
-                "d_1000": "",
-                "d_800": "",
-                "d_600": "",
-                "d_400": "",
-                "d_200": "",
-                "durum_kodu": "Kayıtsız"
-              },
-              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 5 tanesinde (%61.1) yarış içi ara-pozisyon ölçümleri Kaçak / Lider stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
-              "tempo_delta": 1,
-              "kulvar_yorumu": "⚠️ Dış Kulvar Riski (Kafayı almak için viraja kadar fazladan enerji sarfiyatı)",
-              "sahip": "BÜLENT TOYDEMİR",
-              "antrenor": "M.DEMİROL",
-              "ekuriGrup": "",
-              "pist_aptitude_analizi": {
-                "badge": "⭐ DUAL-PİST USTASI (Kum: 1G/6T · Sentetik: 2G/2T)",
-                "delta": 2,
-                "color": "#34d399",
-                "desc": "Hem Kaba Kumda hem Sentetikte galibiyet yapmış çok yönlü safkan; pist şartı seçmeksizin yüksek performans sergiler.",
-                "dirtStats": {
-                  "runs": 17,
-                  "wins": 1,
-                  "top4": 6
-                },
-                "synStats": {
-                  "runs": 4,
-                  "wins": 2,
-                  "top4": 2
-                },
-                "turfStats": {
-                  "runs": 8,
-                  "wins": 0,
-                  "top4": 2
-                }
-              },
-              "sinif_analizi": null,
-              "anne_kardesleri": {
-                "score": 65,
-                "hasSiblings": false,
-                "text": "Arşivde koşan anne kardeşi kaydı yok"
-              },
-              "jokey_kazanma_orani": 20.3,
-              "jokey_tabela_orani": 56.1,
-              "antrenor_kazanma_orani": 8.1
-            },
-            {
-              "no": 10,
-              "isim": "KRAL AHMET",
-              "yas": 5,
-              "cinsiyet": "5 y  k a",
-              "irk": "Arap",
-              "baba": "HABERKAN",
-              "anne": "BİLGİLİKIZ",
-              "kisrak_babasi": "BİLGİN",
-              "jokey": "R.DOĞAN",
-              "siklet": 56.5,
-              "apranti_indirimi": false,
-              "kulvar": 6,
-              "handikap_puani": 39,
-              "son_yarislar": "000805",
-              "dinlenme_gunu": 7,
-              "takilar": [
-                "KG",
-                "DB",
-                "GKR"
-              ],
-              "isYoungHorse": false,
-              "taktik_durumu": "GUNCEL",
+              "taktik_durumu": "DEGISKEN",
               "kosu_stili": "Orta Grup",
               "stil_ikon": "🛡️",
               "stil_renk": "#3b82f6",
@@ -11615,355 +10222,9 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 35,
-              "jokey_kazanma_orani": 5.6,
-              "jokey_tabela_orani": 23,
-              "antrenor_kazanma_orani": 9,
-              "wetTrack": {
-                "runs": 11,
-                "wins": 2,
-                "top3": 3,
-                "isMudMonster": true,
-                "isMudHater": false
-              }
-            },
-            {
-              "no": 4,
-              "isim": "AMİRSOYLU",
-              "yas": 3,
-              "cinsiyet": "3 y  ae",
-              "irk": "Arap",
-              "baba": "SERHANTAY",
-              "anne": "DURU",
-              "kisrak_babasi": "UÇANBEY",
-              "jokey": "F.YARDIMCI",
-              "siklet": 57,
-              "apranti_indirimi": false,
-              "kulvar": 4,
-              "handikap_puani": 19,
-              "son_yarislar": "9744",
-              "dinlenme_gunu": 8,
-              "takilar": [
-                "KG",
-                "K",
-                "DB"
-              ],
-              "isYoungHorse": false,
-              "taktik_durumu": "GUNCEL",
-              "kosu_stili": "Presçi",
-              "stil_ikon": "🏹",
-              "stil_renk": "#f97316",
-              "stil_bg": "#f973161f",
-              "stil_border": "#f9731659",
-              "agf_orani": null,
-              "ganyan": null,
-              "son_galop": {
-                "tarih": "28.11.2026",
-                "pist": "Kum",
-                "sehir": "Şanlıurfa",
-                "tur": "Sprint",
-                "derece": "400: 0.31.50",
-                "son400hiz": 45.7,
-                "d_1200": "",
-                "d_1000": "",
-                "d_800": "",
-                "d_600": "",
-                "d_400": "0.31.50",
-                "d_200": "",
-                "durum_kodu": "Şanlıurfa Kum"
-              },
-              "taktik_yorum": "Son 4 sınıflandırılabilir geçmiş koşunun 2 tanesinde (%70.0) yarış içi ara-pozisyon ölçümleri Presçi stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
-              "tempo_delta": 1,
-              "kulvar_yorumu": "Orta kulvar dengeli",
-              "sahip": "NURCAN ŞİMŞEK",
-              "antrenor": "E.AÇMAZ",
-              "ekuriGrup": "",
-              "pist_aptitude_analizi": {
-                "badge": "🔥 KABA KUM DENEYİMLİ (0G / 2T)",
-                "delta": 1,
-                "color": "#10b981",
-                "desc": "Kaba kumda 3 koşuda 0G/2T elde etti, zemin şartlarına aşinadır.",
-                "dirtStats": {
-                  "runs": 3,
-                  "wins": 0,
-                  "top4": 2
-                },
-                "synStats": {
-                  "runs": 1,
-                  "wins": 0,
-                  "top4": 0
-                },
-                "turfStats": {
-                  "runs": 0,
-                  "wins": 0,
-                  "top4": 0
-                }
-              },
-              "sinif_analizi": null,
-              "anne_kardesleri": {
-                "score": 65,
-                "hasSiblings": false,
-                "text": "Arşivde koşan anne kardeşi kaydı yok"
-              },
-              "speed_rating": 36,
-              "jokey_kazanma_orani": 19,
-              "jokey_tabela_orani": 47.3,
-              "antrenor_kazanma_orani": 11.3
-            },
-            {
-              "no": 5,
-              "isim": "ÇEÇAN BEY",
-              "yas": 3,
-              "cinsiyet": "3 y  ae",
-              "irk": "Arap",
-              "baba": "TEK YÜREK",
-              "anne": "HIRÇIN DALGA",
-              "kisrak_babasi": "YALAZ",
-              "jokey": "Y.CENGİZ",
-              "siklet": 57,
-              "apranti_indirimi": false,
-              "kulvar": 2,
-              "handikap_puani": 20,
-              "son_yarislar": "055306",
-              "dinlenme_gunu": 23,
-              "takilar": [
-                "DB",
-                "SKG",
-                "SK"
-              ],
-              "isYoungHorse": false,
-              "taktik_durumu": "GUNCEL",
-              "kosu_stili": "Orta Grup",
-              "stil_ikon": "🛡️",
-              "stil_renk": "#3b82f6",
-              "stil_bg": "#3b82f61f",
-              "stil_border": "#3b82f659",
-              "agf_orani": null,
-              "ganyan": null,
-              "son_galop": {
-                "tarih": "28.11.2026",
-                "pist": "Kum",
-                "sehir": "Şanlıurfa",
-                "tur": "Galop",
-                "derece": "800: 1.02.00 / 400: 0.31.50",
-                "son400hiz": 45.7,
-                "d_1200": "",
-                "d_1000": "",
-                "d_800": "1.02.00",
-                "d_600": "",
-                "d_400": "0.31.50",
-                "d_200": "",
-                "durum_kodu": "Şanlıurfa Kum"
-              },
-              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 5 tanesinde (%66.7) yarış içi ara-pozisyon ölçümleri Orta Grup stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
-              "tempo_delta": 0,
-              "kulvar_yorumu": "Bariyer dibi avantajlı (Erken yer tutma kolaylığı)",
-              "sahip": "TAHİR KARATOPRAK",
-              "antrenor": "B.CENGİZ",
-              "ekuriGrup": "",
-              "pist_aptitude_analizi": {
-                "badge": "🏟️ Kaba Kum Deneyimli (7 Koşuda 1 Tabela)",
-                "delta": 0,
-                "color": "#f3e5ab",
-                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
-                "dirtStats": {
-                  "runs": 7,
-                  "wins": 0,
-                  "top4": 1
-                },
-                "synStats": {
-                  "runs": 3,
-                  "wins": 0,
-                  "top4": 0
-                },
-                "turfStats": {
-                  "runs": 3,
-                  "wins": 0,
-                  "top4": 0
-                }
-              },
-              "sinif_analizi": null,
-              "anne_kardesleri": {
-                "score": 65,
-                "hasSiblings": false,
-                "text": "Arşivde koşan anne kardeşi kaydı yok"
-              },
-              "speed_rating": 35,
-              "jokey_kazanma_orani": 7.5,
-              "jokey_tabela_orani": 27.8,
-              "antrenor_kazanma_orani": 7.6,
-              "wetTrack": {
-                "runs": 1,
-                "wins": 0,
-                "top3": 0,
-                "isMudMonster": false,
-                "isMudHater": false
-              }
-            },
-            {
-              "no": 6,
-              "isim": "DOKTOR MEMO",
-              "yas": 3,
-              "cinsiyet": "3 y  ae",
-              "irk": "Arap",
-              "baba": "AFRİKAANDER",
-              "anne": "TAMZAMANI",
-              "kisrak_babasi": "ŞÖVALYE",
-              "jokey": "İ.AKYAVUZ",
-              "siklet": 57,
-              "apranti_indirimi": false,
-              "kulvar": 6,
-              "handikap_puani": 0,
-              "son_yarislar": "52",
-              "dinlenme_gunu": 14,
-              "takilar": [
-                "KG",
-                "SK"
-              ],
-              "isYoungHorse": true,
-              "taktik_durumu": "ILK_3_KOSU_SERBEST",
-              "kosu_stili": "Taktik Serbest (İlk 3 Koşusu)",
-              "stil_ikon": "🌱",
-              "stil_renk": "#38bdf8",
-              "stil_bg": "#38bdf81f",
-              "stil_border": "#38bdf859",
-              "agf_orani": null,
-              "ganyan": null,
-              "son_galop": {
-                "tarih": "",
-                "pist": "",
-                "sehir": "",
-                "tur": "Resmî Galop Yok",
-                "derece": "Resmî Galop Kaydı Yok",
-                "son400hiz": null,
-                "d_1200": "",
-                "d_1000": "",
-                "d_800": "",
-                "d_600": "",
-                "d_400": "",
-                "d_200": "",
-                "durum_kodu": "Kayıtsız"
-              },
-              "taktik_yorum": "Kariyerinde 3 veya daha az koşusu bulunan safkan (Genç Safkanlar Kuralı 1). Karakter henüz oturmadığı için serbest gelişim stili atanır (0 Puan Nötr).",
-              "tempo_delta": 0,
-              "kulvar_yorumu": "Orta kulvar dengeli",
-              "sahip": "NUSRET DOĞAN",
-              "antrenor": "N.CAMUZ",
-              "ekuriGrup": "",
-              "pist_aptitude_analizi": {
-                "badge": "🌱 Pist Deneyimi: İlk 3 Koşusu (Taktik & Pist Nötr)",
-                "delta": 0,
-                "color": "#38bdf8",
-                "desc": "Safkan kariyerinin başında (≤3 yarış). Pist adaptasyonu ve gidişatı henüz oturmadığı için puanı nötr tutulur.",
-                "dirtStats": {
-                  "runs": 3,
-                  "wins": 0,
-                  "top4": 2
-                },
-                "synStats": {
-                  "runs": 0,
-                  "wins": 0,
-                  "top4": 0
-                },
-                "turfStats": {
-                  "runs": 0,
-                  "wins": 0,
-                  "top4": 0
-                }
-              },
-              "sinif_analizi": null,
-              "anne_kardesleri": {
-                "score": 65,
-                "hasSiblings": false,
-                "text": "Arşivde koşan anne kardeşi kaydı yok"
-              },
-              "speed_rating": 35,
               "jokey_kazanma_orani": 20.3,
               "jokey_tabela_orani": 56.1,
-              "antrenor_kazanma_orani": 17.5
-            },
-            {
-              "no": 7,
-              "isim": "EFSANE YILMAZ",
-              "yas": 3,
-              "cinsiyet": "3 y  ae",
-              "irk": "Arap",
-              "baba": "ORHUNKAAN",
-              "anne": "GÜRŞİN",
-              "kisrak_babasi": "KANATLI.3",
-              "jokey": "M.DOĞAN",
-              "siklet": 57,
-              "apranti_indirimi": false,
-              "kulvar": 15,
-              "handikap_puani": 21,
-              "son_yarislar": "434990",
-              "dinlenme_gunu": 14,
-              "takilar": [
-                "KG",
-                "DB",
-                "SK"
-              ],
-              "isYoungHorse": false,
-              "taktik_durumu": "GUNCEL",
-              "kosu_stili": "Düzlük Sprinteri",
-              "stil_ikon": "🚀",
-              "stil_renk": "#a855f7",
-              "stil_bg": "#a855f71f",
-              "stil_border": "#a855f759",
-              "agf_orani": null,
-              "ganyan": null,
-              "son_galop": {
-                "tarih": "28.11.2026",
-                "pist": "Kum",
-                "sehir": "Şanlıurfa",
-                "tur": "Galop",
-                "derece": "600: 0.47.50 / 400: 0.31.80",
-                "son400hiz": 45.3,
-                "d_1200": "",
-                "d_1000": "",
-                "d_800": "",
-                "d_600": "0.47.50",
-                "d_400": "0.31.80",
-                "d_200": "",
-                "durum_kodu": "Şanlıurfa Kum"
-              },
-              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 6 tanesinde (%58.3) yarış içi ara-pozisyon ölçümleri Düzlük Sprinteri stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
-              "tempo_delta": 0,
-              "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
-              "sahip": "M.ALİ ÖZKAN",
-              "antrenor": "S.KARAKEÇİLİ",
-              "ekuriGrup": "",
-              "pist_aptitude_analizi": {
-                "badge": "🏟️ Kaba Kum Deneyimli (11 Koşuda 4 Tabela)",
-                "delta": 1,
-                "color": "#f3e5ab",
-                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
-                "dirtStats": {
-                  "runs": 11,
-                  "wins": 0,
-                  "top4": 4
-                },
-                "synStats": {
-                  "runs": 0,
-                  "wins": 0,
-                  "top4": 0
-                },
-                "turfStats": {
-                  "runs": 0,
-                  "wins": 0,
-                  "top4": 0
-                }
-              },
-              "sinif_analizi": null,
-              "anne_kardesleri": {
-                "score": 65,
-                "hasSiblings": false,
-                "text": "Arşivde koşan anne kardeşi kaydı yok"
-              },
-              "jokey_kazanma_orani": 10.9,
-              "jokey_tabela_orani": 32.3,
-              "antrenor_kazanma_orani": 9,
-              "speed_rating": 35
+              "antrenor_kazanma_orani": 9
             },
             {
               "no": 8,
@@ -11987,7 +10248,7 @@
                 "SK"
               ],
               "isYoungHorse": false,
-              "taktik_durumu": "GUNCEL",
+              "taktik_durumu": "DEGISKEN",
               "kosu_stili": "Orta Grup",
               "stil_ikon": "🛡️",
               "stil_renk": "#3b82f6",
@@ -14120,7 +12381,7 @@
                   "top4": 0
                 },
                 "turfStats": {
-                  "runs": 0,
+                  "runs": 1,
                   "wins": 0,
                   "top4": 0
                 }
@@ -17929,7 +16190,7 @@
               "no": 4,
               "isim": "GELİNİM SİNEM",
               "yas": 4,
-              "cinsiyet": "4 y  k a",
+              "cinsiyet": "4 y  ak",
               "irk": "Arap",
               "baba": "FİRİKYA",
               "anne": "CAN ZEHRA",
@@ -17942,10 +16203,12 @@
               "son_yarislar": "703962",
               "dinlenme_gunu": 7,
               "takilar": [
-                "KG"
+                "KG",
+                "DB",
+                "SK"
               ],
               "isYoungHorse": false,
-              "taktik_durumu": "DEGISKEN",
+              "taktik_durumu": "GUNCEL",
               "kosu_stili": "Presçi",
               "stil_ikon": "🏹",
               "stil_renk": "#f97316",

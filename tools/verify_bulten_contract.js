@@ -52,6 +52,29 @@ for (const file of FILES) {
   if (!data.tarih) errors.push(`${file}: tarih yok`);
   if (horses.length === 0) errors.push(`${file}: at listesi boş`);
 
+  // Koşu bütünlüğü: bir koşuda her numara tek ata ait olmalı ve bir at aynı gün iki koşuda olamaz.
+  // (29.11.2026: bulten_yarin'da atlar tekrarlanmış ve başka koşulara taşınmıştı.)
+  const horseRaces = new Map();
+  for (const { hip, race } of races) {
+    const raceName = `${hip.sehir || hip.isim} K${race.kosu_no}`;
+    const byNo = new Map();
+    for (const horse of race.atlar || []) {
+      const no = String(horse.no);
+      const name = String(horse.isim || '').trim().toLocaleUpperCase('tr-TR');
+      if (byNo.has(no)) {
+        errors.push(byNo.get(no) === name
+          ? `${file} ${raceName}: #${no} ${horse.isim} iki kez listelenmiş`
+          : `${file} ${raceName}: #${no} numarası iki farklı ata verilmiş (${byNo.get(no)} / ${name})`);
+      } else {
+        byNo.set(no, name);
+      }
+      if (!name) continue;
+      const seenIn = horseRaces.get(name);
+      if (seenIn && seenIn !== raceName) errors.push(`${file}: ${horse.isim} hem ${seenIn} hem ${raceName} koşusunda`);
+      else horseRaces.set(name, raceName);
+    }
+  }
+
   // 6'lı Ganyan paket sözleşmesi: tek/çift paket, başlangıç-bitiş ve ayak numaraları.
   for (const hip of data.hipodromlar || []) {
     const hipName = hip.sehir || hip.isim || 'Hipodrom';
