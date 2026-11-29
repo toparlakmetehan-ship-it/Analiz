@@ -7,7 +7,6 @@ python tools\enrich_real_stats_and_speed.py >> data\auto_sync.log 2>&1
 node tools\enrich_race_pace_and_scenarios.js >> data\auto_sync.log 2>&1
 node tools\enrich_surface_kaba_kum_sentetik.js >> data\auto_sync.log 2>&1
 node tools\calibrate_tempo_deltas.js >> data\auto_sync.log 2>&1
-node tools\daily_model_scorecard.js >> data\auto_sync.log 2>&1
 node tools\verify_bulten_contract.js >> data\auto_sync.log 2>&1
 if %errorlevel% neq 0 (
   echo [%date% %time%] HATA: verify_bulten_contract basarisiz! >> data\auto_sync.log
@@ -15,7 +14,7 @@ if %errorlevel% neq 0 (
 )
 node tools\snapshot_predictions.js >> data\auto_sync.log 2>&1
 python -X utf8 tools\gercek_karne.py >> data\auto_sync.log 2>&1
-git add public\data\bulten_bugun.json public\data\bulten_yarin.json public\data\bulten_dun.json public\data\model_scorecard.json public\data\tahmin_kayitlari public\data\gercek_karne.json >> data\auto_sync.log 2>&1
+git add public\data\bulten_bugun.json public\data\bulten_yarin.json public\data\bulten_dun.json public\data\tahmin_kayitlari public\data\gercek_karne.json >> data\auto_sync.log 2>&1
 git diff --cached --quiet
 if %errorlevel% neq 0 (
   git commit -m "chore(tjk): Otomatik yerel TJK canli senkronizasyonu" >> data\auto_sync.log 2>&1

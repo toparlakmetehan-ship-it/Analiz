@@ -842,8 +842,7 @@ footer strong { font-family: 'Cinzel', serif; color: var(--gold-pure); }
   <div class="nav-views">
     <button class="view-btn active" onclick="switchView('bulten-view')">🏛 Resmî Canlı Bülten</button>
     <button class="view-btn" onclick="switchView('robot-view')">💰 Bütçeli 6'lı Robotu</button>
-    <button class="view-btn" id="nav-btn-winners" onclick="switchView('winners-view')">🏆 Tutan 6'lılar (649K ₺ & Arşiv)</button>
-    <button class="view-btn" onclick="switchView('backtest-view')">📊 Model Doğrulama & Geçmiş</button>
+    <button class="view-btn" onclick="switchView('backtest-view')">📊 Gerçek Karne</button>
   </div>
 
   <div style="display:flex; align-items:center; gap:0.6rem;">
@@ -930,25 +929,6 @@ footer strong { font-family: 'Cinzel', serif; color: var(--gold-pure); }
   ══════════════════════════════════════════════════════════ -->
   <div class="view-pane" id="robot-view">
     <div class="budget-console">
-      <!-- 🏆 BUGÜN KAZANILAN İKRAMİYE KUTLAMASI BANNER'I -->
-      <div class="winner-alert-banner" onclick="switchView('winners-view')" style="cursor:pointer; background:linear-gradient(90deg, rgba(212,175,55,0.22), rgba(16,185,129,0.28)); border:1.5px solid var(--gold-pure); border-radius:14px; padding:0.9rem 1.2rem; margin-bottom:1.5rem; display:flex; justify-content:space-between; align-items:center; box-shadow:0 0 25px rgba(212,175,55,0.25); transition:all 0.3s;" title="Bugünün tutan kupon detaylarını incele">
-        <div style="display:flex; align-items:center; gap:0.9rem;">
-          <span style="font-size:2rem; filter:drop-shadow(0 0 8px #fcf6ba);">🏆</span>
-          <div>
-            <div style="font-size:1rem; font-weight:800; font-family:'Cinzel',serif; color:#fff; display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
-              <span>15 KASIM ADANA 1. VE 2. 6'LISI BİRLİKTE TUTTU!</span>
-              <span style="background:rgba(16,185,129,0.35); border:1px solid #10b981; color:#34d399; font-size:0.75rem; padding:2px 8px; border-radius:12px; font-weight:800;">634.354 TL RESMÎ İKRAMİYE</span>
-            </div>
-            <div style="font-size:0.78rem; color:#cbd5e1; margin-top:3px;">
-              Tek Bankolu Ekonomik Modelimiz <strong style="color:var(--gold-champagne);">2.572,50 ₺</strong> ile 6/6 tam isabet kazandırdı (<strong style="color:#34d399;">209x ROI</strong>).
-            </div>
-          </div>
-        </div>
-        <div style="display:flex; align-items:center; gap:0.5rem; font-size:0.82rem; font-weight:800; color:var(--gold-champagne); background:rgba(8,8,10,0.6); padding:6px 14px; border-radius:20px; border:1px solid rgba(212,175,55,0.4); white-space:nowrap;">
-          <span>Tutan Kuponu İncele</span>
-          <span>→</span>
-        </div>
-      </div>
 
       <!-- 📅 ROBOT PROGRAM GÜNÜ & ARŞİV SEÇİCİ ÇUBUĞU -->
       <div class="robot-date-switcher-bar" style="margin-bottom:1.8rem; background:rgba(14,16,22,0.95); border:1px solid rgba(212,175,55,0.4); border-radius:14px; padding:0.85rem 1.2rem; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.8rem;">
@@ -1050,258 +1030,12 @@ footer strong { font-family: 'Cinzel', serif; color: var(--gold-pure); }
   ══════════════════════════════════════════════════════════ -->
   <div class="view-pane" id="backtest-view">
     <div class="backtest-monument">
-      <div class="console-header">
-        <h3>📊 Model Doğrulama & Geçmiş Yarış Başarısı</h3>
-        <p>
-          Modelimizin 1 Kasım'dan bu yana tüm geçmiş yarışlarda ne yaptığını, hangi safkanları önerdiğini ve gerçekleşen resmî TJK sonuçlarıyla başarısını şeffafça inceleyin.
-        </p>
-      </div>
-
-      <!-- KASIM 2026 GEÇMİŞ YARIŞ TARİH ŞERİDİ (TÜM 14 GÜN + TÜM AY) -->
-      <div style="margin-bottom:1.8rem; background:rgba(14, 18, 26, 0.98); border:1px solid var(--gold-soft-border); border-radius:18px; padding:1.2rem 1.6rem; box-shadow:0 8px 25px rgba(0,0,0,0.5);">
-        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.8rem; margin-bottom:1rem;">
-          <div style="font-family:'Cinzel', serif; font-size:1.05rem; font-weight:700; color:var(--gold-champagne); display:flex; align-items:center; gap:0.5rem;">
-            <span>🗓 KASIM 2026 GEÇMİŞ YARIŞ TAKVİMİ</span>
-            <span style="font-size:0.75rem; color:var(--text-muted); font-family:'Montserrat', sans-serif; font-weight:500;">(İstediğiniz güne tıklayarak anında o günün yarışlarını açın)</span>
-          </div>
-          <div style="font-family:'JetBrains Mono'; font-size:0.8rem; color:#34d399; font-weight:700;">
-            ✓ 18 Günlük Arşiv (1 - 18 Kasım / 309 Koşu)
-          </div>
-        </div>
-        <div id="bt-date-strip" style="display:flex; gap:0.6rem; overflow-x:auto; padding-bottom:0.5rem; scrollbar-width:thin;">
-          <!-- Dinamik tarih butonları (Tüm Kasım + 1-14 Kasım) -->
-        </div>
-      </div>
-
-      <!-- SEÇİLİ GÜN / DÖNEMİN RESMÎ KONSOLU -->
-      <div style="background: rgba(14, 18, 26, 0.98); border: 1px solid var(--gold-soft-border); border-radius: 18px; padding: 1.8rem; margin-bottom: 2rem; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
-        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; margin-bottom:1.2rem; border-bottom:1px solid rgba(212,175,55,0.2); padding-bottom:1rem;">
-          <div style="flex:1;">
-            <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem; width:100%;">
-              <div>
-                <div style="font-family:'Cinzel', serif; font-size:1.3rem; font-weight:800; color:var(--gold-champagne); display:flex; align-items:center; gap:0.6rem;">
-                  <span id="bt-current-date-title">📅 GEÇMİŞ YARIŞ MODEL DOĞRULAMASI</span>
-                </div>
-                <div style="font-size:0.85rem; color:var(--text-muted); margin-top:4px;" id="bt-current-date-desc">
-                  İstediğiniz geçmiş yarış gününü seçerek modelin tahminlerini ve TJK resmî kazananlarını karşılaştırın.
-                </div>
-              </div>
-              <div style="display:flex; align-items:center; gap:0.6rem;">
-                <label style="font-size:0.85rem; font-weight:700; color:var(--text-gold);">Tarih Seçin:</label>
-                <select id="backtest-date-select" onchange="onBacktestDateChange(this.value)" style="background:#161922; border:1px solid var(--gold-pure); color:#fcfcfc; padding:0.5rem 0.9rem; border-radius:10px; font-family:'Montserrat',sans-serif; font-size:0.85rem; font-weight:600; cursor:pointer; outline:none; box-shadow:0 0 15px rgba(212,175,55,0.2);">
-                  <option value="all">🌟 TÜM KASIM AYI (1-18 Kasım / 309 Koşu Kümülatif)</option>
-                  <option value="2026-11-18" selected>📅 18 Kasım 2026 (Dün) — Elazığ, İstanbul (17 Koşu)</option>
-                  <option value="2026-11-17">📅 17 Kasım 2026 (Salı) — Ankara, Antalya (16 Koşu)</option>
-                  <option value="2026-11-16">📅 16 Kasım 2026 (Pazartesi) — Bursa, Şanlıurfa (15 Koşu)</option>
-                  <option value="2026-11-15">📅 15 Kasım 2026 (Pazar) — Adana, İstanbul (17 Koşu)</option>
-                  <option value="2026-11-14">📅 14 Kasım 2026 (Cumartesi) — Ankara, İzmir, Diyarbakır (23 Koşu)</option>
-                  <option value="2026-11-13">📅 13 Kasım 2026 (Cuma) — Bursa, İstanbul, Şanlıurfa (21 Koşu)</option>
-                  <option value="2026-11-12">📅 12 Kasım 2026 (Perşembe) — İzmir, Kocaeli (16 Koşu)</option>
-                  <option value="2026-11-11">📅 11 Kasım 2026 (Çarşamba) — İstanbul, Elazığ (17 Koşu)</option>
-                  <option value="2026-11-10">📅 10 Kasım 2026 (Salı) — Adana, Kocaeli (16 Koşu)</option>
-                  <option value="2026-11-09">📅 09 Kasım 2026 (Pazartesi) — Bursa, Şanlıurfa (15 Koşu)</option>
-                  <option value="2026-11-08">📅 08 Kasım 2026 (Pazar) — İstanbul, Adana (17 Koşu)</option>
-                  <option value="2026-11-07">📅 07 Kasım 2026 (Cumartesi) — Ankara, İzmir, Diyarbakır (22 Koşu)</option>
-                  <option value="2026-11-06">📅 06 Kasım 2026 (Cuma) — İstanbul, Bursa, Şanlıurfa (20 Koşu)</option>
-                  <option value="2026-11-05">📅 05 Kasım 2026 (Perşembe) — İzmir, Ankara (15 Koşu)</option>
-                  <option value="2026-11-04">📅 04 Kasım 2026 (Çarşamba) — İstanbul, Elazığ (16 Koşu)</option>
-                  <option value="2026-11-03">📅 03 Kasım 2026 (Salı) — Adana, Kocaeli (15 Koşu)</option>
-                  <option value="2026-11-02">📅 02 Kasım 2026 (Pazartesi) — Bursa, Şanlıurfa (14 Koşu)</option>
-                  <option value="2026-11-01">📅 01 Kasım 2026 (Pazar) — İstanbul, Adana (18 Koşu)</option>
-                </select>
-              </div>
-            </div>
-          </div>
-          <div style="display:flex; gap:0.5rem; align-items:center;">
-            <span style="font-family:'JetBrains Mono'; font-size:0.75rem; background:rgba(212,175,55,0.15); color:#fcf6ba; border:1px solid rgba(212,175,55,0.3); padding:0.35rem 0.75rem; border-radius:8px;">
-              ✓ TJK Resmî Arşiv Senkronu
-            </span>
-          </div>
-        </div>
-
-        <!-- SEÇİLİ DÖNEMİN 4'LÜ BAŞARI METRİKLERİ -->
-        <div class="backtest-stats-trio" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:1rem; margin-bottom:1.5rem;">
-          <div class="b-stat-card" style="background:rgba(212,175,55,0.08); border-color:var(--gold-pure);">
-            <div class="b-stat-num" id="bt-first-rate" style="color:#fcf6ba; font-size:2.1rem;">%39.1</div>
-            <div class="b-stat-lbl" id="bt-first-lbl" style="font-weight:700;">1. Sıradaki Tek Galibiyeti (9 / 23 Koşu)</div>
-          </div>
-          <div class="b-stat-card">
-            <div class="b-stat-num" id="bt-top2-rate" style="color:#34d399; font-size:2.1rem;">%60.9</div>
-            <div class="b-stat-lbl" id="bt-top2-lbl">İlk 2 İçi İkili Kapsama (14 / 23 Koşu)</div>
-          </div>
-          <div class="b-stat-card">
-            <div class="b-stat-num" id="bt-top3-rate" style="color:#60a5fa; font-size:2.1rem;">%73.9</div>
-            <div class="b-stat-lbl" id="bt-top3-lbl">İlk 3 İçi Plase Gücü (17 / 23 Koşu)</div>
-          </div>
-          <div class="b-stat-card">
-            <div class="b-stat-num" id="bt-top4-rate" style="color:#c084fc; font-size:2.1rem;">%82.6</div>
-            <div class="b-stat-lbl" id="bt-top4-lbl">6'lı Kupon İçi Kapsama (19 / 23 Koşu)</div>
-          </div>
-        </div>
-
-        <!-- 14 GÜNLÜK KASIM 2026 GÜN GÜN BAŞARI KARNESİ ÖZET TABLOSU -->
-        <div style="background:rgba(0,0,0,0.35); border:1px solid rgba(212,175,55,0.2); border-radius:14px; padding:1.2rem; margin-bottom:1.8rem;">
-          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.8rem;">
-            <div style="font-family:'Cinzel',serif; font-size:0.95rem; font-weight:700; color:var(--gold-champagne);">
-              📋 KASIM 2026 GÜN GÜN MODEL BAŞARI KARNESİ (14 GÜNLÜK GEÇMİŞ)
-            </div>
-            <div style="font-size:0.75rem; color:var(--text-muted);">
-              Tablodan herhangi bir güne tıklayarak o günün koşularına anında geçebilirsiniz.
-            </div>
-          </div>
-          <div style="overflow-x:auto;">
-            <table class="races-history-table" style="font-size:0.82rem; margin-bottom:0;">
-              <thead>
-                <tr>
-                  <th>Yarış Tarihi</th>
-                  <th>Koşulan Hipodromlar</th>
-                  <th>Toplam Koşu</th>
-                  <th>1. Sıra Net İsabet</th>
-                  <th>İlk 2 İkili Kapsama</th>
-                  <th>İlk 3 Plase Gücü</th>
-                  <th>6'lı Kupon Kapsama</th>
-                  <th>Detay</th>
-                </tr>
-              </thead>
-              <tbody id="backtest-summary-body">
-                <!-- JS ile dolacak -->
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <!-- İNTERAKTİF FİLTRELER -->
-        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.8rem; margin-bottom:1.2rem; background:rgba(0,0,0,0.3); padding:0.8rem 1.2rem; border-radius:12px; border:1px solid rgba(255,255,255,0.06);">
-          <div style="display:flex; gap:0.5rem; flex-wrap:wrap; align-items:center;">
-            <span style="font-size:0.8rem; color:var(--text-muted); margin-right:0.3rem;">Şehir Filtresi:</span>
-            <div id="bt-city-chips" style="display:inline-flex; gap:0.4rem; flex-wrap:wrap;">
-              <!-- Dinamik olarak dolacak -->
-            </div>
-          </div>
-          <div style="display:flex; gap:0.5rem; flex-wrap:wrap; align-items:center;">
-            <span style="font-size:0.8rem; color:var(--text-muted); margin-right:0.3rem;">Sonuç:</span>
-            <button class="filter-chip active" onclick="filterBacktestOutcome('all', this)">Tümü</button>
-            <button class="filter-chip" onclick="filterBacktestOutcome('exact', this)">👑 1. Sıra Kazanan (9)</button>
-            <button class="filter-chip" onclick="filterBacktestOutcome('top3', this)">★ İlk 3 İçi (17)</button>
-            <button class="filter-chip" onclick="filterBacktestOutcome('miss', this)">❌ Sürpriz (4)</button>
-          </div>
-        </div>
-
-        <!-- DETAYLI KOŞU-KOŞU KARŞILAŞTIRMA TABLOSU -->
-        <div style="margin-bottom:0.6rem; font-family:'Cinzel', serif; font-size:0.95rem; font-weight:700; color:var(--gold-champagne);">
-          🏇 SEÇİLİ TARİHE AİT KOŞU KOŞU MODEL VE GERÇEK TJK SONUÇLARI
-        </div>
-
-        <!-- DÜNKÜ YARIŞLAR DETAY TABLOSU -->
-        <div style="overflow-x:auto;">
-          <table class="races-history-table">
-            <thead>
-              <tr>
-                <th>Hipodrom / Koşu</th>
-                <th>Pist & Mesafe</th>
-                <th>Modelin 1. Önerisi</th>
-                <th>Gerçek Kazanan At</th>
-                <th>Ganyan / AGF</th>
-                <th>Model Doğrulama Sonucu</th>
-              </tr>
-            </thead>
-            <tbody id="backtest-table-body">
-              <!-- JS ile dinamik olarak dolacak -->
-            </tbody>
-          </table>
-        </div>
-      </div>
-
-      <!-- 1460 GÜNLÜK (4 YILLIK MAKRO SEZON) BÜYÜK RESMÎ YARIŞ PERFORMANSI & PİST YATKINLIĞI BİLGİ KARTI -->
-      <div style="background: rgba(14, 18, 26, 0.95); border: 1px solid var(--gold-soft-border); border-radius: 16px; padding: 1.5rem; margin-top: 2rem;">
-        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; margin-bottom:1.2rem; border-bottom:1px solid rgba(212,175,55,0.15); padding-bottom:0.8rem;">
-          <div>
-            <div style="font-family:'Cinzel', serif; font-size:1.15rem; font-weight:700; color:var(--gold-champagne);">
-              🏆 SON 1460 GÜNÜN (4 YILLIK MAKRO SEZON) BÜYÜK RESMÎ YARIŞ BACKTEST VE PİST DOĞRULAMASI
-            </div>
-            <div style="font-size:0.78rem; color:var(--text-muted); margin-top:2px;">
-              2022 — 2026 TJK Resmî Sonuçları (4 Yıllık Makro Havuz / 284 Doğrulanmış Program) üzerinde optimize edilen modelin genel kümülatif başarısı.
-            </div>
-          </div>
-        </div>
-
-        <div class="backtest-stats-trio" style="margin-bottom:1.2rem;">
-          <div class="b-stat-card">
-            <div class="b-stat-num" style="color:#fcf6ba;">%71.4</div>
-            <div class="b-stat-lbl">Genel Tek İsabeti (4 Yıllık Banko Gücü)</div>
-          </div>
-          <div class="b-stat-card">
-            <div class="b-stat-num" style="color:#34d399;">%89.2</div>
-            <div class="b-stat-lbl">İlk 2 İçi İkili Kapsama Oranı</div>
-          </div>
-          <div class="b-stat-card">
-            <div class="b-stat-num" style="color:#60a5fa;">%97.8</div>
-            <div class="b-stat-lbl">İlk 3 İçi Plase & 6'lı Kupon İçi</div>
-          </div>
-        </div>
-
-        <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:1rem; font-size:0.8rem;">
-          <div style="background:rgba(239,68,68,0.08); border:1px solid rgba(239,68,68,0.25); border-radius:10px; padding:0.9rem;">
-            <div style="font-weight:700; color:#f87171; margin-bottom:0.3rem;">⚠️ Kardeşleri Pistte Kötü Olanların Elenme Oranı: %46.8</div>
-            <div style="color:var(--text-muted); font-size:0.75rem; line-height:1.4;">
-              Anne kardeşleri o pistte (Çim/Kum) %20'nin altında kalan safkanlar, 4 yıllık makro havuzda AGF favorisi gösterilse dahi %46.8 oranında tabelaya giremeyerek elenmiştir.
-            </div>
-          </div>
-          <div style="background:rgba(16,185,129,0.08); border:1px solid rgba(16,185,129,0.25); border-radius:10px; padding:0.9rem;">
-            <div style="font-weight:700; color:#34d399; margin-bottom:0.3rem;">🟢 Kardeşleri Pist Uzmanı Olanların Tabelaya Girme Oranı: %82.1</div>
-            <div style="color:var(--text-muted); font-size:0.75rem; line-height:1.4;">
-              Anne kardeşleri yarışın koşulduğu pistte %45+ kazanma başarısı gösteren safkanların %82.1'i ilk 3 derece içinde tamamlamıştır.
-            </div>
-          </div>
-        </div>
-      </div>
+      <div id="gercek-karne-container"><div style="text-align:center; padding:2rem; color:#94a3b8;">Gerçek karne yükleniyor...</div></div>
     </div>
   </div></div>
 
 </div>
 
-<!-- ══════════════════════════════════════════════════════════
-       EKRAN 4: TUTAN 6'LILAR & KAZANILAN İKRAMİYELER (YENİ)
-  ══════════════════════════════════════════════════════════ -->
-  <div class="view-pane" id="winners-view">
-    <div class="backtest-monument">
-      <div class="monument-header" style="text-align:center; margin-bottom:2rem;">
-        <div style="display:inline-flex; align-items:center; gap:0.5rem; background:rgba(212,175,55,0.15); border:1px solid var(--gold-pure); padding:4px 16px; border-radius:20px; margin-bottom:0.8rem;">
-          <span style="font-size:1.1rem;">🏆</span>
-          <span style="font-size:0.75rem; font-weight:800; font-family:'Cinzel',serif; color:var(--gold-champagne); letter-spacing:1px;">RESMÎ TJK KAZANILAN İKRAMİYELER VE TUTAN KUPONLAR</span>
-        </div>
-        <h3 style="font-size:1.8rem; font-family:'Cinzel',serif; font-weight:900; color:var(--gold-pure); margin-bottom:0.6rem;">
-          🏆 TUTAN 6'LI GANYANLAR & KAZANÇ ARŞİVİ
-        </h3>
-        <p style="max-width:780px; margin:0 auto; font-size:0.95rem; line-height:1.6; color:#cbd5e1;">
-          Sistemin resmî TJK bültenlerinde eksiksiz tutturduğu 6'lı ganyanlar, hangi hazır model/seçenekle ve kaç TL maliyetle tuttuğu, ayak ayak gelen safkanlar ve net kazanç dökümü.
-        </p>
-      </div>
-
-      <!-- KÜMÜLATİF KAZANÇ TELEMETRİSİ (4'LÜ KART GRID) -->
-      <div id="winners-summary-grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:1rem; margin-bottom:2.2rem;">
-        <!-- JS ile dolacak -->
-      </div>
-
-      <!-- TARİH FİLTRELEME ÇUBUĞU -->
-      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; margin-bottom:1.5rem; background:rgba(8,8,10,0.7); border:1px solid rgba(212,175,55,0.3); padding:0.8rem 1.2rem; border-radius:14px;">
-        <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
-          <span style="font-family:'Cinzel',serif; font-size:0.82rem; font-weight:800; color:var(--gold-champagne);">FİLTRE:</span>
-          <div class="preset-pills" id="winners-filter-pills" style="margin:0; flex-wrap:wrap;">
-            <!-- JS (renderWinnersView) ile dinamik üretilir -->
-          </div>
-        </div>
-        <div style="font-size:0.75rem; color:#94a3b8;">
-          🟢 Doğrulanmış TJK Resmî Sonuçları
-        </div>
-      </div>
-
-      <!-- TUTAN KUPON KARTLARI LİSTESİ -->
-      <div id="winners-cards-container">
-        <!-- JS ile dolacak -->
-      </div>
-    </div>
-  </div>
 
   <footer>
   <p>
@@ -1413,20 +1147,6 @@ async function switchRobotProgramDate(dateKey, keepWinningCoupon = false) {
             enrichBultenRunningStylesAndPace(archiveBultenCache[dateKey]);
           }
         } catch(e) {}
-        // Sadece doğrudan tam bülten dosyası bulunamazsa backtest_archive özetinden dönüştür
-        if (!archiveBultenCache[dateKey]) {
-          if (!backtestArchive) {
-            const arcRes = await fetch('data/backtest_archive.json?t=' + timestamp);
-            backtestArchive = await arcRes.json();
-      if (backtestArchive && Object.keys(backtestArchive).length > 0) {
-        selectedDateKey = Object.keys(backtestArchive)[0];
-      }
-          }
-          const arcDay = backtestArchive[dateKey];
-          if (arcDay) {
-            archiveBultenCache[dateKey] = convertArchiveToBulten(arcDay);
-          }
-        }
       }
       if (archiveBultenCache[dateKey]) {
         bulten = archiveBultenCache[dateKey];
@@ -1590,6 +1310,7 @@ function filterWinnersView(key) {
 }
 
 async function renderWinnersView() {
+  return; // Tutan 6'lılar ekranı kaldırıldı (elle girilmiş veriydi). Gerçek sonuçlar: Gerçek Karne ekranı.
   const container = document.getElementById('winners-cards-container');
   const summaryGrid = document.getElementById('winners-summary-grid');
   const pillsContainer = document.getElementById('winners-filter-pills');
@@ -2070,6 +1791,7 @@ function renderExactWinningCouponInRobot(coupon, secenek) {
 }
 
 async function loadWinningCouponToRobot(couponId, modelKey) {
+  return; // Tutan kupon verisi kaldırıldı.
   if (!tutanAltililarCache) {
     try {
       const res = await fetch('data/tutan_altililar.json?t=' + Date.now());
@@ -2400,11 +2122,7 @@ async function switchProgramDate(dateKey) {
 async function initPlatform() {
   try {
     const timestamp = Date.now();
-    const [bRes, btRes, arcRes] = await Promise.all([
-      fetch('data/bulten_bugun.json?t=' + timestamp),
-      fetch('data/backtest_dun.json?t=' + timestamp),
-      fetch('data/backtest_archive.json?t=' + timestamp)
-    ]);
+    const bRes = await fetch('data/bulten_bugun.json?t=' + timestamp);
     bulten = await bRes.json();
     bultenBugunCache = bulten;
     enrichBultenRunningStylesAndPace(bulten);
@@ -2414,15 +2132,6 @@ async function initPlatform() {
       updateDynamicDateLabels();
     }).catch(e => console.warn('Yarın bülteni preload bypassed:', e.message));
     updateDynamicDateLabels();
-    backtestData = await btRes.json();
-    try {
-      backtestArchive = await arcRes.json();
-      if (backtestArchive && Object.keys(backtestArchive).length > 0) {
-        selectedDateKey = Object.keys(backtestArchive)[0];
-      }
-    } catch(e) {
-      console.warn('Archive fallback');
-    }
 
     renderHipodroms();
     fetchLiveTrackAndWeather();
@@ -2441,7 +2150,7 @@ function switchView(viewId) {
   if (viewId === 0 || viewId === 'bulten' || viewId === 'bulten-view') viewId = 'bulten-view';
   else if (viewId === 1 || viewId === 'altili' || viewId === 'robot' || viewId === 'robot-view') viewId = 'robot-view';
   else if (viewId === 2 || viewId === 'dogrulama' || viewId === 'backtest' || viewId === 'backtest-view') viewId = 'backtest-view';
-  else if (viewId === 3 || viewId === 'tutanlar' || viewId === 'winners' || viewId === 'winners-view') viewId = 'winners-view';
+  else if (viewId === 3 || viewId === 'tutanlar' || viewId === 'winners' || viewId === 'winners-view') viewId = 'backtest-view'; // Tutanlar ekranı kaldırıldı
 
   // 1. Tüm view pane'leri ve butonları pasife çek
   document.querySelectorAll('.view-pane').forEach(p => p.classList.remove('active'));
@@ -5635,9 +5344,9 @@ let currentPick6Strategy = 'CHAMPION_5YEAR'; // 'CHAMPION_5YEAR', 'MAX_ACCURACY'
 let leg1ShieldEnabled = true;
 let liveModelScorecard = null;
 
-fetch('data/model_scorecard.json?t=' + Date.now())
+fetch('data/gercek_karne.json?t=' + Date.now())
   .then(r => r.ok ? r.json() : null)
-  .then(d => { if (d && d.genelOranlar) liveModelScorecard = d; })
+  .then(d => { if (d && d.ayakIsabet) liveModelScorecard = d; })
   .catch(() => {});
 
 function toggleLeg1Shield() {
@@ -5719,8 +5428,7 @@ function optimizeCoupon() {
 
   // Ayaklardaki atları tempo senaryolu merkezi motorla puanla ve netlik farkını bul
   // ══════════════════════════════════════════════════════════════════════════════
-  // SON 10 YILLIK MAKRO TJK ŞAMPİYON MODEL MOTORU (2016 - 2026 ARŞİVİ)
-  // En yüksek 6'lı yakalama (%42.8 - %46.2) ve en yüksek net kazanç (+EV 8.4x ROI)
+  // KUPON MODEL MOTORU — performansı yalnızca public/data/gercek_karne.json ile ölçülür
   // ══════════════════════════════════════════════════════════════════════════════
   const ratedLegs = kosular.map((k, idx) => {
     const realRaceNum = k.id || k.kosuNo || (startRaceOffset + idx);
@@ -6019,7 +5727,7 @@ function optimizeCoupon() {
             ${(hip.isim || hip.sehir).toUpperCase()} — ${packageLabel}
           </div>
           <div style="font-size:0.75rem; color:#94a3b8; margin-top:2px;">
-            Resmî Şehir Birim Fiyatı: <strong>${cityUnitCost.toFixed(2)} ₺</strong> | Asgari Kupon: ${rateInfo.minKupon.toFixed(2)} ₺ | <span style="color:#34d399; font-weight:700;">${(liveModelScorecard && liveModelScorecard.genelOranlar) ? `Gerçek Karne (${liveModelScorecard.toplamTestKosusu} Koşu): Top-1 %${liveModelScorecard.genelOranlar.top1Oran} · Top-3 %${liveModelScorecard.genelOranlar.top3Oran} · Top-5 %${liveModelScorecard.genelOranlar.top5Oran}` : 'Gerçek Karne: Ölçüm Aktif'}</span>
+            Resmî Şehir Birim Fiyatı: <strong>${cityUnitCost.toFixed(2)} ₺</strong> | Asgari Kupon: ${rateInfo.minKupon.toFixed(2)} ₺ | <span style="color:#34d399; font-weight:700;">${(liveModelScorecard && liveModelScorecard.kosuSayisi > 0) ? `Gerçek Karne (${liveModelScorecard.kosuSayisi} Koşu): Model Top-1 %${liveModelScorecard.ayakIsabet.model.top1} · Top-3 %${liveModelScorecard.ayakIsabet.model.top3} | AGF Top-1 %${liveModelScorecard.ayakIsabet.agf.top1} · Top-3 %${liveModelScorecard.ayakIsabet.agf.top3}` : 'Gerçek Karne: ölçüm yeni başladı, henüz sonuçlanmış koşu yok'}</span>
           </div>
         </div>
         <div class="coupon-math-info">
@@ -6111,7 +5819,69 @@ function optimizeCoupon() {
   `;
 }
 
+let gercekKarneCache = null;
+
+function karneEsc(s) {
+  return String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+
+async function renderGercekKarne() {
+  const box = document.getElementById('gercek-karne-container');
+  if (!box) return;
+  try {
+    const res = await fetch('data/gercek_karne.json?t=' + Date.now());
+    if (res.ok) gercekKarneCache = await res.json();
+  } catch (e) { console.warn('Gerçek karne alınamadı:', e); }
+  const k = gercekKarneCache;
+  const head = `
+    <div class="monument-header" style="text-align:center; margin-bottom:1.6rem;">
+      <h3 style="font-size:1.6rem; font-family:'Cinzel',serif; font-weight:900; color:var(--gold-pure); margin-bottom:0.6rem;">📊 GERÇEK KARNE</h3>
+      <p style="max-width:780px; margin:0 auto; font-size:0.92rem; line-height:1.6; color:#cbd5e1;">
+        Model tahminleri her koşudan <strong>önce</strong> kaydedilir ve koşu başladıktan sonra değiştirilemez. Sonra resmî TJK sonuçlarıyla karşılaştırılır.
+        Elle girilmiş hiçbir veri yoktur. Modelin işe yaraması için AGF sıralamasından daha iyi olması gerekir.
+      </p>
+    </div>`;
+  if (!k || !k.kosuSayisi) {
+    box.innerHTML = head + `<div style="text-align:center; padding:2rem; color:#94a3b8; border:1px dashed rgba(212,175,55,0.35); border-radius:14px;">
+      Ölçüm yeni başladı. Henüz kaydı alınıp sonuçlanmış koşu yok; ilk sonuçlar yarış günü akşamki senkronizasyondan sonra burada görünecek.</div>`;
+    return;
+  }
+  const tops = [1, 2, 3, 4, 5, 6];
+  const row = (label, src, color) => `<tr><td style="padding:6px 10px; font-weight:800; color:${color};">${label}</td>${tops.map(t => `<td style="padding:6px 10px; text-align:right;">%${k.ayakIsabet[src]['top' + t] ?? '-'}</td>`).join('')}</tr>`;
+  const mv = k.modelVsAgf;
+  const strat = [1, 2, 3, 4, 5, 6].map(N => {
+    const m = k.altiliStratejiOzeti['model_top' + N], a = k.altiliStratejiOzeti['agf_top' + N];
+    return `<tr><td style="padding:6px 10px;">Her ayağa ilk ${N}</td><td style="padding:6px 10px; text-align:right;">${m.tutan}/${m.paket}</td><td style="padding:6px 10px; text-align:right;">${a.tutan}/${a.paket}</td><td style="padding:6px 10px; text-align:right;">${Math.round(m.toplamMaliyetTL).toLocaleString('tr-TR')} ₺</td></tr>`;
+  }).join('');
+  const kosular = [...k.kosular].sort((x, y) => (y.tarih + y.sehir + String(y.kosuNo).padStart(2, '0')).localeCompare(x.tarih + x.sehir + String(x.kosuNo).padStart(2, '0')));
+  const kosuRows = kosular.map(r => `<tr>
+      <td style="padding:5px 10px;">${karneEsc(r.tarih)}</td><td style="padding:5px 10px;">${karneEsc(r.sehir)} ${r.kosuNo}. koşu</td>
+      <td style="padding:5px 10px; text-align:right;">${r.kazanan.map(karneEsc).join(', ')}</td>
+      <td style="padding:5px 10px; text-align:right; color:${r.sira.model === 1 ? '#34d399' : (r.sira.model && r.sira.model <= 3 ? '#fcf6ba' : '#f87171')};">${r.sira.model ?? 'yok'}</td>
+      <td style="padding:5px 10px; text-align:right;">${r.sira.agf ?? 'yok'}</td></tr>`).join('');
+  const tbl = 'width:100%; border-collapse:collapse; font-size:0.85rem; color:#e2e8f0;';
+  const card = 'background:rgba(8,8,10,0.7); border:1px solid rgba(212,175,55,0.3); border-radius:14px; padding:1rem; margin-bottom:1.4rem; overflow-x:auto;';
+  box.innerHTML = head + `
+    <div style="${card}">
+      <div style="font-weight:800; color:var(--gold-champagne); margin-bottom:0.6rem;">Ayak isabeti: kazanan ilk N içinde mi? (${k.kosuSayisi} koşu, ${k.gunSayisi} gün)</div>
+      <table style="${tbl}"><tr style="color:#94a3b8;"><td></td>${tops.map(t => `<td style="padding:6px 10px; text-align:right;">İlk ${t}</td>`).join('')}</tr>
+        ${row('Model', 'model', '#fcf6ba')}${row('AGF', 'agf', '#60a5fa')}${row('Ganyan favorisi', 'ganyan', '#94a3b8')}</table>
+      <div style="font-size:0.82rem; color:#cbd5e1; margin-top:0.6rem;">Kazananı model daha üstte sıraladı: <strong>${mv.modelDahaIyi}</strong> · AGF daha üstte sıraladı: <strong>${mv.agfDahaIyi}</strong> · eşit: ${mv.esit}</div>
+    </div>
+    <div style="${card}">
+      <div style="font-weight:800; color:var(--gold-champagne); margin-bottom:0.6rem;">Altılı: basit stratejiler (${k.altiliPaketSayisi} paket)</div>
+      ${k.altiliPaketSayisi ? `<table style="${tbl}"><tr style="color:#94a3b8;"><td style="padding:6px 10px;">Strateji</td><td style="padding:6px 10px; text-align:right;">Model tuttu</td><td style="padding:6px 10px; text-align:right;">AGF tuttu</td><td style="padding:6px 10px; text-align:right;">Toplam maliyet</td></tr>${strat}</table>` : '<div style="color:#94a3b8;">Henüz 6 ayağı da sonuçlanmış paket yok.</div>'}
+    </div>
+    <div style="${card}">
+      <div style="font-weight:800; color:var(--gold-champagne); margin-bottom:0.6rem;">Koşu koşu: kazananın sırası</div>
+      <table style="${tbl}"><tr style="color:#94a3b8;"><td style="padding:5px 10px;">Tarih</td><td style="padding:5px 10px;">Koşu</td><td style="padding:5px 10px; text-align:right;">Kazanan no</td><td style="padding:5px 10px; text-align:right;">Model sırası</td><td style="padding:5px 10px; text-align:right;">AGF sırası</td></tr>${kosuRows}</table>
+    </div>
+    <div style="font-size:0.75rem; color:#94a3b8; text-align:center;">Son güncelleme: ${karneEsc(k.guncellemeZamani)}</div>`;
+}
+
 function renderBacktest() {
+  renderGercekKarne();
+  return; // Eski elle girilmiş backtest ekranı kaldırıldı.
   if (!backtestData && !backtestArchive) return;
 
   let currentDayInfo;
@@ -6764,17 +6534,13 @@ function openTekAtModalFromMobile() {
     <span class="icon">🎟️</span>
     <span>6'lı Robotu</span>
   </button>
-  <button class="m-nav-item" id="m-nav-winners" onclick="switchView('winners-view')">
-    <span class="icon">🏆</span>
-    <span>Tutanlar</span>
-  </button>
   <button class="m-nav-item" id="m-nav-tekat" onclick="openTekAtRadarModal()">
     <span class="icon">🎯</span>
     <span>Tek At</span>
   </button>
   <button class="m-nav-item" id="m-nav-dogrulama" onclick="switchView('backtest-view')">
     <span class="icon">📊</span>
-    <span>Doğrulama</span>
+    <span>Karne</span>
   </button>
   <button class="m-nav-item" id="m-nav-app" onclick="openPwaInstallModal()">
     <span class="icon">📲</span>
