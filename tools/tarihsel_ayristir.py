@@ -27,6 +27,8 @@ DB = ROOT / "data" / "tarihsel" / "tarihsel.db"
 SEHIR = {"1": "Adana", "2": "İzmir", "3": "İstanbul", "4": "Bursa", "5": "Ankara", "6": "Şanlıurfa",
          "7": "Elazığ", "8": "Diyarbakır", "9": "Kocaeli", "10": "Antalya"}
 
+ALTILI_RE = re.compile(r"(?:(\d)\.\s*)?6'LI GANYAN\s+([0-9,/]+)\s+([0-9.]+,\d{2})\s*₺")
+
 COLS = {"S": "sira", "At İsmi": "at", "Yaş": "yas", "Sıklet": "siklet", "Jokey": "jokey", "Sahip": "sahip",
         "Antrenörü": "antrenor", "Derece": "derece", "Gny": "ganyan", "AGF": "agf", "St": "start",
         "Fark": "fark", "G. Çık.": "gec", "HP": "hp"}
@@ -47,8 +49,8 @@ def parse_page(html, tarih, sehir_id):
     soup = BeautifulSoup(html, "html.parser")
     panes = soup.find("div", class_="races-panes")
     if not panes:
-        return []
-    out = []
+        return [], []
+    out, altili = [], []
     for idx, div in enumerate([c for c in panes.children if getattr(c, "name", None) == "div"]):
         kosu_no = idx + 1
         for el in div.find_all(["h3", "a", "span", "div"]):
@@ -69,6 +71,12 @@ def parse_page(html, tarih, sehir_id):
             kosu_kodu = int(km.group(1)) if km else None
         irk = "Arap" if "Arap" in config else ("İngiliz" if "İngiliz" in config else None)
         kosu_cinsi = config.split(",")[0].strip()[:60]
+
+        # Altili ganyan ikramiyesi: paketin bittigi kosunun kutusunda yazar
+        for am_ in ALTILI_RE.finditer(div.get_text(" ", strip=True)):
+            altili.append({"tarih": tarih, "sehir_id": int(sehir_id), "paket_no": int(am_.group(1) or 1),
+                           "bitis_kosu": kosu_no, "kombinasyon": am_.group(2),
+                           "ikramiye": float(am_.group(3).replace(".", "").replace(",", "."))})
 
         table = div.find("table")
         if not table:
@@ -121,14 +129,16 @@ def parse_page(html, tarih, sehir_id):
             out.append({"tarih": tarih, "sehir_id": int(sehir_id), "sehir": SEHIR.get(str(sehir_id), str(sehir_id)),
                         "kosu_no": kosu_no, "kosu_kodu": kosu_kodu, "mesafe": mesafe, "pist": pist, "irk": irk,
                         "kosu_cinsi": kosu_cinsi, "config": config[:300], "rows": rows})
-    return out
+    return out, altili
 
 
 def main():
     DB.parent.mkdir(parents=True, exist_ok=True)
     con = sqlite3.connect(DB)
     con.executescript("""
-    DROP TABLE IF EXISTS sonuc; DROP TABLE IF EXISTS kosu;
+    DROP TABLE IF EXISTS sonuc; DROP TABLE IF EXISTS kosu; DROP TABLE IF EXISTS altili;
+    CREATE TABLE altili (tarih TEXT, sehir_id INTEGER, paket_no INTEGER, bitis_kosu INTEGER,
+        kombinasyon TEXT, ikramiye REAL, UNIQUE(tarih, sehir_id, paket_no));
     CREATE TABLE kosu (id INTEGER PRIMARY KEY, tarih TEXT, sehir_id INTEGER, sehir TEXT, kosu_no INTEGER,
         kosu_kodu INTEGER, mesafe INTEGER, pist TEXT, irk TEXT, kosu_cinsi TEXT, config TEXT, at_sayisi INTEGER,
         UNIQUE(tarih, sehir_id, kosu_no));
@@ -141,8 +151,15 @@ def main():
     nk = ns = 0
     for i, f in enumerate(files):
         tarih, sehir_id = f.name.replace(".html.gz", "").split("_")
-        with gzip.open(f, "rt", encoding="utf-8") as fh:
-            races = parse_page(fh.read(), tarih, sehir_id)
+        try:
+            with gzip.open(f, "rt", encoding="utf-8") as fh:
+                races, altili = parse_page(fh.read(), tarih, sehir_id)
+        except (EOFError, OSError) as e:  # indirme surerken yarim yazilmis dosya
+            print(f"atlandi {f.name}: {e}", flush=True)
+            continue
+        for a in altili:
+            con.execute("INSERT OR REPLACE INTO altili VALUES (?,?,?,?,?,?)",
+                        (a["tarih"], a["sehir_id"], a["paket_no"], a["bitis_kosu"], a["kombinasyon"], a["ikramiye"]))
         for r in races:
             cur = con.execute(
                 "INSERT OR IGNORE INTO kosu (tarih,sehir_id,sehir,kosu_no,kosu_kodu,mesafe,pist,irk,kosu_cinsi,config,at_sayisi) "

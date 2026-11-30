@@ -39,7 +39,7 @@ def main():
     HTML_DIR.mkdir(parents=True, exist_ok=True)
     logging.basicConfig(level=logging.WARNING)
     logging.getLogger().setLevel(logging.WARNING)
-    db = sqlite3.connect(OUT / "indirme.db")
+    db = sqlite3.connect(OUT / "indirme.db", timeout=120)  # paralel calisan parcalar ayni DB'yi kullanir
     db.execute("""CREATE TABLE IF NOT EXISTS gunler (
         tarih TEXT PRIMARY KEY, durum TEXT, hipodromlar TEXT, zaman TEXT)""")
     db.commit()

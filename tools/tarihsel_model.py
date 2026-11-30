@@ -215,7 +215,54 @@ def altili_sim(te, pcol, butceler=(500, 2500)):
     return {str(B): {k: (round(v, 2) if isinstance(v, float) else v) for k, v in r.items()} for B, r in res.items()}
 
 
+BUYUK_SEHIR = ("İstanbul", "Ankara", "İzmir", "Bursa", "Adana", "Antalya", "Kocaeli")
+
+
+def load_altili():
+    con = sqlite3.connect(DB)
+    try:
+        a = pd.read_sql_query("SELECT * FROM altili", con)
+    except Exception:
+        a = pd.DataFrame(columns=["tarih", "sehir_id", "paket_no", "bitis_kosu", "kombinasyon", "ikramiye"])
+    con.close()
+    a["tarih"] = pd.to_datetime(a["tarih"])
+    return a
+
+
+def altili_kar(te, pcol, paketler, butceler=(100, 500, 2500)):
+    """Gercek TJK altili paketleri ve odenen ikramiyelerle kar/zarar.
+    Varsayim: gosterilen ikramiye bir kolon (bir kombinasyon) icindir; maliyet = kolon sayisi x birim fiyat."""
+    import olasilik_kupon as ok
+    res = {B: {"paket": 0, "tutan": 0, "maliyet": 0.0, "kazanc": 0.0} for B in butceler}
+    by_race = {k: g for k, g in te.groupby([te["tarih"].dt.normalize(), "sehir_id", "kosu_no"])}
+    for _, pk in paketler.iterrows():
+        d = pk["tarih"].normalize()
+        nos = range(int(pk["bitis_kosu"]) - 5, int(pk["bitis_kosu"]) + 1)
+        legs_df = [by_race.get((d, int(pk["sehir_id"]), n)) for n in nos]
+        if any(l is None or l.empty for l in legs_df):
+            continue
+        winners = [set(l.loc[l["kazandi"] == 1, "at_no"].astype(int)) for l in legs_df]
+        if any(not w for w in winners):
+            continue
+        unit = 1.25 if legs_df[0]["sehir"].iloc[0] in BUYUK_SEHIR else 1.0
+        legs = [sorted(zip(l["at_no"].astype(int), l[pcol]), key=lambda x: -x[1]) for l in legs_df]
+        for B in butceler:
+            secim, maliyet, _ = ok.optimize(legs, B, unit)
+            hit = all(any(n in w for n in s) for s, w in zip(secim, winners))
+            r = res[B]
+            r["paket"] += 1; r["maliyet"] += maliyet
+            if hit:
+                r["tutan"] += 1; r["kazanc"] += float(pk["ikramiye"])
+    out = {}
+    for B, r in res.items():
+        out[str(B)] = {"paket": r["paket"], "tutan": r["tutan"], "maliyet": round(r["maliyet"]), "kazanc": round(r["kazanc"]),
+                       "net": round(r["kazanc"] - r["maliyet"]),
+                       "geri_donus_pct": round(100 * r["kazanc"] / r["maliyet"], 1) if r["maliyet"] else None}
+    return out
+
+
 def walk_forward(df):
+    paketler = load_altili()
     df = df[df["n_kosu"] >= 0]
     years = sorted(df["tarih"].dt.year.unique())
     rapor = []
@@ -240,9 +287,13 @@ def walk_forward(df):
             "a_pazar": round(float(a), 3), "b_model": round(float(b), 3),
             "logloss": {k: round(logloss(te, te[k].values), 4) for k in ("p_pazar", "p_ganyan", "p_model", "p_birlesik")},
             "ilk1": {k: round(top1(te, te[k].values), 4) for k in ("p_pazar", "p_ganyan", "p_model", "p_birlesik")},
-            "altili_pazar": altili_sim(te, "p_pazar"),
-            "altili_birlesik": altili_sim(te, "p_birlesik"),
         }
+        pky = paketler[(paketler["tarih"] >= y0) & (paketler["tarih"] < pd.Timestamp(f"{Y + 1}-01-01"))]
+        row["altili_paket_sayisi"] = int(len(pky))
+        row["altili_ort_ikramiye"] = round(float(pky["ikramiye"].mean()), 2) if len(pky) else None
+        row["altili_medyan_ikramiye"] = round(float(pky["ikramiye"].median()), 2) if len(pky) else None
+        row["kar_agf"] = altili_kar(te, "p_pazar", pky)
+        row["kar_birlesik"] = altili_kar(te, "p_birlesik", pky)
         rapor.append(row)
         print(json.dumps(row, ensure_ascii=False), flush=True)
     return rapor
