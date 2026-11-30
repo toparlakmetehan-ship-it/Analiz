@@ -1,140 +1,562 @@
 {
  "aciklama": "Kosudan once kaydedilmis tahminlerin resmi TJK sonuclariyla karsilastirilmasi. Elle girilmis veri yoktur.",
  "sizintiRiski": false,
- "guncellemeZamani": "2026-11-29T16:04:31",
- "kosuSayisi": 0,
- "gunSayisi": 0,
+ "guncellemeZamani": "2026-11-30T12:41:07",
+ "kosuSayisi": 14,
+ "gunSayisi": 1,
  "ayakIsabet": {
   "model": {
-   "top1": null,
-   "top2": null,
-   "top3": null,
-   "top4": null,
-   "top5": null,
-   "top6": null
+   "top1": 35.7,
+   "top2": 57.1,
+   "top3": 71.4,
+   "top4": 85.7,
+   "top5": 85.7,
+   "top6": 85.7
   },
   "agf": {
-   "top1": null,
-   "top2": null,
-   "top3": null,
-   "top4": null,
-   "top5": null,
-   "top6": null
+   "top1": 28.6,
+   "top2": 50.0,
+   "top3": 64.3,
+   "top4": 78.6,
+   "top5": 92.9,
+   "top6": 92.9
   },
   "ganyan": {
-   "top1": null,
-   "top2": null,
-   "top3": null,
-   "top4": null,
-   "top5": null,
-   "top6": null
+   "top1": 0.0,
+   "top2": 7.1,
+   "top3": 35.7,
+   "top4": 50.0,
+   "top5": 71.4,
+   "top6": 78.6
   }
  },
  "modelVsAgf": {
-  "modelDahaIyi": 0,
-  "agfDahaIyi": 0,
-  "esit": 0
+  "modelDahaIyi": 5,
+  "agfDahaIyi": 4,
+  "esit": 5
  },
- "altiliPaketSayisi": 0,
+ "altiliPaketSayisi": 2,
  "altiliStratejiOzeti": {
   "model_top1": {
    "tutan": 0,
-   "paket": 0,
-   "toplamMaliyetTL": 0
+   "paket": 2,
+   "toplamMaliyetTL": 2.5
   },
   "model_top2": {
    "tutan": 0,
-   "paket": 0,
-   "toplamMaliyetTL": 0
+   "paket": 2,
+   "toplamMaliyetTL": 160.0
   },
   "model_top3": {
    "tutan": 0,
-   "paket": 0,
-   "toplamMaliyetTL": 0
+   "paket": 2,
+   "toplamMaliyetTL": 1822.5
   },
   "model_top4": {
-   "tutan": 0,
-   "paket": 0,
-   "toplamMaliyetTL": 0
+   "tutan": 1,
+   "paket": 2,
+   "toplamMaliyetTL": 10240.0
   },
   "model_top5": {
-   "tutan": 0,
-   "paket": 0,
-   "toplamMaliyetTL": 0
+   "tutan": 1,
+   "paket": 2,
+   "toplamMaliyetTL": 39062.5
   },
   "model_top6": {
-   "tutan": 0,
-   "paket": 0,
-   "toplamMaliyetTL": 0
+   "tutan": 1,
+   "paket": 2,
+   "toplamMaliyetTL": 116640.0
   },
   "agf_top1": {
    "tutan": 0,
-   "paket": 0,
-   "toplamMaliyetTL": 0
+   "paket": 2,
+   "toplamMaliyetTL": 2.5
   },
   "agf_top2": {
    "tutan": 0,
-   "paket": 0,
-   "toplamMaliyetTL": 0
+   "paket": 2,
+   "toplamMaliyetTL": 160.0
   },
   "agf_top3": {
    "tutan": 0,
-   "paket": 0,
-   "toplamMaliyetTL": 0
+   "paket": 2,
+   "toplamMaliyetTL": 1822.5
   },
   "agf_top4": {
    "tutan": 0,
-   "paket": 0,
-   "toplamMaliyetTL": 0
+   "paket": 2,
+   "toplamMaliyetTL": 10240.0
   },
   "agf_top5": {
-   "tutan": 0,
-   "paket": 0,
-   "toplamMaliyetTL": 0
+   "tutan": 2,
+   "paket": 2,
+   "toplamMaliyetTL": 39062.5
   },
   "agf_top6": {
-   "tutan": 0,
-   "paket": 0,
-   "toplamMaliyetTL": 0
+   "tutan": 2,
+   "paket": 2,
+   "toplamMaliyetTL": 116640.0
   }
  },
  "olasilikMotoru": {
-  "kosu": 0,
-  "logLossSadeceAgf": null,
-  "logLossMotor": null
+  "kosu": 14,
+  "logLossSadeceAgf": 1.8338,
+  "logLossMotor": 1.8296
  },
  "akilliKuponOzeti": {
   "100": {
    "tutan": 0,
-   "paket": 0,
-   "toplamMaliyetTL": 0.0,
-   "beklenenTutan": 0.0
+   "paket": 2,
+   "toplamMaliyetTL": 200.0,
+   "beklenenTutan": 0.04
   },
   "250": {
    "tutan": 0,
-   "paket": 0,
-   "toplamMaliyetTL": 0.0,
-   "beklenenTutan": 0.0
+   "paket": 2,
+   "toplamMaliyetTL": 475.0,
+   "beklenenTutan": 0.09
   },
   "500": {
    "tutan": 0,
-   "paket": 0,
-   "toplamMaliyetTL": 0.0,
-   "beklenenTutan": 0.0
+   "paket": 2,
+   "toplamMaliyetTL": 900.0,
+   "beklenenTutan": 0.14
   },
   "1000": {
    "tutan": 0,
-   "paket": 0,
-   "toplamMaliyetTL": 0.0,
-   "beklenenTutan": 0.0
+   "paket": 2,
+   "toplamMaliyetTL": 1800.0,
+   "beklenenTutan": 0.24
   },
   "2500": {
-   "tutan": 0,
-   "paket": 0,
-   "toplamMaliyetTL": 0.0,
-   "beklenenTutan": 0.0
+   "tutan": 1,
+   "paket": 2,
+   "toplamMaliyetTL": 4650.0,
+   "beklenenTutan": 0.47
   }
  },
- "altililar": [],
- "kosular": []
+ "altililar": [
+  {
+   "tarih": "2026-11-29",
+   "sehir": "Adana",
+   "paketNo": 1,
+   "modelSiralari": [
+    2,
+    2,
+    1,
+    3,
+    1,
+    4
+   ],
+   "agfSiralari": [
+    1,
+    2,
+    3,
+    2,
+    5,
+    4
+   ],
+   "strateji": {
+    "model_top1": {
+     "tuttu": false,
+     "maliyetTL": 1.25
+    },
+    "model_top2": {
+     "tuttu": false,
+     "maliyetTL": 80.0
+    },
+    "model_top3": {
+     "tuttu": false,
+     "maliyetTL": 911.25
+    },
+    "model_top4": {
+     "tuttu": true,
+     "maliyetTL": 5120.0
+    },
+    "model_top5": {
+     "tuttu": true,
+     "maliyetTL": 19531.25
+    },
+    "model_top6": {
+     "tuttu": true,
+     "maliyetTL": 58320.0
+    },
+    "agf_top1": {
+     "tuttu": false,
+     "maliyetTL": 1.25
+    },
+    "agf_top2": {
+     "tuttu": false,
+     "maliyetTL": 80.0
+    },
+    "agf_top3": {
+     "tuttu": false,
+     "maliyetTL": 911.25
+    },
+    "agf_top4": {
+     "tuttu": false,
+     "maliyetTL": 5120.0
+    },
+    "agf_top5": {
+     "tuttu": true,
+     "maliyetTL": 19531.25
+    },
+    "agf_top6": {
+     "tuttu": true,
+     "maliyetTL": 58320.0
+    }
+   },
+   "akilliKupon": {
+    "100": {
+     "tuttu": false,
+     "maliyetTL": 100.0,
+     "tutmaOlasiligi": 0.01959
+    },
+    "250": {
+     "tuttu": false,
+     "maliyetTL": 225.0,
+     "tutmaOlasiligi": 0.03917
+    },
+    "500": {
+     "tuttu": false,
+     "maliyetTL": 450.0,
+     "tutmaOlasiligi": 0.06716
+    },
+    "1000": {
+     "tuttu": false,
+     "maliyetTL": 900.0,
+     "tutmaOlasiligi": 0.11549
+    },
+    "2500": {
+     "tuttu": true,
+     "maliyetTL": 2400.0,
+     "tutmaOlasiligi": 0.23286
+    }
+   }
+  },
+  {
+   "tarih": "2026-11-29",
+   "sehir": "Adana",
+   "paketNo": 2,
+   "modelSiralari": [
+    3,
+    1,
+    4,
+    7,
+    1,
+    1
+   ],
+   "agfSiralari": [
+    2,
+    5,
+    4,
+    4,
+    1,
+    2
+   ],
+   "strateji": {
+    "model_top1": {
+     "tuttu": false,
+     "maliyetTL": 1.25
+    },
+    "model_top2": {
+     "tuttu": false,
+     "maliyetTL": 80.0
+    },
+    "model_top3": {
+     "tuttu": false,
+     "maliyetTL": 911.25
+    },
+    "model_top4": {
+     "tuttu": false,
+     "maliyetTL": 5120.0
+    },
+    "model_top5": {
+     "tuttu": false,
+     "maliyetTL": 19531.25
+    },
+    "model_top6": {
+     "tuttu": false,
+     "maliyetTL": 58320.0
+    },
+    "agf_top1": {
+     "tuttu": false,
+     "maliyetTL": 1.25
+    },
+    "agf_top2": {
+     "tuttu": false,
+     "maliyetTL": 80.0
+    },
+    "agf_top3": {
+     "tuttu": false,
+     "maliyetTL": 911.25
+    },
+    "agf_top4": {
+     "tuttu": false,
+     "maliyetTL": 5120.0
+    },
+    "agf_top5": {
+     "tuttu": true,
+     "maliyetTL": 19531.25
+    },
+    "agf_top6": {
+     "tuttu": true,
+     "maliyetTL": 58320.0
+    }
+   },
+   "akilliKupon": {
+    "100": {
+     "tuttu": false,
+     "maliyetTL": 100.0,
+     "tutmaOlasiligi": 0.02246
+    },
+    "250": {
+     "tuttu": false,
+     "maliyetTL": 250.0,
+     "tutmaOlasiligi": 0.04774
+    },
+    "500": {
+     "tuttu": false,
+     "maliyetTL": 450.0,
+     "tutmaOlasiligi": 0.07575
+    },
+    "1000": {
+     "tuttu": false,
+     "maliyetTL": 900.0,
+     "tutmaOlasiligi": 0.12477
+    },
+    "2500": {
+     "tuttu": false,
+     "maliyetTL": 2250.0,
+     "tutmaOlasiligi": 0.23283
+    }
+   }
+  }
+ ],
+ "kosular": [
+  {
+   "tarih": "2026-11-29",
+   "sehir": "Adana",
+   "kosuNo": 1,
+   "atSayisi": 11,
+   "kazanan": [
+    1
+   ],
+   "birimFiyat": 1.25,
+   "modelVersiyon": "v56-akilli-kupon-20261129#a9a9a2549149",
+   "sira": {
+    "model": 2,
+    "agf": 1,
+    "ganyan": 5
+   }
+  },
+  {
+   "tarih": "2026-11-29",
+   "sehir": "Adana",
+   "kosuNo": 2,
+   "atSayisi": 8,
+   "kazanan": [
+    6
+   ],
+   "birimFiyat": 1.25,
+   "modelVersiyon": "v56-akilli-kupon-20261129#a9a9a2549149",
+   "sira": {
+    "model": 2,
+    "agf": 2,
+    "ganyan": 7
+   }
+  },
+  {
+   "tarih": "2026-11-29",
+   "sehir": "Adana",
+   "kosuNo": 3,
+   "atSayisi": 10,
+   "kazanan": [
+    5
+   ],
+   "birimFiyat": 1.25,
+   "modelVersiyon": "v56-akilli-kupon-20261129#a9a9a2549149",
+   "sira": {
+    "model": 1,
+    "agf": 3,
+    "ganyan": 8
+   }
+  },
+  {
+   "tarih": "2026-11-29",
+   "sehir": "Adana",
+   "kosuNo": 4,
+   "atSayisi": 11,
+   "kazanan": [
+    9
+   ],
+   "birimFiyat": 1.25,
+   "modelVersiyon": "v56-akilli-kupon-20261129#a9a9a2549149",
+   "sira": {
+    "model": 3,
+    "agf": 2,
+    "ganyan": 3
+   }
+  },
+  {
+   "tarih": "2026-11-29",
+   "sehir": "Adana",
+   "kosuNo": 5,
+   "atSayisi": 11,
+   "kazanan": [
+    7
+   ],
+   "birimFiyat": 1.25,
+   "modelVersiyon": "v56-akilli-kupon-20261129#a9a9a2549149",
+   "sira": {
+    "model": 1,
+    "agf": 5,
+    "ganyan": 3
+   }
+  },
+  {
+   "tarih": "2026-11-29",
+   "sehir": "Adana",
+   "kosuNo": 6,
+   "atSayisi": 7,
+   "kazanan": [
+    2
+   ],
+   "birimFiyat": 1.25,
+   "modelVersiyon": "v56-akilli-kupon-20261129#a9a9a2549149",
+   "sira": {
+    "model": 4,
+    "agf": 4,
+    "ganyan": 5
+   }
+  },
+  {
+   "tarih": "2026-11-29",
+   "sehir": "Adana",
+   "kosuNo": 7,
+   "atSayisi": 10,
+   "kazanan": [
+    1
+   ],
+   "birimFiyat": 1.25,
+   "modelVersiyon": "v56-akilli-kupon-20261129#a9a9a2549149",
+   "sira": {
+    "model": 7,
+    "agf": 4,
+    "ganyan": 3
+   }
+  },
+  {
+   "tarih": "2026-11-29",
+   "sehir": "Adana",
+   "kosuNo": 8,
+   "atSayisi": 10,
+   "kazanan": [
+    4
+   ],
+   "birimFiyat": 1.25,
+   "modelVersiyon": "v56-akilli-kupon-20261129#a9a9a2549149",
+   "sira": {
+    "model": 1,
+    "agf": 1,
+    "ganyan": 6
+   }
+  },
+  {
+   "tarih": "2026-11-29",
+   "sehir": "Adana",
+   "kosuNo": 9,
+   "atSayisi": 12,
+   "kazanan": [
+    2
+   ],
+   "birimFiyat": 1.25,
+   "modelVersiyon": "v56-akilli-kupon-20261129#a9a9a2549149",
+   "sira": {
+    "model": 1,
+    "agf": 2,
+    "ganyan": 4
+   }
+  },
+  {
+   "tarih": "2026-11-29",
+   "sehir": "İzmir",
+   "kosuNo": 4,
+   "atSayisi": 12,
+   "kazanan": [
+    2
+   ],
+   "birimFiyat": 1.25,
+   "modelVersiyon": "v56-akilli-kupon-20261129#a9a9a2549149",
+   "sira": {
+    "model": 4,
+    "agf": 5,
+    "ganyan": 2
+   }
+  },
+  {
+   "tarih": "2026-11-29",
+   "sehir": "İzmir",
+   "kosuNo": 5,
+   "atSayisi": 11,
+   "kazanan": [
+    6
+   ],
+   "birimFiyat": 1.25,
+   "modelVersiyon": "v56-akilli-kupon-20261129#a9a9a2549149",
+   "sira": {
+    "model": 11,
+    "agf": 11,
+    "ganyan": 10
+   }
+  },
+  {
+   "tarih": "2026-11-29",
+   "sehir": "İzmir",
+   "kosuNo": 6,
+   "atSayisi": 7,
+   "kazanan": [
+    5
+   ],
+   "birimFiyat": 1.25,
+   "modelVersiyon": "v56-akilli-kupon-20261129#a9a9a2549149",
+   "sira": {
+    "model": 3,
+    "agf": 1,
+    "ganyan": 3
+   }
+  },
+  {
+   "tarih": "2026-11-29",
+   "sehir": "İzmir",
+   "kosuNo": 7,
+   "atSayisi": 11,
+   "kazanan": [
+    4
+   ],
+   "birimFiyat": 1.25,
+   "modelVersiyon": "v56-akilli-kupon-20261129#a9a9a2549149",
+   "sira": {
+    "model": 2,
+    "agf": 3,
+    "ganyan": 5
+   }
+  },
+  {
+   "tarih": "2026-11-29",
+   "sehir": "İzmir",
+   "kosuNo": 8,
+   "atSayisi": 11,
+   "kazanan": [
+    6
+   ],
+   "birimFiyat": 1.25,
+   "modelVersiyon": "v56-akilli-kupon-20261129#a9a9a2549149",
+   "sira": {
+    "model": 1,
+    "agf": 1,
+    "ganyan": 4
+   }
+  }
+ ]
 }
