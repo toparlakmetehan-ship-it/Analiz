@@ -6,8 +6,8 @@
     "Antalya",
     "İzmir"
   ],
-  "guncellemeZamani": "2026-12-03T11:13:19.681880",
-  "sonSenkronizasyon": "11:13:19",
+  "guncellemeZamani": "2026-12-03T13:14:33.553277",
+  "sonSenkronizasyon": "13:14:33",
   "kaynak": "TJK Resmî Yarış Programı ve İstatistik Veritabanı (Canlı Resmî Veri Akışı)",
   "hipodromlar": [
     {
@@ -56,7 +56,7 @@
               "Diri Presçi (🏹)",
               "Sabırlı Orta Grup (🛡️)"
             ],
-            "senaryo_yorumu": "Önde #3 Bİ ANKA tempolu başlayacak ve hemen arkasında #2 UZUNKÖPRÜ, #5 AFŞARBEY, #7 ASIM EFE pusu pozisyonu alacaktır. Tempolu akışta ön gruptan hemen sonra yer tutan Presçi ve Orta Grup safkanları viraj üstünde liderliği devralmaya en yakındır. Taktik kanıtı: 8 at tam (3+ ölçüm), 0 at sınırlı (1-2 ölçüm) ara-pozisyon verisine dayanıyor.",
+            "senaryo_yorumu": "Önde #3 Bİ ANKA tempolu başlayacak ve hemen arkasında #2 UZUNKÖPRÜ, #5 AFŞARBEY, #7 ASIM EFE pusu pozisyonu alacaktır. Tempolu akışta ön gruptan hemen sonra yer tutan Presçi ve Orta Grup safkanları viraj üstünde liderliği devralmaya en yakındır. Taktik kanıtı: 6 at tam (3+ ölçüm), 2 at sınırlı (1-2 ölçüm) ara-pozisyon verisine dayanıyor.",
             "olasi_kacanlar": [
               {
                 "no": 3,
@@ -70,7 +70,7 @@
               "no": 1,
               "isim": "ATEŞ REİSİ",
               "yas": 4,
-              "cinsiyet": "4 y  a a",
+              "cinsiyet": "4y a  a",
               "irk": "Arap",
               "baba": "ALTINCI HİS",
               "anne": "CANÖZÜMLÜ",
@@ -110,7 +110,7 @@
                 "d_200": "",
                 "durum_kodu": "Ankara Kum"
               },
-              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 5 tanesinde (%47.2) yarış içi ara-pozisyon ölçümleri Düzlük Sprinteri stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
+              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 5 tanesinde (%61.1) yarış içi ara-pozisyon ölçümleri Düzlük Sprinteri stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
               "tempo_delta": 1,
               "kulvar_yorumu": "Bariyer dibi avantajlı (Erken yer tutma kolaylığı)",
               "sahip": "MEMDUH ATEŞ",
@@ -122,9 +122,9 @@
                 "color": "#34d399",
                 "desc": "Her iki zeminde de tabela ve galibiyet başarısı var, ağır kumda da etkili koşması beklenir.",
                 "dirtStats": {
-                  "runs": 6,
+                  "runs": 5,
                   "wins": 0,
-                  "top4": 4
+                  "top4": 3
                 },
                 "synStats": {
                   "runs": 12,
@@ -151,9 +151,9 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 64,
+              "speed_rating": 56,
               "jokey_kazanma_orani": 8.2,
-              "jokey_tabela_orani": 31.7,
+              "jokey_tabela_orani": 31.9,
               "antrenor_kazanma_orani": 12.6,
               "wetTrack": {
                 "runs": 2,
@@ -339,8 +339,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 42,
-              "jokey_kazanma_orani": 5.9,
-              "jokey_tabela_orani": 24.6,
+              "jokey_kazanma_orani": 6.7,
+              "jokey_tabela_orani": 26,
               "antrenor_kazanma_orani": 9.4,
               "wetTrack": {
                 "runs": 4,
@@ -354,7 +354,7 @@
               "no": 4,
               "isim": "KOCAMUTLU",
               "yas": 4,
-              "cinsiyet": "4 y  a a",
+              "cinsiyet": "4y a  a",
               "irk": "Arap",
               "baba": "SERHANTAY",
               "anne": "ALIRMAK",
@@ -371,7 +371,7 @@
                 "K"
               ],
               "isYoungHorse": false,
-              "taktik_durumu": "GUNCEL",
+              "taktik_durumu": "TEK_OLCUM",
               "kosu_stili": "Orta Grup",
               "stil_ikon": "🛡️",
               "stil_renk": "#3b82f6",
@@ -394,31 +394,31 @@
                 "d_200": "",
                 "durum_kodu": "Antalya Kum-İç"
               },
-              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 4 tanesinde (%66.7) yarış içi ara-pozisyon ölçümleri Orta Grup stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
+              "taktik_yorum": "Yalnızca 1 ölçümlü koşuda ara-pozisyonlar Orta Grup stilini gösterdi. Taktik yön göstergesidir; tempo etkisi yarı ağırlıkla uygulanır. Kaynak: Accurace (resmî olmayan ölçüm).",
               "tempo_delta": 1,
               "kulvar_yorumu": "Orta kulvar dengeli",
               "sahip": "İBRAHİM HALİL KARATAŞ",
               "antrenor": "ENG.ALTIN",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🔥 KABA KUM UZMANI (Kumda 2G / 15 Tabela)",
-                "delta": 2,
-                "color": "#10b981",
-                "desc": "Kaba kumda 19 koşuda 2 galibiyet, 15 tabela elde etti. Ağır kum ve kickback altında mücadele gücü çok yüksektir.",
+                "badge": "🏟️ Kaba Kum Deneyimli (Dengeli Hat)",
+                "delta": 0,
+                "color": "#f3e5ab",
+                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
                 "dirtStats": {
-                  "runs": 19,
-                  "wins": 2,
-                  "top4": 15
+                  "runs": 0,
+                  "wins": 0,
+                  "top4": 0
                 },
                 "synStats": {
-                  "runs": 5,
+                  "runs": 1,
                   "wins": 0,
-                  "top4": 1
+                  "top4": 0
                 },
                 "turfStats": {
-                  "runs": 2,
+                  "runs": 0,
                   "wins": 0,
-                  "top4": 1
+                  "top4": 0
                 }
               },
               "sinif_analizi": null,
@@ -427,17 +427,10 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 68,
+              "speed_rating": 52,
               "jokey_kazanma_orani": 14.4,
               "jokey_tabela_orani": 43.1,
-              "antrenor_kazanma_orani": 12.7,
-              "wetTrack": {
-                "runs": 11,
-                "wins": 0,
-                "top3": 3,
-                "isMudMonster": false,
-                "isMudHater": false
-              }
+              "antrenor_kazanma_orani": 13
             },
             {
               "no": 5,
@@ -533,7 +526,7 @@
               "no": 6,
               "isim": "KEMİK KAPTAN",
               "yas": 4,
-              "cinsiyet": "4 y  a a",
+              "cinsiyet": "4y a  a",
               "irk": "Arap",
               "baba": "AYABAKAN",
               "anne": "ALTINYUMAK",
@@ -552,7 +545,7 @@
                 "GKR"
               ],
               "isYoungHorse": false,
-              "taktik_durumu": "GUNCEL",
+              "taktik_durumu": "DEGISKEN",
               "kosu_stili": "Orta Grup",
               "stil_ikon": "🛡️",
               "stil_renk": "#3b82f6",
@@ -575,21 +568,21 @@
                 "d_200": "",
                 "durum_kodu": "Antalya Kum-İç"
               },
-              "taktik_yorum": "Son 4 sınıflandırılabilir geçmiş koşunun 3 tanesinde (%90.0) yarış içi ara-pozisyon ölçümleri Orta Grup stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
+              "taktik_yorum": "Geçmiş koşular için doğrulanmış ara-pozisyon ölçümü bulunamadı; dengeli 'Orta Grup' taktiği atandı.",
               "tempo_delta": 1,
               "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
               "sahip": "HÜLYA TEMEL",
               "antrenor": "C.AYDOĞAN",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🔥 KABA KUM DENEYİMLİ (1G / 2T)",
-                "delta": 1,
-                "color": "#10b981",
-                "desc": "Kaba kumda 4 koşuda 1G/2T elde etti, zemin şartlarına aşinadır.",
+                "badge": "🏟️ Kaba Kum Deneyimli (Dengeli Hat)",
+                "delta": 0,
+                "color": "#f3e5ab",
+                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
                 "dirtStats": {
-                  "runs": 4,
-                  "wins": 1,
-                  "top4": 2
+                  "runs": 0,
+                  "wins": 0,
+                  "top4": 0
                 },
                 "synStats": {
                   "runs": 1,
@@ -608,16 +601,15 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 49,
               "jokey_kazanma_orani": 10.2,
               "jokey_tabela_orani": 27.9,
-              "antrenor_kazanma_orani": 20.9
+              "antrenor_kazanma_orani": 20.7
             },
             {
               "no": 7,
               "isim": "ASIM EFE",
               "yas": 4,
-              "cinsiyet": "4 y  a a",
+              "cinsiyet": "4y a  a",
               "irk": "Arap",
               "baba": "HİSARBEY",
               "anne": "NARTANEM",
@@ -657,7 +649,7 @@
                 "d_200": "",
                 "durum_kodu": "Şanlıurfa Kum-İç"
               },
-              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 5 tanesinde (%52.8) yarış içi ara-pozisyon ölçümleri Presçi stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
+              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 6 tanesinde (%69.4) yarış içi ara-pozisyon ölçümleri Presçi stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
               "tempo_delta": 1,
               "kulvar_yorumu": "Orta kulvar dengeli",
               "sahip": "NİHAT BAYDAN",
@@ -674,7 +666,7 @@
                   "top4": 4
                 },
                 "synStats": {
-                  "runs": 4,
+                  "runs": 3,
                   "wins": 0,
                   "top4": 1
                 },
@@ -690,10 +682,10 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 35,
+              "speed_rating": 36,
               "jokey_kazanma_orani": 17.5,
               "jokey_tabela_orani": 37.5,
-              "antrenor_kazanma_orani": 9.3,
+              "antrenor_kazanma_orani": 9.6,
               "wetTrack": {
                 "runs": 1,
                 "wins": 0,
@@ -901,8 +893,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 37,
-              "jokey_kazanma_orani": 5.9,
-              "jokey_tabela_orani": 24.6,
+              "jokey_kazanma_orani": 6.7,
+              "jokey_tabela_orani": 26,
               "antrenor_kazanma_orani": 6.7,
               "wetTrack": {
                 "runs": 2,
@@ -1086,7 +1078,7 @@
               "no": 4,
               "isim": "ENDAMLITAY",
               "yas": 3,
-              "cinsiyet": "3y a  d",
+              "cinsiyet": "3 y  ad",
               "irk": "Arap",
               "baba": "SERHANTAY",
               "anne": "ENDAM",
@@ -1243,7 +1235,7 @@
               },
               "speed_rating": 39,
               "jokey_kazanma_orani": 8.2,
-              "jokey_tabela_orani": 31.7,
+              "jokey_tabela_orani": 31.9,
               "antrenor_kazanma_orani": 12.6,
               "wetTrack": {
                 "runs": 4,
@@ -1767,9 +1759,9 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 37,
-              "jokey_kazanma_orani": 8.2,
-              "jokey_tabela_orani": 31.7,
-              "antrenor_kazanma_orani": 10.2,
+              "jokey_kazanma_orani": 8.3,
+              "jokey_tabela_orani": 31.9,
+              "antrenor_kazanma_orani": 10.8,
               "wetTrack": {
                 "runs": 1,
                 "wins": 0,
@@ -1888,8 +1880,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 57,
-              "jokey_kazanma_orani": 8.2,
-              "jokey_tabela_orani": 31.7,
+              "jokey_kazanma_orani": 8.3,
+              "jokey_tabela_orani": 31.9,
               "antrenor_kazanma_orani": 10.8,
               "wetTrack": {
                 "runs": 5,
@@ -2075,7 +2067,7 @@
               },
               "speed_rating": 44,
               "jokey_kazanma_orani": 8.2,
-              "jokey_tabela_orani": 31.7,
+              "jokey_tabela_orani": 31.9,
               "antrenor_kazanma_orani": 12.6,
               "wetTrack": {
                 "runs": 10,
@@ -2268,7 +2260,7 @@
               "speed_rating": 55,
               "jokey_kazanma_orani": 6.3,
               "jokey_tabela_orani": 31.6,
-              "antrenor_kazanma_orani": 7.4,
+              "antrenor_kazanma_orani": 7.5,
               "wetTrack": {
                 "runs": 2,
                 "wins": 0,
@@ -2450,9 +2442,9 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 64,
+              "speed_rating": 65,
               "jokey_kazanma_orani": 6.6,
-              "jokey_tabela_orani": 22.3,
+              "jokey_tabela_orani": 22.5,
               "antrenor_kazanma_orani": 8.6,
               "wetTrack": {
                 "runs": 4,
@@ -3320,7 +3312,7 @@
               },
               "speed_rating": 98,
               "jokey_kazanma_orani": 6.6,
-              "jokey_tabela_orani": 22.3,
+              "jokey_tabela_orani": 22.5,
               "antrenor_kazanma_orani": 17.8,
               "wetTrack": {
                 "runs": 3,
@@ -3595,9 +3587,9 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 8.2,
-              "jokey_tabela_orani": 31.7,
-              "antrenor_kazanma_orani": 10.2,
+              "jokey_kazanma_orani": 8.3,
+              "jokey_tabela_orani": 31.9,
+              "antrenor_kazanma_orani": 10.8,
               "wetTrack": {
                 "runs": 5,
                 "wins": 0,
@@ -3684,8 +3676,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 5.9,
-              "jokey_tabela_orani": 24.6,
+              "jokey_kazanma_orani": 6.7,
+              "jokey_tabela_orani": 26,
               "antrenor_kazanma_orani": 6.7,
               "wetTrack": {
                 "runs": 3,
@@ -4265,7 +4257,7 @@
               },
               "speed_rating": 98,
               "jokey_kazanma_orani": 6.6,
-              "jokey_tabela_orani": 22.3,
+              "jokey_tabela_orani": 22.5,
               "antrenor_kazanma_orani": 13.8,
               "wetTrack": {
                 "runs": 1,
@@ -4660,7 +4652,7 @@
               "speed_rating": 38,
               "jokey_kazanma_orani": 6.3,
               "jokey_tabela_orani": 31.6,
-              "antrenor_kazanma_orani": 7.4,
+              "antrenor_kazanma_orani": 7.5,
               "wetTrack": {
                 "runs": 2,
                 "wins": 0,
@@ -4843,8 +4835,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 38,
-              "jokey_kazanma_orani": 8.2,
-              "jokey_tabela_orani": 31.7,
+              "jokey_kazanma_orani": 8.3,
+              "jokey_tabela_orani": 31.9,
               "antrenor_kazanma_orani": 19,
               "wetTrack": {
                 "runs": 1,
@@ -5015,7 +5007,7 @@
               "speed_rating": 51,
               "jokey_kazanma_orani": 16.6,
               "jokey_tabela_orani": 45.4,
-              "antrenor_kazanma_orani": 11.4
+              "antrenor_kazanma_orani": 11.9
             },
             {
               "no": 6,
@@ -5274,7 +5266,7 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 35,
-              "jokey_kazanma_orani": 11.9,
+              "jokey_kazanma_orani": 11.7,
               "jokey_tabela_orani": 35.1,
               "antrenor_kazanma_orani": 11.3,
               "wetTrack": {
@@ -5364,8 +5356,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 39,
-              "jokey_kazanma_orani": 5.9,
-              "jokey_tabela_orani": 24.6,
+              "jokey_kazanma_orani": 6.7,
+              "jokey_tabela_orani": 26,
               "antrenor_kazanma_orani": 6.7
             },
             {
@@ -5528,7 +5520,7 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 17.5,
               "jokey_tabela_orani": 37.5,
-              "antrenor_kazanma_orani": 12.7
+              "antrenor_kazanma_orani": 13
             },
             {
               "no": 12,
@@ -5823,9 +5815,9 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 69,
-              "jokey_kazanma_orani": 8.2,
-              "jokey_tabela_orani": 31.7,
-              "antrenor_kazanma_orani": 10.2,
+              "jokey_kazanma_orani": 8.3,
+              "jokey_tabela_orani": 31.9,
+              "antrenor_kazanma_orani": 10.8,
               "wetTrack": {
                 "runs": 1,
                 "wins": 0,
@@ -5997,7 +5989,7 @@
               },
               "speed_rating": 46,
               "jokey_kazanma_orani": 8.2,
-              "jokey_tabela_orani": 31.7,
+              "jokey_tabela_orani": 31.9,
               "antrenor_kazanma_orani": 11.6,
               "wetTrack": {
                 "runs": 6,
@@ -6543,7 +6535,7 @@
               },
               "speed_rating": 55,
               "jokey_kazanma_orani": 6.6,
-              "jokey_tabela_orani": 22.3,
+              "jokey_tabela_orani": 22.5,
               "antrenor_kazanma_orani": 9.1,
               "wetTrack": {
                 "runs": 4,
@@ -6808,7 +6800,7 @@
               "speed_rating": 48,
               "jokey_kazanma_orani": 17.5,
               "jokey_tabela_orani": 37.5,
-              "antrenor_kazanma_orani": 11.4,
+              "antrenor_kazanma_orani": 11.9,
               "wetTrack": {
                 "runs": 2,
                 "wins": 0,
@@ -6987,7 +6979,7 @@
               "speed_rating": 41,
               "jokey_kazanma_orani": 10.9,
               "jokey_tabela_orani": 28.6,
-              "antrenor_kazanma_orani": 12.7,
+              "antrenor_kazanma_orani": 13,
               "wetTrack": {
                 "runs": 3,
                 "wins": 0,
@@ -7080,8 +7072,8 @@
                 "badge": "⭐ Tabela Gören Kardeşler (Anne Kardeşleri: SANATKAR (3 Galibiyet / 15 Koşu))"
               },
               "speed_rating": 42,
-              "jokey_kazanma_orani": 5.9,
-              "jokey_tabela_orani": 24.6,
+              "jokey_kazanma_orani": 6.7,
+              "jokey_tabela_orani": 26,
               "antrenor_kazanma_orani": 11.6,
               "wetTrack": {
                 "runs": 1,
@@ -7171,7 +7163,7 @@
               "speed_rating": 39,
               "jokey_kazanma_orani": 12.9,
               "jokey_tabela_orani": 24.3,
-              "antrenor_kazanma_orani": 10.2,
+              "antrenor_kazanma_orani": 10.8,
               "wetTrack": {
                 "runs": 1,
                 "wins": 1,
@@ -7409,7 +7401,7 @@
                 "badge": "⭐ Tabela Gören Kardeşler (Anne Kardeşleri: RÜZGAR LİDER (3 Galibiyet / 13 Koşu))"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 14.2,
+              "jokey_kazanma_orani": 14.4,
               "jokey_tabela_orani": 41.3,
               "antrenor_kazanma_orani": 9.6,
               "wetTrack": {
@@ -7499,7 +7491,7 @@
               },
               "speed_rating": 98,
               "jokey_kazanma_orani": 16.3,
-              "jokey_tabela_orani": 44.5,
+              "jokey_tabela_orani": 44.6,
               "antrenor_kazanma_orani": 8.6
             },
             {
@@ -7746,9 +7738,9 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 97,
-              "jokey_kazanma_orani": 8.7,
-              "jokey_tabela_orani": 35,
-              "antrenor_kazanma_orani": 16.7,
+              "jokey_kazanma_orani": 9.2,
+              "jokey_tabela_orani": 35.4,
+              "antrenor_kazanma_orani": 16.5,
               "wetTrack": {
                 "runs": 1,
                 "wins": 0,
@@ -7838,7 +7830,7 @@
               "speed_rating": 98,
               "jokey_kazanma_orani": 7,
               "jokey_tabela_orani": 30.6,
-              "antrenor_kazanma_orani": 13
+              "antrenor_kazanma_orani": 12.9
             },
             {
               "no": 7,
@@ -7920,7 +7912,7 @@
               },
               "speed_rating": 98,
               "jokey_kazanma_orani": 19.2,
-              "jokey_tabela_orani": 50.4,
+              "jokey_tabela_orani": 50.5,
               "antrenor_kazanma_orani": 8.1
             },
             {
@@ -8001,8 +7993,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 11.1,
-              "jokey_tabela_orani": 35.8,
+              "jokey_kazanma_orani": 11.2,
+              "jokey_tabela_orani": 35.9,
               "antrenor_kazanma_orani": 7.2
             }
           ]
@@ -8121,7 +8113,7 @@
               },
               "speed_rating": 70,
               "jokey_kazanma_orani": 19.2,
-              "jokey_tabela_orani": 50.4,
+              "jokey_tabela_orani": 50.5,
               "antrenor_kazanma_orani": 9.6,
               "wetTrack": {
                 "runs": 8,
@@ -8209,9 +8201,9 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 51,
+              "speed_rating": 50,
               "jokey_kazanma_orani": 16.3,
-              "jokey_tabela_orani": 44.5,
+              "jokey_tabela_orani": 44.6,
               "antrenor_kazanma_orani": 8.3,
               "wetTrack": {
                 "runs": 4,
@@ -8307,7 +8299,7 @@
               "speed_rating": 43,
               "jokey_kazanma_orani": 6.2,
               "jokey_tabela_orani": 25.1,
-              "antrenor_kazanma_orani": 16,
+              "antrenor_kazanma_orani": 16.4,
               "wetTrack": {
                 "runs": 9,
                 "wins": 0,
@@ -8394,8 +8386,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 38,
-              "jokey_kazanma_orani": 10.3,
-              "jokey_tabela_orani": 34.7,
+              "jokey_kazanma_orani": 10.2,
+              "jokey_tabela_orani": 34.3,
               "antrenor_kazanma_orani": 5.7,
               "wetTrack": {
                 "runs": 3,
@@ -8489,7 +8481,7 @@
                 "text": "Anne Kardeşleri: DİNAMİKO(6) (2 Galibiyet / 8 Koşu)",
                 "badge": "⭐ Tabela Gören Kardeşler (Anne Kardeşleri: DİNAMİKO(6) (2 Galibiyet / 8 Koşu))"
               },
-              "speed_rating": 56,
+              "speed_rating": 57,
               "jokey_kazanma_orani": 8.7,
               "jokey_tabela_orani": 30,
               "antrenor_kazanma_orani": 9.3,
@@ -8581,7 +8573,7 @@
               },
               "speed_rating": 38,
               "jokey_kazanma_orani": 16.5,
-              "jokey_tabela_orani": 41.3,
+              "jokey_tabela_orani": 41.1,
               "antrenor_kazanma_orani": 5.8,
               "wetTrack": {
                 "runs": 1,
@@ -8668,8 +8660,8 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "jokey_kazanma_orani": 6.7,
-              "jokey_tabela_orani": 35.6,
+              "jokey_kazanma_orani": 6.8,
+              "jokey_tabela_orani": 35.8,
               "antrenor_kazanma_orani": 5.7
             },
             {
@@ -8760,7 +8752,7 @@
               "speed_rating": 57,
               "jokey_kazanma_orani": 4.7,
               "jokey_tabela_orani": 19.3,
-              "antrenor_kazanma_orani": 17.4,
+              "antrenor_kazanma_orani": 17.2,
               "wetTrack": {
                 "runs": 3,
                 "wins": 0,
@@ -8973,9 +8965,9 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 52,
-              "jokey_kazanma_orani": 10.3,
-              "jokey_tabela_orani": 34.7,
-              "antrenor_kazanma_orani": 9.8
+              "jokey_kazanma_orani": 10.2,
+              "jokey_tabela_orani": 34.3,
+              "antrenor_kazanma_orani": 9.7
             },
             {
               "no": 2,
@@ -9071,8 +9063,8 @@
                 "badge": "👑 DERİN KAN HATTI (Öz Kardeşi: AYDİNÇ (G 2 / KV Galibi, 5 Birincilik))"
               },
               "speed_rating": 62,
-              "jokey_kazanma_orani": 9.1,
-              "jokey_tabela_orani": 21.3,
+              "jokey_kazanma_orani": 9.3,
+              "jokey_tabela_orani": 21.6,
               "antrenor_kazanma_orani": 6,
               "wetTrack": {
                 "runs": 1,
@@ -9163,7 +9155,7 @@
               "speed_rating": 56,
               "jokey_kazanma_orani": 7,
               "jokey_tabela_orani": 30.6,
-              "antrenor_kazanma_orani": 8.9,
+              "antrenor_kazanma_orani": 10.6,
               "wetTrack": {
                 "runs": 1,
                 "wins": 0,
@@ -9431,8 +9423,8 @@
               },
               "speed_rating": 61,
               "jokey_kazanma_orani": 19.2,
-              "jokey_tabela_orani": 50.4,
-              "antrenor_kazanma_orani": 16.7,
+              "jokey_tabela_orani": 50.5,
+              "antrenor_kazanma_orani": 16.5,
               "wetTrack": {
                 "runs": 1,
                 "wins": 1,
@@ -9527,8 +9519,8 @@
                 "badge": "⭐ Tabela Gören Kardeşler (Anne Kardeşleri: YILDIZ SULTAN (2 Galibiyet / 36 Koşu))"
               },
               "speed_rating": 55,
-              "jokey_kazanma_orani": 10,
-              "jokey_tabela_orani": 30.4,
+              "jokey_kazanma_orani": 10.2,
+              "jokey_tabela_orani": 30.3,
               "antrenor_kazanma_orani": 9.6,
               "wetTrack": {
                 "runs": 2,
@@ -9619,7 +9611,7 @@
               "speed_rating": 52,
               "jokey_kazanma_orani": 8.7,
               "jokey_tabela_orani": 30,
-              "antrenor_kazanma_orani": 16,
+              "antrenor_kazanma_orani": 16.4,
               "wetTrack": {
                 "runs": 1,
                 "wins": 0,
@@ -9797,7 +9789,7 @@
               },
               "speed_rating": 47,
               "jokey_kazanma_orani": 16.3,
-              "jokey_tabela_orani": 44.5,
+              "jokey_tabela_orani": 44.6,
               "antrenor_kazanma_orani": 10.6,
               "wetTrack": {
                 "runs": 1,
@@ -9885,8 +9877,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 39,
-              "jokey_kazanma_orani": 8.7,
-              "jokey_tabela_orani": 35,
+              "jokey_kazanma_orani": 9.2,
+              "jokey_tabela_orani": 35.4,
               "antrenor_kazanma_orani": 8.4,
               "wetTrack": {
                 "runs": 2,
@@ -10201,9 +10193,9 @@
                 "badge": "⭐ Tabela Gören Kardeşler (Anne Kardeşleri: RÜZGAR VEYSEL (2 Galibiyet / 10 Koşu))"
               },
               "speed_rating": 72,
-              "jokey_kazanma_orani": 14.2,
+              "jokey_kazanma_orani": 14.4,
               "jokey_tabela_orani": 41.3,
-              "antrenor_kazanma_orani": 13.8,
+              "antrenor_kazanma_orani": 11.6,
               "wetTrack": {
                 "runs": 11,
                 "wins": 2,
@@ -10298,9 +10290,9 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 66,
-              "jokey_kazanma_orani": 11.1,
-              "jokey_tabela_orani": 35.8,
-              "antrenor_kazanma_orani": 17.4,
+              "jokey_kazanma_orani": 11.2,
+              "jokey_tabela_orani": 35.9,
+              "antrenor_kazanma_orani": 17.2,
               "wetTrack": {
                 "runs": 10,
                 "wins": 0,
@@ -10484,7 +10476,7 @@
               },
               "speed_rating": 63,
               "jokey_kazanma_orani": 16.3,
-              "jokey_tabela_orani": 44.5,
+              "jokey_tabela_orani": 44.6,
               "antrenor_kazanma_orani": 9.3,
               "wetTrack": {
                 "runs": 6,
@@ -10582,7 +10574,7 @@
               },
               "speed_rating": 61,
               "jokey_kazanma_orani": 19.2,
-              "jokey_tabela_orani": 50.4,
+              "jokey_tabela_orani": 50.5,
               "antrenor_kazanma_orani": 11.2,
               "wetTrack": {
                 "runs": 3,
@@ -10677,9 +10669,9 @@
                 "badge": ""
               },
               "speed_rating": 39,
-              "jokey_kazanma_orani": 4.1,
-              "jokey_tabela_orani": 26.4,
-              "antrenor_kazanma_orani": 11.6,
+              "jokey_kazanma_orani": 4.2,
+              "jokey_tabela_orani": 26.6,
+              "antrenor_kazanma_orani": 11.5,
               "wetTrack": {
                 "runs": 16,
                 "wins": 0,
@@ -10767,9 +10759,9 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 62,
-              "jokey_kazanma_orani": 10,
-              "jokey_tabela_orani": 30.4,
-              "antrenor_kazanma_orani": 8.7,
+              "jokey_kazanma_orani": 10.2,
+              "jokey_tabela_orani": 30.3,
+              "antrenor_kazanma_orani": 8.4,
               "wetTrack": {
                 "runs": 9,
                 "wins": 0,
@@ -11100,7 +11092,7 @@
                 "badge": ""
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 14.2,
+              "jokey_kazanma_orani": 14.4,
               "jokey_tabela_orani": 41.3,
               "antrenor_kazanma_orani": 9.6,
               "wetTrack": {
@@ -11199,7 +11191,7 @@
               },
               "speed_rating": 98,
               "jokey_kazanma_orani": 19.2,
-              "jokey_tabela_orani": 50.4,
+              "jokey_tabela_orani": 50.5,
               "antrenor_kazanma_orani": 6,
               "wetTrack": {
                 "runs": 7,
@@ -11290,7 +11282,7 @@
               "speed_rating": 98,
               "jokey_kazanma_orani": 22.2,
               "jokey_tabela_orani": 53.1,
-              "antrenor_kazanma_orani": 16,
+              "antrenor_kazanma_orani": 16.4,
               "wetTrack": {
                 "runs": 3,
                 "wins": 0,
@@ -11384,9 +11376,9 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 10,
-              "jokey_tabela_orani": 30.4,
-              "antrenor_kazanma_orani": 13
+              "jokey_kazanma_orani": 10.2,
+              "jokey_tabela_orani": 30.3,
+              "antrenor_kazanma_orani": 12.9
             },
             {
               "no": 6,
@@ -11468,7 +11460,7 @@
               },
               "speed_rating": 98,
               "jokey_kazanma_orani": 8.1,
-              "jokey_tabela_orani": 31.4,
+              "jokey_tabela_orani": 31.7,
               "antrenor_kazanma_orani": 13,
               "wetTrack": {
                 "runs": 4,
@@ -11566,8 +11558,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 10.3,
-              "jokey_tabela_orani": 34.7,
+              "jokey_kazanma_orani": 10.2,
+              "jokey_tabela_orani": 34.3,
               "antrenor_kazanma_orani": 14.6,
               "wetTrack": {
                 "runs": 2,
@@ -11656,8 +11648,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 8.7,
-              "jokey_tabela_orani": 35,
+              "jokey_kazanma_orani": 9.2,
+              "jokey_tabela_orani": 35.4,
               "antrenor_kazanma_orani": 9.6,
               "wetTrack": {
                 "runs": 4,
@@ -11747,7 +11739,7 @@
               },
               "speed_rating": 98,
               "jokey_kazanma_orani": 16.3,
-              "jokey_tabela_orani": 44.5,
+              "jokey_tabela_orani": 44.6,
               "antrenor_kazanma_orani": 9.6,
               "wetTrack": {
                 "runs": 4,
@@ -11885,7 +11877,7 @@
               },
               "speed_rating": 97,
               "jokey_kazanma_orani": 16.5,
-              "jokey_tabela_orani": 41.3,
+              "jokey_tabela_orani": 41.1,
               "antrenor_kazanma_orani": 3.5,
               "wetTrack": {
                 "runs": 8,
@@ -11973,7 +11965,7 @@
                 "grup_tabela_sayisi": 7,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (G 3 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 7 kez elit açık/grup (KV-8/9, KV-7, G 3) koşularda boy göstermiştir (7 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 7 kez elit açık/grup (KV-7, G 3, KV-8/9) koşularda boy göstermiştir (7 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 95,
@@ -11988,7 +11980,7 @@
               },
               "speed_rating": 98,
               "jokey_kazanma_orani": 19.2,
-              "jokey_tabela_orani": 50.4,
+              "jokey_tabela_orani": 50.5,
               "antrenor_kazanma_orani": 16.5,
               "wetTrack": {
                 "runs": 8,
@@ -12078,7 +12070,7 @@
                 "grup_tabela_sayisi": 3,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (KV-8/9 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 5 kez elit açık/grup (KV-8/9, KV-7) koşularda boy göstermiştir (3 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 5 kez elit açık/grup (KV-7, KV-8/9) koşularda boy göstermiştir (3 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 78,
@@ -12181,7 +12173,7 @@
                 "grup_tabela_sayisi": 4,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (KV-8/9 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 4 kez elit açık/grup (KV-8/9, KV-7) koşularda boy göstermiştir (4 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 4 kez elit açık/grup (KV-7, KV-8/9) koşularda boy göstermiştir (4 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 78,
@@ -12196,7 +12188,7 @@
               },
               "speed_rating": 98,
               "jokey_kazanma_orani": 16.3,
-              "jokey_tabela_orani": 44.5,
+              "jokey_tabela_orani": 44.6,
               "antrenor_kazanma_orani": 13.2
             },
             {
@@ -12276,7 +12268,7 @@
                 "grup_tabela_sayisi": 8,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (G 3 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 8 kez elit açık/grup (KV-8/9, KV-7, G 3) koşularda boy göstermiştir (8 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 8 kez elit açık/grup (KV-7, G 3, KV-8/9) koşularda boy göstermiştir (8 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 68,
@@ -12376,7 +12368,7 @@
                 "grup_tabela_sayisi": 9,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (G 1 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 9 kez elit açık/grup (G 1, KV-8/9, KV-7, G 3) koşularda boy göstermiştir (9 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 9 kez elit açık/grup (KV-7, G 3, KV-8/9, G 1) koşularda boy göstermiştir (9 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
@@ -12473,7 +12465,7 @@
                 "grup_tabela_sayisi": 7,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (G 1 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 8 kez elit açık/grup (G 1, KV-8/9, KV-7) koşularda boy göstermiştir (7 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 8 kez elit açık/grup (KV-7, KV-8/9, G 1) koşularda boy göstermiştir (7 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
@@ -12481,8 +12473,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 97,
-              "jokey_kazanma_orani": 11.1,
-              "jokey_tabela_orani": 35.8,
+              "jokey_kazanma_orani": 11.2,
+              "jokey_tabela_orani": 35.9,
               "antrenor_kazanma_orani": 15.4,
               "wetTrack": {
                 "runs": 8,
@@ -12607,8 +12599,8 @@
               },
               "speed_rating": 98,
               "jokey_kazanma_orani": 19.2,
-              "jokey_tabela_orani": 50.4,
-              "antrenor_kazanma_orani": 16
+              "jokey_tabela_orani": 50.5,
+              "antrenor_kazanma_orani": 16.4
             },
             {
               "no": 2,
@@ -12687,8 +12679,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 90,
-              "jokey_kazanma_orani": 6.4,
-              "jokey_tabela_orani": 31.8,
+              "jokey_kazanma_orani": 5.8,
+              "jokey_tabela_orani": 29.2,
               "antrenor_kazanma_orani": 15.1
             },
             {
@@ -12931,7 +12923,7 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 14.2,
+              "jokey_kazanma_orani": 14.4,
               "jokey_tabela_orani": 41.3,
               "antrenor_kazanma_orani": 3.8
             },
@@ -13019,8 +13011,8 @@
                 "badge": "👑 ŞAMPİYON ANNE HATTI (Anne Kardeşleri: BOB VALDES (4 Galibiyet, Elit Açık/Grup Başarısı))"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 10.3,
-              "jokey_tabela_orani": 34.7,
+              "jokey_kazanma_orani": 10.2,
+              "jokey_tabela_orani": 34.3,
               "antrenor_kazanma_orani": 9.7,
               "wetTrack": {
                 "runs": 1,
@@ -13113,9 +13105,9 @@
                 "badge": "⭐ Tabela Gören Kardeşler (Anne Kardeşleri: MY SON NADİR(11) (2 Galibiyet / 26 Koşu))"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 10,
-              "jokey_tabela_orani": 30.4,
-              "antrenor_kazanma_orani": 16
+              "jokey_kazanma_orani": 10.2,
+              "jokey_tabela_orani": 30.3,
+              "antrenor_kazanma_orani": 16.4
             },
             {
               "no": 8,
@@ -13195,8 +13187,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 6.7,
-              "jokey_tabela_orani": 35.6,
+              "jokey_kazanma_orani": 6.8,
+              "jokey_tabela_orani": 35.8,
               "antrenor_kazanma_orani": 7.2,
               "wetTrack": {
                 "runs": 1,
@@ -13290,7 +13282,7 @@
               },
               "speed_rating": 98,
               "jokey_kazanma_orani": 16.3,
-              "jokey_tabela_orani": 44.5,
+              "jokey_tabela_orani": 44.6,
               "antrenor_kazanma_orani": 9.7
             }
           ]
@@ -13404,7 +13396,7 @@
               },
               "speed_rating": 92,
               "jokey_kazanma_orani": 16.3,
-              "jokey_tabela_orani": 44.5,
+              "jokey_tabela_orani": 44.6,
               "antrenor_kazanma_orani": 8.3,
               "wetTrack": {
                 "runs": 4,
@@ -13493,7 +13485,7 @@
               },
               "speed_rating": 98,
               "jokey_kazanma_orani": 19.2,
-              "jokey_tabela_orani": 50.4,
+              "jokey_tabela_orani": 50.5,
               "antrenor_kazanma_orani": 7.8,
               "wetTrack": {
                 "runs": 1,
@@ -13587,8 +13579,8 @@
                 "badge": ""
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 4.1,
-              "jokey_tabela_orani": 26.4,
+              "jokey_kazanma_orani": 4.2,
+              "jokey_tabela_orani": 26.6,
               "antrenor_kazanma_orani": 7.5
             },
             {
@@ -13670,7 +13662,7 @@
                 "grup_tabela_sayisi": 1,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (KV-8/9 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 2 kez elit açık/grup (KV-8/9, KV-7) koşularda boy göstermiştir (1 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 2 kez elit açık/grup (KV-7, KV-8/9) koşularda boy göstermiştir (1 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
@@ -13678,9 +13670,9 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 10.3,
-              "jokey_tabela_orani": 34.7,
-              "antrenor_kazanma_orani": 13,
+              "jokey_kazanma_orani": 10.2,
+              "jokey_tabela_orani": 34.3,
+              "antrenor_kazanma_orani": 12.9,
               "wetTrack": {
                 "runs": 10,
                 "wins": 0,
@@ -13770,7 +13762,7 @@
               "speed_rating": 95,
               "jokey_kazanma_orani": 7,
               "jokey_tabela_orani": 30.6,
-              "antrenor_kazanma_orani": 7.3,
+              "antrenor_kazanma_orani": 7.4,
               "wetTrack": {
                 "runs": 3,
                 "wins": 0,
@@ -14030,9 +14022,9 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 10,
-              "jokey_tabela_orani": 30.4,
-              "antrenor_kazanma_orani": 7.3,
+              "jokey_kazanma_orani": 10.2,
+              "jokey_tabela_orani": 30.3,
+              "antrenor_kazanma_orani": 7.4,
               "wetTrack": {
                 "runs": 8,
                 "wins": 0,
@@ -14119,7 +14111,7 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 90,
-              "jokey_kazanma_orani": 14.2,
+              "jokey_kazanma_orani": 14.4,
               "jokey_tabela_orani": 41.3,
               "antrenor_kazanma_orani": 13.1,
               "wetTrack": {
@@ -14216,7 +14208,7 @@
               },
               "speed_rating": 98,
               "jokey_kazanma_orani": 8.1,
-              "jokey_tabela_orani": 31.4,
+              "jokey_tabela_orani": 31.7,
               "antrenor_kazanma_orani": 9.7,
               "wetTrack": {
                 "runs": 5,
@@ -14403,7 +14395,7 @@
               "speed_rating": 80,
               "jokey_kazanma_orani": 7.3,
               "jokey_tabela_orani": 28.7,
-              "antrenor_kazanma_orani": 16.7
+              "antrenor_kazanma_orani": 16.5
             }
           ]
         }
