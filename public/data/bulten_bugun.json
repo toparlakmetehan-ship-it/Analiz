@@ -6,8 +6,8 @@
     "Antalya",
     "İzmir"
   ],
-  "guncellemeZamani": "2026-12-04T07:32:10.509540",
-  "sonSenkronizasyon": "07:32:10",
+  "guncellemeZamani": "2026-12-04T10:01:48.636722",
+  "sonSenkronizasyon": "10:01:48",
   "kaynak": "TJK Resmî Yarış Programı ve İstatistik Veritabanı (Canlı Resmî Veri Akışı)",
   "hipodromlar": [
     {
@@ -94,7 +94,7 @@
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
               "agf_orani": null,
-              "ganyan": "4.05",
+              "ganyan": "4.25",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -152,9 +152,9 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 63,
-              "jokey_kazanma_orani": 7.9,
-              "jokey_tabela_orani": 31.2,
-              "antrenor_kazanma_orani": 14.5,
+              "jokey_kazanma_orani": 8,
+              "jokey_tabela_orani": 31.4,
+              "antrenor_kazanma_orani": 13.4,
               "wetTrack": {
                 "runs": 2,
                 "wins": 0,
@@ -191,7 +191,7 @@
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
               "agf_orani": null,
-              "ganyan": "2.85",
+              "ganyan": "3.65",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum-İç",
@@ -289,7 +289,7 @@
               "stil_bg": "#eab3081f",
               "stil_border": "#eab30859",
               "agf_orani": null,
-              "ganyan": "9.60",
+              "ganyan": "6.90",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Sentetik",
@@ -339,8 +339,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 42,
-              "jokey_kazanma_orani": 7.4,
-              "jokey_tabela_orani": 28.7,
+              "jokey_kazanma_orani": 7.3,
+              "jokey_tabela_orani": 28.1,
               "wetTrack": {
                 "runs": 4,
                 "wins": 0,
@@ -353,7 +353,7 @@
               "no": 4,
               "isim": "KOCAMUTLU",
               "yas": 4,
-              "cinsiyet": "4y a  a",
+              "cinsiyet": "4 y  a a",
               "irk": "Arap",
               "baba": "SERHANTAY",
               "anne": "ALIRMAK",
@@ -370,14 +370,14 @@
                 "K"
               ],
               "isYoungHorse": false,
-              "taktik_durumu": "TEK_OLCUM",
+              "taktik_durumu": "GUNCEL",
               "kosu_stili": "Orta Grup",
               "stil_ikon": "🛡️",
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
               "agf_orani": null,
-              "ganyan": "4.05",
+              "ganyan": "4.70",
               "son_galop": {
                 "tarih": "1.12.2026",
                 "pist": "Kum-İç",
@@ -393,31 +393,31 @@
                 "d_200": "",
                 "durum_kodu": "Antalya Kum-İç"
               },
-              "taktik_yorum": "Yalnızca 1 ölçümlü koşuda ara-pozisyonlar Orta Grup stilini gösterdi. Taktik yön göstergesidir; tempo etkisi yarı ağırlıkla uygulanır. Kaynak: Accurace (resmî olmayan ölçüm).",
+              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 4 tanesinde (%66.7) yarış içi ara-pozisyon ölçümleri Orta Grup stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
               "tempo_delta": 1,
               "kulvar_yorumu": "Orta kulvar dengeli",
               "sahip": "İBRAHİM HALİL KARATAŞ",
               "antrenor": "ENG.ALTIN",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🏟️ Kaba Kum Deneyimli (Dengeli Hat)",
-                "delta": 0,
-                "color": "#f3e5ab",
-                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
+                "badge": "🔥 KABA KUM UZMANI (Kumda 2G / 15 Tabela)",
+                "delta": 2,
+                "color": "#10b981",
+                "desc": "Kaba kumda 19 koşuda 2 galibiyet, 15 tabela elde etti. Ağır kum ve kickback altında mücadele gücü çok yüksektir.",
                 "dirtStats": {
-                  "runs": 0,
-                  "wins": 0,
-                  "top4": 0
+                  "runs": 19,
+                  "wins": 2,
+                  "top4": 15
                 },
                 "synStats": {
-                  "runs": 1,
+                  "runs": 5,
                   "wins": 0,
-                  "top4": 0
+                  "top4": 1
                 },
                 "turfStats": {
-                  "runs": 0,
+                  "runs": 2,
                   "wins": 0,
-                  "top4": 0
+                  "top4": 1
                 }
               },
               "sinif_analizi": null,
@@ -426,10 +426,17 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 52,
+              "speed_rating": 68,
               "jokey_kazanma_orani": 14.5,
-              "jokey_tabela_orani": 43.5,
-              "antrenor_kazanma_orani": 13.5
+              "jokey_tabela_orani": 43.4,
+              "antrenor_kazanma_orani": 13.3,
+              "wetTrack": {
+                "runs": 11,
+                "wins": 0,
+                "top3": 3,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 5,
@@ -460,7 +467,7 @@
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
               "agf_orani": null,
-              "ganyan": "4.05",
+              "ganyan": "9.35",
               "son_galop": {
                 "tarih": "26.11.2026",
                 "pist": "Kum-İç",
@@ -525,7 +532,7 @@
               "no": 6,
               "isim": "KEMİK KAPTAN",
               "yas": 4,
-              "cinsiyet": "4 y  a a",
+              "cinsiyet": "4y a  a",
               "irk": "Arap",
               "baba": "AYABAKAN",
               "anne": "ALTINYUMAK",
@@ -544,14 +551,14 @@
                 "GKR"
               ],
               "isYoungHorse": false,
-              "taktik_durumu": "GUNCEL",
+              "taktik_durumu": "DEGISKEN",
               "kosu_stili": "Orta Grup",
               "stil_ikon": "🛡️",
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
               "agf_orani": null,
-              "ganyan": "4.05",
+              "ganyan": "7.00",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum-İç",
@@ -567,21 +574,21 @@
                 "d_200": "",
                 "durum_kodu": "Antalya Kum-İç"
               },
-              "taktik_yorum": "Son 4 sınıflandırılabilir geçmiş koşunun 3 tanesinde (%90.0) yarış içi ara-pozisyon ölçümleri Orta Grup stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
+              "taktik_yorum": "Geçmiş koşular için doğrulanmış ara-pozisyon ölçümü bulunamadı; dengeli 'Orta Grup' taktiği atandı.",
               "tempo_delta": 1,
               "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
               "sahip": "HÜLYA TEMEL",
               "antrenor": "C.AYDOĞAN",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🔥 KABA KUM DENEYİMLİ (1G / 2T)",
-                "delta": 1,
-                "color": "#10b981",
-                "desc": "Kaba kumda 4 koşuda 1G/2T elde etti, zemin şartlarına aşinadır.",
+                "badge": "🏟️ Kaba Kum Deneyimli (Dengeli Hat)",
+                "delta": 0,
+                "color": "#f3e5ab",
+                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
                 "dirtStats": {
-                  "runs": 4,
-                  "wins": 1,
-                  "top4": 2
+                  "runs": 0,
+                  "wins": 0,
+                  "top4": 0
                 },
                 "synStats": {
                   "runs": 1,
@@ -600,10 +607,9 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 48,
-              "jokey_kazanma_orani": 10.3,
-              "jokey_tabela_orani": 26.7,
-              "antrenor_kazanma_orani": 21.5
+              "jokey_kazanma_orani": 10.2,
+              "jokey_tabela_orani": 26.5,
+              "antrenor_kazanma_orani": 21.3
             },
             {
               "no": 7,
@@ -633,7 +639,7 @@
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
               "agf_orani": null,
-              "ganyan": "999.99",
+              "ganyan": "8.30",
               "son_galop": {
                 "tarih": "12.09.2026",
                 "pist": "Kum-İç",
@@ -683,8 +689,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 35,
-              "jokey_kazanma_orani": 13.9,
-              "jokey_tabela_orani": 30.6,
+              "jokey_kazanma_orani": 17.5,
+              "jokey_tabela_orani": 37.5,
               "antrenor_kazanma_orani": 10.9,
               "wetTrack": {
                 "runs": 1,
@@ -722,7 +728,7 @@
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
               "agf_orani": null,
-              "ganyan": "999.99",
+              "ganyan": "5.00",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum-İç",
@@ -803,7 +809,7 @@
           "tempo_senaryosu": {
             "tempo_sinifi": "Ağır / Yavaş",
             "tempo_kodu": "YAVAS",
-            "tempo_skoru": 39.1,
+            "tempo_skoru": 33.3,
             "liderlik_baskisi_sayisi": 0,
             "on_grup_baskisi_sayisi": 1,
             "avantajli_stiller": [
@@ -842,8 +848,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 14,
-              "ganyan": "13.15",
+              "agf_orani": 15,
+              "ganyan": "19.30",
               "son_galop": {
                 "tarih": "17.09.2026",
                 "pist": "Kum-İç",
@@ -893,9 +899,9 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 36,
-              "jokey_kazanma_orani": 7.4,
-              "jokey_tabela_orani": 28.7,
-              "antrenor_kazanma_orani": 6.6,
+              "jokey_kazanma_orani": 7.3,
+              "jokey_tabela_orani": 28.1,
+              "antrenor_kazanma_orani": 6.7,
               "wetTrack": {
                 "runs": 2,
                 "wins": 0,
@@ -908,7 +914,7 @@
               "no": 2,
               "isim": "AYOLA",
               "yas": 3,
-              "cinsiyet": "3 y  dd",
+              "cinsiyet": "3y d  d",
               "irk": "İngiliz",
               "baba": "KATI SEMİH",
               "anne": "DEVACI",
@@ -933,7 +939,7 @@
               "stil_bg": "#38bdf81f",
               "stil_border": "#38bdf859",
               "agf_orani": 2,
-              "ganyan": "999.99",
+              "ganyan": "12.35",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -971,7 +977,7 @@
                   "top4": 0
                 },
                 "turfStats": {
-                  "runs": 1,
+                  "runs": 0,
                   "wins": 0,
                   "top4": 0
                 }
@@ -981,9 +987,7 @@
                 "score": 65,
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
-              },
-              "speed_rating": 35,
-              "antrenor_kazanma_orani": 9.4
+              }
             },
             {
               "no": 3,
@@ -1012,8 +1016,8 @@
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
-              "agf_orani": 6,
-              "ganyan": "7.30",
+              "agf_orani": 7,
+              "ganyan": "3.60",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum-İç",
@@ -1078,7 +1082,7 @@
               "no": 4,
               "isim": "ENDAMLITAY",
               "yas": 3,
-              "cinsiyet": "3y a  d",
+              "cinsiyet": "3 y  ad",
               "irk": "Arap",
               "baba": "SERHANTAY",
               "anne": "ENDAM",
@@ -1101,8 +1105,8 @@
               "stil_renk": "#38bdf8",
               "stil_bg": "#38bdf81f",
               "stil_border": "#38bdf859",
-              "agf_orani": 2,
-              "ganyan": "16.45",
+              "agf_orani": 1,
+              "ganyan": "31.40",
               "son_galop": {
                 "tarih": "27.11.2026",
                 "pist": "Kum-İç",
@@ -1151,15 +1155,15 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "jokey_kazanma_orani": 13.9,
-              "jokey_tabela_orani": 30.6,
-              "antrenor_kazanma_orani": 7.7
+              "jokey_kazanma_orani": 17.5,
+              "jokey_tabela_orani": 37.5,
+              "antrenor_kazanma_orani": 7.5
             },
             {
               "no": 5,
               "isim": "FERATUN",
               "yas": 3,
-              "cinsiyet": "3y a  d",
+              "cinsiyet": "3 y  ad",
               "irk": "Arap",
               "baba": "TALİPHAN",
               "anne": "ZÜLUMKAR",
@@ -1178,13 +1182,13 @@
               ],
               "isYoungHorse": false,
               "taktik_durumu": "DEGISKEN",
-              "kosu_stili": "Orta Grup",
-              "stil_ikon": "🛡️",
-              "stil_renk": "#3b82f6",
-              "stil_bg": "#3b82f61f",
-              "stil_border": "#3b82f659",
-              "agf_orani": 13,
-              "ganyan": "7.30",
+              "kosu_stili": "Düzlük Sprinteri",
+              "stil_ikon": "🚀",
+              "stil_renk": "#a855f7",
+              "stil_bg": "#a855f71f",
+              "stil_border": "#a855f759",
+              "agf_orani": 12,
+              "ganyan": "10.55",
               "son_galop": {
                 "tarih": "6.09.2026",
                 "pist": "Kum",
@@ -1200,29 +1204,29 @@
                 "d_200": "",
                 "durum_kodu": "Ankara Kum"
               },
-              "taktik_yorum": "Geçmiş ara-pozisyon ölçümü olmadığı için dengeli 'Orta Grup' taktiği atandı.",
-              "tempo_delta": 1,
+              "taktik_yorum": "Son 8 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Düzlük Sprinteri (%55.6). Baskın taktik Düzlük Sprinteri kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
+              "tempo_delta": -1,
               "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
               "sahip": "MEHMET DOĞAN",
               "antrenor": "M.A.CANPOLATLI",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🏟️ Kaba Kum Deneyimli (Dengeli Hat)",
-                "delta": 0,
+                "badge": "🏟️ Kaba Kum Deneyimli (10 Koşuda 3 Tabela)",
+                "delta": 1,
                 "color": "#f3e5ab",
                 "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
                 "dirtStats": {
-                  "runs": 0,
+                  "runs": 10,
                   "wins": 0,
-                  "top4": 0
+                  "top4": 3
                 },
                 "synStats": {
-                  "runs": 0,
+                  "runs": 2,
                   "wins": 0,
-                  "top4": 0
+                  "top4": 2
                 },
                 "turfStats": {
-                  "runs": 0,
+                  "runs": 2,
                   "wins": 0,
                   "top4": 0
                 }
@@ -1233,9 +1237,17 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "jokey_kazanma_orani": 7.9,
-              "jokey_tabela_orani": 31.2,
-              "antrenor_kazanma_orani": 14.5
+              "speed_rating": 39,
+              "jokey_kazanma_orani": 8,
+              "jokey_tabela_orani": 31.4,
+              "antrenor_kazanma_orani": 13.4,
+              "wetTrack": {
+                "runs": 4,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": true
+              }
             },
             {
               "no": 6,
@@ -1264,8 +1276,8 @@
               "stil_renk": "#38bdf8",
               "stil_bg": "#38bdf81f",
               "stil_border": "#38bdf859",
-              "agf_orani": 4,
-              "ganyan": "13.15",
+              "agf_orani": 5,
+              "ganyan": "6.20",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Sentetik",
@@ -1328,7 +1340,7 @@
               "no": 7,
               "isim": "HÜMANIN GÜLÜ",
               "yas": 3,
-              "cinsiyet": "3y k  d",
+              "cinsiyet": "3 y  kd",
               "irk": "İngiliz",
               "baba": "GÜRSU",
               "anne": "DEDESİNİN GÜLÜ",
@@ -1351,8 +1363,8 @@
               "stil_renk": "#38bdf8",
               "stil_bg": "#38bdf81f",
               "stil_border": "#38bdf859",
-              "agf_orani": 5,
-              "ganyan": "13.15",
+              "agf_orani": 3,
+              "ganyan": "6.80",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -1432,8 +1444,8 @@
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
-              "agf_orani": 3,
-              "ganyan": "16.45",
+              "agf_orani": 2,
+              "ganyan": "9.00",
               "son_galop": {
                 "tarih": "8.10.2026",
                 "pist": "Kum-İç",
@@ -1491,7 +1503,7 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 6.2,
               "jokey_tabela_orani": 32.6,
-              "antrenor_kazanma_orani": 6.6,
+              "antrenor_kazanma_orani": 6.7,
               "wetTrack": {
                 "runs": 3,
                 "wins": 0,
@@ -1504,7 +1516,7 @@
               "no": 9,
               "isim": "MOSKOVALI TANYA",
               "yas": 3,
-              "cinsiyet": "3y a  d",
+              "cinsiyet": "3 y  ad",
               "irk": "Arap",
               "baba": "SERHANTAY",
               "anne": "MÜSADENLE",
@@ -1527,8 +1539,8 @@
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
-              "agf_orani": 34,
-              "ganyan": "7.30",
+              "agf_orani": 36,
+              "ganyan": "4.15",
               "son_galop": {
                 "tarih": "21.11.2026",
                 "pist": "Kum-İç",
@@ -1544,26 +1556,26 @@
                 "d_200": "",
                 "durum_kodu": "Şanlıurfa Kum-İç"
               },
-              "taktik_yorum": "Geçmiş ara-pozisyon ölçümü olmadığı için dengeli 'Orta Grup' taktiği atandı.",
+              "taktik_yorum": "Son 7 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Orta Grup (%50.0). Baskın taktik Orta Grup kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
               "tempo_delta": 1,
               "kulvar_yorumu": "Bariyer dibi avantajlı (Erken yer tutma kolaylığı)",
               "sahip": "MAHMUT KARAKEÇİLİ",
               "antrenor": "İ.ÇEÇAN",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🏟️ Kaba Kum Deneyimli (Dengeli Hat)",
-                "delta": 0,
+                "badge": "🏟️ Kaba Kum Deneyimli (7 Koşuda 2 Tabela)",
+                "delta": 1,
                 "color": "#f3e5ab",
                 "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
                 "dirtStats": {
-                  "runs": 0,
+                  "runs": 7,
                   "wins": 0,
-                  "top4": 0
+                  "top4": 2
                 },
                 "synStats": {
-                  "runs": 0,
+                  "runs": 3,
                   "wins": 0,
-                  "top4": 0
+                  "top4": 1
                 },
                 "turfStats": {
                   "runs": 0,
@@ -1577,9 +1589,17 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
+              "speed_rating": 42,
               "jokey_kazanma_orani": 16.8,
               "jokey_tabela_orani": 48.6,
-              "antrenor_kazanma_orani": 9.1
+              "antrenor_kazanma_orani": 9.1,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 0,
+                "top3": 1,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 10,
@@ -1611,7 +1631,7 @@
               "stil_bg": "#38bdf81f",
               "stil_border": "#38bdf859",
               "agf_orani": 5,
-              "ganyan": "1.65",
+              "ganyan": "11.85",
               "son_galop": {
                 "tarih": "27.11.2026",
                 "pist": "Kum-İç",
@@ -1661,9 +1681,9 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 35,
-              "jokey_kazanma_orani": 7.2,
-              "jokey_tabela_orani": 33.6,
-              "antrenor_kazanma_orani": 12.5
+              "jokey_kazanma_orani": 7.1,
+              "jokey_tabela_orani": 33.3,
+              "antrenor_kazanma_orani": 12.4
             },
             {
               "no": 11,
@@ -1693,7 +1713,7 @@
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
               "agf_orani": 12,
-              "ganyan": "13.15",
+              "ganyan": "6.45",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum-İç",
@@ -1743,9 +1763,9 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 36,
-              "jokey_kazanma_orani": 8.1,
-              "jokey_tabela_orani": 33,
-              "antrenor_kazanma_orani": 11.7,
+              "jokey_kazanma_orani": 8.8,
+              "jokey_tabela_orani": 33.2,
+              "antrenor_kazanma_orani": 11.5,
               "wetTrack": {
                 "runs": 1,
                 "wins": 0,
@@ -1813,8 +1833,8 @@
               "stil_renk": "#a855f7",
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
-              "agf_orani": 17,
-              "ganyan": "107.90",
+              "agf_orani": 16,
+              "ganyan": "18.50",
               "son_galop": {
                 "tarih": "18.11.2026",
                 "pist": "Kum-İç",
@@ -1864,8 +1884,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 55,
-              "jokey_kazanma_orani": 8.1,
-              "jokey_tabela_orani": 33,
+              "jokey_kazanma_orani": 8.8,
+              "jokey_tabela_orani": 33.2,
               "antrenor_kazanma_orani": 10.8,
               "wetTrack": {
                 "runs": 5,
@@ -1902,7 +1922,7 @@
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
               "agf_orani": 2,
-              "ganyan": "539.70",
+              "ganyan": "6.00",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum-İç",
@@ -1999,8 +2019,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 10,
-              "ganyan": "107.90",
+              "agf_orani": 9,
+              "ganyan": "8.30",
               "son_galop": {
                 "tarih": "12.07.2026",
                 "pist": "Kum",
@@ -2050,9 +2070,9 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 43,
-              "jokey_kazanma_orani": 7.9,
-              "jokey_tabela_orani": 31.2,
-              "antrenor_kazanma_orani": 14.5,
+              "jokey_kazanma_orani": 8,
+              "jokey_tabela_orani": 31.4,
+              "antrenor_kazanma_orani": 13.4,
               "wetTrack": {
                 "runs": 10,
                 "wins": 2,
@@ -2087,8 +2107,8 @@
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
-              "agf_orani": 3,
-              "ganyan": "539.70",
+              "agf_orani": 2,
+              "ganyan": "6.30",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum-İç",
@@ -2192,7 +2212,7 @@
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
               "agf_orani": 4,
-              "ganyan": "107.90",
+              "ganyan": "12.95",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum-İç",
@@ -2280,8 +2300,8 @@
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
-              "agf_orani": 2,
-              "ganyan": "539.70",
+              "agf_orani": 1,
+              "ganyan": "24.10",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum-İç",
@@ -2337,8 +2357,8 @@
                 "badge": ""
               },
               "speed_rating": 50,
-              "jokey_kazanma_orani": 7.2,
-              "jokey_tabela_orani": 33.6,
+              "jokey_kazanma_orani": 7.1,
+              "jokey_tabela_orani": 33.3,
               "antrenor_kazanma_orani": 10,
               "wetTrack": {
                 "runs": 3,
@@ -2377,7 +2397,7 @@
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
               "agf_orani": 11,
-              "ganyan": "539.70",
+              "ganyan": "10.85",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Sentetik",
@@ -2428,8 +2448,8 @@
               },
               "speed_rating": 64,
               "jokey_kazanma_orani": 5.7,
-              "jokey_tabela_orani": 22.5,
-              "antrenor_kazanma_orani": 9.6,
+              "jokey_tabela_orani": 22.3,
+              "antrenor_kazanma_orani": 9.3,
               "wetTrack": {
                 "runs": 4,
                 "wins": 1,
@@ -2466,8 +2486,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 13,
-              "ganyan": "107.90",
+              "agf_orani": 14,
+              "ganyan": "85.50",
               "son_galop": {
                 "tarih": "11.10.2026",
                 "pist": "Sentetik",
@@ -2526,7 +2546,7 @@
               },
               "speed_rating": 55,
               "jokey_kazanma_orani": 14.5,
-              "jokey_tabela_orani": 43.5,
+              "jokey_tabela_orani": 43.4,
               "antrenor_kazanma_orani": 9.1
             },
             {
@@ -2556,8 +2576,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 2,
-              "ganyan": "15.40",
+              "agf_orani": 1,
+              "ganyan": "7.95",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum-İç",
@@ -2607,8 +2627,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 35,
-              "jokey_kazanma_orani": 6.4,
-              "jokey_tabela_orani": 16.7,
+              "jokey_kazanma_orani": 6.6,
+              "jokey_tabela_orani": 17.1,
               "antrenor_kazanma_orani": 7.4,
               "wetTrack": {
                 "runs": 7,
@@ -2646,8 +2666,8 @@
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
-              "agf_orani": 12,
-              "ganyan": "9.80",
+              "agf_orani": 13,
+              "ganyan": "7.65",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum-İç",
@@ -2699,7 +2719,7 @@
               "speed_rating": 47,
               "jokey_kazanma_orani": 16.1,
               "jokey_tabela_orani": 45.4,
-              "antrenor_kazanma_orani": 9.6,
+              "antrenor_kazanma_orani": 9.3,
               "wetTrack": {
                 "runs": 12,
                 "wins": 2,
@@ -2738,7 +2758,7 @@
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
               "agf_orani": 3,
-              "ganyan": "539.70",
+              "ganyan": "17.00",
               "son_galop": {
                 "tarih": "8.11.2026",
                 "pist": "Sentetik",
@@ -2834,7 +2854,7 @@
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
               "agf_orani": 3,
-              "ganyan": "539.70",
+              "ganyan": "12.65",
               "son_galop": {
                 "tarih": "11.10.2026",
                 "pist": "Kum-İç",
@@ -2884,8 +2904,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 47,
-              "jokey_kazanma_orani": 8,
-              "jokey_tabela_orani": 29.6,
+              "jokey_kazanma_orani": 7.9,
+              "jokey_tabela_orani": 29.5,
               "antrenor_kazanma_orani": 17.8,
               "wetTrack": {
                 "runs": 4,
@@ -2899,7 +2919,7 @@
               "no": 13,
               "isim": "ZAMAN HARİKA",
               "yas": 4,
-              "cinsiyet": "4y k k",
+              "cinsiyet": "4 y  kk",
               "irk": "İngiliz",
               "baba": "FATİH AĞA",
               "anne": "ALASKALI",
@@ -2916,14 +2936,14 @@
                 "K"
               ],
               "isYoungHorse": false,
-              "taktik_durumu": "TEK_OLCUM",
+              "taktik_durumu": "DEGISKEN",
               "kosu_stili": "Düzlük Sprinteri",
               "stil_ikon": "🚀",
               "stil_renk": "#a855f7",
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
               "agf_orani": 12,
-              "ganyan": "11.95",
+              "ganyan": "38.60",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Sentetik",
@@ -2939,43 +2959,58 @@
                 "d_200": "",
                 "durum_kodu": "Antalya Sentetik"
               },
-              "taktik_yorum": "Yalnızca 1 ölçümlü koşuda ara-pozisyonlar Düzlük Sprinteri stilini gösterdi. Taktik yön göstergesidir; tempo etkisi yarı ağırlıkla uygulanır. Kaynak: Accurace (resmî olmayan ölçüm).",
+              "taktik_yorum": "Son 8 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Düzlük Sprinteri (%41.7). Baskın taktik Düzlük Sprinteri kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
               "tempo_delta": 0,
               "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
               "sahip": "VEDAT ÇİÇEK",
               "antrenor": "V.AKBAŞ",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🏟️ Sentetik Pist Uyumlu (1 Koşuda 1 Tabela)",
-                "delta": 0,
-                "color": "#f3e5ab",
-                "desc": "Sentetik pist tecrübesi mevcut; koşu sınıfına göre performansını sahaya yansıtması beklenir.",
+                "badge": "🔥 SENTETİK PİST DENEYİMLİ (1G / 4T)",
+                "delta": 1,
+                "color": "#10b981",
+                "desc": "Sentetikte 10 koşuda 1G/4T elde etti; sentetik zemine ayak uyumu yüksektir.",
                 "dirtStats": {
-                  "runs": 0,
+                  "runs": 1,
                   "wins": 0,
                   "top4": 0
                 },
                 "synStats": {
-                  "runs": 1,
-                  "wins": 0,
-                  "top4": 1
+                  "runs": 10,
+                  "wins": 1,
+                  "top4": 4
                 },
                 "turfStats": {
-                  "runs": 0,
+                  "runs": 2,
                   "wins": 0,
-                  "top4": 0
+                  "top4": 2
                 }
               },
-              "sinif_analizi": null,
+              "sinif_analizi": {
+                "sinif_dususu": true,
+                "ust_grup_sayisi": 1,
+                "en_ust_grup": "KV-7",
+                "grup_tabela_sayisi": 1,
+                "class_bonus": 0,
+                "badge": "💎 ÜST GRUP TECRÜBELİ (KV-7 Koşmuş · Puan Nötr)",
+                "aciklama": "Safkan geçmişte 1 kez elit açık/grup (KV-7) koşularda boy göstermiştir (1 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+              },
               "anne_kardesleri": {
                 "score": 65,
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 58,
+              "speed_rating": 43,
               "jokey_kazanma_orani": 16.8,
               "jokey_tabela_orani": 48.6,
-              "antrenor_kazanma_orani": 9.6
+              "antrenor_kazanma_orani": 9.6,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 14,
@@ -3006,7 +3041,7 @@
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
               "agf_orani": 1,
-              "ganyan": "107.90",
+              "ganyan": "60.85",
               "son_galop": {
                 "tarih": "16.11.2026",
                 "pist": "Kum",
@@ -3094,8 +3129,8 @@
               "stil_renk": "#a855f7",
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
-              "agf_orani": 6,
-              "ganyan": "1.05",
+              "agf_orani": 7,
+              "ganyan": "3.65",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -3189,7 +3224,7 @@
               "Tek Doğal Lider (⚡)",
               "Takipçi Presçi (🏹)"
             ],
-            "senaryo_yorumu": "Belirgin kaçak yok; 4 presçi ve 1 orta grup safkan tempo dengesini koruyacak. Büyük bir erken hız çekişmesi beklenmiyor. Taktik kanıtı: 3 at tam (3+ ölçüm), 6 at sınırlı (1-2 ölçüm) ara-pozisyon verisine dayanıyor.",
+            "senaryo_yorumu": "Belirgin kaçak yok; 4 presçi ve 1 orta grup safkan tempo dengesini koruyacak. Büyük bir erken hız çekişmesi beklenmiyor. Taktik kanıtı: 4 at tam (3+ ölçüm), 5 at sınırlı (1-2 ölçüm) ara-pozisyon verisine dayanıyor.",
             "olasi_kacanlar": []
           },
           "atlar": [
@@ -3222,7 +3257,7 @@
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
               "agf_orani": 16,
-              "ganyan": "6.50",
+              "ganyan": "4.35",
               "son_galop": {
                 "tarih": "1.12.2026",
                 "pist": "Kum-İç",
@@ -3281,7 +3316,7 @@
               },
               "speed_rating": 98,
               "jokey_kazanma_orani": 5.7,
-              "jokey_tabela_orani": 22.5,
+              "jokey_tabela_orani": 22.3,
               "antrenor_kazanma_orani": 17.8,
               "wetTrack": {
                 "runs": 3,
@@ -3319,7 +3354,7 @@
               "stil_renk": "#a855f7",
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
-              "agf_orani": 5,
+              "agf_orani": null,
               "ganyan": "-",
               "son_galop": {
                 "tarih": "29.11.2026",
@@ -3407,8 +3442,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 27,
-              "ganyan": "4.10",
+              "agf_orani": 30,
+              "ganyan": "7.30",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum-İç",
@@ -3460,7 +3495,7 @@
               "speed_rating": 98,
               "jokey_kazanma_orani": 8,
               "jokey_tabela_orani": 28.2,
-              "antrenor_kazanma_orani": 7.7,
+              "antrenor_kazanma_orani": 7.5,
               "wetTrack": {
                 "runs": 3,
                 "wins": 2,
@@ -3473,7 +3508,7 @@
               "no": 4,
               "isim": "SİHİRLİ JOVANKA",
               "yas": 3,
-              "cinsiyet": "3y d  d",
+              "cinsiyet": "3 y  dd",
               "irk": "İngiliz",
               "baba": "GOOD CURRY",
               "anne": "VICTORY BLUES",
@@ -3491,14 +3526,14 @@
                 "SK"
               ],
               "isYoungHorse": false,
-              "taktik_durumu": "TEK_OLCUM",
+              "taktik_durumu": "GUNCEL",
               "kosu_stili": "Presçi",
               "stil_ikon": "🏹",
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 13,
-              "ganyan": "4.10",
+              "agf_orani": 14,
+              "ganyan": "3.05",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum-İç",
@@ -3514,26 +3549,26 @@
                 "d_200": "",
                 "durum_kodu": "Antalya Kum-İç"
               },
-              "taktik_yorum": "Yalnızca 1 ölçümlü koşuda ara-pozisyonlar Presçi stilini gösterdi. Taktik yön göstergesidir; tempo etkisi yarı ağırlıkla uygulanır. Kaynak: Accurace (resmî olmayan ölçüm).",
+              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 5 tanesinde (%66.7) yarış içi ara-pozisyon ölçümleri Presçi stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
               "tempo_delta": 1,
               "kulvar_yorumu": "Orta kulvar dengeli",
               "sahip": "SONGÜL YILDIRIM",
               "antrenor": "O.BOZYEL",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🏟️ Kaba Kum Deneyimli (1 Koşuda 1 Tabela)",
-                "delta": 0,
-                "color": "#f3e5ab",
-                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
+                "badge": "🔥 KABA KUM DENEYİMLİ (4G / 9T)",
+                "delta": 1,
+                "color": "#10b981",
+                "desc": "Kaba kumda 24 koşuda 4G/9T elde etti, zemin şartlarına aşinadır.",
                 "dirtStats": {
-                  "runs": 1,
-                  "wins": 0,
-                  "top4": 1
+                  "runs": 24,
+                  "wins": 4,
+                  "top4": 9
                 },
                 "synStats": {
-                  "runs": 0,
+                  "runs": 6,
                   "wins": 0,
-                  "top4": 0
+                  "top4": 1
                 },
                 "turfStats": {
                   "runs": 0,
@@ -3541,16 +3576,31 @@
                   "top4": 0
                 }
               },
-              "sinif_analizi": null,
+              "sinif_analizi": {
+                "sinif_dususu": true,
+                "ust_grup_sayisi": 1,
+                "en_ust_grup": "KV-7",
+                "grup_tabela_sayisi": 0,
+                "class_bonus": 0,
+                "badge": "💎 ÜST GRUP TECRÜBELİ (KV-7 Koşmuş · Puan Nötr)",
+                "aciklama": "Safkan geçmişte 1 kez elit açık/grup (KV-7) koşularda boy göstermiştir (0 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+              },
               "anne_kardesleri": {
                 "score": 65,
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 8.1,
-              "jokey_tabela_orani": 33,
-              "antrenor_kazanma_orani": 11.7
+              "jokey_kazanma_orani": 8.8,
+              "jokey_tabela_orani": 33.2,
+              "antrenor_kazanma_orani": 11.5,
+              "wetTrack": {
+                "runs": 5,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": true
+              }
             },
             {
               "no": 5,
@@ -3580,7 +3630,7 @@
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
               "agf_orani": 3,
-              "ganyan": "7.55",
+              "ganyan": "6.20",
               "son_galop": {
                 "tarih": "15.11.2026",
                 "pist": "Kum-İç",
@@ -3630,9 +3680,9 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 7.4,
-              "jokey_tabela_orani": 28.7,
-              "antrenor_kazanma_orani": 6.6,
+              "jokey_kazanma_orani": 7.3,
+              "jokey_tabela_orani": 28.1,
+              "antrenor_kazanma_orani": 6.7,
               "wetTrack": {
                 "runs": 3,
                 "wins": 0,
@@ -3670,7 +3720,7 @@
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
               "agf_orani": 2,
-              "ganyan": "22.75",
+              "ganyan": "18.20",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum-İç",
@@ -3728,8 +3778,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 57,
-              "jokey_kazanma_orani": 7.2,
-              "jokey_tabela_orani": 33.6,
+              "jokey_kazanma_orani": 7.1,
+              "jokey_tabela_orani": 33.3,
               "antrenor_kazanma_orani": 5,
               "wetTrack": {
                 "runs": 6,
@@ -3766,8 +3816,8 @@
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
-              "agf_orani": 21,
-              "ganyan": "4.10",
+              "agf_orani": 20,
+              "ganyan": "3.60",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum-İç",
@@ -3818,8 +3868,8 @@
               },
               "speed_rating": 98,
               "jokey_kazanma_orani": 14.5,
-              "jokey_tabela_orani": 43.5,
-              "antrenor_kazanma_orani": 12.5,
+              "jokey_tabela_orani": 43.4,
+              "antrenor_kazanma_orani": 12.4,
               "wetTrack": {
                 "runs": 5,
                 "wins": 0,
@@ -3856,7 +3906,7 @@
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
               "agf_orani": 8,
-              "ganyan": "4.10",
+              "ganyan": "6.40",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum-İç",
@@ -3949,8 +3999,8 @@
               "stil_renk": "#a855f7",
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
-              "agf_orani": 6,
-              "ganyan": "7.55",
+              "agf_orani": 5,
+              "ganyan": "11.35",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum-İç",
@@ -4069,8 +4119,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 33,
-              "ganyan": "15.00",
+              "agf_orani": 30,
+              "ganyan": "5.20",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum-İç",
@@ -4159,8 +4209,8 @@
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
-              "agf_orani": 3,
-              "ganyan": "15.00",
+              "agf_orani": 4,
+              "ganyan": "4.75",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -4211,7 +4261,7 @@
               },
               "speed_rating": 98,
               "jokey_kazanma_orani": 5.7,
-              "jokey_tabela_orani": 22.5,
+              "jokey_tabela_orani": 22.3,
               "antrenor_kazanma_orani": 11.8,
               "wetTrack": {
                 "runs": 1,
@@ -4249,8 +4299,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 26,
-              "ganyan": "6.15",
+              "agf_orani": 21,
+              "ganyan": "7.40",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum-İç",
@@ -4336,8 +4386,8 @@
               "stil_renk": "#38bdf8",
               "stil_bg": "rgba(56, 189, 248, 0.12)",
               "stil_border": "rgba(56, 189, 248, 0.35)",
-              "agf_orani": 33,
-              "ganyan": "1.05",
+              "agf_orani": 39,
+              "ganyan": "1.65",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum-İç",
@@ -4388,7 +4438,7 @@
               },
               "speed_rating": 56,
               "jokey_kazanma_orani": 14.5,
-              "jokey_tabela_orani": 43.5,
+              "jokey_tabela_orani": 43.4,
               "antrenor_kazanma_orani": 11.4,
               "wetTrack": {
                 "runs": 3,
@@ -4427,8 +4477,8 @@
               "stil_renk": "#38bdf8",
               "stil_bg": "rgba(56, 189, 248, 0.12)",
               "stil_border": "rgba(56, 189, 248, 0.35)",
-              "agf_orani": 5,
-              "ganyan": "15.00",
+              "agf_orani": 6,
+              "ganyan": "3.30",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum-İç",
@@ -4516,7 +4566,7 @@
               "Tek Doğal Lider (⚡)",
               "Takipçi Presçi (🏹)"
             ],
-            "senaryo_yorumu": "Yarışta #11 VENÜS YILDIZI tek doğal lider pozisyonundadır. Startla kafayı alıp kendi temposunu kabul ettirirse virajı avantajlı dönebilir. Arkada dengeli takip eden presçiler düzlüğe diri çıkacaktır. Taktik kanıtı: 6 at tam (3+ ölçüm), 2 at sınırlı (1-2 ölçüm) ara-pozisyon verisine dayanıyor.",
+            "senaryo_yorumu": "Yarışta #11 VENÜS YILDIZI tek doğal lider pozisyonundadır. Startla kafayı alıp kendi temposunu kabul ettirirse virajı avantajlı dönebilir. Arkada dengeli takip eden presçiler düzlüğe diri çıkacaktır. Taktik kanıtı: 5 at tam (3+ ölçüm), 3 at sınırlı (1-2 ölçüm) ara-pozisyon verisine dayanıyor.",
             "olasi_kacanlar": [
               {
                 "no": 11,
@@ -4554,7 +4604,7 @@
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
               "agf_orani": 2,
-              "ganyan": "1.80",
+              "ganyan": "12.10",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum-İç",
@@ -4643,8 +4693,8 @@
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
-              "agf_orani": 6,
-              "ganyan": "12.60",
+              "agf_orani": 5,
+              "ganyan": "5.50",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -4700,9 +4750,9 @@
                 "badge": "⭐ Tabela Gören Kardeşler (Anne Kardeşleri: TANJU BEY (2 Galibiyet / 25 Koşu))"
               },
               "speed_rating": 39,
-              "jokey_kazanma_orani": 10.3,
-              "jokey_tabela_orani": 26.7,
-              "antrenor_kazanma_orani": 14.5,
+              "jokey_kazanma_orani": 10.2,
+              "jokey_tabela_orani": 26.5,
+              "antrenor_kazanma_orani": 13.4,
               "wetTrack": {
                 "runs": 1,
                 "wins": 0,
@@ -4738,8 +4788,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 3,
-              "ganyan": "63.00",
+              "agf_orani": 2,
+              "ganyan": "43.90",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum-İç",
@@ -4789,8 +4839,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 38,
-              "jokey_kazanma_orani": 8.1,
-              "jokey_tabela_orani": 33,
+              "jokey_kazanma_orani": 8.8,
+              "jokey_tabela_orani": 33.2,
               "antrenor_kazanma_orani": 19,
               "wetTrack": {
                 "runs": 1,
@@ -4828,7 +4878,7 @@
               "stil_bg": "#38bdf81f",
               "stil_border": "#38bdf859",
               "agf_orani": 3,
-              "ganyan": "63.00",
+              "ganyan": "1.15",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum-İç",
@@ -4879,7 +4929,7 @@
               },
               "speed_rating": 35,
               "jokey_kazanma_orani": 14.5,
-              "jokey_tabela_orani": 43.5,
+              "jokey_tabela_orani": 43.4,
               "antrenor_kazanma_orani": 9.6
             },
             {
@@ -4908,8 +4958,8 @@
               "stil_renk": "#a855f7",
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
-              "agf_orani": 75,
-              "ganyan": "2.50",
+              "agf_orani": 77,
+              "ganyan": "8.70",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum-İç",
@@ -4961,7 +5011,7 @@
               "speed_rating": 50,
               "jokey_kazanma_orani": 16.1,
               "jokey_tabela_orani": 45.4,
-              "antrenor_kazanma_orani": 8.3
+              "antrenor_kazanma_orani": 13.2
             },
             {
               "no": 6,
@@ -4991,7 +5041,7 @@
               "stil_bg": "rgba(56, 189, 248, 0.12)",
               "stil_border": "rgba(56, 189, 248, 0.35)",
               "agf_orani": 2,
-              "ganyan": "12.60",
+              "ganyan": "87.85",
               "son_galop": {
                 "tarih": "25.10.2026",
                 "pist": "Kum",
@@ -5056,7 +5106,7 @@
               "no": 7,
               "isim": "İNEGÖL",
               "yas": 3,
-              "cinsiyet": "3y k  d",
+              "cinsiyet": "3 y  kd",
               "irk": "İngiliz",
               "baba": "GÜRSU",
               "anne": "ÖZGÖKÇE",
@@ -5079,7 +5129,7 @@
               "stil_bg": "#38bdf81f",
               "stil_border": "#38bdf859",
               "agf_orani": 6,
-              "ganyan": "10.50",
+              "ganyan": "27.95",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum-İç",
@@ -5112,12 +5162,12 @@
                   "top4": 0
                 },
                 "synStats": {
-                  "runs": 0,
+                  "runs": 1,
                   "wins": 0,
                   "top4": 0
                 },
                 "turfStats": {
-                  "runs": 0,
+                  "runs": 1,
                   "wins": 0,
                   "top4": 0
                 }
@@ -5128,9 +5178,17 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "jokey_kazanma_orani": 8,
-              "jokey_tabela_orani": 29.6,
-              "antrenor_kazanma_orani": 10
+              "speed_rating": 44,
+              "jokey_kazanma_orani": 7.9,
+              "jokey_tabela_orani": 29.5,
+              "antrenor_kazanma_orani": 10,
+              "wetTrack": {
+                "runs": 1,
+                "wins": 0,
+                "top3": 0,
+                "isMudMonster": false,
+                "isMudHater": false
+              }
             },
             {
               "no": 8,
@@ -5162,7 +5220,7 @@
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
               "agf_orani": null,
-              "ganyan": "12.60",
+              "ganyan": "263.60",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum-İç",
@@ -5212,9 +5270,9 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 35,
-              "jokey_kazanma_orani": 10.9,
-              "jokey_tabela_orani": 34.3,
-              "antrenor_kazanma_orani": 12.5,
+              "jokey_kazanma_orani": 11.1,
+              "jokey_tabela_orani": 34.4,
+              "antrenor_kazanma_orani": 12.4,
               "wetTrack": {
                 "runs": 1,
                 "wins": 0,
@@ -5251,8 +5309,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 2,
-              "ganyan": "12.60",
+              "agf_orani": 1,
+              "ganyan": "12.10",
               "son_galop": {
                 "tarih": "18.10.2026",
                 "pist": "Kum-İç",
@@ -5302,9 +5360,9 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 38,
-              "jokey_kazanma_orani": 7.4,
-              "jokey_tabela_orani": 28.7,
-              "antrenor_kazanma_orani": 6.6
+              "jokey_kazanma_orani": 7.3,
+              "jokey_tabela_orani": 28.1,
+              "antrenor_kazanma_orani": 6.7
             },
             {
               "no": 10,
@@ -5333,7 +5391,7 @@
               "stil_bg": "#38bdf81f",
               "stil_border": "#38bdf859",
               "agf_orani": 1,
-              "ganyan": "10.50",
+              "ganyan": "27.95",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -5414,7 +5472,7 @@
               "stil_bg": "#eab3081f",
               "stil_border": "#eab30859",
               "agf_orani": null,
-              "ganyan": "63.00",
+              "ganyan": "38.40",
               "son_galop": {
                 "tarih": "3.12.2026",
                 "pist": "Kum-İç",
@@ -5464,15 +5522,15 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 35,
-              "jokey_kazanma_orani": 13.9,
-              "jokey_tabela_orani": 30.6,
-              "antrenor_kazanma_orani": 13.5
+              "jokey_kazanma_orani": 17.5,
+              "jokey_tabela_orani": 37.5,
+              "antrenor_kazanma_orani": 13.3
             },
             {
               "no": 12,
               "isim": "YAĞMUR ECE",
               "yas": 3,
-              "cinsiyet": "3 y  kd",
+              "cinsiyet": "3y k  d",
               "irk": "İngiliz",
               "baba": "FATİH AĞA",
               "anne": "ÇILGINMATRA",
@@ -5489,14 +5547,14 @@
                 "SK"
               ],
               "isYoungHorse": false,
-              "taktik_durumu": "GUNCEL",
+              "taktik_durumu": "DEGISKEN",
               "kosu_stili": "Orta Grup",
               "stil_ikon": "🛡️",
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
               "agf_orani": null,
-              "ganyan": "63.00",
+              "ganyan": "65.90",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum-İç",
@@ -5512,24 +5570,24 @@
                 "d_200": "",
                 "durum_kodu": "Antalya Kum-İç"
               },
-              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 6 tanesinde (%86.1) yarış içi ara-pozisyon ölçümleri Orta Grup stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
+              "taktik_yorum": "Geçmiş ara-pozisyon ölçümü olmadığı için dengeli 'Orta Grup' taktiği atandı.",
               "tempo_delta": 0,
               "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
               "sahip": "KADİR ŞİMŞEK",
               "antrenor": "K.KORKMAZ",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🏟️ Kaba Kum Deneyimli (8 Koşuda 1 Tabela)",
+                "badge": "🏟️ Kaba Kum Deneyimli (Dengeli Hat)",
                 "delta": 0,
                 "color": "#f3e5ab",
                 "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
                 "dirtStats": {
-                  "runs": 8,
+                  "runs": 0,
                   "wins": 0,
-                  "top4": 1
+                  "top4": 0
                 },
                 "synStats": {
-                  "runs": 3,
+                  "runs": 0,
                   "wins": 0,
                   "top4": 0
                 },
@@ -5545,10 +5603,9 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 35,
               "jokey_kazanma_orani": 7.1,
               "jokey_tabela_orani": 21.4,
-              "antrenor_kazanma_orani": 12.5
+              "antrenor_kazanma_orani": 12.4
             }
           ]
         },
@@ -5572,12 +5629,12 @@
             "tempo_kodu": "COK_HIZLI",
             "tempo_skoru": 99,
             "liderlik_baskisi_sayisi": 2,
-            "on_grup_baskisi_sayisi": 6,
+            "on_grup_baskisi_sayisi": 5,
             "avantajli_stiller": [
               "Pusu Presçisi (🏹), Sabırlı Orta Grup (🛡️)",
               "Sprinter (🚀)"
             ],
-            "senaryo_yorumu": "Önde liderlik mücadelesine girişecek 2 kaçak safkan (#11 FATİHİNASLANI, #15 YAĞIZSOY) ve arkalarında 6 presçi bulunuyor. Erken temponun ilk metrelerden itibaren çok süratli olması ve ön grubun yıpranması beklenir. Öndeki kapışmaya girmeden pusuda bekleyen Presçiler (3.-4. sıra) ve sabırlı Orta Grup safkanları viraj çıkışında büyük avantaja sahiptir. Taktik kanıtı: 10 at tam (3+ ölçüm), 8 at sınırlı (1-2 ölçüm) ara-pozisyon verisine dayanıyor.",
+            "senaryo_yorumu": "Önde liderlik mücadelesine girişecek 2 kaçak safkan (#11 FATİHİNASLANI, #15 YAĞIZSOY) ve arkalarında 5 presçi bulunuyor. Erken temponun ilk metrelerden itibaren çok süratli olması ve ön grubun yıpranması beklenir. Öndeki kapışmaya girmeden pusuda bekleyen Presçiler (3.-4. sıra) ve sabırlı Orta Grup safkanları viraj çıkışında büyük avantaja sahiptir. Taktik kanıtı: 12 at tam (3+ ölçüm), 6 at sınırlı (1-2 ölçüm) ara-pozisyon verisine dayanıyor.",
             "olasi_kacanlar": [
               {
                 "no": 11,
@@ -5620,8 +5677,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 11,
-              "ganyan": "14.55",
+              "agf_orani": 12,
+              "ganyan": "9.25",
               "son_galop": {
                 "tarih": "16.11.2026",
                 "pist": "Kum",
@@ -5671,8 +5728,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 35,
-              "jokey_kazanma_orani": 8,
-              "jokey_tabela_orani": 29.6,
+              "jokey_kazanma_orani": 7.9,
+              "jokey_tabela_orani": 29.5,
               "antrenor_kazanma_orani": 10,
               "wetTrack": {
                 "runs": 3,
@@ -5686,7 +5743,7 @@
               "no": 2,
               "isim": "ALAZVUR",
               "yas": 3,
-              "cinsiyet": "3 y  ke",
+              "cinsiyet": "3y k  e",
               "irk": "İngiliz",
               "baba": "MADRABAZ",
               "anne": "MEVHİBE",
@@ -5705,13 +5762,13 @@
               ],
               "isYoungHorse": false,
               "taktik_durumu": "DEGISKEN",
-              "kosu_stili": "Presçi",
-              "stil_ikon": "🏹",
-              "stil_renk": "#f97316",
-              "stil_bg": "#f973161f",
-              "stil_border": "#f9731659",
-              "agf_orani": 9,
-              "ganyan": "14.55",
+              "kosu_stili": "Orta Grup",
+              "stil_ikon": "🛡️",
+              "stil_renk": "#3b82f6",
+              "stil_bg": "#3b82f61f",
+              "stil_border": "#3b82f659",
+              "agf_orani": 8,
+              "ganyan": "4.25",
               "son_galop": {
                 "tarih": "1.12.2026",
                 "pist": "Kum-İç",
@@ -5727,31 +5784,31 @@
                 "d_200": "",
                 "durum_kodu": "Antalya Kum-İç"
               },
-              "taktik_yorum": "Son 7 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Presçi (%53.6). Baskın taktik Presçi kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
+              "taktik_yorum": "Geçmiş ara-pozisyon ölçümü olmadığı için dengeli 'Orta Grup' taktiği atandı.",
               "tempo_delta": 1,
               "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
               "sahip": "İBRAHİM HALİL ASLAN",
               "antrenor": "O.BOZYEL",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🔥 SENTETİK PİST DENEYİMLİ (0G / 2T)",
-                "delta": 1,
-                "color": "#10b981",
-                "desc": "Sentetikte 3 koşuda 0G/2T elde etti; sentetik zemine ayak uyumu yüksektir.",
+                "badge": "🏟️ Sentetik Pist Uyumlu (Dengeli Hat)",
+                "delta": 0,
+                "color": "#f3e5ab",
+                "desc": "Sentetik pist tecrübesi mevcut; koşu sınıfına göre performansını sahaya yansıtması beklenir.",
                 "dirtStats": {
-                  "runs": 3,
+                  "runs": 0,
                   "wins": 0,
                   "top4": 0
                 },
                 "synStats": {
-                  "runs": 3,
+                  "runs": 0,
                   "wins": 0,
-                  "top4": 2
+                  "top4": 0
                 },
                 "turfStats": {
-                  "runs": 5,
-                  "wins": 2,
-                  "top4": 3
+                  "runs": 0,
+                  "wins": 0,
+                  "top4": 0
                 }
               },
               "sinif_analizi": null,
@@ -5760,17 +5817,9 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 69,
-              "jokey_kazanma_orani": 8.1,
-              "jokey_tabela_orani": 33,
-              "antrenor_kazanma_orani": 11.7,
-              "wetTrack": {
-                "runs": 1,
-                "wins": 0,
-                "top3": 1,
-                "isMudMonster": false,
-                "isMudHater": false
-              }
+              "jokey_kazanma_orani": 8.8,
+              "jokey_tabela_orani": 33.2,
+              "antrenor_kazanma_orani": 11.5
             },
             {
               "no": 3,
@@ -5801,7 +5850,7 @@
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
               "agf_orani": 26,
-              "ganyan": "8.05",
+              "ganyan": "20.65",
               "son_galop": {
                 "tarih": "1.12.2026",
                 "pist": "Kum-İç",
@@ -5859,7 +5908,7 @@
               "no": 4,
               "isim": "AL ZEYNO",
               "yas": 3,
-              "cinsiyet": "3y a  d",
+              "cinsiyet": "3 y  ad",
               "irk": "Arap",
               "baba": "SABRİNİN ATI",
               "anne": "SİVASLIKIZI",
@@ -5877,14 +5926,14 @@
                 "SK"
               ],
               "isYoungHorse": false,
-              "taktik_durumu": "DEGISKEN",
+              "taktik_durumu": "GUNCEL",
               "kosu_stili": "Orta Grup",
               "stil_ikon": "🛡️",
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
-              "agf_orani": 5,
-              "ganyan": "14.55",
+              "agf_orani": 6,
+              "ganyan": "5.75",
               "son_galop": {
                 "tarih": "16.08.2026",
                 "pist": "Kum-İç",
@@ -5900,7 +5949,7 @@
                 "d_200": "",
                 "durum_kodu": "Ankara Kum-İç"
               },
-              "taktik_yorum": "Geçmiş ara-pozisyon ölçümü olmadığı için dengeli 'Orta Grup' taktiği atandı.",
+              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 6 tanesinde (%75.0) yarış içi ara-pozisyon ölçümleri Orta Grup stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
               "tempo_delta": 1,
               "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
               "sahip": "MEHMET CAMUZ",
@@ -5922,9 +5971,9 @@
                   "top4": 0
                 },
                 "turfStats": {
-                  "runs": 0,
-                  "wins": 0,
-                  "top4": 0
+                  "runs": 11,
+                  "wins": 1,
+                  "top4": 6
                 }
               },
               "sinif_analizi": null,
@@ -5933,9 +5982,17 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "jokey_kazanma_orani": 7.9,
-              "jokey_tabela_orani": 31.2,
-              "antrenor_kazanma_orani": 12.1
+              "speed_rating": 46,
+              "jokey_kazanma_orani": 8,
+              "jokey_tabela_orani": 31.4,
+              "antrenor_kazanma_orani": 12.1,
+              "wetTrack": {
+                "runs": 6,
+                "wins": 1,
+                "top3": 3,
+                "isMudMonster": true,
+                "isMudHater": false
+              }
             },
             {
               "no": 5,
@@ -5963,8 +6020,8 @@
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
-              "agf_orani": 7,
-              "ganyan": "8.05",
+              "agf_orani": 6,
+              "ganyan": "9.45",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -6021,8 +6078,8 @@
               },
               "speed_rating": 42,
               "jokey_kazanma_orani": 14.5,
-              "jokey_tabela_orani": 43.5,
-              "antrenor_kazanma_orani": 14.5,
+              "jokey_tabela_orani": 43.4,
+              "antrenor_kazanma_orani": 13.4,
               "wetTrack": {
                 "runs": 4,
                 "wins": 0,
@@ -6035,7 +6092,7 @@
               "no": 6,
               "isim": "YÜCEALP",
               "yas": 3,
-              "cinsiyet": "3y a  e",
+              "cinsiyet": "3 y  ae",
               "irk": "Arap",
               "baba": "SERDÜMEN",
               "anne": "ÖZBEYZA",
@@ -6057,8 +6114,8 @@
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
-              "agf_orani": 9,
-              "ganyan": "14.55",
+              "agf_orani": 11,
+              "ganyan": "16.45",
               "son_galop": {
                 "tarih": "28.11.2026",
                 "pist": "Kum",
@@ -6074,15 +6131,15 @@
                 "d_200": "",
                 "durum_kodu": "Ankara Kum"
               },
-              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 5 tanesinde (%66.7) yarış içi ara-pozisyon ölçümleri Orta Grup stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
+              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 5 tanesinde (%52.8) yarış içi ara-pozisyon ölçümleri Orta Grup stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
               "tempo_delta": 1,
               "kulvar_yorumu": "Bariyer dibi avantajlı (Erken yer tutma kolaylığı)",
               "sahip": "SEMİH KATI",
               "antrenor": "M.DOLAK",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🏟️ Sentetik Pist Uyumlu (4 Koşuda 1 Tabela)",
-                "delta": 0,
+                "badge": "🏟️ Sentetik Pist Uyumlu (5 Koşuda 2 Tabela)",
+                "delta": 1,
                 "color": "#f3e5ab",
                 "desc": "Sentetik pist tecrübesi mevcut; koşu sınıfına göre performansını sahaya yansıtması beklenir.",
                 "dirtStats": {
@@ -6091,9 +6148,9 @@
                   "top4": 0
                 },
                 "synStats": {
-                  "runs": 4,
+                  "runs": 5,
                   "wins": 0,
-                  "top4": 1
+                  "top4": 2
                 },
                 "turfStats": {
                   "runs": 9,
@@ -6113,7 +6170,7 @@
                 "text": "Anne Kardeşleri: SERPENÇE (2 Galibiyet / 36 Koşu)",
                 "badge": "⭐ Tabela Gören Kardeşler (Anne Kardeşleri: SERPENÇE (2 Galibiyet / 36 Koşu))"
               },
-              "speed_rating": 51,
+              "speed_rating": 55,
               "jokey_kazanma_orani": 16.8,
               "jokey_tabela_orani": 48.6,
               "antrenor_kazanma_orani": 11.8,
@@ -6154,7 +6211,7 @@
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
               "agf_orani": 3,
-              "ganyan": "7.25",
+              "ganyan": "6.95",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum-İç",
@@ -6242,7 +6299,7 @@
               "stil_bg": "rgba(56, 189, 248, 0.12)",
               "stil_border": "rgba(56, 189, 248, 0.35)",
               "agf_orani": 5,
-              "ganyan": "14.55",
+              "ganyan": "30.80",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum-İç",
@@ -6292,8 +6349,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 45,
-              "jokey_kazanma_orani": 7.2,
-              "jokey_tabela_orani": 33.6,
+              "jokey_kazanma_orani": 7.1,
+              "jokey_tabela_orani": 33.3,
               "antrenor_kazanma_orani": 14
             },
             {
@@ -6324,7 +6381,7 @@
               "stil_bg": "rgba(56, 189, 248, 0.12)",
               "stil_border": "rgba(56, 189, 248, 0.35)",
               "agf_orani": 6,
-              "ganyan": "7.25",
+              "ganyan": "6.95",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum-İç",
@@ -6373,7 +6430,7 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 58,
+              "speed_rating": 59,
               "jokey_kazanma_orani": 5.6,
               "jokey_tabela_orani": 20.4,
               "antrenor_kazanma_orani": 5.9
@@ -6407,7 +6464,7 @@
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
               "agf_orani": 4,
-              "ganyan": "72.80",
+              "ganyan": "30.80",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Sentetik",
@@ -6466,7 +6523,7 @@
               },
               "speed_rating": 55,
               "jokey_kazanma_orani": 5.7,
-              "jokey_tabela_orani": 22.5,
+              "jokey_tabela_orani": 22.3,
               "antrenor_kazanma_orani": 9.1,
               "wetTrack": {
                 "runs": 4,
@@ -6480,7 +6537,7 @@
               "no": 11,
               "isim": "FATİHİNASLANI",
               "yas": 3,
-              "cinsiyet": "3y a  e",
+              "cinsiyet": "3 y  ae",
               "irk": "Arap",
               "baba": "BALALAYKA",
               "anne": "ELENAZ",
@@ -6498,14 +6555,14 @@
                 "GKR"
               ],
               "isYoungHorse": false,
-              "taktik_durumu": "TEK_OLCUM",
+              "taktik_durumu": "GUNCEL",
               "kosu_stili": "Kaçak / Lider",
               "stil_ikon": "⚡",
               "stil_renk": "#eab308",
               "stil_bg": "#eab3081f",
               "stil_border": "#eab30859",
               "agf_orani": 2,
-              "ganyan": "72.80",
+              "ganyan": "12.25",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum-İç",
@@ -6521,15 +6578,15 @@
                 "d_200": "",
                 "durum_kodu": "Antalya Kum-İç"
               },
-              "taktik_yorum": "Yalnızca 1 ölçümlü koşuda ara-pozisyonlar Kaçak / Lider stilini gösterdi. Taktik yön göstergesidir; tempo etkisi yarı ağırlıkla uygulanır. Kaynak: Accurace (resmî olmayan ölçüm).",
-              "tempo_delta": -1,
+              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 6 tanesinde (%80.6) yarış içi ara-pozisyon ölçümleri Kaçak / Lider stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
+              "tempo_delta": -2,
               "kulvar_yorumu": "⚠️ Dış Kulvar Riski (Kafayı almak için viraja kadar fazladan enerji sarfiyatı)",
               "sahip": "MÜSLÜM BAKAY",
               "antrenor": "M.KANAT",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🏟️ Sentetik Pist Uyumlu (1 Koşuda 0 Tabela)",
-                "delta": 0,
+                "badge": "🏟️ Sentetik Pist Uyumlu (7 Koşuda 2 Tabela)",
+                "delta": 1,
                 "color": "#f3e5ab",
                 "desc": "Sentetik pist tecrübesi mevcut; koşu sınıfına göre performansını sahaya yansıtması beklenir.",
                 "dirtStats": {
@@ -6538,14 +6595,14 @@
                   "top4": 0
                 },
                 "synStats": {
-                  "runs": 1,
+                  "runs": 7,
                   "wins": 0,
-                  "top4": 0
+                  "top4": 2
                 },
                 "turfStats": {
-                  "runs": 0,
-                  "wins": 0,
-                  "top4": 0
+                  "runs": 3,
+                  "wins": 1,
+                  "top4": 2
                 }
               },
               "sinif_analizi": null,
@@ -6554,10 +6611,10 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 47,
-              "jokey_kazanma_orani": 10.3,
-              "jokey_tabela_orani": 26.7,
-              "antrenor_kazanma_orani": 9.6
+              "speed_rating": 55,
+              "jokey_kazanma_orani": 10.2,
+              "jokey_tabela_orani": 26.5,
+              "antrenor_kazanma_orani": 9.3
             },
             {
               "no": 12,
@@ -6586,8 +6643,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 2,
-              "ganyan": "14.55",
+              "agf_orani": 1,
+              "ganyan": "21.60",
               "son_galop": {
                 "tarih": "14.11.2026",
                 "pist": "Kum-İç",
@@ -6652,7 +6709,7 @@
               "no": 13,
               "isim": "KAYANİLİM",
               "yas": 3,
-              "cinsiyet": "3y d  d",
+              "cinsiyet": "3 y  dd",
               "irk": "İngiliz",
               "baba": "GÜMBÜRGÜMBÜR",
               "anne": "NİLİM",
@@ -6673,7 +6730,7 @@
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
               "agf_orani": 3,
-              "ganyan": "14.55",
+              "ganyan": "39.10",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum-İç",
@@ -6696,19 +6753,19 @@
               "antrenor": "A.SEYFİ",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "⚠️ SENTETİKTE İLK KEZ: Kaba Kum Formu Var",
-                "delta": -1,
-                "color": "#f59e0b",
-                "desc": "Kariyerindeki 11 koşunun tamamını Kaba Kumda koştu; sentetik pistin yapısına ilk kez çıkıyor, hafif adaptasyon payı ayrıldı.",
+                "badge": "⚖️ ÇİFT PİST UYUMLU (Kum & Sentetik Formu Yüksek)",
+                "delta": 1,
+                "color": "#34d399",
+                "desc": "Her iki zeminde de tabela ve galibiyet tecrübesi bulunuyor, sentetik zemine sorunsuz uyum sağlar.",
                 "dirtStats": {
                   "runs": 11,
                   "wins": 0,
                   "top4": 2
                 },
                 "synStats": {
-                  "runs": 0,
-                  "wins": 0,
-                  "top4": 0
+                  "runs": 1,
+                  "wins": 1,
+                  "top4": 1
                 },
                 "turfStats": {
                   "runs": 2,
@@ -6728,10 +6785,10 @@
                 "text": "Anne Kardeşleri: CEKU BALIM (0 Koşu tecrübesi)",
                 "badge": ""
               },
-              "speed_rating": 48,
-              "jokey_kazanma_orani": 13.9,
-              "jokey_tabela_orani": 30.6,
-              "antrenor_kazanma_orani": 8.3,
+              "speed_rating": 46,
+              "jokey_kazanma_orani": 17.5,
+              "jokey_tabela_orani": 37.5,
+              "antrenor_kazanma_orani": 13.2,
               "wetTrack": {
                 "runs": 2,
                 "wins": 0,
@@ -6768,8 +6825,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 2,
-              "ganyan": "72.80",
+              "agf_orani": 1,
+              "ganyan": "10.85",
               "son_galop": {
                 "tarih": "26.11.2026",
                 "pist": "Kum-İç",
@@ -6857,8 +6914,8 @@
               "stil_renk": "#eab308",
               "stil_bg": "#eab3081f",
               "stil_border": "#eab30859",
-              "agf_orani": 2,
-              "ganyan": "14.55",
+              "agf_orani": 1,
+              "ganyan": "21.60",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum-İç",
@@ -6910,7 +6967,7 @@
               "speed_rating": 40,
               "jokey_kazanma_orani": 11.4,
               "jokey_tabela_orani": 27.7,
-              "antrenor_kazanma_orani": 13.5,
+              "antrenor_kazanma_orani": 13.3,
               "wetTrack": {
                 "runs": 3,
                 "wins": 0,
@@ -6947,7 +7004,7 @@
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
               "agf_orani": 3,
-              "ganyan": "2.25",
+              "ganyan": "6.20",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum-İç",
@@ -7003,8 +7060,8 @@
                 "badge": "⭐ Tabela Gören Kardeşler (Anne Kardeşleri: SANATKAR (3 Galibiyet / 15 Koşu))"
               },
               "speed_rating": 41,
-              "jokey_kazanma_orani": 7.4,
-              "jokey_tabela_orani": 28.7,
+              "jokey_kazanma_orani": 7.3,
+              "jokey_tabela_orani": 28.1,
               "antrenor_kazanma_orani": 12.1,
               "wetTrack": {
                 "runs": 1,
@@ -7018,7 +7075,7 @@
               "no": 17,
               "isim": "GÖKKILIÇ",
               "yas": 3,
-              "cinsiyet": "3y k  e",
+              "cinsiyet": "3 y  ke",
               "irk": "İngiliz",
               "baba": "KAFKAS ŞAHI",
               "anne": "SAFSU",
@@ -7041,8 +7098,8 @@
               "stil_renk": "#a855f7",
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
-              "agf_orani": 1,
-              "ganyan": "2.25",
+              "agf_orani": null,
+              "ganyan": "6.20",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum-İç",
@@ -7058,7 +7115,7 @@
                 "d_200": "",
                 "durum_kodu": "Antalya Kum-İç"
               },
-              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 4 tanesinde (%72.2) yarış içi ara-pozisyon ölçümleri Düzlük Sprinteri stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
+              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 5 tanesinde (%83.3) yarış içi ara-pozisyon ölçümleri Düzlük Sprinteri stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
               "tempo_delta": 2,
               "kulvar_yorumu": "Orta kulvar dengeli",
               "sahip": "KAYA KAYA",
@@ -7070,7 +7127,7 @@
                 "color": "#f3e5ab",
                 "desc": "Sentetik pist tecrübesi mevcut; koşu sınıfına göre performansını sahaya yansıtması beklenir.",
                 "dirtStats": {
-                  "runs": 5,
+                  "runs": 6,
                   "wins": 1,
                   "top4": 1
                 },
@@ -7091,10 +7148,10 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 40,
+              "speed_rating": 38,
               "jokey_kazanma_orani": 15,
               "jokey_tabela_orani": 28.3,
-              "antrenor_kazanma_orani": 11.7,
+              "antrenor_kazanma_orani": 11.5,
               "wetTrack": {
                 "runs": 1,
                 "wins": 1,
@@ -7131,7 +7188,7 @@
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
               "agf_orani": null,
-              "ganyan": "72.80",
+              "ganyan": "24.95",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Sentetik",
@@ -7275,8 +7332,8 @@
               "stil_renk": "#38bdf8",
               "stil_bg": "rgba(56, 189, 248, 0.12)",
               "stil_border": "rgba(56, 189, 248, 0.35)",
-              "agf_orani": 15,
-              "ganyan": "26.05",
+              "agf_orani": 7,
+              "ganyan": "1.50",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -7370,8 +7427,8 @@
               "stil_renk": "#38bdf8",
               "stil_bg": "#38bdf81f",
               "stil_border": "#38bdf859",
-              "agf_orani": 2,
-              "ganyan": "26.05",
+              "agf_orani": 5,
+              "ganyan": "34.65",
               "son_galop": {
                 "tarih": "3.12.2026",
                 "pist": "Kum",
@@ -7452,8 +7509,8 @@
               "stil_renk": "#38bdf8",
               "stil_bg": "#38bdf81f",
               "stil_border": "#38bdf859",
-              "agf_orani": 18,
-              "ganyan": "26.05",
+              "agf_orani": 15,
+              "ganyan": "78.60",
               "son_galop": {
                 "tarih": "1.12.2026",
                 "pist": "Kum",
@@ -7535,8 +7592,8 @@
               "stil_renk": "#38bdf8",
               "stil_bg": "#38bdf81f",
               "stil_border": "#38bdf859",
-              "agf_orani": 15,
-              "ganyan": "999.99",
+              "agf_orani": 8,
+              "ganyan": "294.85",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum",
@@ -7618,8 +7675,8 @@
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
-              "agf_orani": 10,
-              "ganyan": "1.05",
+              "agf_orani": 49,
+              "ganyan": "1.65",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum",
@@ -7708,8 +7765,8 @@
               "stil_renk": "#38bdf8",
               "stil_bg": "#38bdf81f",
               "stil_border": "#38bdf859",
-              "agf_orani": 10,
-              "ganyan": "999.99",
+              "agf_orani": 1,
+              "ganyan": "29.45",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -7791,8 +7848,8 @@
               "stil_renk": "#38bdf8",
               "stil_bg": "rgba(56, 189, 248, 0.12)",
               "stil_border": "rgba(56, 189, 248, 0.35)",
-              "agf_orani": 17,
-              "ganyan": "26.05",
+              "agf_orani": 9,
+              "ganyan": "18.10",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum",
@@ -7842,7 +7899,7 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 19.2,
+              "jokey_kazanma_orani": 19.1,
               "jokey_tabela_orani": 50.4,
               "antrenor_kazanma_orani": 8.1
             },
@@ -7873,8 +7930,8 @@
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
-              "agf_orani": 15,
-              "ganyan": "26.05",
+              "agf_orani": 7,
+              "ganyan": "20.30",
               "son_galop": {
                 "tarih": "",
                 "pist": "",
@@ -7924,8 +7981,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 11.9,
-              "jokey_tabela_orani": 35.3,
+              "jokey_kazanma_orani": 11.8,
+              "jokey_tabela_orani": 35.2,
               "antrenor_kazanma_orani": 3.6
             }
           ]
@@ -7986,8 +8043,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 9,
-              "ganyan": "4.90",
+              "agf_orani": 44,
+              "ganyan": "1.20",
               "son_galop": {
                 "tarih": "31.10.2026",
                 "pist": "Kum",
@@ -8043,7 +8100,7 @@
                 "badge": ""
               },
               "speed_rating": 69,
-              "jokey_kazanma_orani": 19.2,
+              "jokey_kazanma_orani": 19.1,
               "jokey_tabela_orani": 50.4,
               "antrenor_kazanma_orani": 9.9,
               "wetTrack": {
@@ -8083,7 +8140,7 @@
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
               "agf_orani": 13,
-              "ganyan": "4.90",
+              "ganyan": "11.10",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum",
@@ -8170,8 +8227,8 @@
               "stil_renk": "#a855f7",
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
-              "agf_orani": 11,
-              "ganyan": "4.90",
+              "agf_orani": 2,
+              "ganyan": "108.50",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum",
@@ -8229,7 +8286,7 @@
               "speed_rating": 43,
               "jokey_kazanma_orani": 6.4,
               "jokey_tabela_orani": 25.4,
-              "antrenor_kazanma_orani": 17.1,
+              "antrenor_kazanma_orani": 16.9,
               "wetTrack": {
                 "runs": 9,
                 "wins": 0,
@@ -8265,8 +8322,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 11,
-              "ganyan": "999.99",
+              "agf_orani": 3,
+              "ganyan": "8.65",
               "son_galop": {
                 "tarih": "",
                 "pist": "",
@@ -8316,8 +8373,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 37,
-              "jokey_kazanma_orani": 10.3,
-              "jokey_tabela_orani": 34,
+              "jokey_kazanma_orani": 10.5,
+              "jokey_tabela_orani": 34.4,
               "antrenor_kazanma_orani": 6.7,
               "wetTrack": {
                 "runs": 3,
@@ -8355,8 +8412,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 27,
-              "ganyan": "4.90",
+              "agf_orani": 24,
+              "ganyan": "8.15",
               "son_galop": {
                 "tarih": "25.11.2026",
                 "pist": "Kum",
@@ -8451,8 +8508,8 @@
               "stil_renk": "#a855f7",
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
-              "agf_orani": 1,
-              "ganyan": "4.90",
+              "agf_orani": 2,
+              "ganyan": "9.00",
               "son_galop": {
                 "tarih": "28.11.2026",
                 "pist": "Kum-İç",
@@ -8517,7 +8574,7 @@
               "no": 7,
               "isim": "GÜRLER EFE",
               "yas": 4,
-              "cinsiyet": "4y d  a",
+              "cinsiyet": "4 y  d a",
               "irk": "Arap",
               "baba": "BABA MEVLÜT",
               "anne": "MÜJGAN",
@@ -8540,8 +8597,8 @@
               "stil_renk": "#38bdf8",
               "stil_bg": "#38bdf81f",
               "stil_border": "#38bdf859",
-              "agf_orani": 11,
-              "ganyan": "4.90",
+              "agf_orani": 1,
+              "ganyan": "54.25",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -8623,8 +8680,8 @@
               "stil_renk": "#a855f7",
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
-              "agf_orani": 13,
-              "ganyan": "4.90",
+              "agf_orani": 9,
+              "ganyan": "7.45",
               "son_galop": {
                 "tarih": "3.12.2026",
                 "pist": "Kum",
@@ -8713,8 +8770,8 @@
               "stil_renk": "#38bdf8",
               "stil_bg": "#38bdf81f",
               "stil_border": "#38bdf859",
-              "agf_orani": 5,
-              "ganyan": "999.99",
+              "agf_orani": 1,
+              "ganyan": "72.30",
               "son_galop": {
                 "tarih": "22.11.2026",
                 "pist": "Kum",
@@ -8790,16 +8847,16 @@
             }
           ],
           "tempo_senaryosu": {
-            "tempo_sinifi": "Süratli / Tempolu",
-            "tempo_kodu": "SURATLI",
-            "tempo_skoru": 84,
+            "tempo_sinifi": "Dengeli / Normal",
+            "tempo_kodu": "DENGELI",
+            "tempo_skoru": 64,
             "liderlik_baskisi_sayisi": 1,
-            "on_grup_baskisi_sayisi": 3,
+            "on_grup_baskisi_sayisi": 2,
             "avantajli_stiller": [
-              "Diri Presçi (🏹)",
-              "Sabırlı Orta Grup (🛡️)"
+              "Tek Doğal Lider (⚡)",
+              "Takipçi Presçi (🏹)"
             ],
-            "senaryo_yorumu": "Önde #9 YİĞİDİM EFE tempolu başlayacak ve hemen arkasında #3 İLKEJDER, #6 TUĞRAPTAY, #8 ŞAHİNBATUR pusu pozisyonu alacaktır. Tempolu akışta ön gruptan hemen sonra yer tutan Presçi ve Orta Grup safkanları viraj üstünde liderliği devralmaya en yakındır. Taktik kanıtı: 5 at tam (3+ ölçüm), 5 at sınırlı (1-2 ölçüm) ara-pozisyon verisine dayanıyor.",
+            "senaryo_yorumu": "Yarışta #9 YİĞİDİM EFE tek doğal lider pozisyonundadır. Startla kafayı alıp kendi temposunu kabul ettirirse virajı avantajlı dönebilir. Arkada dengeli takip eden presçiler düzlüğe diri çıkacaktır. Taktik kanıtı: 4 at tam (3+ ölçüm), 6 at sınırlı (1-2 ölçüm) ara-pozisyon verisine dayanıyor.",
             "olasi_kacanlar": [
               {
                 "no": 9,
@@ -8838,8 +8895,8 @@
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
-              "agf_orani": 8,
-              "ganyan": "999.99",
+              "agf_orani": 5,
+              "ganyan": "49.15",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum",
@@ -8856,7 +8913,7 @@
                 "durum_kodu": "İzmir Kum"
               },
               "taktik_yorum": "Son 8 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Orta Grup (%41.7). Baskın taktik Orta Grup kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
-              "tempo_delta": 1,
+              "tempo_delta": 0,
               "kulvar_yorumu": "Orta kulvar dengeli",
               "sahip": "AHMET KAYA",
               "antrenor": "M.Y.YILDIRIM",
@@ -8889,8 +8946,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 51,
-              "jokey_kazanma_orani": 10.3,
-              "jokey_tabela_orani": 34,
+              "jokey_kazanma_orani": 10.5,
+              "jokey_tabela_orani": 34.4,
               "antrenor_kazanma_orani": 9.8
             },
             {
@@ -8922,8 +8979,8 @@
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
-              "agf_orani": 4,
-              "ganyan": "999.99",
+              "agf_orani": 16,
+              "ganyan": "14.65",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -8940,7 +8997,7 @@
                 "durum_kodu": "İzmir Kum"
               },
               "taktik_yorum": "Son 6 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Orta Grup (%42.9). Baskın taktik Orta Grup kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
-              "tempo_delta": 1,
+              "tempo_delta": 0,
               "kulvar_yorumu": "Bariyer dibi avantajlı (Erken yer tutma kolaylığı)",
               "sahip": "ÖZGÜR AYIR",
               "antrenor": "SEY.GÖKÇE",
@@ -9002,7 +9059,7 @@
               "no": 3,
               "isim": "İLKEJDER",
               "yas": 3,
-              "cinsiyet": "3y k  e",
+              "cinsiyet": "3 y  ke",
               "irk": "İngiliz",
               "baba": "DESPOT",
               "anne": "KAÇAKKIZ",
@@ -9021,13 +9078,13 @@
               ],
               "isYoungHorse": false,
               "taktik_durumu": "DEGISKEN",
-              "kosu_stili": "Presçi",
-              "stil_ikon": "🏹",
-              "stil_renk": "#f97316",
-              "stil_bg": "#f973161f",
-              "stil_border": "#f9731659",
-              "agf_orani": 7,
-              "ganyan": "50.05",
+              "kosu_stili": "Orta Grup",
+              "stil_ikon": "🛡️",
+              "stil_renk": "#3b82f6",
+              "stil_bg": "#3b82f61f",
+              "stil_border": "#3b82f659",
+              "agf_orani": 4,
+              "ganyan": "7.85",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -9043,8 +9100,8 @@
                 "d_200": "",
                 "durum_kodu": "İzmir Kum"
               },
-              "taktik_yorum": "Son 8 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Presçi (%52.8). Baskın taktik Presçi kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
-              "tempo_delta": 1,
+              "taktik_yorum": "Son 8 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Orta Grup (%47.2). Baskın taktik Orta Grup kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
+              "tempo_delta": 0,
               "kulvar_yorumu": "Orta kulvar dengeli",
               "sahip": "MUHİTTİN İNCESU",
               "antrenor": "M.KARACA",
@@ -9053,9 +9110,9 @@
                 "badge": "🔥 KABA KUM UZMANI (Kumda 2G / 6 Tabela)",
                 "delta": 2,
                 "color": "#10b981",
-                "desc": "Kaba kumda 9 koşuda 2 galibiyet, 6 tabela elde etti. Ağır kum ve kickback altında mücadele gücü çok yüksektir.",
+                "desc": "Kaba kumda 10 koşuda 2 galibiyet, 6 tabela elde etti. Ağır kum ve kickback altında mücadele gücü çok yüksektir.",
                 "dirtStats": {
-                  "runs": 9,
+                  "runs": 10,
                   "wins": 2,
                   "top4": 6
                 },
@@ -9076,10 +9133,10 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 55,
+              "speed_rating": 54,
               "jokey_kazanma_orani": 6.2,
               "jokey_tabela_orani": 29.5,
-              "antrenor_kazanma_orani": 11.7,
+              "antrenor_kazanma_orani": 11.5,
               "wetTrack": {
                 "runs": 1,
                 "wins": 0,
@@ -9116,8 +9173,8 @@
               "stil_renk": "#38bdf8",
               "stil_bg": "rgba(56, 189, 248, 0.12)",
               "stil_border": "rgba(56, 189, 248, 0.35)",
-              "agf_orani": 7,
-              "ganyan": "6.65",
+              "agf_orani": 1,
+              "ganyan": "13.45",
               "son_galop": {
                 "tarih": "8.10.2026",
                 "pist": "Kum",
@@ -9205,8 +9262,8 @@
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
-              "agf_orani": 32,
-              "ganyan": "50.05",
+              "agf_orani": 14,
+              "ganyan": "4.15",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -9223,7 +9280,7 @@
                 "durum_kodu": "Bursa Kum"
               },
               "taktik_yorum": "Son 8 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Orta Grup (%44.4). Baskın taktik Orta Grup kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
-              "tempo_delta": 1,
+              "tempo_delta": 0,
               "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
               "sahip": "İ.SUAT KUTLU",
               "antrenor": "K.ŞENGEL",
@@ -9295,8 +9352,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 6,
-              "ganyan": "1.05",
+              "agf_orani": 34,
+              "ganyan": "1.45",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -9346,7 +9403,7 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 59,
-              "jokey_kazanma_orani": 19.2,
+              "jokey_kazanma_orani": 19.1,
               "jokey_tabela_orani": 50.4,
               "antrenor_kazanma_orani": 14.5,
               "wetTrack": {
@@ -9386,8 +9443,8 @@
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
-              "agf_orani": 7,
-              "ganyan": "999.99",
+              "agf_orani": 4,
+              "ganyan": "11.60",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum",
@@ -9404,7 +9461,7 @@
                 "durum_kodu": "İzmir Kum"
               },
               "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 4 tanesinde (%61.1) yarış içi ara-pozisyon ölçümleri Orta Grup stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
-              "tempo_delta": 1,
+              "tempo_delta": 0,
               "kulvar_yorumu": "Orta kulvar dengeli",
               "sahip": "HÜSEYİN BAŞIBÜYÜK",
               "antrenor": "S.ŞAHYAZICI",
@@ -9437,8 +9494,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 54,
-              "jokey_kazanma_orani": 10.4,
-              "jokey_tabela_orani": 32.3,
+              "jokey_kazanma_orani": 9.8,
+              "jokey_tabela_orani": 32,
               "antrenor_kazanma_orani": 9.9,
               "wetTrack": {
                 "runs": 2,
@@ -9452,7 +9509,7 @@
               "no": 8,
               "isim": "ŞAHİNBATUR",
               "yas": 3,
-              "cinsiyet": "3y k  e",
+              "cinsiyet": "3 y  ke",
               "irk": "İngiliz",
               "baba": "TALİPHAN",
               "anne": "BULDUM",
@@ -9470,14 +9527,14 @@
                 "SK"
               ],
               "isYoungHorse": false,
-              "taktik_durumu": "GUNCEL",
+              "taktik_durumu": "DEGISKEN",
               "kosu_stili": "Presçi",
               "stil_ikon": "🏹",
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 7,
-              "ganyan": "50.05",
+              "agf_orani": 5,
+              "ganyan": "16.35",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum",
@@ -9493,7 +9550,7 @@
                 "d_200": "",
                 "durum_kodu": "İzmir Kum"
               },
-              "taktik_yorum": "Son 6 sınıflandırılabilir geçmiş koşunun 4 tanesinde (%71.4) yarış içi ara-pozisyon ölçümleri Presçi stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
+              "taktik_yorum": "Son 7 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Presçi (%53.6). Baskın taktik Presçi kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
               "tempo_delta": 1,
               "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
               "sahip": "LÜTFİ SABANCI",
@@ -9503,9 +9560,9 @@
                 "badge": "🔥 KABA KUM DENEYİMLİ (1G / 4T)",
                 "delta": 1,
                 "color": "#10b981",
-                "desc": "Kaba kumda 6 koşuda 1G/4T elde etti, zemin şartlarına aşinadır.",
+                "desc": "Kaba kumda 7 koşuda 1G/4T elde etti, zemin şartlarına aşinadır.",
                 "dirtStats": {
-                  "runs": 6,
+                  "runs": 7,
                   "wins": 1,
                   "top4": 4
                 },
@@ -9526,10 +9583,10 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 52,
+              "speed_rating": 51,
               "jokey_kazanma_orani": 9,
               "jokey_tabela_orani": 30.4,
-              "antrenor_kazanma_orani": 17.1,
+              "antrenor_kazanma_orani": 16.9,
               "wetTrack": {
                 "runs": 1,
                 "wins": 0,
@@ -9567,8 +9624,8 @@
               "stil_renk": "#eab308",
               "stil_bg": "#eab3081f",
               "stil_border": "#eab30859",
-              "agf_orani": 8,
-              "ganyan": "50.05",
+              "agf_orani": 10,
+              "ganyan": "139.30",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum",
@@ -9585,7 +9642,7 @@
                 "durum_kodu": "İzmir Kum"
               },
               "taktik_yorum": "Son 5 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Kaçak / Lider (%53.3). Baskın taktik Kaçak / Lider kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
-              "tempo_delta": -1,
+              "tempo_delta": 1,
               "kulvar_yorumu": "⚠️ Dış Kulvar Riski (Kafayı almak için viraja kadar fazladan enerji sarfiyatı)",
               "sahip": "EMİNE KILIÇ",
               "antrenor": "D.TEKELİ",
@@ -9655,8 +9712,8 @@
               "stil_renk": "#a855f7",
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
-              "agf_orani": 8,
-              "ganyan": "50.05",
+              "agf_orani": 7,
+              "ganyan": "139.30",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum",
@@ -9673,7 +9730,7 @@
                 "durum_kodu": "Bursa Kum"
               },
               "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 5 tanesinde (%66.7) yarış içi ara-pozisyon ölçümleri Düzlük Sprinteri stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
-              "tempo_delta": 1,
+              "tempo_delta": 0,
               "kulvar_yorumu": "Bariyer dibi avantajlı (Erken yer tutma kolaylığı)",
               "sahip": "CELAL AKIL",
               "antrenor": "K.TURAN",
@@ -9744,8 +9801,8 @@
               "stil_renk": "#a855f7",
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
-              "agf_orani": 7,
-              "ganyan": "50.05",
+              "agf_orani": 1,
+              "ganyan": "14.90",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum-İç",
@@ -9762,7 +9819,7 @@
                 "durum_kodu": "Antalya Kum-İç"
               },
               "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 4 tanesinde (%61.1) yarış içi ara-pozisyon ölçümleri Düzlük Sprinteri stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
-              "tempo_delta": 1,
+              "tempo_delta": 0,
               "kulvar_yorumu": "Orta kulvar dengeli",
               "sahip": "SELİLE ELĞAÇ",
               "antrenor": "V.ÖNDER",
@@ -9868,8 +9925,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 3,
-              "ganyan": "12.75",
+              "agf_orani": 16,
+              "ganyan": "34.40",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -9956,8 +10013,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 4,
-              "ganyan": "5.65",
+              "agf_orani": 18,
+              "ganyan": "20.05",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum",
@@ -10054,8 +10111,8 @@
               "stil_renk": "#a855f7",
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
-              "agf_orani": 37,
-              "ganyan": "999.99",
+              "agf_orani": 23,
+              "ganyan": "4.50",
               "son_galop": {
                 "tarih": "",
                 "pist": "",
@@ -10113,7 +10170,7 @@
               "speed_rating": 70,
               "jokey_kazanma_orani": 13.6,
               "jokey_tabela_orani": 40.2,
-              "antrenor_kazanma_orani": 11.7,
+              "antrenor_kazanma_orani": 10.8,
               "wetTrack": {
                 "runs": 11,
                 "wins": 2,
@@ -10149,8 +10206,8 @@
               "stil_renk": "#a855f7",
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
-              "agf_orani": 12,
-              "ganyan": "12.75",
+              "agf_orani": 9,
+              "ganyan": "34.40",
               "son_galop": {
                 "tarih": "25.11.2026",
                 "pist": "Kum",
@@ -10208,8 +10265,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 65,
-              "jokey_kazanma_orani": 11.9,
-              "jokey_tabela_orani": 35.3,
+              "jokey_kazanma_orani": 11.8,
+              "jokey_tabela_orani": 35.2,
               "antrenor_kazanma_orani": 18.4,
               "wetTrack": {
                 "runs": 10,
@@ -10245,8 +10302,8 @@
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
-              "agf_orani": 12,
-              "ganyan": "5.65",
+              "agf_orani": 11,
+              "ganyan": "6.50",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -10342,8 +10399,8 @@
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
-              "agf_orani": 6,
-              "ganyan": "5.65",
+              "agf_orani": 5,
+              "ganyan": "10.90",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -10433,7 +10490,7 @@
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
               "agf_orani": 10,
-              "ganyan": "5.65",
+              "ganyan": "7.05",
               "son_galop": {
                 "tarih": "",
                 "pist": "",
@@ -10491,7 +10548,7 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 61,
-              "jokey_kazanma_orani": 19.2,
+              "jokey_kazanma_orani": 19.1,
               "jokey_tabela_orani": 50.4,
               "antrenor_kazanma_orani": 11.2,
               "wetTrack": {
@@ -10530,8 +10587,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 4,
-              "ganyan": "999.99",
+              "agf_orani": 2,
+              "ganyan": "8.00",
               "son_galop": {
                 "tarih": "20.10.2026",
                 "pist": "Kum-İç",
@@ -10626,8 +10683,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 6,
-              "ganyan": "2.55",
+              "agf_orani": 4,
+              "ganyan": "2.90",
               "son_galop": {
                 "tarih": "",
                 "pist": "",
@@ -10677,9 +10734,9 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 62,
-              "jokey_kazanma_orani": 10.4,
-              "jokey_tabela_orani": 32.3,
-              "antrenor_kazanma_orani": 5.9,
+              "jokey_kazanma_orani": 9.8,
+              "jokey_tabela_orani": 32,
+              "antrenor_kazanma_orani": 6.4,
               "wetTrack": {
                 "runs": 9,
                 "wins": 0,
@@ -10715,8 +10772,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 5,
-              "ganyan": "5.65",
+              "agf_orani": 2,
+              "ganyan": "4.05",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum",
@@ -10858,8 +10915,8 @@
               "stil_renk": "#eab308",
               "stil_bg": "#eab3081f",
               "stil_border": "#eab30859",
-              "agf_orani": 10,
-              "ganyan": "8.40",
+              "agf_orani": 4,
+              "ganyan": "103.95",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -10947,8 +11004,8 @@
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
-              "agf_orani": 10,
-              "ganyan": "8.40",
+              "agf_orani": 4,
+              "ganyan": "103.95",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -11043,8 +11100,8 @@
               "stil_renk": "#eab308",
               "stil_bg": "#eab3081f",
               "stil_border": "#eab30859",
-              "agf_orani": 11,
-              "ganyan": "999.99",
+              "agf_orani": 6,
+              "ganyan": "103.95",
               "son_galop": {
                 "tarih": "",
                 "pist": "",
@@ -11102,7 +11159,7 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 19.2,
+              "jokey_kazanma_orani": 19.1,
               "jokey_tabela_orani": 50.4,
               "antrenor_kazanma_orani": 5,
               "wetTrack": {
@@ -11141,8 +11198,8 @@
               "stil_renk": "#a855f7",
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
-              "agf_orani": 18,
-              "ganyan": "1.40",
+              "agf_orani": 40,
+              "ganyan": "4.20",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum",
@@ -11194,7 +11251,7 @@
               "speed_rating": 98,
               "jokey_kazanma_orani": 21.7,
               "jokey_tabela_orani": 53.1,
-              "antrenor_kazanma_orani": 17.1,
+              "antrenor_kazanma_orani": 16.9,
               "wetTrack": {
                 "runs": 3,
                 "wins": 0,
@@ -11229,8 +11286,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 10,
-              "ganyan": "999.99",
+              "agf_orani": 4,
+              "ganyan": "10.35",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -11288,8 +11345,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 10.4,
-              "jokey_tabela_orani": 32.3,
+              "jokey_kazanma_orani": 9.8,
+              "jokey_tabela_orani": 32,
               "antrenor_kazanma_orani": 13.4
             },
             {
@@ -11320,8 +11377,8 @@
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
-              "agf_orani": 11,
-              "ganyan": "8.40",
+              "agf_orani": 6,
+              "ganyan": "7.15",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum",
@@ -11372,7 +11429,7 @@
               },
               "speed_rating": 98,
               "jokey_kazanma_orani": 8.3,
-              "jokey_tabela_orani": 32.8,
+              "jokey_tabela_orani": 32.7,
               "antrenor_kazanma_orani": 12.8,
               "wetTrack": {
                 "runs": 4,
@@ -11411,8 +11468,8 @@
               "stil_renk": "#eab308",
               "stil_bg": "#eab3081f",
               "stil_border": "#eab30859",
-              "agf_orani": 17,
-              "ganyan": "8.40",
+              "agf_orani": 19,
+              "ganyan": "8.45",
               "son_galop": {
                 "tarih": "",
                 "pist": "",
@@ -11470,8 +11527,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 10.3,
-              "jokey_tabela_orani": 34,
+              "jokey_kazanma_orani": 10.5,
+              "jokey_tabela_orani": 34.4,
               "antrenor_kazanma_orani": 14.6,
               "wetTrack": {
                 "runs": 2,
@@ -11509,8 +11566,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 10,
-              "ganyan": "8.40",
+              "agf_orani": 4,
+              "ganyan": "51.95",
               "son_galop": {
                 "tarih": "1.12.2026",
                 "pist": "Kum",
@@ -11599,8 +11656,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 2,
-              "ganyan": "8.40",
+              "agf_orani": 12,
+              "ganyan": "1.25",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -11729,8 +11786,8 @@
               "stil_renk": "#a855f7",
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
-              "agf_orani": 8,
-              "ganyan": "11.90",
+              "agf_orani": 4,
+              "ganyan": "7.75",
               "son_galop": {
                 "tarih": "30.11.2026",
                 "pist": "Kum",
@@ -11780,7 +11837,7 @@
                 "grup_tabela_sayisi": 2,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (G 3 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 4 kez elit açık/grup (KV-7, G 3) koşularda boy göstermiştir (2 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 4 kez elit açık/grup (G 3, KV-7) koşularda boy göstermiştir (2 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
@@ -11826,8 +11883,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 3,
-              "ganyan": "11.90",
+              "agf_orani": 21,
+              "ganyan": "3.35",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -11877,7 +11934,7 @@
                 "grup_tabela_sayisi": 7,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (G 3 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 7 kez elit açık/grup (KV-8/9, KV-7, G 3) koşularda boy göstermiştir (7 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 7 kez elit açık/grup (G 3, KV-7, KV-8/9) koşularda boy göstermiştir (7 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
@@ -11885,7 +11942,7 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 19.2,
+              "jokey_kazanma_orani": 19.1,
               "jokey_tabela_orani": 50.4,
               "antrenor_kazanma_orani": 17.3,
               "wetTrack": {
@@ -11925,8 +11982,8 @@
               "stil_renk": "#a855f7",
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
-              "agf_orani": 17,
-              "ganyan": "1.95",
+              "agf_orani": 6,
+              "ganyan": "22.15",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -12028,8 +12085,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 39,
-              "ganyan": "11.90",
+              "agf_orani": 21,
+              "ganyan": "7.25",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -12123,8 +12180,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 25,
-              "ganyan": "11.90",
+              "agf_orani": 16,
+              "ganyan": "12.70",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum",
@@ -12174,7 +12231,7 @@
                 "grup_tabela_sayisi": 8,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (G 3 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 8 kez elit açık/grup (KV-7, KV-8/9, G 3) koşularda boy göstermiştir (8 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 8 kez elit açık/grup (G 3, KV-7, KV-8/9) koşularda boy göstermiştir (8 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 68,
@@ -12223,8 +12280,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 4,
-              "ganyan": "11.90",
+              "agf_orani": 20,
+              "ganyan": "8.30",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -12274,7 +12331,7 @@
                 "grup_tabela_sayisi": 9,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (G 1 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 9 kez elit açık/grup (KV-8/9, KV-7, G 1, G 3) koşularda boy göstermiştir (9 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 9 kez elit açık/grup (G 1, G 3, KV-7, KV-8/9) koşularda boy göstermiştir (9 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
@@ -12320,8 +12377,8 @@
               "stil_renk": "#eab308",
               "stil_bg": "#eab3081f",
               "stil_border": "#eab30859",
-              "agf_orani": 3,
-              "ganyan": "1.95",
+              "agf_orani": 12,
+              "ganyan": "1.60",
               "son_galop": {
                 "tarih": "17.11.2026",
                 "pist": "Kum-İç",
@@ -12371,7 +12428,7 @@
                 "grup_tabela_sayisi": 7,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (G 1 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 8 kez elit açık/grup (KV-8/9, G 1, KV-7) koşularda boy göstermiştir (7 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 8 kez elit açık/grup (G 1, KV-7, KV-8/9) koşularda boy göstermiştir (7 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
@@ -12379,8 +12436,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 97,
-              "jokey_kazanma_orani": 11.9,
-              "jokey_tabela_orani": 35.3,
+              "jokey_kazanma_orani": 11.8,
+              "jokey_tabela_orani": 35.2,
               "antrenor_kazanma_orani": 15,
               "wetTrack": {
                 "runs": 8,
@@ -12447,8 +12504,8 @@
               "stil_renk": "#38bdf8",
               "stil_bg": "#38bdf81f",
               "stil_border": "#38bdf859",
-              "agf_orani": 11,
-              "ganyan": "1.05",
+              "agf_orani": 5,
+              "ganyan": "1.20",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum",
@@ -12504,9 +12561,9 @@
                 "badge": ""
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 19.2,
+              "jokey_kazanma_orani": 19.1,
               "jokey_tabela_orani": 50.4,
-              "antrenor_kazanma_orani": 17.1
+              "antrenor_kazanma_orani": 16.9
             },
             {
               "no": 2,
@@ -12534,8 +12591,8 @@
               "stil_renk": "#38bdf8",
               "stil_bg": "#38bdf81f",
               "stil_border": "#38bdf859",
-              "agf_orani": 4,
-              "ganyan": "999.99",
+              "agf_orani": 1,
+              "ganyan": "408.55",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum",
@@ -12613,8 +12670,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 6,
-              "ganyan": "182.70",
+              "agf_orani": 38,
+              "ganyan": "5.60",
               "son_galop": {
                 "tarih": "3.12.2026",
                 "pist": "Kum",
@@ -12696,8 +12753,8 @@
               "stil_renk": "#38bdf8",
               "stil_bg": "#38bdf81f",
               "stil_border": "#38bdf859",
-              "agf_orani": 8,
-              "ganyan": "182.70",
+              "agf_orani": 3,
+              "ganyan": "12.00",
               "son_galop": {
                 "tarih": "3.12.2026",
                 "pist": "Kum",
@@ -12755,7 +12812,7 @@
               "no": 5,
               "isim": "RÜZGARIN ESİNTİSİ",
               "yas": 2,
-              "cinsiyet": "2y d  e",
+              "cinsiyet": "2 y  de",
               "irk": "İngiliz",
               "baba": "ALPDAĞI",
               "anne": "ASYAFIRTINASI",
@@ -12779,7 +12836,7 @@
               "stil_bg": "#38bdf81f",
               "stil_border": "#38bdf859",
               "agf_orani": 11,
-              "ganyan": "182.70",
+              "ganyan": "4.55",
               "son_galop": {
                 "tarih": "1.12.2026",
                 "pist": "Kum",
@@ -12807,9 +12864,9 @@
                 "color": "#38bdf8",
                 "desc": "Safkan kariyerinin başında (≤3 yarış). Pist adaptasyonu ve gidişatı henüz oturmadığı için puanı nötr tutulur.",
                 "dirtStats": {
-                  "runs": 0,
+                  "runs": 1,
                   "wins": 0,
-                  "top4": 0
+                  "top4": 1
                 },
                 "synStats": {
                   "runs": 0,
@@ -12828,9 +12885,10 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
+              "speed_rating": 98,
               "jokey_kazanma_orani": 13.6,
               "jokey_tabela_orani": 40.2,
-              "antrenor_kazanma_orani": 3.9
+              "antrenor_kazanma_orani": 3.8
             },
             {
               "no": 6,
@@ -12859,8 +12917,8 @@
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
-              "agf_orani": 10,
-              "ganyan": "999.99",
+              "agf_orani": 4,
+              "ganyan": "37.10",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -12916,8 +12974,8 @@
                 "badge": "👑 ŞAMPİYON ANNE HATTI (Anne Kardeşleri: BOB VALDES(10) (4 Galibiyet, Elit Açık/Grup Başarısı))"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 10.3,
-              "jokey_tabela_orani": 34,
+              "jokey_kazanma_orani": 10.5,
+              "jokey_tabela_orani": 34.4,
               "antrenor_kazanma_orani": 9.7,
               "wetTrack": {
                 "runs": 1,
@@ -12953,8 +13011,8 @@
               "stil_renk": "#38bdf8",
               "stil_bg": "#38bdf81f",
               "stil_border": "#38bdf859",
-              "agf_orani": 7,
-              "ganyan": "30.45",
+              "agf_orani": 2,
+              "ganyan": "26.05",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -13010,9 +13068,9 @@
                 "badge": "⭐ Tabela Gören Kardeşler (Anne Kardeşleri: MY SON NADİR(11) (2 Galibiyet / 26 Koşu))"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 10.4,
-              "jokey_tabela_orani": 32.3,
-              "antrenor_kazanma_orani": 17.1
+              "jokey_kazanma_orani": 9.8,
+              "jokey_tabela_orani": 32,
+              "antrenor_kazanma_orani": 16.9
             },
             {
               "no": 8,
@@ -13041,8 +13099,8 @@
               "stil_renk": "#a855f7",
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
-              "agf_orani": 9,
-              "ganyan": "999.99",
+              "agf_orani": 1,
+              "ganyan": "28.50",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum",
@@ -13129,8 +13187,8 @@
               "stil_renk": "#38bdf8",
               "stil_bg": "rgba(56, 189, 248, 0.12)",
               "stil_border": "rgba(56, 189, 248, 0.35)",
-              "agf_orani": 34,
-              "ganyan": "182.70",
+              "agf_orani": 35,
+              "ganyan": "38.30",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -13249,8 +13307,8 @@
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
-              "agf_orani": 19,
-              "ganyan": "2.90",
+              "agf_orani": 16,
+              "ganyan": "13.55",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -13338,8 +13396,8 @@
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
-              "agf_orani": 3,
-              "ganyan": "7.85",
+              "agf_orani": 20,
+              "ganyan": "1.65",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum",
@@ -13389,7 +13447,7 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 19.2,
+              "jokey_kazanma_orani": 19.1,
               "jokey_tabela_orani": 50.4,
               "antrenor_kazanma_orani": 7.8,
               "wetTrack": {
@@ -13427,8 +13485,8 @@
               "stil_renk": "#38bdf8",
               "stil_bg": "#38bdf81f",
               "stil_border": "#38bdf859",
-              "agf_orani": 4,
-              "ganyan": "999.99",
+              "agf_orani": 1,
+              "ganyan": "9.25",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -13516,8 +13574,8 @@
               "stil_renk": "#a855f7",
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
-              "agf_orani": 10,
-              "ganyan": "7.85",
+              "agf_orani": 11,
+              "ganyan": "15.35",
               "son_galop": {
                 "tarih": "",
                 "pist": "",
@@ -13567,7 +13625,7 @@
                 "grup_tabela_sayisi": 1,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (KV-8/9 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 2 kez elit açık/grup (KV-8/9, KV-7) koşularda boy göstermiştir (1 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 2 kez elit açık/grup (KV-7, KV-8/9) koşularda boy göstermiştir (1 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
@@ -13575,8 +13633,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 10.3,
-              "jokey_tabela_orani": 34,
+              "jokey_kazanma_orani": 10.5,
+              "jokey_tabela_orani": 34.4,
               "antrenor_kazanma_orani": 13.4,
               "wetTrack": {
                 "runs": 10,
@@ -13614,8 +13672,8 @@
               "stil_renk": "#a855f7",
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
-              "agf_orani": 4,
-              "ganyan": "17.65",
+              "agf_orani": 1,
+              "ganyan": "64.90",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -13703,8 +13761,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 3,
-              "ganyan": "7.85",
+              "agf_orani": 13,
+              "ganyan": "13.55",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -13785,8 +13843,8 @@
               "stil_renk": "#a855f7",
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
-              "agf_orani": 9,
-              "ganyan": "999.99",
+              "agf_orani": 5,
+              "ganyan": "14.60",
               "son_galop": {
                 "tarih": "2.12.2026",
                 "pist": "Kum",
@@ -13876,8 +13934,8 @@
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
-              "agf_orani": 12,
-              "ganyan": "7.85",
+              "agf_orani": 13,
+              "ganyan": "5.35",
               "son_galop": {
                 "tarih": "27.11.2026",
                 "pist": "Kum",
@@ -13927,8 +13985,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 10.4,
-              "jokey_tabela_orani": 32.3,
+              "jokey_kazanma_orani": 9.8,
+              "jokey_tabela_orani": 32,
               "antrenor_kazanma_orani": 7.8,
               "wetTrack": {
                 "runs": 8,
@@ -13965,8 +14023,8 @@
               "stil_renk": "#a855f7",
               "stil_bg": "#a855f71f",
               "stil_border": "#a855f759",
-              "agf_orani": 20,
-              "ganyan": "2.40",
+              "agf_orani": 16,
+              "ganyan": "11.00",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum-İç",
@@ -14055,8 +14113,8 @@
               "stil_renk": "#3b82f6",
               "stil_bg": "#3b82f61f",
               "stil_border": "#3b82f659",
-              "agf_orani": 10,
-              "ganyan": "17.65",
+              "agf_orani": 3,
+              "ganyan": "10.40",
               "son_galop": {
                 "tarih": "",
                 "pist": "",
@@ -14113,7 +14171,7 @@
               },
               "speed_rating": 98,
               "jokey_kazanma_orani": 8.3,
-              "jokey_tabela_orani": 32.8,
+              "jokey_tabela_orani": 32.7,
               "antrenor_kazanma_orani": 9.7,
               "wetTrack": {
                 "runs": 5,
@@ -14152,8 +14210,8 @@
               "stil_renk": "#f97316",
               "stil_bg": "#f973161f",
               "stil_border": "#f9731659",
-              "agf_orani": 4,
-              "ganyan": "999.99",
+              "agf_orani": null,
+              "ganyan": "29.20",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
@@ -14241,8 +14299,8 @@
               "stil_renk": "#38bdf8",
               "stil_bg": "rgba(56, 189, 248, 0.12)",
               "stil_border": "rgba(56, 189, 248, 0.35)",
-              "agf_orani": 3,
-              "ganyan": "17.65",
+              "agf_orani": null,
+              "ganyan": "48.70",
               "son_galop": {
                 "tarih": "29.11.2026",
                 "pist": "Kum",
