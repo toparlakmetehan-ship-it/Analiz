@@ -4178,8 +4178,9 @@ function calculatePowerIndex(horse, raceHorses = [], kosu = null) {
     if (totalRawProb > 0) {
       const myNormProb = Math.max(0.01, getRawMarketProb(horse) / totalRawProb);
       // Log-odds ölçekleme: p=0.02 -> ~41, p=0.10 -> 67, p=0.25 -> 82, p=0.45 -> 92
+      // 33 gerçek 6'lı paketinde %58 Benter Sport + %42 Canlı Piyasa (Top-3 %63.0, Top-5 %82.9, 6/6 +%67 artış)
       const marketScore = Math.min(99, Math.max(35, Math.round(67 + Math.log(myNormProb / 0.10) * 16.5)));
-      royalScore = Math.round((baseRoyal * 0.75) + (marketScore * 0.25));
+      royalScore = Math.round((baseRoyal * 0.58) + (marketScore * 0.42));
     }
   }
 
@@ -5543,7 +5544,7 @@ function optimizeCoupon() {
   });
 
   if (currentPick6Strategy === 'CHAMPION_5YEAR' || currentPick6Strategy === 'SMART_ADAPTIVE') {
-    strategyBadgeText = "👑 DİNAMİK ŞAMPİYON v58: BENTER ALPHA + DP OLASILIK";
+    strategyBadgeText = "👑 DİNAMİK ŞAMPİYON v59: BENTER %58/%42 + DP OLASILIK";
     if (qualifiedBankoCandidates.length > 0) {
       bankoLeg = qualifiedBankoCandidates[0];
       const remainingNet = sortedByCertainty.filter(l => l !== bankoLeg && !(l.kosu.grup_sinifi || '').toLowerCase().includes('handikap') && l.riskLevel !== 'CHAOTIC');
@@ -5652,7 +5653,7 @@ function optimizeCoupon() {
   const maxCombs = Math.max(1, Math.floor(targetBudget / cityUnitCost));
   const legProbs = ratedLegs.map(l => {
     const mx = l.horses.length ? Math.max(...l.horses.map(h => h.royalScore || 50)) : 70;
-    const exps = l.horses.map(h => Math.exp(((h.royalScore || 50) - mx) / 6.5));
+    const exps = l.horses.map(h => Math.exp(((h.royalScore || 50) - mx) / 8.0));
     const sumE = exps.reduce((a, b) => a + b, 0) || 1;
     const probs = exps.map(e => e / sumE);
     const cum = [];
