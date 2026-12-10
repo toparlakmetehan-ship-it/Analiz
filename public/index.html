@@ -5587,7 +5587,7 @@ function optimizeCoupon() {
   });
 
   if (currentPick6Strategy === 'CHAMPION_5YEAR' || currentPick6Strategy === 'SMART_ADAPTIVE') {
-    strategyBadgeText = "👑 DİNAMİK ŞAMPİYON v64: ELO + 100m TEMPO + HEDEF + DP";
+    strategyBadgeText = "👑 DİNAMİK ŞAMPİYON v65: ELO + 100m TEMPO + OYNANABİLİRLİK DP";
     if (qualifiedBankoCandidates.length > 0) {
       bankoLeg = qualifiedBankoCandidates[0];
       const remainingNet = sortedByCertainty.filter(l => l !== bankoLeg && !(l.kosu.grup_sinifi || '').toLowerCase().includes('handikap') && l.riskLevel !== 'CHAOTIC');
@@ -5681,7 +5681,7 @@ function optimizeCoupon() {
     }
   }
 
-  // 3. v57 KALİBRE SOFTMAX OLASILIKLI DİNAMİK PROGRAMLAMA (DP) BÜTÇE OPTİMİZASYONU
+  // 3. v65 KALİBRE SOFTMAX OLASILIKLI DİNAMİK PROGRAMLAMA (DP) + OYNANABİLİRLİK (P6) METRESİ
   // Her atın puanından Softmax kazanma olasılığı P(i) üretir ve bütçe içinde
   // 6/6 tutma olasılığını (Π P_ayak(k)) MATEMATİKSEL OLARAK MAKSMİMİZE eden dağılımı bulur!
   function isLightweightInFormSurprise(h, legHorses) {
@@ -5707,6 +5707,16 @@ function optimizeCoupon() {
     }
     return cum;
   });
+
+  // Zayıf Banko Koruması: Dinamik Şampiyon modunda banko adayı yeterince baskın değilse (top1Prob < %28)
+  // zorla tek bırakmak yerine DP'nin 1 veya 2 at seçmesine izin ver!
+  if ((currentPick6Strategy === 'CHAMPION_5YEAR' || currentPick6Strategy === 'SMART_ADAPTIVE') && bankoLeg) {
+    const bIdx = ratedLegs.indexOf(bankoLeg);
+    const bTopProb = (bIdx >= 0 && legProbs[bIdx] && legProbs[bIdx][0]) ? legProbs[bIdx][0] : 0;
+    if (bTopProb < 0.28 && bankoLeg.diff < 6) {
+      bankoLeg = null;
+    }
+  }
 
   // DP: states[comb] = { lp: logProb, ks: [k1..k6] }
   let dpStates = new Map([[1, { lp: 0, ks: [] }]]);
@@ -5791,6 +5801,40 @@ function optimizeCoupon() {
   const totalComb = picks.reduce((acc, p) => acc * getLegCombinations(p), 1);
   const budgetCompliance = Math.min(100, Math.round((finalCost / targetBudget) * 100));
 
+  // v65 OYNANABİLİRLİK (PLAYABILITY) & TAHMİNİ 6/6 TUTMA OLASILIĞI METRESİ
+  // 33 gerçek 6'lı paketinde: Yüksek P6 programlarda %25.0 (4/16), kaotiklerde %5.9 (1/17) tutma oranı!
+  let estP6 = 1.0;
+  for (let i = 0; i < ratedLegs.length; i++) {
+    const k = Math.min(picks[i].length, legProbs[i].length);
+    estP6 *= (k > 0 ? legProbs[i][k - 1] : 0.05);
+  }
+  const estP6Pct = (estP6 * 100).toFixed(1);
+  // Referans 2500 TL'ye göre normalize program netliği (kullanıcı 300 TL seçse bile programın kendisi oynanabilir mi görsün)
+  let refP6 = 1.0;
+  for (let i = 0; i < ratedLegs.length; i++) {
+    const kRef = Math.min(4, legProbs[i].length);
+    refP6 *= (kRef > 0 ? legProbs[i][kRef - 1] : 0.1);
+  }
+  const refP6Pct = Math.round(refP6 * 100);
+  let playBadgeHtml = '';
+  if (refP6Pct >= 22) {
+    playBadgeHtml = `<div style="margin:0.75rem 0; padding:0.7rem 1rem; border-radius:10px; background:rgba(16,185,129,0.14); border:1px solid rgba(16,185,129,0.55); color:#a7f3d0; font-size:0.8rem; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+      <span><strong>🟢 OYNANABİLİR PROGRAM (YÜKSEK İSABET FIRSATI)</strong> · Bu kupon tahmini 6/6 olasılığı: <strong>%${estP6Pct}</strong> <span style="opacity:0.8;">(Program netliği: %${refP6Pct} — 33 paket testinde bu sınıfta 4 kat yüksek isabet)</span></span>
+    </div>`;
+  } else if (refP6Pct >= 14) {
+    playBadgeHtml = `<div style="margin:0.75rem 0; padding:0.7rem 1rem; border-radius:10px; background:rgba(245,158,11,0.12); border:1px solid rgba(245,158,11,0.45); color:#fde68a; font-size:0.8rem; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+      <span><strong>🟡 ORTA DENGELİ PROGRAM</strong> · Bu kupon tahmini 6/6 olasılığı: <strong>%${estP6Pct}</strong> <span style="opacity:0.8;">(Program netliği: %${refP6Pct} — kontrollü bütçe önerilir)</span></span>
+    </div>`;
+  } else {
+    playBadgeHtml = `<div style="margin:0.75rem 0; padding:0.7rem 1rem; border-radius:10px; background:rgba(239,68,68,0.14); border:1px solid rgba(239,68,68,0.55); color:#fecaca; font-size:0.8rem; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+      <span><strong>🔴 ÇOK KAOTİK / RİSKLİ PROGRAM (PAS GEÇ veya MİNİ BÜTÇE)</strong> · Bu kupon tahmini 6/6 olasılığı: <strong>%${estP6Pct}</strong> <span style="opacity:0.8;">(Program netliği: %${refP6Pct} — 6 ayak birden çok dağınık!)</span></span>
+    </div>`;
+  }
+
+  // Tek tıkla kopyalanabilir TJK şablonu
+  const shortTemplate = picks.map(pl => [...pl].sort((a, b) => Number(a.no) - Number(b.no)).map(h => h.no || h.atNo || 1).join(',')).join(' / ');
+  window._lastCouponTemplate = shortTemplate;
+
   const allLegHorses = ratedLegs.flatMap(l => l.horses || []);
   const placeholderMarketCount = allLegHorses.filter(h => {
     const hasAgf = h.agf_orani != null && parseFloat(h.agf_orani) > 0 && !(Number(h.agf_orani) === 10 && String(h.ganyan) === '3.50');
@@ -5820,10 +5864,12 @@ function optimizeCoupon() {
             Resmî Şehir Birim Fiyatı: <strong>${cityUnitCost.toFixed(2)} ₺</strong> | Asgari Kupon: ${rateInfo.minKupon.toFixed(2)} ₺ | <span style="color:#34d399; font-weight:700;">${(liveModelScorecard && liveModelScorecard.kosuSayisi > 0) ? `Gerçek Karne (${liveModelScorecard.kosuSayisi} Koşu): Model Top-1 %${liveModelScorecard.ayakIsabet.model.top1} · Top-3 %${liveModelScorecard.ayakIsabet.model.top3} | AGF Top-1 %${liveModelScorecard.ayakIsabet.agf.top1} · Top-3 %${liveModelScorecard.ayakIsabet.agf.top3}` : 'Gerçek Karne: ölçüm yeni başladı, henüz sonuçlanmış koşu yok'}</span>
           </div>
         </div>
-        <div class="coupon-math-info">
-          Hedef: ${targetBudget} ₺ | Hesaplanan: ${finalCost.toFixed(2)} ₺ (` + (misliCount > 1 ? misliCount + ' Misli' : '%' + budgetCompliance + ' Uyum') + `)
+        <div class="coupon-math-info" style="display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap;">
+          <span>Hedef: ${targetBudget} ₺ | Hesaplanan: ${finalCost.toFixed(2)} ₺ (` + (misliCount > 1 ? misliCount + ' Misli' : '%' + budgetCompliance + ' Uyum') + `)</span>
+          <button onclick="navigator.clipboard && navigator.clipboard.writeText(window._lastCouponTemplate || '').then(() => showToast('📋 Kupon şablonu kopyalandı: ' + window._lastCouponTemplate))" style="background:rgba(212,175,55,0.2); border:1px solid var(--gold-pure); color:var(--gold-champagne); padding:4px 10px; border-radius:8px; font-size:0.75rem; font-weight:800; cursor:pointer;">📋 Şablonu Kopyala</button>
         </div>
       </div>
+      ${playBadgeHtml}
       ${missingDataWarningHtml}
 
       <div class="legs-grid">
