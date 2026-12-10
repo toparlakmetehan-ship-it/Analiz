@@ -22,6 +22,10 @@ from self_learn_weights import (
     build_pedigree_index,
     score_pedigree_db,
     detect_equipment_change,
+    build_elo_timeline,
+    compute_elo_ratings,
+    elo_to_score,
+    build_early_pace_and_unlucky_index,
     parse_date_key,
 )
 
@@ -227,13 +231,16 @@ def build_stats_from_db():
     galop_by_horse, med_split, med_by_dist = build_galop_index(cur)
     closing_runs, med400, med800 = build_closing_sprint_index(cur)
     sire_all, sire_pist, mare_all, mare_pist = build_pedigree_index(cur)
+    elo_timeline = build_elo_timeline(cur)
+    elo_ratings = compute_elo_ratings(elo_timeline)
+    early_pos_hist, unlucky_events = build_early_pace_and_unlucky_index(cur)
 
     conn.close()
     return (
         horse_speed, horse_peak_speed, horse_surf_speed_avg, horse_purse_score,
         jockey_rates, trainer_rates, jt_rates, wet_stats, horse_last_jockey, horse_last_taki, horse_dist_hist,
         galop_by_horse, med_split, med_by_dist, closing_runs, med400, med800,
-        sire_all, sire_pist, mare_all, mare_pist
+        sire_all, sire_pist, mare_all, mare_pist, elo_ratings, early_pos_hist, unlucky_events
     )
 
 
@@ -330,7 +337,7 @@ def deduplicate_horses_across_day(data):
 def enrich_file(path, horse_speed, horse_peak_speed, horse_surf_speed_avg, horse_purse_score,
                 jockey_rates, trainer_rates, jt_rates, wet_stats, horse_last_jockey, horse_last_taki, horse_dist_hist,
                 galop_by_horse, med_split, med_by_dist, closing_runs, med400, med800,
-                sire_all, sire_pist, mare_all, mare_pist):
+                sire_all, sire_pist, mare_all, mare_pist, elo_ratings, early_pos_hist, unlucky_events):
     if not os.path.exists(path):
         return 0, 0
     with open(path, 'r', encoding='utf-8') as f:
@@ -348,6 +355,20 @@ def enrich_file(path, horse_speed, horse_peak_speed, horse_surf_speed_avg, horse
         for kosu in hip.get('kosular', []):
             race_mesafe = parse_mesafe(kosu.get('mesafe'))
             race_pist = norm_pist(kosu.get('pist') or kosu.get('pist_turu'))
+
+            # v64: Gercek 100m Ilk-400 Tempo Carpismasi (Yalniz Kacak vs Kacak Intihari)
+            race_front_hns = set()
+            horse_avg_ep = {}
+            for _a in kosu.get('atlar', []):
+                _hn = norm_name(_a.get('isim'))
+                ep_list = [pos for dk, pos in early_pos_hist.get(_hn, []) if dk < race_dk][:4]
+                if ep_list:
+                    avg_ep = statistics.mean(ep_list)
+                    horse_avg_ep[_hn] = round(avg_ep, 2)
+                    if avg_ep <= 2.3:
+                        race_front_hns.add(_hn)
+            n_front = len(race_front_hns)
+
             for at in kosu.get('atlar', []):
                 hn = norm_name(at.get('isim'))
                 jn = norm_name(at.get('jokey'))
@@ -403,6 +424,70 @@ def enrich_file(path, horse_speed, horse_peak_speed, horse_surf_speed_avg, horse
                         at['taki_degisikligi'] = td
                     else:
                         at.pop('taki_degisikligi', None)
+
+                # v64: Multi-Horse Elo Guc Reytingi (5950+ kronolojik kosudan)
+                if hn in elo_ratings:
+                    raw_elo = round(elo_ratings[hn], 1)
+                    at['elo_rating'] = {
+                        'elo': raw_elo,
+                        'score': elo_to_score(raw_elo)
+                    }
+
+                # v64: Gercek 100m Ilk-400 Tempo Carpismasi
+                p_sim_delta = 0.0
+                p_sim_badge = None
+                if n_front == 1 and hn in race_front_hns and race_mesafe <= 1700:
+                    p_sim_delta = 3.0
+                    p_sim_badge = '👑 Yalnız Kaçak'
+                elif n_front >= 3:
+                    if hn in race_front_hns:
+                        p_sim_delta = -2.0
+                        p_sim_badge = '💥 Kaçak İntiharı'
+                    elif horse_avg_ep.get(hn, 0) >= 5.5:
+                        p_sim_delta = 2.0
+                        p_sim_badge = '⚡ Tempo Avcısı'
+                if p_sim_badge:
+                    at['early_pace_sim'] = {
+                        'delta': p_sim_delta,
+                        'badge': p_sim_badge,
+                        'frontCount': n_front,
+                        'avgPos400': horse_avg_ep.get(hn)
+                    }
+                else:
+                    at.pop('early_pace_sim', None)
+
+                # v64: Gizli Sanssiz At Radari (Accurace son 400m + gec cikis — sadece bilgi/rozet, suni puan sisirmez)
+                ue_list = [e for e in unlucky_events.get(hn, []) if e[0] < race_dk][:1]
+                if ue_list:
+                    at['unlucky_loser'] = {
+                        'badge': '🕵️ Şanssız',
+                        'reason': ue_list[0][2]
+                    }
+                else:
+                    at.pop('unlucky_loser', None)
+
+                # v64: Hedef Kosu (Ahir Niyeti / Intent Carpani: 3+ bagimsiz niyet sinyali ayni anda!)
+                intent_signals = []
+                if at.get('jokey_upgrade') and at['jokey_upgrade'].get('isUpgrade'):
+                    intent_signals.append('Jokey Terfisi')
+                if at.get('galop_analizi') and at['galop_analizi'].get('score', 0) >= 74 and (at['galop_analizi'].get('daysAgo') or 99) <= 7:
+                    intent_signals.append('Keskin Taze Galop')
+                if at.get('taki_degisikligi') and at['taki_degisikligi'].get('delta', 0) >= 2:
+                    intent_signals.append(at['taki_degisikligi']['badge'])
+                if at.get('mesafe_bandi_stats') and at['mesafe_bandi_stats'].get('isMesafeUzman'):
+                    intent_signals.append('Mesafe Uzmanı')
+                kgs_val = at.get('dinlenme_gunu') or 0
+                if 14 <= kgs_val <= 32:
+                    intent_signals.append('Optimum Dinlenme')
+                if len(intent_signals) >= 3:
+                    at['hedef_kosu'] = {
+                        'count': len(intent_signals),
+                        'signals': intent_signals,
+                        'isHedef': True,
+                        'bonus': 2.5 if len(intent_signals) >= 4 else 1.5
+                    }
+                else:
+                    at.pop('hedef_kosu', None)
 
                 # Jokey Terfisi (Jokey Upgrade) sinyali
                 if jn and hn in horse_last_jockey:
@@ -476,9 +561,9 @@ def main():
         horse_speed, horse_peak_speed, horse_surf_speed_avg, horse_purse_score,
         jockey_rates, trainer_rates, jt_rates, wet_stats, horse_last_jockey, horse_last_taki, horse_dist_hist,
         galop_by_horse, med_split, med_by_dist, closing_runs, med400, med800,
-        sire_all, sire_pist, mare_all, mare_pist
+        sire_all, sire_pist, mare_all, mare_pist, elo_ratings, early_pos_hist, unlucky_events
     ) = build_stats_from_db()
-    print(f"DB Analizi (v63): {len(horse_speed)} at hiz, {len(jt_rates)} ekip, {len(galop_by_horse)} tam galop, {len(closing_runs)} kapanis, {len(sire_all)} baba orijin.")
+    print(f"DB Analizi (v64): {len(horse_speed)} hiz, {len(elo_ratings)} Elo, {len(jt_rates)} ekip, {len(galop_by_horse)} tam galop, {len(early_pos_hist)} 100m-tempo.")
     targets = [
         os.path.join(ROOT_DIR, 'public', 'data', 'bulten_bugun.json'),
         os.path.join(ROOT_DIR, 'public', 'data', 'bulten_yarin.json'),
@@ -490,7 +575,7 @@ def main():
             t, horse_speed, horse_peak_speed, horse_surf_speed_avg, horse_purse_score,
             jockey_rates, trainer_rates, jt_rates, wet_stats, horse_last_jockey, horse_last_taki, horse_dist_hist,
             galop_by_horse, med_split, med_by_dist, closing_runs, med400, med800,
-            sire_all, sire_pist, mare_all, mare_pist
+            sire_all, sire_pist, mare_all, mare_pist, elo_ratings, early_pos_hist, unlucky_events
         )
         extra = f" ({rem} mukerrer kosu temizlendi)" if rem else ""
         print(f"  {os.path.basename(t)}: {cnt} at guncellendi{extra}.")

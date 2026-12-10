@@ -179,6 +179,10 @@
                 "kisrakBabasiWinPct": 18.8,
                 "kisrakBabasiRuns": 5,
                 "pist": "kum"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #1 (23.88s) ama 3. · Düzlükte +7 at geçti"
               }
             },
             {
@@ -310,6 +314,24 @@
                 "kisrakBabasiWinPct": 15.0,
                 "kisrakBabasiRuns": 96,
                 "pist": "kum"
+              },
+              "elo_rating": {
+                "elo": 1558.2,
+                "score": 80
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #1 (25.13s) ama 3."
+              },
+              "hedef_kosu": {
+                "count": 3,
+                "signals": [
+                  "Keskin Taze Galop",
+                  "Mesafe Uzmanı",
+                  "Optimum Dinlenme"
+                ],
+                "isHedef": true,
+                "bonus": 1.5
               }
             },
             {
@@ -893,6 +915,10 @@
                 "kisrakBabasiWinPct": 16.6,
                 "kisrakBabasiRuns": 140,
                 "pist": "kum"
+              },
+              "elo_rating": {
+                "elo": 1439.1,
+                "score": 50
               }
             },
             {
@@ -1138,6 +1164,14 @@
                 "kisrakBabasiWinPct": 4.8,
                 "kisrakBabasiRuns": 13,
                 "pist": "kum"
+              },
+              "elo_rating": {
+                "elo": 1483.0,
+                "score": 61
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (28.41s) ama 4. · Düzlükte +5 at geçti"
               }
             },
             {
@@ -1375,6 +1409,10 @@
                 "kisrakBabasiWinPct": 15.1,
                 "kisrakBabasiRuns": 62,
                 "pist": "kum"
+              },
+              "elo_rating": {
+                "elo": 1395.6,
+                "score": 39
               }
             }
           ]
@@ -1635,6 +1673,10 @@
                 "kisrakBabasiWinPct": 15.8,
                 "kisrakBabasiRuns": 324,
                 "pist": "kum"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (26.54s) ama 3."
               }
             },
             {
@@ -1759,6 +1801,20 @@
                 "kisrakBabasiWinPct": 19.8,
                 "kisrakBabasiRuns": 75,
                 "pist": "kum"
+              },
+              "elo_rating": {
+                "elo": 1552.8,
+                "score": 78
+              },
+              "hedef_kosu": {
+                "count": 3,
+                "signals": [
+                  "Keskin Taze Galop",
+                  "Mesafe Uzmanı",
+                  "Optimum Dinlenme"
+                ],
+                "isHedef": true,
+                "bonus": 1.5
               }
             },
             {
@@ -2091,6 +2147,10 @@
                 "kisrakBabasiWinPct": 11.1,
                 "kisrakBabasiRuns": 134,
                 "pist": "kum"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (26.06s) ama 4."
               }
             },
             {
@@ -2380,6 +2440,20 @@
                 "kisrakBabasiWinPct": 8.2,
                 "kisrakBabasiRuns": 174,
                 "pist": "sentetik"
+              },
+              "elo_rating": {
+                "elo": 1583.5,
+                "score": 86
+              },
+              "early_pace_sim": {
+                "delta": 2.0,
+                "badge": "⚡ Tempo Avcısı",
+                "frontCount": 3,
+                "avgPos400": 5.75
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (29.92s) ama 5."
               }
             },
             {
@@ -2631,6 +2705,16 @@
                 "kisrakBabasiWinPct": 10.2,
                 "kisrakBabasiRuns": 39,
                 "pist": "sentetik"
+              },
+              "elo_rating": {
+                "elo": 1522.6,
+                "score": 71
+              },
+              "early_pace_sim": {
+                "delta": -2.0,
+                "badge": "💥 Kaçak İntiharı",
+                "frontCount": 3,
+                "avgPos400": 1
               }
             },
             {
@@ -2869,6 +2953,16 @@
                 "kisrakBabasiWinPct": 9.2,
                 "kisrakBabasiRuns": 153,
                 "pist": "sentetik"
+              },
+              "early_pace_sim": {
+                "delta": 2.0,
+                "badge": "⚡ Tempo Avcısı",
+                "frontCount": 3,
+                "avgPos400": 8.25
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Düzlükte +5 at geçti"
               }
             },
             {
@@ -2988,6 +3082,16 @@
                 "kisrakBabasiWinPct": 8.2,
                 "kisrakBabasiRuns": 174,
                 "pist": "sentetik"
+              },
+              "early_pace_sim": {
+                "delta": 2.0,
+                "badge": "⚡ Tempo Avcısı",
+                "frontCount": 3,
+                "avgPos400": 6
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (26.62s) ama 4."
               }
             },
             {
@@ -3099,6 +3203,12 @@
                 "kisrakBabasiWinPct": 10.5,
                 "kisrakBabasiRuns": 9,
                 "pist": "sentetik"
+              },
+              "early_pace_sim": {
+                "delta": -2.0,
+                "badge": "💥 Kaçak İntiharı",
+                "frontCount": 3,
+                "avgPos400": 2.25
               }
             },
             {
@@ -3218,6 +3328,12 @@
                 "kisrakBabasiWinPct": 22.5,
                 "kisrakBabasiRuns": 20,
                 "pist": "sentetik"
+              },
+              "early_pace_sim": {
+                "delta": -2.0,
+                "badge": "💥 Kaçak İntiharı",
+                "frontCount": 3,
+                "avgPos400": 1.25
               }
             },
             {
@@ -3330,6 +3446,16 @@
                 "kisrakBabasiWinPct": 11.2,
                 "kisrakBabasiRuns": 195,
                 "pist": "sentetik"
+              },
+              "early_pace_sim": {
+                "delta": 2.0,
+                "badge": "⚡ Tempo Avcısı",
+                "frontCount": 3,
+                "avgPos400": 5.75
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Düzlükte +4 at geçti"
               }
             },
             {
@@ -3450,6 +3576,16 @@
                 "kisrakBabasiWinPct": 9.5,
                 "kisrakBabasiRuns": 43,
                 "pist": "sentetik"
+              },
+              "early_pace_sim": {
+                "delta": 2.0,
+                "badge": "⚡ Tempo Avcısı",
+                "frontCount": 3,
+                "avgPos400": 8.75
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (27.14s) ama 4. · Düzlükte +7 at geçti"
               }
             },
             {
@@ -3569,6 +3705,16 @@
                 "kisrakBabasiWinPct": 15.2,
                 "kisrakBabasiRuns": 9,
                 "pist": "sentetik"
+              },
+              "early_pace_sim": {
+                "delta": 2.0,
+                "badge": "⚡ Tempo Avcısı",
+                "frontCount": 3,
+                "avgPos400": 7.75
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (32.83s) ama 5. · Düzlükte +5 at geçti"
               }
             },
             {
@@ -3673,6 +3819,16 @@
                 "kisrakBabasiWinPct": 7.7,
                 "kisrakBabasiRuns": 186,
                 "pist": "sentetik"
+              },
+              "early_pace_sim": {
+                "delta": 2.0,
+                "badge": "⚡ Tempo Avcısı",
+                "frontCount": 3,
+                "avgPos400": 7
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Düzlükte +4 at geçti"
               }
             }
           ]
@@ -3820,6 +3976,10 @@
                 "kisrakBabasiWinPct": 6.7,
                 "kisrakBabasiRuns": 6,
                 "pist": "sentetik"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (25.87s) ama 4."
               }
             },
             {
@@ -3961,6 +4121,24 @@
                 "kisrakBabasiWinPct": 16.1,
                 "kisrakBabasiRuns": 151,
                 "pist": "sentetik"
+              },
+              "elo_rating": {
+                "elo": 1442.4,
+                "score": 51
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (28.73s) ama 3."
+              },
+              "hedef_kosu": {
+                "count": 3,
+                "signals": [
+                  "Keskin Taze Galop",
+                  "Mesafe Uzmanı",
+                  "Optimum Dinlenme"
+                ],
+                "isHedef": true,
+                "bonus": 1.5
               }
             },
             {
@@ -4082,6 +4260,10 @@
                 "kisrakBabasiWinPct": 4.8,
                 "kisrakBabasiRuns": 13,
                 "pist": "sentetik"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Düzlükte +4 at geçti"
               }
             },
             {
@@ -4193,6 +4375,10 @@
                 "kisrakBabasiWinPct": 7.5,
                 "kisrakBabasiRuns": 4,
                 "pist": "sentetik"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Düzlükte +6 at geçti"
               }
             },
             {
@@ -4324,6 +4510,10 @@
                 "kisrakBabasiWinPct": 20.0,
                 "kisrakBabasiRuns": 4,
                 "pist": "sentetik"
+              },
+              "elo_rating": {
+                "elo": 1532.6,
+                "score": 73
               }
             },
             {
@@ -4456,6 +4646,10 @@
                 "kisrakBabasiWinPct": 10.0,
                 "kisrakBabasiRuns": 80,
                 "pist": "sentetik"
+              },
+              "elo_rating": {
+                "elo": 1476.9,
+                "score": 59
               }
             },
             {
@@ -4568,6 +4762,10 @@
                 "kisrakBabasiWinPct": 10.9,
                 "kisrakBabasiRuns": 45,
                 "pist": "sentetik"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Düzlükte +4 at geçti"
               }
             },
             {
@@ -4699,6 +4897,20 @@
                 "kisrakBabasiWinPct": 5.5,
                 "kisrakBabasiRuns": 28,
                 "pist": "sentetik"
+              },
+              "elo_rating": {
+                "elo": 1480.2,
+                "score": 60
+              },
+              "hedef_kosu": {
+                "count": 3,
+                "signals": [
+                  "Keskin Taze Galop",
+                  "Mesafe Uzmanı",
+                  "Optimum Dinlenme"
+                ],
+                "isHedef": true,
+                "bonus": 1.5
               }
             },
             {
@@ -4810,6 +5022,12 @@
                 "kisrakBabasiWinPct": 6.5,
                 "kisrakBabasiRuns": 22,
                 "pist": "sentetik"
+              },
+              "early_pace_sim": {
+                "delta": 3.0,
+                "badge": "👑 Yalnız Kaçak",
+                "frontCount": 1,
+                "avgPos400": 1
               }
             },
             {
@@ -5072,6 +5290,25 @@
                 ],
                 "delta": 2,
                 "badge": "🥽 İlk Kez SKG"
+              },
+              "elo_rating": {
+                "elo": 1362.6,
+                "score": 38
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Düzlükte +4 at geçti"
+              },
+              "hedef_kosu": {
+                "count": 4,
+                "signals": [
+                  "Keskin Taze Galop",
+                  "🥽 İlk Kez SKG",
+                  "Mesafe Uzmanı",
+                  "Optimum Dinlenme"
+                ],
+                "isHedef": true,
+                "bonus": 2.5
               }
             },
             {
@@ -5184,6 +5421,10 @@
                 "kisrakBabasiWinPct": 6.7,
                 "kisrakBabasiRuns": 6,
                 "pist": "sentetik"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (26.55s) ama 5. · Düzlükte +5 at geçti"
               }
             },
             {
@@ -5439,6 +5680,10 @@
                 "kisrakBabasiWinPct": 11.4,
                 "kisrakBabasiRuns": 16,
                 "pist": "kum"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #1 (29.29s) ama 3."
               }
             },
             {
@@ -5789,6 +6034,10 @@
                 "kisrakBabasiWinPct": 10.2,
                 "kisrakBabasiRuns": 78,
                 "pist": "kum"
+              },
+              "elo_rating": {
+                "elo": 1482.4,
+                "score": 61
               }
             },
             {
@@ -5900,6 +6149,10 @@
                 "kisrakBabasiWinPct": 17.1,
                 "kisrakBabasiRuns": 71,
                 "pist": "kum"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #1 (23.86s) ama 5. · Düzlükte +6 at geçti"
               }
             },
             {
@@ -6117,6 +6370,10 @@
                 "kisrakBabasiWinPct": 8.3,
                 "kisrakBabasiRuns": 436,
                 "pist": "kum"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Düzlükte +4 at geçti"
               }
             },
             {
@@ -6221,6 +6478,10 @@
                 "kisrakBabasiWinPct": 6.7,
                 "kisrakBabasiRuns": 6,
                 "pist": "kum"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (25.79s) ama 4. · Düzlükte +6 at geçti"
               }
             },
             {
@@ -6624,6 +6885,10 @@
                 "kisrakBabasiWinPct": 13.1,
                 "kisrakBabasiRuns": 545,
                 "pist": "kum"
+              },
+              "elo_rating": {
+                "elo": 1623.1,
+                "score": 96
               }
             },
             {
@@ -6735,6 +7000,10 @@
                 "kisrakBabasiWinPct": 15.6,
                 "kisrakBabasiRuns": 98,
                 "pist": "kum"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #1 (28.42s) ama 6. · Düzlükte +4 at geçti"
               }
             },
             {
@@ -6867,6 +7136,14 @@
                 "kisrakBabasiWinPct": 13.3,
                 "kisrakBabasiRuns": 72,
                 "pist": "kum"
+              },
+              "elo_rating": {
+                "elo": 1547.2,
+                "score": 77
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #1 (30.25s) ama 3. · Düzlükte +4 at geçti"
               }
             },
             {
@@ -6998,6 +7275,14 @@
                 "kisrakBabasiWinPct": 13.6,
                 "kisrakBabasiRuns": 622,
                 "pist": "kum"
+              },
+              "elo_rating": {
+                "elo": 1544.4,
+                "score": 76
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (29.73s) ama 3. · Düzlükte +4 at geçti"
               }
             },
             {
@@ -7130,6 +7415,10 @@
                 "kisrakBabasiWinPct": 12.3,
                 "kisrakBabasiRuns": 365,
                 "pist": "kum"
+              },
+              "elo_rating": {
+                "elo": 1495.8,
+                "score": 64
               }
             },
             {
@@ -7262,6 +7551,14 @@
                 "kisrakBabasiWinPct": 18.5,
                 "kisrakBabasiRuns": 43,
                 "pist": "kum"
+              },
+              "elo_rating": {
+                "elo": 1554.1,
+                "score": 79
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (30.74s) ama 4."
               }
             },
             {
@@ -7393,6 +7690,14 @@
                 "kisrakBabasiWinPct": 14.4,
                 "kisrakBabasiRuns": 128,
                 "pist": "kum"
+              },
+              "elo_rating": {
+                "elo": 1597.6,
+                "score": 89
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (27.07s) ama 4. · Düzlükte +6 at geçti"
               }
             },
             {
@@ -7524,6 +7829,10 @@
                 "kisrakBabasiWinPct": 15.1,
                 "kisrakBabasiRuns": 115,
                 "pist": "kum"
+              },
+              "elo_rating": {
+                "elo": 1566.3,
+                "score": 82
               }
             }
           ]
@@ -7915,6 +8224,14 @@
                 "kisrakBabasiWinPct": 3.1,
                 "kisrakBabasiRuns": 58,
                 "pist": "kum"
+              },
+              "elo_rating": {
+                "elo": 1508.8,
+                "score": 67
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #1 (26.04s) ama 6. · Düzlükte +4 at geçti"
               }
             },
             {
@@ -8027,6 +8344,12 @@
                 "kisrakBabasiWinPct": 15.1,
                 "kisrakBabasiRuns": 62,
                 "pist": "kum"
+              },
+              "early_pace_sim": {
+                "delta": 3.0,
+                "badge": "👑 Yalnız Kaçak",
+                "frontCount": 1,
+                "avgPos400": 1.75
               }
             },
             {
@@ -8371,6 +8694,10 @@
                 "kisrakBabasiWinPct": 15.8,
                 "kisrakBabasiRuns": 324,
                 "pist": "kum"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #1 (28.47s) ama 6. · Düzlükte +4 at geçti"
               }
             },
             {
@@ -8952,6 +9279,12 @@
                 "kisrakBabasiWinPct": 15.1,
                 "kisrakBabasiRuns": 255,
                 "pist": "kum"
+              },
+              "early_pace_sim": {
+                "delta": 3.0,
+                "badge": "👑 Yalnız Kaçak",
+                "frontCount": 1,
+                "avgPos400": 1.75
               }
             },
             {
@@ -9063,6 +9396,10 @@
                 "kisrakBabasiWinPct": 11.5,
                 "kisrakBabasiRuns": 269,
                 "pist": "kum"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Düzlükte +4 at geçti"
               }
             },
             {
@@ -9181,6 +9518,10 @@
                 "kisrakBabasiWinPct": 8.9,
                 "kisrakBabasiRuns": 337,
                 "pist": "kum"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #1 (27.09s) ama 3. · Düzlükte +13 at geçti"
               }
             },
             {
@@ -9301,6 +9642,10 @@
                 "kisrakBabasiWinPct": 12.1,
                 "kisrakBabasiRuns": 328,
                 "pist": "kum"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Düzlükte +4 at geçti"
               }
             },
             {
@@ -9546,6 +9891,10 @@
                 "kisrakBabasiWinPct": 13.6,
                 "kisrakBabasiRuns": 622,
                 "pist": "kum"
+              },
+              "elo_rating": {
+                "elo": 1435.2,
+                "score": 49
               }
             },
             {
@@ -9686,6 +10035,14 @@
                 "kisrakBabasiWinPct": 4.0,
                 "kisrakBabasiRuns": 18,
                 "pist": "kum"
+              },
+              "elo_rating": {
+                "elo": 1497.5,
+                "score": 64
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (26.71s) ama 3."
               }
             },
             {
@@ -9807,6 +10164,10 @@
                 "kisrakBabasiWinPct": 10.6,
                 "kisrakBabasiRuns": 169,
                 "pist": "kum"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Düzlükte +5 at geçti"
               }
             },
             {
@@ -9925,6 +10286,10 @@
                 "kisrakBabasiWinPct": 13.6,
                 "kisrakBabasiRuns": 622,
                 "pist": "kum"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Düzlükte +7 at geçti"
               }
             },
             {
@@ -10057,6 +10422,14 @@
                 "kisrakBabasiWinPct": 13.3,
                 "kisrakBabasiRuns": 42,
                 "pist": "kum"
+              },
+              "elo_rating": {
+                "elo": 1452.8,
+                "score": 53
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Düzlükte +4 at geçti"
               }
             },
             {
@@ -10176,6 +10549,10 @@
                 "kisrakBabasiWinPct": 8.1,
                 "kisrakBabasiRuns": 212,
                 "pist": "kum"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Düzlükte +7 at geçti"
               }
             },
             {
@@ -10319,6 +10696,10 @@
                 ],
                 "delta": 4,
                 "badge": "🥽 İlk Kez KG+DB"
+              },
+              "elo_rating": {
+                "elo": 1317.9,
+                "score": 38
               }
             },
             {
@@ -10462,6 +10843,14 @@
                 ],
                 "delta": 3,
                 "badge": "🥽 İlk Kez KG"
+              },
+              "elo_rating": {
+                "elo": 1396.7,
+                "score": 39
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Düzlükte +4 at geçti"
               }
             },
             {
@@ -10593,6 +10982,14 @@
                 "kisrakBabasiWinPct": 11.5,
                 "kisrakBabasiRuns": 269,
                 "pist": "kum"
+              },
+              "elo_rating": {
+                "elo": 1494.7,
+                "score": 64
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Düzlükte +4 at geçti"
               }
             },
             {
@@ -10704,6 +11101,10 @@
                 "kisrakBabasiWinPct": 6.1,
                 "kisrakBabasiRuns": 122,
                 "pist": "kum"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Düzlükte +5 at geçti"
               }
             },
             {
@@ -10836,6 +11237,14 @@
                 "kisrakBabasiWinPct": 13.3,
                 "kisrakBabasiRuns": 125,
                 "pist": "kum"
+              },
+              "elo_rating": {
+                "elo": 1518.6,
+                "score": 70
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Düzlükte +7 at geçti"
               }
             }
           ]
@@ -11040,6 +11449,31 @@
                 "kisrakBabasiWinPct": 16.1,
                 "kisrakBabasiRuns": 151,
                 "pist": "sentetik"
+              },
+              "elo_rating": {
+                "elo": 1528.3,
+                "score": 72
+              },
+              "early_pace_sim": {
+                "delta": 3.0,
+                "badge": "👑 Yalnız Kaçak",
+                "frontCount": 1,
+                "avgPos400": 2.25
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (26.35s) ama 3."
+              },
+              "hedef_kosu": {
+                "count": 4,
+                "signals": [
+                  "Jokey Terfisi",
+                  "Keskin Taze Galop",
+                  "Mesafe Uzmanı",
+                  "Optimum Dinlenme"
+                ],
+                "isHedef": true,
+                "bonus": 2.5
               }
             },
             {
@@ -12063,6 +12497,10 @@
                 "kisrakBabasiWinPct": 15.8,
                 "kisrakBabasiRuns": 21,
                 "pist": "kum"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (26.43s) ama 3. · Düzlükte +4 at geçti"
               }
             },
             {
@@ -12176,6 +12614,12 @@
                 "kisrakBabasiWinPct": 17.1,
                 "kisrakBabasiRuns": 71,
                 "pist": "kum"
+              },
+              "early_pace_sim": {
+                "delta": 3.0,
+                "badge": "👑 Yalnız Kaçak",
+                "frontCount": 1,
+                "avgPos400": 2.25
               }
             },
             {
@@ -12307,6 +12751,24 @@
                 "kisrakBabasiWinPct": 6.8,
                 "kisrakBabasiRuns": 65,
                 "pist": "kum"
+              },
+              "elo_rating": {
+                "elo": 1410.9,
+                "score": 43
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (30.49s) ama 3."
+              },
+              "hedef_kosu": {
+                "count": 3,
+                "signals": [
+                  "Keskin Taze Galop",
+                  "Mesafe Uzmanı",
+                  "Optimum Dinlenme"
+                ],
+                "isHedef": true,
+                "bonus": 1.5
               }
             },
             {
@@ -12432,6 +12894,14 @@
                 "kisrakBabasiWinPct": 14.1,
                 "kisrakBabasiRuns": 379,
                 "pist": "kum"
+              },
+              "elo_rating": {
+                "elo": 1495.1,
+                "score": 64
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Düzlükte +4 at geçti"
               }
             },
             {
@@ -12677,6 +13147,10 @@
                 "kisrakBabasiWinPct": 12.0,
                 "kisrakBabasiRuns": 23,
                 "pist": "kum"
+              },
+              "elo_rating": {
+                "elo": 1423.5,
+                "score": 46
               }
             }
           ]
@@ -12952,6 +13426,10 @@
                 "kisrakBabasiWinPct": 14.7,
                 "kisrakBabasiRuns": 3,
                 "pist": "kum"
+              },
+              "elo_rating": {
+                "elo": 1493.6,
+                "score": 63
               }
             },
             {
@@ -13063,6 +13541,10 @@
                 "kisrakBabasiWinPct": 15.1,
                 "kisrakBabasiRuns": 115,
                 "pist": "kum"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #1 (27.72s) ama 3. · Düzlükte +6 at geçti"
               }
             },
             {
@@ -13175,6 +13657,10 @@
                 "kisrakBabasiWinPct": 8.4,
                 "kisrakBabasiRuns": 86,
                 "pist": "kum"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #1 (30.29s) ama 6."
               }
             },
             {
@@ -13729,6 +14215,10 @@
                 "kisrakBabasiWinPct": 11.5,
                 "kisrakBabasiRuns": 269,
                 "pist": "kum"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Düzlükte +4 at geçti"
               }
             },
             {
@@ -13994,6 +14484,10 @@
                 "kisrakBabasiWinPct": 20.7,
                 "kisrakBabasiRuns": 18,
                 "pist": "sentetik"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #1 (23.81s) ama 5."
               }
             },
             {
@@ -14105,6 +14599,10 @@
                 "kisrakBabasiWinPct": 6.6,
                 "kisrakBabasiRuns": 52,
                 "pist": "sentetik"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (27.32s) ama 3."
               }
             },
             {
@@ -14225,6 +14723,10 @@
                 "kisrakBabasiWinPct": 10.7,
                 "kisrakBabasiRuns": 167,
                 "pist": "sentetik"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (24.75s) ama 3."
               }
             },
             {
@@ -14358,6 +14860,10 @@
                 "kisrakBabasiWinPct": 13.8,
                 "kisrakBabasiRuns": 4,
                 "pist": "sentetik"
+              },
+              "elo_rating": {
+                "elo": 1451.8,
+                "score": 53
               }
             },
             {
@@ -14582,6 +15088,10 @@
                 "kisrakBabasiWinPct": 16.1,
                 "kisrakBabasiRuns": 151,
                 "pist": "sentetik"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (24.93s) ama 3."
               }
             },
             {
@@ -14701,6 +15211,10 @@
                 "kisrakBabasiWinPct": 10.6,
                 "kisrakBabasiRuns": 122,
                 "pist": "sentetik"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Düzlükte +5 at geçti"
               }
             },
             {
@@ -14953,6 +15467,10 @@
                 "kisrakBabasiWinPct": 13.1,
                 "kisrakBabasiRuns": 545,
                 "pist": "kum"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #1 (29.75s) ama 3."
               }
             },
             {
@@ -15086,6 +15604,14 @@
                 "kisrakBabasiWinPct": 11.5,
                 "kisrakBabasiRuns": 269,
                 "pist": "kum"
+              },
+              "elo_rating": {
+                "elo": 1568.7,
+                "score": 82
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #1 (28.87s) ama 3."
               }
             },
             {
@@ -15216,6 +15742,14 @@
                 "kisrakBabasiWinPct": 13.3,
                 "kisrakBabasiRuns": 125,
                 "pist": "kum"
+              },
+              "elo_rating": {
+                "elo": 1500.8,
+                "score": 65
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Düzlükte +5 at geçti"
               }
             },
             {
@@ -15327,6 +15861,10 @@
                 "kisrakBabasiWinPct": 12.3,
                 "kisrakBabasiRuns": 365,
                 "pist": "kum"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #1 (26.87s) ama 4. · Düzlükte +5 at geçti"
               }
             },
             {
@@ -15464,6 +16002,14 @@
                 "kisrakBabasiWinPct": 10.6,
                 "kisrakBabasiRuns": 452,
                 "pist": "kum"
+              },
+              "elo_rating": {
+                "elo": 1552.6,
+                "score": 78
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (28.29s) ama 3."
               }
             },
             {
@@ -15597,6 +16143,14 @@
                 "kisrakBabasiWinPct": 9.0,
                 "kisrakBabasiRuns": 90,
                 "pist": "kum"
+              },
+              "elo_rating": {
+                "elo": 1497.2,
+                "score": 64
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #1 (27.80s) ama 3."
               }
             },
             {
@@ -15709,6 +16263,10 @@
                 "kisrakBabasiWinPct": 13.6,
                 "kisrakBabasiRuns": 622,
                 "pist": "kum"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (30.09s) ama 4."
               }
             },
             {
@@ -15847,6 +16405,14 @@
                 "kisrakBabasiWinPct": 8.1,
                 "kisrakBabasiRuns": 212,
                 "pist": "kum"
+              },
+              "elo_rating": {
+                "elo": 1508.9,
+                "score": 67
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (29.04s) ama 3. · Düzlükte +5 at geçti"
               }
             },
             {
@@ -15960,6 +16526,10 @@
                 "kisrakBabasiWinPct": 11.5,
                 "kisrakBabasiRuns": 269,
                 "pist": "kum"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (29.50s) ama 5."
               }
             }
           ]
@@ -16442,6 +17012,10 @@
                 "kisrakBabasiWinPct": 9.3,
                 "kisrakBabasiRuns": 33,
                 "pist": "sentetik"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (23.11s) ama 3. · Düzlükte +5 at geçti"
               }
             },
             {
@@ -16791,6 +17365,24 @@
                 "kisrakBabasiWinPct": 12.8,
                 "kisrakBabasiRuns": 13,
                 "pist": "sentetik"
+              },
+              "elo_rating": {
+                "elo": 1508.6,
+                "score": 67
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #1 (23.53s) ama 4. · Düzlükte +4 at geçti"
+              },
+              "hedef_kosu": {
+                "count": 3,
+                "signals": [
+                  "Keskin Taze Galop",
+                  "Mesafe Uzmanı",
+                  "Optimum Dinlenme"
+                ],
+                "isHedef": true,
+                "bonus": 1.5
               }
             },
             {
@@ -16897,6 +17489,10 @@
                 "kisrakBabasiWinPct": 10.9,
                 "kisrakBabasiRuns": 45,
                 "pist": "sentetik"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (26.81s) ama 3."
               }
             },
             {
@@ -17257,6 +17853,12 @@
                 "kisrakBabasiWinPct": 10.0,
                 "kisrakBabasiRuns": 10,
                 "pist": "sentetik"
+              },
+              "early_pace_sim": {
+                "delta": 3.0,
+                "badge": "👑 Yalnız Kaçak",
+                "frontCount": 1,
+                "avgPos400": 2.25
               }
             },
             {
@@ -17363,6 +17965,10 @@
                 "kisrakBabasiWinPct": 8.0,
                 "kisrakBabasiRuns": 3,
                 "pist": "sentetik"
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Düzlükte +4 at geçti"
               }
             },
             {
@@ -17481,6 +18087,10 @@
                 "kisrakBabasiWinPct": 7.4,
                 "kisrakBabasiRuns": 31,
                 "pist": "sentetik"
+              },
+              "elo_rating": {
+                "elo": 1439.4,
+                "score": 50
               }
             },
             {
@@ -17822,6 +18432,20 @@
                 "kisrakBabasiWinPct": 19.1,
                 "kisrakBabasiRuns": 10,
                 "pist": "sentetik"
+              },
+              "elo_rating": {
+                "elo": 1492.9,
+                "score": 63
+              },
+              "hedef_kosu": {
+                "count": 3,
+                "signals": [
+                  "Keskin Taze Galop",
+                  "Mesafe Uzmanı",
+                  "Optimum Dinlenme"
+                ],
+                "isHedef": true,
+                "bonus": 1.5
               }
             },
             {
@@ -18114,6 +18738,26 @@
                 "kisrakBabasiWinPct": 16.3,
                 "kisrakBabasiRuns": 26,
                 "pist": "sentetik"
+              },
+              "elo_rating": {
+                "elo": 1531.0,
+                "score": 73
+              },
+              "early_pace_sim": {
+                "delta": -2.0,
+                "badge": "💥 Kaçak İntiharı",
+                "frontCount": 3,
+                "avgPos400": 2
+              },
+              "hedef_kosu": {
+                "count": 3,
+                "signals": [
+                  "Keskin Taze Galop",
+                  "Mesafe Uzmanı",
+                  "Optimum Dinlenme"
+                ],
+                "isHedef": true,
+                "bonus": 1.5
               }
             },
             {
@@ -18234,6 +18878,16 @@
                 "kisrakBabasiWinPct": 11.2,
                 "kisrakBabasiRuns": 195,
                 "pist": "sentetik"
+              },
+              "early_pace_sim": {
+                "delta": 2.0,
+                "badge": "⚡ Tempo Avcısı",
+                "frontCount": 3,
+                "avgPos400": 10.5
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Düzlükte +8 at geçti"
               }
             },
             {
@@ -18464,6 +19118,16 @@
                 "kisrakBabasiWinPct": 5.0,
                 "kisrakBabasiRuns": 12,
                 "pist": "sentetik"
+              },
+              "early_pace_sim": {
+                "delta": 2.0,
+                "badge": "⚡ Tempo Avcısı",
+                "frontCount": 3,
+                "avgPos400": 7.75
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (30.48s) ama 6."
               }
             },
             {
@@ -18576,6 +19240,12 @@
                 "kisrakBabasiWinPct": 7.9,
                 "kisrakBabasiRuns": 54,
                 "pist": "sentetik"
+              },
+              "early_pace_sim": {
+                "delta": -2.0,
+                "badge": "💥 Kaçak İntiharı",
+                "frontCount": 3,
+                "avgPos400": 2.25
               }
             },
             {
@@ -18715,6 +19385,30 @@
                 "removed": [],
                 "delta": 3,
                 "badge": "🥽 İlk Kez KG"
+              },
+              "elo_rating": {
+                "elo": 1437.9,
+                "score": 49
+              },
+              "early_pace_sim": {
+                "delta": 2.0,
+                "badge": "⚡ Tempo Avcısı",
+                "frontCount": 3,
+                "avgPos400": 10.75
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Düzlükte +6 at geçti"
+              },
+              "hedef_kosu": {
+                "count": 3,
+                "signals": [
+                  "🥽 İlk Kez KG",
+                  "Mesafe Uzmanı",
+                  "Optimum Dinlenme"
+                ],
+                "isHedef": true,
+                "bonus": 1.5
               }
             },
             {
@@ -18832,6 +19526,20 @@
                 "kisrakBabasiWinPct": 9.2,
                 "kisrakBabasiRuns": 153,
                 "pist": "sentetik"
+              },
+              "elo_rating": {
+                "elo": 1487.4,
+                "score": 62
+              },
+              "early_pace_sim": {
+                "delta": 2.0,
+                "badge": "⚡ Tempo Avcısı",
+                "frontCount": 3,
+                "avgPos400": 6
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Düzlükte +7 at geçti"
               }
             },
             {
@@ -18963,6 +19671,20 @@
                 "kisrakBabasiWinPct": 11.7,
                 "kisrakBabasiRuns": 195,
                 "pist": "sentetik"
+              },
+              "elo_rating": {
+                "elo": 1458.0,
+                "score": 54
+              },
+              "early_pace_sim": {
+                "delta": 2.0,
+                "badge": "⚡ Tempo Avcısı",
+                "frontCount": 3,
+                "avgPos400": 11.5
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Düzlükte +6 at geçti"
               }
             },
             {
@@ -19075,6 +19797,16 @@
                 "kisrakBabasiWinPct": 8.4,
                 "kisrakBabasiRuns": 239,
                 "pist": "sentetik"
+              },
+              "early_pace_sim": {
+                "delta": 2.0,
+                "badge": "⚡ Tempo Avcısı",
+                "frontCount": 3,
+                "avgPos400": 6.5
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (29.86s) ama 5."
               }
             },
             {
@@ -19305,6 +20037,12 @@
                 "kisrakBabasiWinPct": 10.5,
                 "kisrakBabasiRuns": 142,
                 "pist": "sentetik"
+              },
+              "early_pace_sim": {
+                "delta": 2.0,
+                "badge": "⚡ Tempo Avcısı",
+                "frontCount": 3,
+                "avgPos400": 9.5
               }
             },
             {
@@ -19416,6 +20154,16 @@
                 "kisrakBabasiWinPct": 4.0,
                 "kisrakBabasiRuns": 18,
                 "pist": "sentetik"
+              },
+              "early_pace_sim": {
+                "delta": 2.0,
+                "badge": "⚡ Tempo Avcısı",
+                "frontCount": 3,
+                "avgPos400": 7.5
+              },
+              "unlucky_loser": {
+                "badge": "🕵️ Şanssız",
+                "reason": "Son 400m #2 (28.43s) ama 3. · Düzlükte +4 at geçti"
               }
             },
             {
@@ -19527,6 +20275,12 @@
                 "kisrakBabasiWinPct": 13.8,
                 "kisrakBabasiRuns": 33,
                 "pist": "sentetik"
+              },
+              "early_pace_sim": {
+                "delta": 2.0,
+                "badge": "⚡ Tempo Avcısı",
+                "frontCount": 3,
+                "avgPos400": 12.25
               }
             },
             {
@@ -19633,6 +20387,12 @@
                 "kisrakBabasiWinPct": 8.0,
                 "kisrakBabasiRuns": 3,
                 "pist": "sentetik"
+              },
+              "early_pace_sim": {
+                "delta": -2.0,
+                "badge": "💥 Kaçak İntiharı",
+                "frontCount": 3,
+                "avgPos400": 1.75
               }
             }
           ]

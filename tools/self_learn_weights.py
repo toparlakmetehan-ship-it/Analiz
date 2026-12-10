@@ -507,12 +507,136 @@ def detect_equipment_change(today_taki_raw, last_taki_raw):
     }
 
 
+def build_elo_timeline(cur):
+    """40.329 gecmis yaristan kronolojik (dk, sehir, kosu_no) bazli Multi-Horse Elo zaman serisi kurar."""
+    cur.execute("""
+        SELECT g.tarih, g.hipodrom_sehir, g.kosu_no, g.at_id, a.at_adi, g.sira
+        FROM gecmis_yarislar g
+        JOIN atlar a ON a.id = g.at_id
+        WHERE g.sira IS NOT NULL AND g.sira > 0
+    """)
+    elo_races = defaultdict(list)
+    for tarih, sehir, kno, at_id, at_adi, sira in cur.fetchall():
+        dk = parse_date_key(tarih)
+        if dk == '00000000':
+            continue
+        elo_races[(dk, norm_name(sehir), kno or 0)].append((at_id, norm_name(at_adi), int(sira)))
+
+    timeline = []
+    for (dk, _, _), runners in sorted(elo_races.items()):
+        by_at = {}
+        for aid, hn, sira in runners:
+            if aid not in by_at and hn:
+                by_at[aid] = (aid, hn, sira)
+        if len(by_at) >= 3:
+            timeline.append((dk, list(by_at.values())))
+    return timeline
+
+
+def compute_elo_ratings(timeline, before_dk=None, k_elo=36.0):
+    """Belirli tarihe kadar (veya tum DB icin) kronolojik Multi-Horse Elo puanlarini hesaplar."""
+    elo = defaultdict(lambda: 1500.0)
+    for dk, runners in timeline:
+        if before_dk and dk >= before_dk:
+            break
+        nr = len(runners)
+        deltas = defaultdict(float)
+        for i in range(nr):
+            _, hn_i, s_i = runners[i]
+            ri = elo[hn_i]
+            for j in range(i + 1, nr):
+                _, hn_j, s_j = runners[j]
+                if s_i == s_j:
+                    continue
+                rj = elo[hn_j]
+                e_ij = 1.0 / (1.0 + 10.0 ** ((rj - ri) / 400.0))
+                act = 1.0 if s_i < s_j else 0.0
+                d = (k_elo / (nr - 1)) * (act - e_ij)
+                deltas[hn_i] += d
+                deltas[hn_j] -= d
+        for hn_k, dv in deltas.items():
+            elo[hn_k] += dv
+    return elo
+
+
+def elo_to_score(elo_val):
+    """Elo (genellikle 1380..1650) degerini 38..98 puan bandina donusturur."""
+    return int(round(max(38.0, min(98.0, 65.0 + (elo_val - 1500.0) * 0.25))))
+
+
+def build_early_pace_and_unlucky_index(cur):
+    """Accurace 100m telemetrisi + yaris_sonuclari.gec_cikis_boy'dan ilk 400m pozisyonu ve gizli sanssiz atlari cikarir."""
+    unlucky_events = defaultdict(list)  # hn -> [(dk, pts, reason)]
+    early_pos_hist = defaultdict(list)  # hn -> [(dk, pos_400)]
+
+    cur.execute("SELECT date_iso, payload_json FROM accurace_race_cache WHERE status='OK' AND payload_json IS NOT NULL")
+    for date_iso, pstr in cur.fetchall():
+        dk = parse_date_key(date_iso)
+        try:
+            p = json.loads(pstr)
+        except Exception:
+            continue
+        horses_p = p.get('horses') or []
+        if len(horses_p) < 5:
+            continue
+        last400_list = []
+        for h in horses_p:
+            hn = norm_name(h.get('name'))
+            fin = h.get('finish')
+            cps = h.get('checkpoints') or []
+            by_m = {}
+            for cp in cps:
+                m = int(cp.get('meter') or 0)
+                t_s = parse_time_sec(cp.get('time'))
+                pos = cp.get('position')
+                if m > 0 and t_s:
+                    by_m[m] = (t_s, int(pos) if pos else None)
+            if not by_m:
+                continue
+            if 400 in by_m and by_m[400][1]:
+                early_pos_hist[hn].append((dk, by_m[400][1]))
+            max_m = max(by_m.keys())
+            m4 = max_m - 400
+            if m4 in by_m and fin:
+                dt4 = by_m[max_m][0] - by_m[m4][0]
+                if 19.0 <= dt4 <= 34.0:
+                    pg = (by_m[m4][1] - int(fin)) if by_m[m4][1] else 0
+                    last400_list.append((dt4, hn, int(fin), pg))
+        if len(last400_list) >= 4:
+            last400_list.sort(key=lambda x: x[0])
+            for rank400, (dt4, hn, fin, pg) in enumerate(last400_list):
+                if 3 <= fin <= 7:
+                    pts = 0
+                    reasons = []
+                    if rank400 <= 1:
+                        pts += 12
+                        reasons.append(f"Son 400m #{rank400 + 1} ({dt4:.2f}s) ama {fin}.")
+                    if pg >= 4:
+                        pts += 10
+                        reasons.append(f"Düzlükte +{pg} at geçti")
+                    if pts > 0:
+                        unlucky_events[hn].append((dk, pts, ' · '.join(reasons)))
+
+    cur.execute("SELECT tarih, at_ismi, sira, gec_cikis_boy FROM yaris_sonuclari WHERE gec_cikis_boy >= 2.0 AND sira <= 5")
+    for tarih, at_ismi, sira, gcb in cur.fetchall():
+        hn = norm_name((at_ismi or '').split('(')[0])
+        if hn:
+            unlucky_events[hn].append((parse_date_key(tarih), 12, f"Startta {gcb:.1f} boy geç çıkıp {sira}."))
+
+    for hn in unlucky_events:
+        unlucky_events[hn].sort(key=lambda x: x[0], reverse=True)
+    for hn in early_pos_hist:
+        early_pos_hist[hn].sort(key=lambda x: x[0], reverse=True)
+    return early_pos_hist, unlucky_events
+
+
 def main():
     conn = sqlite3.connect(DB_PATH)
     cur = conn.cursor()
 
     galop_by_horse, med_split, med_by_dist = build_galop_index(cur)
     closing_runs, med400, med800 = build_closing_sprint_index(cur)
+    elo_timeline = build_elo_timeline(cur)
 
     # Historical race rows (with baba & kisrak_babasi for strict point-in-time DB pedigree!)
     cur.execute("""
@@ -599,13 +723,36 @@ def main():
     sire_pist = defaultdict(lambda: [0, 0, 0])
     mare_all = defaultdict(lambda: [0, 0, 0])
     mare_pist = defaultdict(lambda: [0, 0, 0])
+    elo_map = defaultdict(lambda: 1500.0)
+    elo_ptr = 0
+    n_elo = len(elo_timeline)
     ptr = 0
     n_hist = len(all_hist)
 
-    FEATS = ['form', 'surf_speed', 'peak_speed', 'jokey', 'jt_syn', 'trainer', 'hp', 'dist', 'kgs', 'purse', 'galop_full', 'closing_sprint', 'pedigree_db', 'market']
+    FEATS = ['form', 'surf_speed', 'peak_speed', 'jokey', 'jt_syn', 'trainer', 'hp', 'dist', 'kgs', 'purse', 'galop_full', 'closing_sprint', 'pedigree_db', 'elo', 'market']
 
     for horses in races:
         r_dk = horses[0]['dk']
+        while elo_ptr < n_elo and elo_timeline[elo_ptr][0] < r_dk:
+            _, runners = elo_timeline[elo_ptr]
+            nr = len(runners)
+            deltas = defaultdict(float)
+            for i in range(nr):
+                _, hn_i, s_i = runners[i]
+                ri = elo_map[hn_i]
+                for j in range(i + 1, nr):
+                    _, hn_j, s_j = runners[j]
+                    if s_i == s_j:
+                        continue
+                    rj = elo_map[hn_j]
+                    e_ij = 1.0 / (1.0 + 10.0 ** ((rj - ri) / 400.0))
+                    act = 1.0 if s_i < s_j else 0.0
+                    d = (36.0 / (nr - 1)) * (act - e_ij)
+                    deltas[hn_i] += d
+                    deltas[hn_j] -= d
+            for hn_k, dv in deltas.items():
+                elo_map[hn_k] += dv
+            elo_ptr += 1
         while ptr < n_hist and all_hist[ptr][0] < r_dk:
             _, jn, an, sira, pp, bn, kn = all_hist[ptr]
             w1 = 1 if sira == 1 else 0
@@ -692,6 +839,9 @@ def main():
             # NEW 3: Real DB Pedigree (strictly < race_dk)
             f_ped_db, _ = score_pedigree_db(h['baba'], h['kb'], r_pist, sire_all, sire_pist, mare_all, mare_pist)
 
+            # NEW 4: Multi-Horse Elo Rating (strictly < race_dk)
+            f_elo = float(elo_to_score(elo_map[h['hn']]))
+
             if raw_mp[idx] is not None and sum_mp > 0:
                 p_norm = max(0.01, raw_mp[idx] / sum_mp)
                 f_mkt = min(99.0, max(35.0, 67.0 + math.log(p_norm / 0.10) * 16.5))
@@ -703,7 +853,7 @@ def main():
                 'jokey': f_jokey, 'jt_syn': f_jt, 'trainer': f_trainer,
                 'hp': f_hp, 'dist': f_dist, 'kgs': f_kgs, 'purse': f_purse,
                 'galop_full': f_galop, 'closing_sprint': f_close, 'pedigree_db': float(f_ped_db),
-                'market': f_mkt
+                'elo': f_elo, 'market': f_mkt
             }
 
         # Within-race Z-score
@@ -715,8 +865,8 @@ def main():
                 h.setdefault('z', {})[fn] = (h['f'][fn] - mu) / sd if sd > 1e-6 else 0.0
 
     # Standalone power of new features
-    print(f"=== SELF-LEARNING v63 ({len(races)} Real Races, Zero Leakage) ===")
-    for k in ['galop_full', 'closing_sprint', 'pedigree_db']:
+    print(f"=== SELF-LEARNING v64 ({len(races)} Real Races, Zero Leakage) ===")
+    for k in ['elo', 'galop_full', 'closing_sprint', 'pedigree_db']:
         t1 = t3 = t5 = 0
         for horses in races:
             ranked = sorted(horses, key=lambda h: h['f'][k], reverse=True)
@@ -825,7 +975,7 @@ def main():
     print("  Learned Sport Weights:", res_sport['weights'])
 
     payload = {
-        'version': 'v63-self-learning-specialized',
+        'version': 'v64-elo-pace100m-hedef',
         'updatedAt': datetime.now().strftime('%Y-%m-%dT%H:%M:%S'),
         'trainedRaces': len(races),
         'pureSportCV': res_sport,
