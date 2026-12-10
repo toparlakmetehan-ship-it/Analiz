@@ -1008,6 +1008,15 @@
                 "score": 77,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 71,
+              "surface_speed_rating": 44,
+              "purse_class_score": 84,
+              "jt_synergy": {
+                "win_pct": 15.4,
+                "runs": 3,
+                "wins": 1,
+                "isHotCombo": false
               }
             },
             {
@@ -1507,7 +1516,13 @@
               "speed_rating": 57,
               "jokey_tabela_orani": 41.4,
               "antrenor_kazanma_orani": 11.2,
-              "antrenor_tabela_orani": 30.9
+              "antrenor_tabela_orani": 30.9,
+              "jt_synergy": {
+                "win_pct": 12.5,
+                "runs": 14,
+                "wins": 2,
+                "isHotCombo": false
+              }
             },
             {
               "no": 4,
@@ -2005,7 +2020,13 @@
               },
               "jokey_tabela_orani": 50.4,
               "antrenor_kazanma_orani": 7.6,
-              "antrenor_tabela_orani": 29.9
+              "antrenor_tabela_orani": 29.9,
+              "jt_synergy": {
+                "win_pct": 13.3,
+                "runs": 5,
+                "wins": 1,
+                "isHotCombo": false
+              }
             },
             {
               "no": 5,
@@ -2512,6 +2533,14 @@
                 "score": 59,
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 35,
+              "surface_speed_rating": 35,
+              "jt_synergy": {
+                "win_pct": 20.0,
+                "runs": 10,
+                "wins": 3,
+                "isHotCombo": true
               }
             },
             {
@@ -2987,7 +3016,13 @@
               "speed_rating": 42,
               "jokey_tabela_orani": 44.2,
               "antrenor_kazanma_orani": 14.8,
-              "antrenor_tabela_orani": 39.8
+              "antrenor_tabela_orani": 39.8,
+              "jt_synergy": {
+                "win_pct": 8.3,
+                "runs": 2,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 7,
@@ -3516,6 +3551,15 @@
                 "score": 56,
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 47,
+              "surface_speed_rating": 37,
+              "purse_class_score": 74,
+              "jt_synergy": {
+                "win_pct": 16.0,
+                "runs": 15,
+                "wins": 3,
+                "isHotCombo": true
               }
             },
             {
@@ -4457,7 +4501,13 @@
               },
               "jokey_tabela_orani": 32.4,
               "antrenor_kazanma_orani": 9.8,
-              "antrenor_tabela_orani": 30.8
+              "antrenor_tabela_orani": 30.8,
+              "jt_synergy": {
+                "win_pct": 5.0,
+                "runs": 10,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 10,
@@ -4982,7 +5032,13 @@
               "speed_rating": 50,
               "jokey_tabela_orani": 32.0,
               "antrenor_kazanma_orani": 9.4,
-              "antrenor_tabela_orani": 33.9
+              "antrenor_tabela_orani": 33.9,
+              "jt_synergy": {
+                "win_pct": 7.1,
+                "runs": 4,
+                "wins": 0,
+                "isHotCombo": false
+              }
             }
           ],
           "sehir": "İstanbul",
@@ -11758,7 +11814,13 @@
               "jokey_tabela_orani": 23.1,
               "antrenor_kazanma_orani": 9.3,
               "speed_rating": 57,
-              "antrenor_tabela_orani": 34.3
+              "antrenor_tabela_orani": 34.3,
+              "jt_synergy": {
+                "win_pct": 7.1,
+                "runs": 4,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 2,
@@ -12608,7 +12670,13 @@
               },
               "jokey_tabela_orani": 34.7,
               "antrenor_kazanma_orani": 15.7,
-              "antrenor_tabela_orani": 36.1
+              "antrenor_tabela_orani": 36.1,
+              "jt_synergy": {
+                "win_pct": 11.8,
+                "runs": 7,
+                "wins": 1,
+                "isHotCombo": false
+              }
             },
             {
               "no": 4,
@@ -13128,7 +13196,13 @@
               },
               "jokey_tabela_orani": 46.1,
               "antrenor_kazanma_orani": 7.5,
-              "antrenor_tabela_orani": 27.2
+              "antrenor_tabela_orani": 27.2,
+              "jt_synergy": {
+                "win_pct": 10.6,
+                "runs": 56,
+                "wins": 6,
+                "isHotCombo": false
+              }
             },
             {
               "no": 5,
@@ -13607,7 +13681,13 @@
               },
               "jokey_tabela_orani": 53.0,
               "antrenor_kazanma_orani": 18.8,
-              "antrenor_tabela_orani": 52.1
+              "antrenor_tabela_orani": 52.1,
+              "jt_synergy": {
+                "win_pct": 16.7,
+                "runs": 2,
+                "wins": 1,
+                "isHotCombo": false
+              }
             },
             {
               "no": 6,
@@ -14094,6 +14174,14 @@
                 "score": 59,
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 38,
+              "surface_speed_rating": 38,
+              "jt_synergy": {
+                "win_pct": 6.2,
+                "runs": 6,
+                "wins": 0,
+                "isHotCombo": false
               }
             },
             {
@@ -14528,7 +14616,13 @@
               },
               "jokey_tabela_orani": 32.0,
               "antrenor_kazanma_orani": 11.0,
-              "antrenor_tabela_orani": 30.6
+              "antrenor_tabela_orani": 30.6,
+              "jt_synergy": {
+                "win_pct": 9.1,
+                "runs": 1,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 8,
@@ -14963,7 +15057,13 @@
               },
               "jokey_tabela_orani": 54.9,
               "antrenor_kazanma_orani": 9.5,
-              "antrenor_tabela_orani": 38.7
+              "antrenor_tabela_orani": 38.7,
+              "jt_synergy": {
+                "win_pct": 17.5,
+                "runs": 30,
+                "wins": 6,
+                "isHotCombo": true
+              }
             },
             {
               "no": 9,
@@ -15394,7 +15494,13 @@
               },
               "jokey_tabela_orani": 31.2,
               "antrenor_kazanma_orani": 21.6,
-              "antrenor_tabela_orani": 44.3
+              "antrenor_tabela_orani": 44.3,
+              "jt_synergy": {
+                "win_pct": 21.4,
+                "runs": 4,
+                "wins": 2,
+                "isHotCombo": false
+              }
             },
             {
               "no": 10,
@@ -15826,7 +15932,9 @@
                 "score": 59,
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
-              }
+              },
+              "peak_speed_rating": 35,
+              "surface_speed_rating": 35
             },
             {
               "no": 11,
@@ -16259,6 +16367,15 @@
                 "score": 50,
                 "isMesafeUzman": false,
                 "isMesafeZayif": true
+              },
+              "peak_speed_rating": 39,
+              "surface_speed_rating": 36,
+              "purse_class_score": 54,
+              "jt_synergy": {
+                "win_pct": 9.1,
+                "runs": 1,
+                "wins": 0,
+                "isHotCombo": false
               }
             },
             {
@@ -17102,6 +17219,15 @@
                 "score": 70,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 75,
+              "surface_speed_rating": 51,
+              "purse_class_score": 68,
+              "jt_synergy": {
+                "win_pct": 8.3,
+                "runs": 2,
+                "wins": 0,
+                "isHotCombo": false
               }
             }
           ],
@@ -25080,7 +25206,13 @@
               },
               "jokey_tabela_orani": 32.4,
               "antrenor_kazanma_orani": 9.8,
-              "antrenor_tabela_orani": 30.8
+              "antrenor_tabela_orani": 30.8,
+              "jt_synergy": {
+                "win_pct": 5.0,
+                "runs": 10,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 2,
@@ -25454,6 +25586,15 @@
                 "score": 72,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 98,
+              "purse_class_score": 73,
+              "jt_synergy": {
+                "win_pct": 8.3,
+                "runs": 2,
+                "wins": 0,
+                "isHotCombo": false
               }
             },
             {
@@ -25878,7 +26019,13 @@
               },
               "jokey_tabela_orani": 46.5,
               "antrenor_kazanma_orani": 11.0,
-              "antrenor_tabela_orani": 30.6
+              "antrenor_tabela_orani": 30.6,
+              "jt_synergy": {
+                "win_pct": 5.9,
+                "runs": 7,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 4,
@@ -26264,6 +26411,15 @@
                 "score": 81,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 98,
+              "purse_class_score": 79,
+              "jt_synergy": {
+                "win_pct": 8.3,
+                "runs": 2,
+                "wins": 0,
+                "isHotCombo": false
               }
             },
             {
@@ -26622,7 +26778,13 @@
               },
               "jokey_tabela_orani": 32.4,
               "antrenor_kazanma_orani": 13.2,
-              "antrenor_tabela_orani": 36.8
+              "antrenor_tabela_orani": 36.8,
+              "jt_synergy": {
+                "win_pct": 8.3,
+                "runs": 2,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 6,
@@ -27027,6 +27189,15 @@
                 "score": 51,
                 "isMesafeUzman": false,
                 "isMesafeZayif": true
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 96,
+              "purse_class_score": 61,
+              "jt_synergy": {
+                "win_pct": 8.3,
+                "runs": 2,
+                "wins": 0,
+                "isHotCombo": false
               }
             },
             {
@@ -27330,6 +27501,15 @@
                 "score": 59,
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 40,
+              "purse_class_score": 71,
+              "jt_synergy": {
+                "win_pct": 7.1,
+                "runs": 4,
+                "wins": 0,
+                "isHotCombo": false
               }
             },
             {
@@ -27673,6 +27853,14 @@
                 "score": 50,
                 "isMesafeUzman": false,
                 "isMesafeZayif": true
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 96,
+              "jt_synergy": {
+                "win_pct": 9.1,
+                "runs": 1,
+                "wins": 0,
+                "isHotCombo": false
               }
             },
             {
@@ -28011,7 +28199,13 @@
               },
               "jokey_tabela_orani": 50.4,
               "antrenor_kazanma_orani": 17.1,
-              "antrenor_tabela_orani": 43.3
+              "antrenor_tabela_orani": 43.3,
+              "jt_synergy": {
+                "win_pct": 14.3,
+                "runs": 4,
+                "wins": 1,
+                "isHotCombo": false
+              }
             }
           ],
           "sehir": "İstanbul",
@@ -33156,7 +33350,13 @@
               },
               "jokey_tabela_orani": 28.4,
               "antrenor_kazanma_orani": 10.5,
-              "antrenor_tabela_orani": 31.4
+              "antrenor_tabela_orani": 31.4,
+              "jt_synergy": {
+                "win_pct": 12.5,
+                "runs": 6,
+                "wins": 1,
+                "isHotCombo": false
+              }
             },
             {
               "no": 2,
@@ -33673,7 +33873,13 @@
               },
               "jokey_tabela_orani": 46.5,
               "antrenor_kazanma_orani": 9.4,
-              "antrenor_tabela_orani": 33.9
+              "antrenor_tabela_orani": 33.9,
+              "jt_synergy": {
+                "win_pct": 8.3,
+                "runs": 2,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 3,
@@ -34662,7 +34868,13 @@
               "speed_rating": 98,
               "jokey_tabela_orani": 46.1,
               "antrenor_kazanma_orani": 22.4,
-              "antrenor_tabela_orani": 46.6
+              "antrenor_tabela_orani": 46.6,
+              "jt_synergy": {
+                "win_pct": 15.4,
+                "runs": 3,
+                "wins": 1,
+                "isHotCombo": false
+              }
             },
             {
               "no": 5,
@@ -35149,7 +35361,13 @@
               },
               "jokey_tabela_orani": 44.2,
               "antrenor_kazanma_orani": 6.3,
-              "antrenor_tabela_orani": 19.0
+              "antrenor_tabela_orani": 19.0,
+              "jt_synergy": {
+                "win_pct": 9.1,
+                "runs": 1,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 6,
@@ -35678,6 +35896,15 @@
                 "score": 77,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 98,
+              "purse_class_score": 82,
+              "jt_synergy": {
+                "win_pct": 8.3,
+                "runs": 2,
+                "wins": 0,
+                "isHotCombo": false
               }
             },
             {
@@ -36113,7 +36340,13 @@
               "jokey_tabela_orani": 54.9,
               "antrenor_kazanma_orani": 15.2,
               "speed_rating": 98,
-              "antrenor_tabela_orani": 39.9
+              "antrenor_tabela_orani": 39.9,
+              "jt_synergy": {
+                "win_pct": 10.0,
+                "runs": 10,
+                "wins": 1,
+                "isHotCombo": false
+              }
             },
             {
               "no": 8,
@@ -36594,7 +36827,13 @@
               },
               "jokey_tabela_orani": 50.4,
               "antrenor_kazanma_orani": 14.4,
-              "antrenor_tabela_orani": 34.1
+              "antrenor_tabela_orani": 34.1,
+              "jt_synergy": {
+                "win_pct": 23.1,
+                "runs": 3,
+                "wins": 2,
+                "isHotCombo": false
+              }
             },
             {
               "no": 9,
@@ -37129,6 +37368,15 @@
                 "score": 77,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 98,
+              "purse_class_score": 81,
+              "jt_synergy": {
+                "win_pct": 17.6,
+                "runs": 7,
+                "wins": 2,
+                "isHotCombo": true
               }
             },
             {
@@ -44837,7 +45085,13 @@
               },
               "jokey_tabela_orani": 42.5,
               "antrenor_kazanma_orani": 9.3,
-              "antrenor_tabela_orani": 34.3
+              "antrenor_tabela_orani": 34.3,
+              "jt_synergy": {
+                "win_pct": 15.4,
+                "runs": 3,
+                "wins": 1,
+                "isHotCombo": false
+              }
             },
             {
               "no": 3,
@@ -45211,7 +45465,13 @@
               "jokey_tabela_orani": 50.4,
               "speed_rating": 73,
               "antrenor_kazanma_orani": 7.6,
-              "antrenor_tabela_orani": 37.9
+              "antrenor_tabela_orani": 37.9,
+              "jt_synergy": {
+                "win_pct": 7.7,
+                "runs": 3,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 4,
@@ -46002,6 +46262,15 @@
                 "score": 56,
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 35,
+              "purse_class_score": 99,
+              "jt_synergy": {
+                "win_pct": 13.3,
+                "runs": 5,
+                "wins": 1,
+                "isHotCombo": false
               }
             },
             {
@@ -46456,7 +46725,13 @@
               "speed_rating": 75,
               "jokey_tabela_orani": 29.5,
               "antrenor_kazanma_orani": 6.6,
-              "antrenor_tabela_orani": 25.0
+              "antrenor_tabela_orani": 25.0,
+              "jt_synergy": {
+                "win_pct": 11.1,
+                "runs": 8,
+                "wins": 1,
+                "isHotCombo": false
+              }
             },
             {
               "no": 7,
@@ -46906,6 +47181,15 @@
                 "score": 56,
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 86,
+              "purse_class_score": 88,
+              "jt_synergy": {
+                "win_pct": 20.5,
+                "runs": 34,
+                "wins": 8,
+                "isHotCombo": true
               }
             },
             {
@@ -47307,7 +47591,13 @@
               },
               "jokey_tabela_orani": 44.2,
               "antrenor_kazanma_orani": 17.7,
-              "antrenor_tabela_orani": 37.7
+              "antrenor_tabela_orani": 37.7,
+              "jt_synergy": {
+                "win_pct": 18.2,
+                "runs": 1,
+                "wins": 1,
+                "isHotCombo": false
+              }
             },
             {
               "no": 9,
@@ -48366,7 +48656,13 @@
               },
               "jokey_tabela_orani": 38.9,
               "antrenor_kazanma_orani": 14.2,
-              "antrenor_tabela_orani": 48.8
+              "antrenor_tabela_orani": 48.8,
+              "jt_synergy": {
+                "win_pct": 8.2,
+                "runs": 39,
+                "wins": 3,
+                "isHotCombo": false
+              }
             },
             {
               "no": 12,
@@ -48805,7 +49101,13 @@
               },
               "jokey_tabela_orani": 31.2,
               "antrenor_kazanma_orani": 3.8,
-              "antrenor_tabela_orani": 20.5
+              "antrenor_tabela_orani": 20.5,
+              "jt_synergy": {
+                "win_pct": 9.1,
+                "runs": 1,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 13,
@@ -49229,7 +49531,13 @@
               },
               "jokey_tabela_orani": 40.6,
               "antrenor_kazanma_orani": 12.7,
-              "antrenor_tabela_orani": 41.9
+              "antrenor_tabela_orani": 41.9,
+              "jt_synergy": {
+                "win_pct": 20.0,
+                "runs": 25,
+                "wins": 6,
+                "isHotCombo": true
+              }
             }
           ],
           "sehir": "İstanbul",
@@ -56656,7 +56964,13 @@
               },
               "jokey_tabela_orani": 54.9,
               "antrenor_kazanma_orani": 11.6,
-              "antrenor_tabela_orani": 34.3
+              "antrenor_tabela_orani": 34.3,
+              "jt_synergy": {
+                "win_pct": 8.0,
+                "runs": 15,
+                "wins": 1,
+                "isHotCombo": false
+              }
             },
             {
               "no": 2,
@@ -57604,7 +57918,13 @@
               },
               "jokey_tabela_orani": 41.4,
               "antrenor_kazanma_orani": 20.9,
-              "antrenor_tabela_orani": 46.6
+              "antrenor_tabela_orani": 46.6,
+              "jt_synergy": {
+                "win_pct": 10.5,
+                "runs": 9,
+                "wins": 1,
+                "isHotCombo": false
+              }
             },
             {
               "no": 4,
@@ -58081,7 +58401,13 @@
               },
               "jokey_tabela_orani": 46.5,
               "antrenor_kazanma_orani": 11.0,
-              "antrenor_tabela_orani": 30.6
+              "antrenor_tabela_orani": 30.6,
+              "jt_synergy": {
+                "win_pct": 5.9,
+                "runs": 7,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 5,
@@ -59147,7 +59473,13 @@
               },
               "jokey_tabela_orani": 53.0,
               "antrenor_kazanma_orani": 20.1,
-              "antrenor_tabela_orani": 56.4
+              "antrenor_tabela_orani": 56.4,
+              "jt_synergy": {
+                "win_pct": 20.0,
+                "runs": 5,
+                "wins": 2,
+                "isHotCombo": true
+              }
             },
             {
               "no": 7,
@@ -67195,7 +67527,13 @@
               },
               "jokey_tabela_orani": 50.4,
               "antrenor_kazanma_orani": 7.6,
-              "antrenor_tabela_orani": 37.9
+              "antrenor_tabela_orani": 37.9,
+              "jt_synergy": {
+                "win_pct": 7.7,
+                "runs": 3,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 7,
@@ -68033,7 +68371,13 @@
               "jokey_tabela_orani": 41.4,
               "antrenor_kazanma_orani": 12.7,
               "speed_rating": 88,
-              "antrenor_tabela_orani": 41.9
+              "antrenor_tabela_orani": 41.9,
+              "jt_synergy": {
+                "win_pct": 20.5,
+                "runs": 34,
+                "wins": 8,
+                "isHotCombo": true
+              }
             }
           ],
           "sehir": "İstanbul",
@@ -73476,7 +73820,13 @@
               },
               "jokey_tabela_orani": 53.0,
               "antrenor_kazanma_orani": 9.8,
-              "antrenor_tabela_orani": 30.8
+              "antrenor_tabela_orani": 30.8,
+              "jt_synergy": {
+                "win_pct": 6.2,
+                "runs": 6,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 2,
@@ -73781,7 +74131,13 @@
               },
               "jokey_tabela_orani": 54.9,
               "antrenor_kazanma_orani": 17.1,
-              "antrenor_tabela_orani": 43.3
+              "antrenor_tabela_orani": 43.3,
+              "jt_synergy": {
+                "win_pct": 29.4,
+                "runs": 24,
+                "wins": 9,
+                "isHotCombo": true
+              }
             },
             {
               "no": 3,
@@ -74062,7 +74418,13 @@
               },
               "jokey_tabela_orani": 42.5,
               "antrenor_kazanma_orani": 13.3,
-              "antrenor_tabela_orani": 37.3
+              "antrenor_tabela_orani": 37.3,
+              "jt_synergy": {
+                "win_pct": 6.7,
+                "runs": 5,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 4,
@@ -74349,6 +74711,15 @@
                 "score": 53,
                 "isMesafeUzman": false,
                 "isMesafeZayif": true
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 95,
+              "purse_class_score": 64,
+              "jt_synergy": {
+                "win_pct": 6.7,
+                "runs": 5,
+                "wins": 0,
+                "isHotCombo": false
               }
             },
             {
@@ -74771,7 +75142,13 @@
               },
               "jokey_tabela_orani": 29.5,
               "antrenor_kazanma_orani": 12.8,
-              "antrenor_tabela_orani": 34.5
+              "antrenor_tabela_orani": 34.5,
+              "jt_synergy": {
+                "win_pct": 8.3,
+                "runs": 2,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 6,
@@ -75058,6 +75435,15 @@
                 "score": 88,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 97,
+              "purse_class_score": 99,
+              "jt_synergy": {
+                "win_pct": 11.5,
+                "runs": 16,
+                "wins": 2,
+                "isHotCombo": false
               }
             },
             {
@@ -75391,6 +75777,15 @@
                 "score": 81,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 95,
+              "purse_class_score": 82,
+              "jt_synergy": {
+                "win_pct": 12.5,
+                "runs": 6,
+                "wins": 1,
+                "isHotCombo": false
               }
             },
             {
@@ -75684,6 +76079,14 @@
                 "score": 53,
                 "isMesafeUzman": false,
                 "isMesafeZayif": true
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 64,
+              "jt_synergy": {
+                "win_pct": 7.7,
+                "runs": 3,
+                "wins": 0,
+                "isHotCombo": false
               }
             }
           ],
@@ -80005,7 +80408,13 @@
               },
               "jokey_tabela_orani": 25.4,
               "antrenor_kazanma_orani": 8.3,
-              "antrenor_tabela_orani": 25.9
+              "antrenor_tabela_orani": 25.9,
+              "jt_synergy": {
+                "win_pct": 7.1,
+                "runs": 4,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 2,
@@ -80493,6 +80902,15 @@
                 "score": 68,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 92,
+              "purse_class_score": 76,
+              "jt_synergy": {
+                "win_pct": 20.0,
+                "runs": 10,
+                "wins": 3,
+                "isHotCombo": true
               }
             },
             {
@@ -80919,6 +81337,15 @@
                 "score": 65,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 75,
+              "purse_class_score": 67,
+              "jt_synergy": {
+                "win_pct": 20.0,
+                "runs": 15,
+                "wins": 4,
+                "isHotCombo": true
               }
             },
             {
@@ -82726,7 +83153,13 @@
               },
               "jokey_tabela_orani": 29.5,
               "antrenor_kazanma_orani": 5.6,
-              "antrenor_tabela_orani": 16.2
+              "antrenor_tabela_orani": 16.2,
+              "jt_synergy": {
+                "win_pct": 7.7,
+                "runs": 3,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 8,
@@ -83188,6 +83621,14 @@
                 "score": 59,
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 98,
+              "jt_synergy": {
+                "win_pct": 7.7,
+                "runs": 3,
+                "wins": 0,
+                "isHotCombo": false
               }
             },
             {
@@ -83664,7 +84105,13 @@
               "jokey_tabela_orani": 31.2,
               "antrenor_kazanma_orani": 7.4,
               "speed_rating": 98,
-              "antrenor_tabela_orani": 35.1
+              "antrenor_tabela_orani": 35.1,
+              "jt_synergy": {
+                "win_pct": 9.1,
+                "runs": 12,
+                "wins": 1,
+                "isHotCombo": false
+              }
             },
             {
               "no": 10,
@@ -84105,7 +84552,9 @@
                 "score": 59,
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
-              }
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 98
             },
             {
               "no": 11,
@@ -84572,6 +85021,15 @@
                 "score": 52,
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 92,
+              "purse_class_score": 78,
+              "jt_synergy": {
+                "win_pct": 9.1,
+                "runs": 1,
+                "wins": 0,
+                "isHotCombo": false
               }
             },
             {
@@ -85042,6 +85500,15 @@
                 "score": 45,
                 "isMesafeUzman": false,
                 "isMesafeZayif": true
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 97,
+              "purse_class_score": 67,
+              "jt_synergy": {
+                "win_pct": 9.1,
+                "runs": 1,
+                "wins": 0,
+                "isHotCombo": false
               }
             },
             {
@@ -95499,7 +95966,13 @@
               "speed_rating": 46,
               "jokey_tabela_orani": 29.8,
               "antrenor_kazanma_orani": 5.6,
-              "antrenor_tabela_orani": 27.0
+              "antrenor_tabela_orani": 27.0,
+              "jt_synergy": {
+                "win_pct": 7.7,
+                "runs": 3,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 2,
@@ -95966,7 +96439,13 @@
               },
               "jokey_tabela_orani": 17.8,
               "antrenor_kazanma_orani": 4.3,
-              "antrenor_tabela_orani": 26.7
+              "antrenor_tabela_orani": 26.7,
+              "jt_synergy": {
+                "win_pct": 7.7,
+                "runs": 3,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 3,
@@ -96435,7 +96914,13 @@
               },
               "jokey_tabela_orani": 32.2,
               "antrenor_kazanma_orani": 13.9,
-              "antrenor_tabela_orani": 39.8
+              "antrenor_tabela_orani": 39.8,
+              "jt_synergy": {
+                "win_pct": 14.3,
+                "runs": 4,
+                "wins": 1,
+                "isHotCombo": false
+              }
             },
             {
               "no": 4,
@@ -96920,6 +97405,15 @@
                 "score": 91,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 66,
+              "surface_speed_rating": 53,
+              "purse_class_score": 85,
+              "jt_synergy": {
+                "win_pct": 16.7,
+                "runs": 2,
+                "wins": 1,
+                "isHotCombo": false
               }
             },
             {
@@ -97354,7 +97848,13 @@
               "speed_rating": 49,
               "jokey_tabela_orani": 21.0,
               "antrenor_kazanma_orani": 3.8,
-              "antrenor_tabela_orani": 21.2
+              "antrenor_tabela_orani": 21.2,
+              "jt_synergy": {
+                "win_pct": 5.3,
+                "runs": 9,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 6,
@@ -97820,7 +98320,13 @@
               },
               "jokey_tabela_orani": 44.1,
               "antrenor_kazanma_orani": 10.7,
-              "antrenor_tabela_orani": 44.4
+              "antrenor_tabela_orani": 44.4,
+              "jt_synergy": {
+                "win_pct": 11.4,
+                "runs": 34,
+                "wins": 4,
+                "isHotCombo": false
+              }
             },
             {
               "no": 7,
@@ -98286,6 +98792,14 @@
                 "score": 72,
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 58,
+              "surface_speed_rating": 58,
+              "jt_synergy": {
+                "win_pct": 9.5,
+                "runs": 11,
+                "wins": 1,
+                "isHotCombo": false
               }
             },
             {
@@ -98733,6 +99247,15 @@
                 "score": 71,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 35,
+              "surface_speed_rating": 35,
+              "purse_class_score": 74,
+              "jt_synergy": {
+                "win_pct": 13.2,
+                "runs": 28,
+                "wins": 4,
+                "isHotCombo": false
               }
             },
             {
@@ -99176,7 +99699,13 @@
               },
               "jokey_tabela_orani": 45.3,
               "antrenor_kazanma_orani": 10.5,
-              "antrenor_tabela_orani": 41.7
+              "antrenor_tabela_orani": 41.7,
+              "jt_synergy": {
+                "win_pct": 5.9,
+                "runs": 7,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 10,
@@ -99584,7 +100113,13 @@
               },
               "jokey_tabela_orani": 16.9,
               "antrenor_kazanma_orani": 7.5,
-              "antrenor_tabela_orani": 31.3
+              "antrenor_tabela_orani": 31.3,
+              "jt_synergy": {
+                "win_pct": 9.1,
+                "runs": 1,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 11,
@@ -100057,6 +100592,14 @@
                 "score": 59,
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 38,
+              "surface_speed_rating": 38,
+              "jt_synergy": {
+                "win_pct": 9.1,
+                "runs": 1,
+                "wins": 0,
+                "isHotCombo": false
               }
             }
           ],
@@ -106882,7 +107425,13 @@
               "jokey_tabela_orani": 33.0,
               "antrenor_kazanma_orani": 6.8,
               "speed_rating": 98,
-              "antrenor_tabela_orani": 34.1
+              "antrenor_tabela_orani": 34.1,
+              "jt_synergy": {
+                "win_pct": 9.1,
+                "runs": 1,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 2,
@@ -107203,7 +107752,13 @@
               "jokey_tabela_orani": 29.5,
               "antrenor_kazanma_orani": 19.6,
               "speed_rating": 83,
-              "antrenor_tabela_orani": 57.9
+              "antrenor_tabela_orani": 57.9,
+              "jt_synergy": {
+                "win_pct": 8.3,
+                "runs": 2,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 3,
@@ -107488,7 +108043,13 @@
               },
               "jokey_tabela_orani": 35.4,
               "antrenor_kazanma_orani": 11.2,
-              "antrenor_tabela_orani": 30.6
+              "antrenor_tabela_orani": 30.6,
+              "jt_synergy": {
+                "win_pct": 9.1,
+                "runs": 1,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 4,
@@ -107795,7 +108356,13 @@
               "jokey_tabela_orani": 18.2,
               "antrenor_kazanma_orani": 16.1,
               "speed_rating": 92,
-              "antrenor_tabela_orani": 43.0
+              "antrenor_tabela_orani": 43.0,
+              "jt_synergy": {
+                "win_pct": 9.5,
+                "runs": 11,
+                "wins": 1,
+                "isHotCombo": false
+              }
             },
             {
               "no": 5,
@@ -108165,7 +108732,13 @@
               },
               "jokey_tabela_orani": 48.9,
               "antrenor_kazanma_orani": 25.9,
-              "antrenor_tabela_orani": 44.3
+              "antrenor_tabela_orani": 44.3,
+              "jt_synergy": {
+                "win_pct": 24.0,
+                "runs": 15,
+                "wins": 5,
+                "isHotCombo": true
+              }
             },
             {
               "no": 6,
@@ -108623,7 +109196,13 @@
               "speed_rating": 98,
               "jokey_tabela_orani": 28.6,
               "antrenor_kazanma_orani": 4.0,
-              "antrenor_tabela_orani": 26.6
+              "antrenor_tabela_orani": 26.6,
+              "jt_synergy": {
+                "win_pct": 5.9,
+                "runs": 7,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 7,
@@ -109102,7 +109681,13 @@
               },
               "jokey_tabela_orani": 44.1,
               "antrenor_kazanma_orani": 11.9,
-              "antrenor_tabela_orani": 34.7
+              "antrenor_tabela_orani": 34.7,
+              "jt_synergy": {
+                "win_pct": 17.9,
+                "runs": 29,
+                "wins": 6,
+                "isHotCombo": true
+              }
             },
             {
               "no": 8,
@@ -113902,6 +114487,14 @@
                 "score": 59,
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 75,
+              "surface_speed_rating": 75,
+              "jt_synergy": {
+                "win_pct": 8.3,
+                "runs": 2,
+                "wins": 0,
+                "isHotCombo": false
               }
             },
             {
@@ -114386,6 +114979,14 @@
                 "score": 72,
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 75,
+              "surface_speed_rating": 75,
+              "jt_synergy": {
+                "win_pct": 5.9,
+                "runs": 7,
+                "wins": 0,
+                "isHotCombo": false
               }
             },
             {
@@ -114813,7 +115414,13 @@
               },
               "jokey_tabela_orani": 52.8,
               "antrenor_kazanma_orani": 11.2,
-              "antrenor_tabela_orani": 30.6
+              "antrenor_tabela_orani": 30.6,
+              "jt_synergy": {
+                "win_pct": 16.7,
+                "runs": 2,
+                "wins": 1,
+                "isHotCombo": false
+              }
             },
             {
               "no": 4,
@@ -115282,7 +115889,13 @@
               },
               "jokey_tabela_orani": 45.3,
               "antrenor_kazanma_orani": 19.6,
-              "antrenor_tabela_orani": 57.9
+              "antrenor_tabela_orani": 57.9,
+              "jt_synergy": {
+                "win_pct": 10.0,
+                "runs": 10,
+                "wins": 1,
+                "isHotCombo": false
+              }
             },
             {
               "no": 5,
@@ -115733,7 +116346,13 @@
               "speed_rating": 37,
               "jokey_tabela_orani": 26.0,
               "antrenor_kazanma_orani": 11.1,
-              "antrenor_tabela_orani": 39.5
+              "antrenor_tabela_orani": 39.5,
+              "jt_synergy": {
+                "win_pct": 9.1,
+                "runs": 1,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 6,
@@ -116244,7 +116863,13 @@
               "speed_rating": 50,
               "jokey_tabela_orani": 29.8,
               "antrenor_kazanma_orani": 14.8,
-              "antrenor_tabela_orani": 43.0
+              "antrenor_tabela_orani": 43.0,
+              "jt_synergy": {
+                "win_pct": 18.8,
+                "runs": 6,
+                "wins": 2,
+                "isHotCombo": true
+              }
             },
             {
               "no": 7,
@@ -116661,7 +117286,9 @@
                 "score": 59,
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
-              }
+              },
+              "peak_speed_rating": 50,
+              "surface_speed_rating": 50
             },
             {
               "no": 8,
@@ -117041,6 +117668,15 @@
                 "score": 99,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 78,
+              "surface_speed_rating": 68,
+              "purse_class_score": 90,
+              "jt_synergy": {
+                "win_pct": 16.7,
+                "runs": 8,
+                "wins": 2,
+                "isHotCombo": true
               }
             },
             {
@@ -117374,7 +118010,13 @@
               "jokey_tabela_orani": 32.1,
               "antrenor_kazanma_orani": 9.3,
               "speed_rating": 64,
-              "antrenor_tabela_orani": 38.5
+              "antrenor_tabela_orani": 38.5,
+              "jt_synergy": {
+                "win_pct": 6.7,
+                "runs": 5,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 10,
@@ -117798,7 +118440,13 @@
               },
               "jokey_tabela_orani": 44.1,
               "antrenor_kazanma_orani": 10.7,
-              "antrenor_tabela_orani": 44.4
+              "antrenor_tabela_orani": 44.4,
+              "jt_synergy": {
+                "win_pct": 11.4,
+                "runs": 34,
+                "wins": 4,
+                "isHotCombo": false
+              }
             },
             {
               "no": 11,
@@ -118217,7 +118865,13 @@
               "jokey_tabela_orani": 22.3,
               "antrenor_kazanma_orani": 7.8,
               "speed_rating": 44,
-              "antrenor_tabela_orani": 31.4
+              "antrenor_tabela_orani": 31.4,
+              "jt_synergy": {
+                "win_pct": 11.8,
+                "runs": 7,
+                "wins": 1,
+                "isHotCombo": false
+              }
             },
             {
               "no": 12,
@@ -118617,7 +119271,13 @@
               "jokey_tabela_orani": 27.6,
               "antrenor_kazanma_orani": 6.3,
               "speed_rating": 46,
-              "antrenor_tabela_orani": 19.7
+              "antrenor_tabela_orani": 19.7,
+              "jt_synergy": {
+                "win_pct": 19.0,
+                "runs": 11,
+                "wins": 3,
+                "isHotCombo": true
+              }
             }
           ],
           "sehir": "Adana",
@@ -125585,7 +126245,13 @@
               "jokey_tabela_orani": 18.2,
               "antrenor_kazanma_orani": 16.1,
               "speed_rating": 98,
-              "antrenor_tabela_orani": 43.0
+              "antrenor_tabela_orani": 43.0,
+              "jt_synergy": {
+                "win_pct": 9.5,
+                "runs": 11,
+                "wins": 1,
+                "isHotCombo": false
+              }
             },
             {
               "no": 2,
@@ -125871,7 +126537,13 @@
               "jokey_tabela_orani": 48.9,
               "antrenor_kazanma_orani": 19.6,
               "speed_rating": 98,
-              "antrenor_tabela_orani": 57.9
+              "antrenor_tabela_orani": 57.9,
+              "jt_synergy": {
+                "win_pct": 20.0,
+                "runs": 5,
+                "wins": 2,
+                "isHotCombo": true
+              }
             },
             {
               "no": 3,
@@ -126325,6 +126997,12 @@
                 "score": 59,
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
+              },
+              "jt_synergy": {
+                "win_pct": 5.9,
+                "runs": 7,
+                "wins": 0,
+                "isHotCombo": false
               }
             },
             {
@@ -126669,7 +127347,13 @@
               "jokey_tabela_orani": 45.3,
               "antrenor_kazanma_orani": 12.9,
               "speed_rating": 98,
-              "antrenor_tabela_orani": 40.2
+              "antrenor_tabela_orani": 40.2,
+              "jt_synergy": {
+                "win_pct": 7.1,
+                "runs": 4,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 5,
@@ -126944,7 +127628,13 @@
               "jokey_tabela_orani": 29.5,
               "antrenor_kazanma_orani": 10.6,
               "speed_rating": 98,
-              "antrenor_tabela_orani": 37.9
+              "antrenor_tabela_orani": 37.9,
+              "jt_synergy": {
+                "win_pct": 7.7,
+                "runs": 3,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 6,
@@ -127321,7 +128011,13 @@
               "jokey_tabela_orani": 52.8,
               "antrenor_kazanma_orani": 11.2,
               "speed_rating": 98,
-              "antrenor_tabela_orani": 30.6
+              "antrenor_tabela_orani": 30.6,
+              "jt_synergy": {
+                "win_pct": 16.7,
+                "runs": 2,
+                "wins": 1,
+                "isHotCombo": false
+              }
             },
             {
               "no": 7,
@@ -127707,7 +128403,13 @@
               },
               "jokey_tabela_orani": 21.0,
               "antrenor_kazanma_orani": 11.1,
-              "antrenor_tabela_orani": 39.5
+              "antrenor_tabela_orani": 39.5,
+              "jt_synergy": {
+                "win_pct": 7.1,
+                "runs": 4,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 8,
@@ -128101,7 +128803,13 @@
               },
               "jokey_tabela_orani": 56.4,
               "antrenor_kazanma_orani": 7.8,
-              "antrenor_tabela_orani": 31.4
+              "antrenor_tabela_orani": 31.4,
+              "jt_synergy": {
+                "win_pct": 6.7,
+                "runs": 5,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 9,
@@ -128529,6 +129237,14 @@
                 "score": 59,
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 35,
+              "surface_speed_rating": 35,
+              "jt_synergy": {
+                "win_pct": 2.9,
+                "runs": 24,
+                "wins": 0,
+                "isHotCombo": false
               }
             }
           ],
@@ -134019,7 +134735,13 @@
               "speed_rating": 98,
               "jokey_tabela_orani": 48.9,
               "antrenor_kazanma_orani": 8.6,
-              "antrenor_tabela_orani": 34.9
+              "antrenor_tabela_orani": 34.9,
+              "jt_synergy": {
+                "win_pct": 5.6,
+                "runs": 26,
+                "wins": 1,
+                "isHotCombo": false
+              }
             },
             {
               "no": 3,
@@ -134929,6 +135651,15 @@
                 "score": 70,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 96,
+              "purse_class_score": 86,
+              "jt_synergy": {
+                "win_pct": 23.1,
+                "runs": 16,
+                "wins": 5,
+                "isHotCombo": true
               }
             },
             {
@@ -135412,7 +136143,13 @@
               },
               "jokey_tabela_orani": 56.4,
               "antrenor_kazanma_orani": 5.6,
-              "antrenor_tabela_orani": 27.0
+              "antrenor_tabela_orani": 27.0,
+              "jt_synergy": {
+                "win_pct": 11.5,
+                "runs": 16,
+                "wins": 2,
+                "isHotCombo": false
+              }
             },
             {
               "no": 6,
@@ -135887,7 +136624,13 @@
               },
               "jokey_tabela_orani": 33.0,
               "antrenor_kazanma_orani": 19.6,
-              "antrenor_tabela_orani": 57.9
+              "antrenor_tabela_orani": 57.9,
+              "jt_synergy": {
+                "win_pct": 8.3,
+                "runs": 2,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 7,
@@ -136329,6 +137072,15 @@
                 "score": 77,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 98,
+              "purse_class_score": 84,
+              "jt_synergy": {
+                "win_pct": 17.9,
+                "runs": 29,
+                "wins": 6,
+                "isHotCombo": true
               }
             },
             {
@@ -136840,6 +137592,15 @@
                 "score": 68,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 98,
+              "purse_class_score": 75,
+              "jt_synergy": {
+                "win_pct": 9.1,
+                "runs": 1,
+                "wins": 0,
+                "isHotCombo": false
               }
             },
             {
@@ -137306,6 +138067,15 @@
                 "score": 80,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 98,
+              "purse_class_score": 78,
+              "jt_synergy": {
+                "win_pct": 5.6,
+                "runs": 8,
+                "wins": 0,
+                "isHotCombo": false
               }
             }
           ],
@@ -143461,7 +144231,13 @@
               },
               "jokey_tabela_orani": 44.1,
               "antrenor_kazanma_orani": 13.3,
-              "antrenor_tabela_orani": 35.7
+              "antrenor_tabela_orani": 35.7,
+              "jt_synergy": {
+                "win_pct": 15.4,
+                "runs": 3,
+                "wins": 1,
+                "isHotCombo": false
+              }
             },
             {
               "no": 2,
@@ -143939,6 +144715,15 @@
                 "score": 93,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 95,
+              "purse_class_score": 85,
+              "jt_synergy": {
+                "win_pct": 11.8,
+                "runs": 7,
+                "wins": 1,
+                "isHotCombo": false
               }
             },
             {
@@ -144406,7 +145191,13 @@
               },
               "jokey_tabela_orani": 52.8,
               "antrenor_kazanma_orani": 14.8,
-              "antrenor_tabela_orani": 43.0
+              "antrenor_tabela_orani": 43.0,
+              "jt_synergy": {
+                "win_pct": 13.3,
+                "runs": 20,
+                "wins": 3,
+                "isHotCombo": false
+              }
             },
             {
               "no": 4,
@@ -144862,7 +145653,13 @@
               },
               "jokey_tabela_orani": 29.5,
               "antrenor_kazanma_orani": 19.8,
-              "antrenor_tabela_orani": 40.5
+              "antrenor_tabela_orani": 40.5,
+              "jt_synergy": {
+                "win_pct": 8.3,
+                "runs": 2,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 5,
@@ -145338,7 +146135,13 @@
               },
               "jokey_tabela_orani": 56.4,
               "antrenor_kazanma_orani": 9.0,
-              "antrenor_tabela_orani": 31.7
+              "antrenor_tabela_orani": 31.7,
+              "jt_synergy": {
+                "win_pct": 13.2,
+                "runs": 28,
+                "wins": 4,
+                "isHotCombo": false
+              }
             },
             {
               "no": 6,
@@ -145809,7 +146612,13 @@
               "speed_rating": 97,
               "jokey_tabela_orani": 33.0,
               "antrenor_kazanma_orani": 19.6,
-              "antrenor_tabela_orani": 57.9
+              "antrenor_tabela_orani": 57.9,
+              "jt_synergy": {
+                "win_pct": 8.3,
+                "runs": 2,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 7,
@@ -146271,7 +147080,13 @@
               "speed_rating": 97,
               "jokey_tabela_orani": 32.1,
               "antrenor_kazanma_orani": 15.9,
-              "antrenor_tabela_orani": 44.3
+              "antrenor_tabela_orani": 44.3,
+              "jt_synergy": {
+                "win_pct": 8.3,
+                "runs": 2,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 8,
@@ -146748,6 +147563,15 @@
                 "score": 85,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 98,
+              "purse_class_score": 95,
+              "jt_synergy": {
+                "win_pct": 6.7,
+                "runs": 5,
+                "wins": 0,
+                "isHotCombo": false
               }
             }
           ],
@@ -152273,7 +153097,13 @@
               },
               "jokey_tabela_orani": 32.7,
               "antrenor_kazanma_orani": 5.0,
-              "antrenor_tabela_orani": 25.0
+              "antrenor_tabela_orani": 25.0,
+              "jt_synergy": {
+                "win_pct": 9.1,
+                "runs": 1,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 2,
@@ -152698,7 +153528,13 @@
               },
               "jokey_tabela_orani": 21.0,
               "antrenor_kazanma_orani": 11.1,
-              "antrenor_tabela_orani": 39.5
+              "antrenor_tabela_orani": 39.5,
+              "jt_synergy": {
+                "win_pct": 7.1,
+                "runs": 4,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 3,
@@ -153187,6 +154023,15 @@
                 "score": 99,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 98,
+              "purse_class_score": 82,
+              "jt_synergy": {
+                "win_pct": 16.7,
+                "runs": 2,
+                "wins": 1,
+                "isHotCombo": false
               }
             },
             {
@@ -154357,7 +155202,13 @@
               },
               "jokey_tabela_orani": 48.9,
               "antrenor_kazanma_orani": 18.6,
-              "antrenor_tabela_orani": 41.7
+              "antrenor_tabela_orani": 41.7,
+              "jt_synergy": {
+                "win_pct": 36.4,
+                "runs": 12,
+                "wins": 7,
+                "isHotCombo": true
+              }
             },
             {
               "no": 7,
@@ -154650,7 +155501,13 @@
               },
               "jokey_tabela_orani": 56.4,
               "antrenor_kazanma_orani": 16.1,
-              "antrenor_tabela_orani": 43.0
+              "antrenor_tabela_orani": 43.0,
+              "jt_synergy": {
+                "win_pct": 7.1,
+                "runs": 4,
+                "wins": 0,
+                "isHotCombo": false
+              }
             }
           ],
           "sehir": "Adana",
@@ -159161,7 +160018,13 @@
               "jokey_tabela_orani": 17.8,
               "antrenor_kazanma_orani": 10.2,
               "speed_rating": 98,
-              "antrenor_tabela_orani": 35.0
+              "antrenor_tabela_orani": 35.0,
+              "jt_synergy": {
+                "win_pct": 15.4,
+                "runs": 3,
+                "wins": 1,
+                "isHotCombo": false
+              }
             },
             {
               "no": 2,
@@ -159640,7 +160503,13 @@
               },
               "jokey_tabela_orani": 56.4,
               "antrenor_kazanma_orani": 5.6,
-              "antrenor_tabela_orani": 27.0
+              "antrenor_tabela_orani": 27.0,
+              "jt_synergy": {
+                "win_pct": 11.5,
+                "runs": 16,
+                "wins": 2,
+                "isHotCombo": false
+              }
             },
             {
               "no": 3,
@@ -160092,7 +160961,13 @@
               "jokey_tabela_orani": 32.2,
               "antrenor_kazanma_orani": 9.6,
               "speed_rating": 98,
-              "antrenor_tabela_orani": 39.5
+              "antrenor_tabela_orani": 39.5,
+              "jt_synergy": {
+                "win_pct": 9.1,
+                "runs": 1,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 4,
@@ -160573,7 +161448,13 @@
               "jokey_tabela_orani": 48.9,
               "antrenor_kazanma_orani": 25.9,
               "speed_rating": 98,
-              "antrenor_tabela_orani": 44.3
+              "antrenor_tabela_orani": 44.3,
+              "jt_synergy": {
+                "win_pct": 24.0,
+                "runs": 15,
+                "wins": 5,
+                "isHotCombo": true
+              }
             },
             {
               "no": 5,
@@ -161006,7 +161887,13 @@
               "jokey_tabela_orani": 21.0,
               "antrenor_kazanma_orani": 11.1,
               "speed_rating": 97,
-              "antrenor_tabela_orani": 39.5
+              "antrenor_tabela_orani": 39.5,
+              "jt_synergy": {
+                "win_pct": 7.1,
+                "runs": 4,
+                "wins": 0,
+                "isHotCombo": false
+              }
             },
             {
               "no": 6,
@@ -161425,6 +162312,15 @@
                 "score": 71,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 98,
+              "purse_class_score": 78,
+              "jt_synergy": {
+                "win_pct": 5.3,
+                "runs": 9,
+                "wins": 0,
+                "isHotCombo": false
               }
             },
             {
@@ -161861,7 +162757,9 @@
                 "score": 59,
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
-              }
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 98
             },
             {
               "no": 8,
@@ -162336,6 +163234,15 @@
                 "score": 56,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 79,
+              "purse_class_score": 70,
+              "jt_synergy": {
+                "win_pct": 8.3,
+                "runs": 2,
+                "wins": 0,
+                "isHotCombo": false
               }
             },
             {
@@ -162829,6 +163736,14 @@
                 "score": 72,
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 98,
+              "jt_synergy": {
+                "win_pct": 23.1,
+                "runs": 16,
+                "wins": 5,
+                "isHotCombo": true
               }
             },
             {
@@ -163316,6 +164231,14 @@
                 "score": 72,
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 98,
+              "jt_synergy": {
+                "win_pct": 6.7,
+                "runs": 5,
+                "wins": 0,
+                "isHotCombo": false
               }
             },
             {
@@ -163749,6 +164672,14 @@
                 "score": 59,
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
+              },
+              "peak_speed_rating": 98,
+              "surface_speed_rating": 98,
+              "jt_synergy": {
+                "win_pct": 5.9,
+                "runs": 7,
+                "wins": 0,
+                "isHotCombo": false
               }
             }
           ],

@@ -63,7 +63,7 @@ def build_stats_from_db():
     median_bucket = {k: statistics.median(v) for k, v in bucket_speeds.items() if len(v) >= 5}
     median_pist = {k: statistics.median(v) for k, v in pist_speeds.items() if v}
 
-    # 2. Jokey & Antrenor gercek oranlari (Bayesian duzeltmeli)
+    # 2. Jokey, Antrenor & Jokey x Antrenor Ekip Sinerjisi (Bayesian duzeltmeli)
     cur.execute("""
         SELECT jokey_ad, antrenor_ad, sira
         FROM gecmis_yarislar
@@ -71,8 +71,10 @@ def build_stats_from_db():
     """)
     jockey_stats = {}
     trainer_stats = {}
+    jt_stats = {}
     for j_ad, a_ad, sira in cur.fetchall():
         jn = norm_name(j_ad)
+        an = norm_name(a_ad)
         if jn:
             st = jockey_stats.setdefault(jn, [0, 0, 0])  # runs, wins, top3
             st[0] += 1
@@ -80,9 +82,15 @@ def build_stats_from_db():
                 st[1] += 1
             if sira <= 3:
                 st[2] += 1
-        an = norm_name(a_ad)
         if an:
             st = trainer_stats.setdefault(an, [0, 0, 0])
+            st[0] += 1
+            if sira == 1:
+                st[1] += 1
+            if sira <= 3:
+                st[2] += 1
+        if jn and an:
+            st = jt_stats.setdefault((jn, an), [0, 0, 0])
             st[0] += 1
             if sira == 1:
                 st[1] += 1
@@ -101,20 +109,27 @@ def build_stats_from_db():
         top3_pct = round(((top3 + 4.5) / (runs + 15.0)) * 100.0, 1)
         trainer_rates[an] = {'win_pct': win_pct, 'top3_pct': top3_pct, 'runs': runs}
 
+    jt_rates = {}
+    for pair, (runs, wins, top3) in jt_stats.items():
+        win_pct = round(((wins + 1.0) / (runs + 10.0)) * 100.0, 1)
+        jt_rates[pair] = {'win_pct': win_pct, 'runs': runs, 'wins': wins}
+
     # 3. At bazli tum gecmis kosular (tarih sirali: en yeni ilk)
     cur.execute("""
-        SELECT a.at_adi, g.pist_turu, g.pist_durumu, g.mesafe, g.derece_saniye, g.sira, g.jokey_ad, g.tarih
+        SELECT a.at_adi, g.pist_turu, g.pist_durumu, g.mesafe, g.derece_saniye, g.sira, g.jokey_ad, g.tarih, g.ikramiye
         FROM gecmis_yarislar g
         JOIN atlar a ON a.id = g.at_id
         ORDER BY substr(g.tarih,7,4)||substr(g.tarih,4,2)||substr(g.tarih,1,2) DESC
     """)
     horse_speed_runs = defaultdict(list)
+    horse_surf_speeds = defaultdict(lambda: defaultdict(list))  # hn -> pist -> list of ratings
+    horse_purse_logs = defaultdict(list)
     horse_last_jockey = {}
     horse_dist_hist = defaultdict(list)  # hn -> list of (mesafe, sira)
     wet_counts = {}
     wet_keywords = ('nemli', 'ıslak', 'islak', 'sulu', 'yumuşak', 'yumusak', 'ağır', 'agir')
 
-    for at_adi, pist_raw, pd, mesafe, sn, sira, j_ad, tarih in cur.fetchall():
+    for at_adi, pist_raw, pd, mesafe, sn, sira, j_ad, tarih, ikramiye in cur.fetchall():
         hn = norm_name(at_adi)
         if not hn:
             continue
@@ -129,14 +144,22 @@ def build_stats_from_db():
         if mesafe and sira is not None and sira > 0:
             horse_dist_hist[hn].append((int(mesafe), int(sira)))
 
-        # Speed rating (son 5 gecerli derece)
-        if len(horse_speed_runs[hn]) < 5 and sn and 30 < sn < 300 and mesafe and 800 <= mesafe <= 3200:
+        # Ikramiye sinif gucu (ilk 4'te bitirdigi son 8 kosu)
+        if ikramiye and ikramiye > 0 and sira is not None and 1 <= sira <= 4 and len(horse_purse_logs[hn]) < 8:
+            import math
+            horse_purse_logs[hn].append(math.log10(max(10000.0, float(ikramiye))))
+
+        # Speed rating (son 5 gecerli derece + ayni pist hiz endeksi)
+        if sn and 30 < sn < 300 and mesafe and 800 <= mesafe <= 3200:
             p = norm_pist(pist_raw)
             ref = median_bucket.get((p, int(mesafe))) or median_pist.get(p)
             if ref:
                 ratio = (mesafe / sn) / ref
                 rating = max(35.0, min(98.0, 70.0 + (ratio - 1.0) * 800.0))
-                horse_speed_runs[hn].append(rating)
+                if len(horse_speed_runs[hn]) < 5:
+                    horse_speed_runs[hn].append(rating)
+                if len(horse_surf_speeds[hn][p]) < 4:
+                    horse_surf_speeds[hn][p].append(rating)
 
         # Islak/Nemli/Agir pist gecmisi
         if pd and sira is not None and sira > 0:
@@ -150,6 +173,7 @@ def build_stats_from_db():
                     st[2] += 1
 
     horse_speed = {}
+    horse_peak_speed = {}
     weights = [5, 4, 3, 2, 1]
     for hn, ratings in horse_speed_runs.items():
         if not ratings:
@@ -157,6 +181,21 @@ def build_stats_from_db():
         w = weights[:len(ratings)]
         avg_r = sum(r * wi for r, wi in zip(ratings, w)) / sum(w)
         horse_speed[hn] = int(round(avg_r))
+        horse_peak_speed[hn] = int(round(max(ratings)))
+
+    horse_surf_speed_avg = {}
+    w4 = [4, 3, 2, 1]
+    for hn, pmap in horse_surf_speeds.items():
+        horse_surf_speed_avg[hn] = {}
+        for p, rlist in pmap.items():
+            if rlist:
+                ww = w4[:len(rlist)]
+                horse_surf_speed_avg[hn][p] = int(round(sum(r * wi for r, wi in zip(rlist, ww)) / sum(ww)))
+
+    horse_purse_score = {}
+    for hn, plogs in horse_purse_logs.items():
+        if plogs:
+            horse_purse_score[hn] = int(round(min(99.0, max(40.0, (statistics.mean(plogs) - 4.0) * 40.0 + 30.0))))
 
     wet_stats = {}
     for hn, (runs, wins, top3) in wet_counts.items():
@@ -171,7 +210,7 @@ def build_stats_from_db():
         }
 
     conn.close()
-    return horse_speed, jockey_rates, trainer_rates, wet_stats, horse_last_jockey, horse_dist_hist
+    return horse_speed, horse_peak_speed, horse_surf_speed_avg, horse_purse_score, jockey_rates, trainer_rates, jt_rates, wet_stats, horse_last_jockey, horse_dist_hist
 
 
 def deduplicate_races(hip):
@@ -264,7 +303,7 @@ def deduplicate_horses_across_day(data):
             kosu['atlar'] = final_atlar
 
 
-def enrich_file(path, horse_speed, jockey_rates, trainer_rates, wet_stats, horse_last_jockey, horse_dist_hist):
+def enrich_file(path, horse_speed, horse_peak_speed, horse_surf_speed_avg, horse_purse_score, jockey_rates, trainer_rates, jt_rates, wet_stats, horse_last_jockey, horse_dist_hist):
     if not os.path.exists(path):
         return 0, 0
     with open(path, 'r', encoding='utf-8') as f:
@@ -278,6 +317,7 @@ def enrich_file(path, horse_speed, jockey_rates, trainer_rates, wet_stats, horse
     for hip in data.get('hipodromlar', []):
         for kosu in hip.get('kosular', []):
             race_mesafe = parse_mesafe(kosu.get('mesafe'))
+            race_pist = norm_pist(kosu.get('pist') or kosu.get('pist_turu'))
             for at in kosu.get('atlar', []):
                 hn = norm_name(at.get('isim'))
                 jn = norm_name(at.get('jokey'))
@@ -285,12 +325,27 @@ def enrich_file(path, horse_speed, jockey_rates, trainer_rates, wet_stats, horse
                 if hn in horse_speed:
                     at['speed_rating'] = horse_speed[hn]
                     updated += 1
+                if hn in horse_peak_speed:
+                    at['peak_speed_rating'] = horse_peak_speed[hn]
+                surf_map = horse_surf_speed_avg.get(hn)
+                if surf_map and race_pist in surf_map:
+                    at['surface_speed_rating'] = surf_map[race_pist]
+                if hn in horse_purse_score:
+                    at['purse_class_score'] = horse_purse_score[hn]
                 if jn in jockey_rates:
                     at['jokey_kazanma_orani'] = jockey_rates[jn]['win_pct']
                     at['jokey_tabela_orani'] = jockey_rates[jn]['top3_pct']
                 if an in trainer_rates:
                     at['antrenor_kazanma_orani'] = trainer_rates[an]['win_pct']
                     at['antrenor_tabela_orani'] = trainer_rates[an]['top3_pct']
+                if jn and an and (jn, an) in jt_rates:
+                    jti = jt_rates[(jn, an)]
+                    at['jt_synergy'] = {
+                        'win_pct': jti['win_pct'],
+                        'runs': jti['runs'],
+                        'wins': jti['wins'],
+                        'isHotCombo': (jti['runs'] >= 5 and jti['win_pct'] >= 16.0)
+                    }
                 if hn in wet_stats:
                     at['wetTrack'] = wet_stats[hn]
 
@@ -362,8 +417,8 @@ def enrich_file(path, horse_speed, jockey_rates, trainer_rates, wet_stats, horse
 
 
 def main():
-    horse_speed, jockey_rates, trainer_rates, wet_stats, horse_last_jockey, horse_dist_hist = build_stats_from_db()
-    print(f"DB Analizi (v55): {len(horse_speed)} at hiz, {len(jockey_rates)} jokey, {len(trainer_rates)} antrenor, {len(wet_stats)} islak pist, {len(horse_dist_hist)} mesafe gecmisi.")
+    horse_speed, horse_peak_speed, horse_surf_speed_avg, horse_purse_score, jockey_rates, trainer_rates, jt_rates, wet_stats, horse_last_jockey, horse_dist_hist = build_stats_from_db()
+    print(f"DB Analizi (v58): {len(horse_speed)} at hiz, {len(jt_rates)} jokey-antrenor ekip, {len(horse_purse_score)} ikramiye sinif, {len(wet_stats)} islak pist.")
     targets = [
         os.path.join(ROOT_DIR, 'public', 'data', 'bulten_bugun.json'),
         os.path.join(ROOT_DIR, 'public', 'data', 'bulten_yarin.json'),
@@ -371,7 +426,7 @@ def main():
     ]
     targets.extend(sorted(glob.glob(os.path.join(ROOT_DIR, 'public', 'data', 'bulten_2026_11_*.json'))))
     for t in targets:
-        cnt, rem = enrich_file(t, horse_speed, jockey_rates, trainer_rates, wet_stats, horse_last_jockey, horse_dist_hist)
+        cnt, rem = enrich_file(t, horse_speed, horse_peak_speed, horse_surf_speed_avg, horse_purse_score, jockey_rates, trainer_rates, jt_rates, wet_stats, horse_last_jockey, horse_dist_hist)
         extra = f" ({rem} mukerrer kosu temizlendi)" if rem else ""
         print(f"  {os.path.basename(t)}: {cnt} at guncellendi{extra}.")
 
