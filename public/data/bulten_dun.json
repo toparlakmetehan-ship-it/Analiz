@@ -176,7 +176,9 @@
                 "kisrakBabasiWinPct": 10,
                 "kisrakBabasiRuns": 0,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 0.8,
+              "lgbm_5y_score": 35
             },
             {
               "no": 2,
@@ -293,7 +295,9 @@
                 "kisrakBabasiWinPct": 8,
                 "kisrakBabasiRuns": 3,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 16.2,
+              "lgbm_5y_score": 75
             },
             {
               "no": 3,
@@ -395,7 +399,9 @@
                 "score": 35,
                 "samples": 2,
                 "avgStretchGain": 0
-              }
+              },
+              "lgbm_5y_prob": 20.4,
+              "lgbm_5y_score": 79
             },
             {
               "no": 4,
@@ -515,7 +521,9 @@
                 "kisrakBabasiWinPct": 8.3,
                 "kisrakBabasiRuns": 436,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 8.2,
+              "lgbm_5y_score": 64
             },
             {
               "no": 5,
@@ -623,7 +631,9 @@
                 "kisrakBabasiWinPct": 17.8,
                 "kisrakBabasiRuns": 6,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 1.2,
+              "lgbm_5y_score": 35
             },
             {
               "no": 6,
@@ -749,7 +759,9 @@
                 "kisrakBabasiWinPct": 5.8,
                 "kisrakBabasiRuns": 61,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 2.7,
+              "lgbm_5y_score": 45
             },
             {
               "no": 7,
@@ -881,7 +893,9 @@
                 "badge": "👑 Yalnız Kaçak",
                 "frontCount": 1,
                 "avgPos400": 1.5
-              }
+              },
+              "lgbm_5y_prob": 6.9,
+              "lgbm_5y_score": 61
             },
             {
               "no": 8,
@@ -992,7 +1006,9 @@
                 "kisrakBabasiWinPct": 10,
                 "kisrakBabasiRuns": 0,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 8.2,
+              "lgbm_5y_score": 64
             },
             {
               "no": 9,
@@ -1108,7 +1124,9 @@
                 "kisrakBabasiWinPct": 4.5,
                 "kisrakBabasiRuns": 37,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 24.8,
+              "lgbm_5y_score": 82
             },
             {
               "no": 10,
@@ -1221,7 +1239,9 @@
                 "kisrakBabasiWinPct": 10,
                 "kisrakBabasiRuns": 0,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 10.6,
+              "lgbm_5y_score": 68
             }
           ]
         },
@@ -1378,7 +1398,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (27.10s) ama 3."
-              }
+              },
+              "lgbm_5y_prob": 24.5,
+              "lgbm_5y_score": 82
             },
             {
               "no": 2,
@@ -1488,7 +1510,9 @@
                 "kisrakBabasiWinPct": 4.5,
                 "kisrakBabasiRuns": 37,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 12.6,
+              "lgbm_5y_score": 71
             },
             {
               "no": 3,
@@ -1637,7 +1661,9 @@
               "elo_rating": {
                 "elo": 1494.4,
                 "score": 64
-              }
+              },
+              "lgbm_5y_prob": 8.0,
+              "lgbm_5y_score": 63
             },
             {
               "no": 4,
@@ -1755,7 +1781,9 @@
                 "kisrakBabasiWinPct": 11.1,
                 "kisrakBabasiRuns": 134,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 5.2,
+              "lgbm_5y_score": 56
             },
             {
               "no": 5,
@@ -1891,7 +1919,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #1 (26.99s) ama 3. · Düzlükte +4 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 8.1,
+              "lgbm_5y_score": 63
             },
             {
               "no": 6,
@@ -2040,7 +2070,9 @@
                 "badge": "👑 Yalnız Kaçak",
                 "frontCount": 1,
                 "avgPos400": 1.5
-              }
+              },
+              "lgbm_5y_prob": 27.6,
+              "lgbm_5y_score": 84
             },
             {
               "no": 7,
@@ -2160,7 +2192,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (29.39s) ama 3."
-              }
+              },
+              "lgbm_5y_prob": 13.9,
+              "lgbm_5y_score": 72
             }
           ]
         },
@@ -2320,7 +2354,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #1 (29.24s) ama 4."
-              }
+              },
+              "lgbm_5y_prob": 8.1,
+              "lgbm_5y_score": 64
             },
             {
               "no": 2,
@@ -2437,7 +2473,9 @@
                 "kisrakBabasiWinPct": 16.8,
                 "kisrakBabasiRuns": 13,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 45.1,
+              "lgbm_5y_score": 92
             },
             {
               "no": 3,
@@ -2543,7 +2581,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #1 (28.17s) ama 3."
-              }
+              },
+              "lgbm_5y_prob": 5.4,
+              "lgbm_5y_score": 57
             },
             {
               "no": 4,
@@ -2661,7 +2701,9 @@
                 "kisrakBabasiWinPct": 17.1,
                 "kisrakBabasiRuns": 71,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 2.8,
+              "lgbm_5y_score": 46
             },
             {
               "no": 5,
@@ -2755,7 +2797,9 @@
                 "kisrakBabasiWinPct": 10,
                 "kisrakBabasiRuns": 0,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 7.2,
+              "lgbm_5y_score": 62
             },
             {
               "no": 6,
@@ -2860,7 +2904,9 @@
                 "kisrakBabasiWinPct": 14.7,
                 "kisrakBabasiRuns": 3,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 3.9,
+              "lgbm_5y_score": 51
             },
             {
               "no": 7,
@@ -2968,7 +3014,9 @@
                 "kisrakBabasiWinPct": 15.8,
                 "kisrakBabasiRuns": 40,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 0.3,
+              "lgbm_5y_score": 35
             },
             {
               "no": 8,
@@ -3092,7 +3140,9 @@
                 "kisrakBabasiWinPct": 19.8,
                 "kisrakBabasiRuns": 242,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 21.2,
+              "lgbm_5y_score": 79
             },
             {
               "no": 9,
@@ -3223,7 +3273,9 @@
                 "kisrakBabasiWinPct": 11.3,
                 "kisrakBabasiRuns": 274,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 3.7,
+              "lgbm_5y_score": 50
             },
             {
               "no": 10,
@@ -3334,7 +3386,9 @@
                 "kisrakBabasiWinPct": 10.8,
                 "kisrakBabasiRuns": 92,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 2.2,
+              "lgbm_5y_score": 42
             }
           ]
         },
@@ -3498,7 +3552,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (31.33s) ama 4. · Düzlükte +5 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 9.0,
+              "lgbm_5y_score": 65
             },
             {
               "no": 2,
@@ -3626,7 +3682,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #1 (26.22s) ama 4. · Düzlükte +5 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 3.5,
+              "lgbm_5y_score": 50
             },
             {
               "no": 3,
@@ -3757,7 +3815,9 @@
                 "kisrakBabasiWinPct": 14.4,
                 "kisrakBabasiRuns": 66,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 1.9,
+              "lgbm_5y_score": 40
             },
             {
               "no": 4,
@@ -3902,7 +3962,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #1 (27.85s) ama 3. · Düzlükte +4 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 7.4,
+              "lgbm_5y_score": 62
             },
             {
               "no": 5,
@@ -4019,7 +4081,9 @@
                 "kisrakBabasiWinPct": 14,
                 "kisrakBabasiRuns": 260,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 8.7,
+              "lgbm_5y_score": 65
             },
             {
               "no": 6,
@@ -4142,7 +4206,9 @@
                 "badge": "👑 Yalnız Kaçak",
                 "frontCount": 1,
                 "avgPos400": 1.25
-              }
+              },
+              "lgbm_5y_prob": 29.4,
+              "lgbm_5y_score": 85
             },
             {
               "no": 7,
@@ -4272,7 +4338,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (31.32s) ama 3."
-              }
+              },
+              "lgbm_5y_prob": 13.6,
+              "lgbm_5y_score": 72
             },
             {
               "no": 8,
@@ -4418,7 +4486,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #1 (29.64s) ama 3. · Düzlükte +6 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 1.9,
+              "lgbm_5y_score": 40
             },
             {
               "no": 9,
@@ -4544,7 +4614,9 @@
                 "kisrakBabasiWinPct": 12,
                 "kisrakBabasiRuns": 687,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 7.2,
+              "lgbm_5y_score": 62
             },
             {
               "no": 10,
@@ -4697,7 +4769,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (27.79s) ama 6. · Düzlükte +7 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 7.3,
+              "lgbm_5y_score": 62
             },
             {
               "no": 11,
@@ -4827,7 +4901,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #1 (29.03s) ama 3. · Düzlükte +6 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 6.1,
+              "lgbm_5y_score": 59
             },
             {
               "no": 12,
@@ -4944,7 +5020,9 @@
                 "kisrakBabasiWinPct": 14.1,
                 "kisrakBabasiRuns": 379,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 3.8,
+              "lgbm_5y_score": 51
             }
           ]
         },
@@ -5098,7 +5176,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #1 (27.15s) ama 6. · Düzlükte +5 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 4.0,
+              "lgbm_5y_score": 52
             },
             {
               "no": 2,
@@ -5215,7 +5295,9 @@
                 "kisrakBabasiWinPct": 10,
                 "kisrakBabasiRuns": 0,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 15.2,
+              "lgbm_5y_score": 74
             },
             {
               "no": 3,
@@ -5361,7 +5443,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #1 (28.82s) ama 4. · Düzlükte +4 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 4.8,
+              "lgbm_5y_score": 55
             },
             {
               "no": 4,
@@ -5490,7 +5574,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Düzlükte +5 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 13.3,
+              "lgbm_5y_score": 72
             },
             {
               "no": 5,
@@ -5612,7 +5698,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Düzlükte +4 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 11.1,
+              "lgbm_5y_score": 69
             },
             {
               "no": 6,
@@ -5733,7 +5821,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Düzlükte +4 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 7.4,
+              "lgbm_5y_score": 62
             },
             {
               "no": 7,
@@ -5859,7 +5949,9 @@
                 "kisrakBabasiWinPct": 13.1,
                 "kisrakBabasiRuns": 309,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 2.6,
+              "lgbm_5y_score": 44
             },
             {
               "no": 8,
@@ -5995,7 +6087,9 @@
               "elo_rating": {
                 "elo": 1514.5,
                 "score": 69
-              }
+              },
+              "lgbm_5y_prob": 17.6,
+              "lgbm_5y_score": 76
             },
             {
               "no": 9,
@@ -6116,7 +6210,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #1 (28.37s) ama 7."
-              }
+              },
+              "lgbm_5y_prob": 11.8,
+              "lgbm_5y_score": 70
             },
             {
               "no": 10,
@@ -6252,7 +6348,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (28.33s) ama 4."
-              }
+              },
+              "lgbm_5y_prob": 3.3,
+              "lgbm_5y_score": 49
             },
             {
               "no": 11,
@@ -6382,7 +6480,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #1 (26.17s) ama 7."
-              }
+              },
+              "lgbm_5y_prob": 4.2,
+              "lgbm_5y_score": 53
             },
             {
               "no": 12,
@@ -6499,7 +6599,9 @@
                 "kisrakBabasiWinPct": 11.3,
                 "kisrakBabasiRuns": 274,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 2.9,
+              "lgbm_5y_score": 47
             },
             {
               "no": 13,
@@ -6613,7 +6715,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #1 (25.22s) ama 6. · Düzlükte +4 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 1.9,
+              "lgbm_5y_score": 40
             }
           ]
         },
@@ -6763,7 +6867,9 @@
                 "badge": "💥 Kaçak İntiharı",
                 "frontCount": 4,
                 "avgPos400": 1
-              }
+              },
+              "lgbm_5y_prob": 15.7,
+              "lgbm_5y_score": 74
             },
             {
               "no": 2,
@@ -6887,7 +6993,9 @@
                 "badge": "💥 Kaçak İntiharı",
                 "frontCount": 4,
                 "avgPos400": 2.25
-              }
+              },
+              "lgbm_5y_prob": 20.3,
+              "lgbm_5y_score": 79
             },
             {
               "no": 3,
@@ -7010,7 +7118,9 @@
                 "badge": "💥 Kaçak İntiharı",
                 "frontCount": 4,
                 "avgPos400": 2
-              }
+              },
+              "lgbm_5y_prob": 4.6,
+              "lgbm_5y_score": 54
             },
             {
               "no": 4,
@@ -7131,7 +7241,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #1 (31.78s) ama 4. · Düzlükte +5 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 7.2,
+              "lgbm_5y_score": 62
             },
             {
               "no": 5,
@@ -7234,7 +7346,9 @@
                 "kisrakBabasiWinPct": 4.1,
                 "kisrakBabasiRuns": 17,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 5.3,
+              "lgbm_5y_score": 56
             },
             {
               "no": 6,
@@ -7358,7 +7472,9 @@
                 "badge": "💥 Kaçak İntiharı",
                 "frontCount": 4,
                 "avgPos400": 2.25
-              }
+              },
+              "lgbm_5y_prob": 3.7,
+              "lgbm_5y_score": 50
             },
             {
               "no": 7,
@@ -7481,7 +7597,9 @@
                 "badge": "⚡ Tempo Avcısı",
                 "frontCount": 4,
                 "avgPos400": 5.75
-              }
+              },
+              "lgbm_5y_prob": 8.2,
+              "lgbm_5y_score": 64
             },
             {
               "no": 8,
@@ -7599,7 +7717,9 @@
                 "kisrakBabasiWinPct": 15.3,
                 "kisrakBabasiRuns": 48,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 28.3,
+              "lgbm_5y_score": 84
             },
             {
               "no": 9,
@@ -7722,7 +7842,9 @@
                 "badge": "⚡ Tempo Avcısı",
                 "frontCount": 4,
                 "avgPos400": 9.5
-              }
+              },
+              "lgbm_5y_prob": 6.7,
+              "lgbm_5y_score": 60
             }
           ]
         },
@@ -7867,7 +7989,9 @@
                 "badge": "💥 Kaçak İntiharı",
                 "frontCount": 5,
                 "avgPos400": 2.25
-              }
+              },
+              "lgbm_5y_prob": 5.7,
+              "lgbm_5y_score": 58
             },
             {
               "no": 2,
@@ -7992,7 +8116,9 @@
                 "badge": "💥 Kaçak İntiharı",
                 "frontCount": 5,
                 "avgPos400": 2.25
-              }
+              },
+              "lgbm_5y_prob": 9.8,
+              "lgbm_5y_score": 67
             },
             {
               "no": 3,
@@ -8109,7 +8235,9 @@
                 "kisrakBabasiWinPct": 15.8,
                 "kisrakBabasiRuns": 324,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 11.8,
+              "lgbm_5y_score": 70
             },
             {
               "no": 4,
@@ -8232,7 +8360,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #1 (26.36s) ama 3."
-              }
+              },
+              "lgbm_5y_prob": 5.0,
+              "lgbm_5y_score": 56
             },
             {
               "no": 5,
@@ -8399,7 +8529,9 @@
                 ],
                 "isHedef": true,
                 "bonus": 2.5
-              }
+              },
+              "lgbm_5y_prob": 12.6,
+              "lgbm_5y_score": 71
             },
             {
               "no": 6,
@@ -8529,7 +8661,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (28.54s) ama 4."
-              }
+              },
+              "lgbm_5y_prob": 18.0,
+              "lgbm_5y_score": 77
             },
             {
               "no": 7,
@@ -8676,7 +8810,9 @@
                 "badge": "💥 Kaçak İntiharı",
                 "frontCount": 5,
                 "avgPos400": 1
-              }
+              },
+              "lgbm_5y_prob": 9.1,
+              "lgbm_5y_score": 65
             },
             {
               "no": 8,
@@ -8818,7 +8954,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (26.64s) ama 6."
-              }
+              },
+              "lgbm_5y_prob": 3.9,
+              "lgbm_5y_score": 51
             },
             {
               "no": 9,
@@ -8927,7 +9065,9 @@
                 "badge": "💥 Kaçak İntiharı",
                 "frontCount": 5,
                 "avgPos400": 1
-              }
+              },
+              "lgbm_5y_prob": 18.4,
+              "lgbm_5y_score": 77
             },
             {
               "no": 10,
@@ -9083,7 +9223,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #1 (28.15s) ama 3. · Düzlükte +6 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 5.7,
+              "lgbm_5y_score": 58
             }
           ]
         },
@@ -9228,7 +9370,9 @@
                 "kisrakBabasiWinPct": 9.3,
                 "kisrakBabasiRuns": 55,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 5.4,
+              "lgbm_5y_score": 57
             },
             {
               "no": 2,
@@ -9340,7 +9484,9 @@
                 "kisrakBabasiWinPct": 7.5,
                 "kisrakBabasiRuns": 4,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 5.8,
+              "lgbm_5y_score": 58
             },
             {
               "no": 3,
@@ -9465,7 +9611,9 @@
                 "kisrakBabasiWinPct": 15.1,
                 "kisrakBabasiRuns": 62,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 10.7,
+              "lgbm_5y_score": 68
             },
             {
               "no": 4,
@@ -9583,7 +9731,9 @@
                 "kisrakBabasiWinPct": 7.8,
                 "kisrakBabasiRuns": 93,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 4.9,
+              "lgbm_5y_score": 55
             },
             {
               "no": 5,
@@ -9697,7 +9847,9 @@
                 "kisrakBabasiWinPct": 7.8,
                 "kisrakBabasiRuns": 93,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 7.6,
+              "lgbm_5y_score": 63
             },
             {
               "no": 6,
@@ -9829,7 +9981,9 @@
                 "badge": "👑 Yalnız Kaçak",
                 "frontCount": 1,
                 "avgPos400": 2
-              }
+              },
+              "lgbm_5y_prob": 13.2,
+              "lgbm_5y_score": 72
             },
             {
               "no": 7,
@@ -9932,7 +10086,9 @@
                 "kisrakBabasiWinPct": 15.8,
                 "kisrakBabasiRuns": 324,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 4.1,
+              "lgbm_5y_score": 52
             },
             {
               "no": 8,
@@ -10056,7 +10212,9 @@
                 "kisrakBabasiWinPct": 8,
                 "kisrakBabasiRuns": 3,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 11.7,
+              "lgbm_5y_score": 70
             },
             {
               "no": 9,
@@ -10185,7 +10343,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Düzlükte +5 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 4.8,
+              "lgbm_5y_score": 55
             },
             {
               "no": 10,
@@ -10307,7 +10467,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (26.36s) ama 6. · Düzlükte +5 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 26.3,
+              "lgbm_5y_score": 83
             },
             {
               "no": 11,
@@ -10424,7 +10586,9 @@
                 "kisrakBabasiWinPct": 17.1,
                 "kisrakBabasiRuns": 71,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 5.4,
+              "lgbm_5y_score": 57
             }
           ]
         },
@@ -10580,7 +10744,9 @@
                 "kisrakBabasiWinPct": 17,
                 "kisrakBabasiRuns": 48,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 2.3,
+              "lgbm_5y_score": 43
             },
             {
               "no": 2,
@@ -10708,7 +10874,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (32.31s) ama 3."
-              }
+              },
+              "lgbm_5y_prob": 16.3,
+              "lgbm_5y_score": 75
             },
             {
               "no": 3,
@@ -10825,7 +10993,9 @@
                 "kisrakBabasiWinPct": 11.7,
                 "kisrakBabasiRuns": 127,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 6.3,
+              "lgbm_5y_score": 60
             },
             {
               "no": 4,
@@ -10928,7 +11098,9 @@
                 "kisrakBabasiWinPct": 11,
                 "kisrakBabasiRuns": 126,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 2.3,
+              "lgbm_5y_score": 43
             },
             {
               "no": 5,
@@ -11051,7 +11223,9 @@
                 "kisrakBabasiWinPct": 6,
                 "kisrakBabasiRuns": 8,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 10.5,
+              "lgbm_5y_score": 68
             },
             {
               "no": 6,
@@ -11166,7 +11340,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Düzlükte +4 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 7.9,
+              "lgbm_5y_score": 63
             },
             {
               "no": 7,
@@ -11295,7 +11471,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Düzlükte +4 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 7.6,
+              "lgbm_5y_score": 62
             },
             {
               "no": 8,
@@ -11421,7 +11599,9 @@
                 "kisrakBabasiWinPct": 10.7,
                 "kisrakBabasiRuns": 18,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 16.9,
+              "lgbm_5y_score": 76
             },
             {
               "no": 9,
@@ -11547,7 +11727,9 @@
                 "kisrakBabasiWinPct": 25.8,
                 "kisrakBabasiRuns": 43,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 11.8,
+              "lgbm_5y_score": 70
             },
             {
               "no": 10,
@@ -11700,7 +11882,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Düzlükte +6 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 7.9,
+              "lgbm_5y_score": 63
             },
             {
               "no": 11,
@@ -11817,7 +12001,9 @@
                 "kisrakBabasiWinPct": 6.1,
                 "kisrakBabasiRuns": 122,
                 "pist": "kum"
-              }
+              },
+              "lgbm_5y_prob": 2.8,
+              "lgbm_5y_score": 46
             },
             {
               "no": 12,
@@ -11938,7 +12124,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #1 (30.57s) ama 4. · Düzlükte +9 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 2.5,
+              "lgbm_5y_score": 44
             },
             {
               "no": 13,
@@ -12052,7 +12240,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (32.73s) ama 3. · Düzlükte +5 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 2.5,
+              "lgbm_5y_score": 44
             },
             {
               "no": 14,
@@ -12202,7 +12392,9 @@
               "elo_rating": {
                 "elo": 1464,
                 "score": 56
-              }
+              },
+              "lgbm_5y_prob": 2.3,
+              "lgbm_5y_score": 43
             }
           ]
         }
@@ -12388,7 +12580,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (27.20s) ama 6. · Düzlükte +4 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 22.7,
+              "lgbm_5y_score": 81
             },
             {
               "no": 2,
@@ -12514,7 +12708,9 @@
                 "kisrakBabasiWinPct": 11.7,
                 "kisrakBabasiRuns": 195,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 9.0,
+              "lgbm_5y_score": 65
             },
             {
               "no": 3,
@@ -12671,7 +12867,9 @@
               "elo_rating": {
                 "elo": 1495.2,
                 "score": 64
-              }
+              },
+              "lgbm_5y_prob": 7.0,
+              "lgbm_5y_score": 61
             },
             {
               "no": 4,
@@ -12786,7 +12984,9 @@
                 "kisrakBabasiWinPct": 17.2,
                 "kisrakBabasiRuns": 24,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 0.9,
+              "lgbm_5y_score": 35
             },
             {
               "no": 5,
@@ -12889,7 +13089,9 @@
                 "score": 36,
                 "samples": 4,
                 "avgStretchGain": 2
-              }
+              },
+              "lgbm_5y_prob": 5.0,
+              "lgbm_5y_score": 55
             },
             {
               "no": 6,
@@ -13001,7 +13203,9 @@
                 "kisrakBabasiWinPct": 11.4,
                 "kisrakBabasiRuns": 25,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 11.6,
+              "lgbm_5y_score": 69
             },
             {
               "no": 7,
@@ -13115,7 +13319,9 @@
                 "kisrakBabasiWinPct": 9.2,
                 "kisrakBabasiRuns": 12,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 0.9,
+              "lgbm_5y_score": 35
             },
             {
               "no": 8,
@@ -13219,7 +13425,9 @@
                 "kisrakBabasiWinPct": 10.5,
                 "kisrakBabasiRuns": 9,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 36.9,
+              "lgbm_5y_score": 89
             },
             {
               "no": 9,
@@ -13358,7 +13566,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (30.33s) ama 3."
-              }
+              },
+              "lgbm_5y_prob": 5.5,
+              "lgbm_5y_score": 57
             },
             {
               "no": 10,
@@ -13478,7 +13688,9 @@
                 "kisrakBabasiWinPct": 17.2,
                 "kisrakBabasiRuns": 24,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 0.6,
+              "lgbm_5y_score": 35
             }
           ]
         },
@@ -13662,7 +13874,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #1 (28.22s) ama 3."
-              }
+              },
+              "lgbm_5y_prob": 15.6,
+              "lgbm_5y_score": 74
             },
             {
               "no": 2,
@@ -13805,7 +14019,9 @@
               "elo_rating": {
                 "elo": 1498.6,
                 "score": 65
-              }
+              },
+              "lgbm_5y_prob": 10.9,
+              "lgbm_5y_score": 68
             },
             {
               "no": 3,
@@ -13923,7 +14139,9 @@
                 "kisrakBabasiWinPct": 11.2,
                 "kisrakBabasiRuns": 195,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 30.3,
+              "lgbm_5y_score": 85
             },
             {
               "no": 4,
@@ -14051,7 +14269,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #1 (25.91s) ama 3. · Düzlükte +9 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 29.6,
+              "lgbm_5y_score": 85
             },
             {
               "no": 5,
@@ -14165,7 +14385,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Düzlükte +4 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 2.7,
+              "lgbm_5y_score": 45
             },
             {
               "no": 6,
@@ -14281,7 +14503,9 @@
                 "kisrakBabasiWinPct": 4.8,
                 "kisrakBabasiRuns": 55,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 4.5,
+              "lgbm_5y_score": 54
             },
             {
               "no": 7,
@@ -14418,7 +14642,9 @@
               "elo_rating": {
                 "elo": 1504.2,
                 "score": 66
-              }
+              },
+              "lgbm_5y_prob": 4.2,
+              "lgbm_5y_score": 53
             },
             {
               "no": 8,
@@ -14536,7 +14762,9 @@
                 "badge": "👑 Yalnız Kaçak",
                 "frontCount": 1,
                 "avgPos400": 2
-              }
+              },
+              "lgbm_5y_prob": 2.3,
+              "lgbm_5y_score": 42
             }
           ]
         },
@@ -14720,7 +14948,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (27.42s) ama 3. · Düzlükte +5 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 33.2,
+              "lgbm_5y_score": 87
             },
             {
               "no": 2,
@@ -14874,7 +15104,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Düzlükte +6 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 21.1,
+              "lgbm_5y_score": 79
             },
             {
               "no": 3,
@@ -14992,7 +15224,9 @@
                 "kisrakBabasiWinPct": 11.2,
                 "kisrakBabasiRuns": 195,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 0.9,
+              "lgbm_5y_score": 35
             },
             {
               "no": 4,
@@ -15109,7 +15343,9 @@
                 "kisrakBabasiWinPct": 10.5,
                 "kisrakBabasiRuns": 142,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 1.0,
+              "lgbm_5y_score": 35
             },
             {
               "no": 5,
@@ -15263,7 +15499,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (28.29s) ama 3. · Düzlükte +4 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 5.7,
+              "lgbm_5y_score": 58
             },
             {
               "no": 6,
@@ -15380,7 +15618,9 @@
                 "kisrakBabasiWinPct": 15.2,
                 "kisrakBabasiRuns": 9,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 5.2,
+              "lgbm_5y_score": 56
             },
             {
               "no": 7,
@@ -15497,7 +15737,9 @@
                 "kisrakBabasiWinPct": 14.5,
                 "kisrakBabasiRuns": 10,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 1.8,
+              "lgbm_5y_score": 39
             },
             {
               "no": 8,
@@ -15614,7 +15856,9 @@
                 "kisrakBabasiWinPct": 10.1,
                 "kisrakBabasiRuns": 129,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 2.6,
+              "lgbm_5y_score": 45
             },
             {
               "no": 9,
@@ -15739,7 +15983,9 @@
                 "kisrakBabasiWinPct": 11,
                 "kisrakBabasiRuns": 144,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 14.9,
+              "lgbm_5y_score": 74
             },
             {
               "no": 10,
@@ -15857,7 +16103,9 @@
                 "kisrakBabasiWinPct": 10.1,
                 "kisrakBabasiRuns": 129,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 1.7,
+              "lgbm_5y_score": 38
             },
             {
               "no": 11,
@@ -15974,7 +16222,9 @@
                 "kisrakBabasiWinPct": 7.9,
                 "kisrakBabasiRuns": 54,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 11.7,
+              "lgbm_5y_score": 70
             }
           ]
         },
@@ -16122,7 +16372,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (27.90s) ama 4. · Düzlükte +4 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 6.3,
+              "lgbm_5y_score": 59
             },
             {
               "no": 2,
@@ -16235,7 +16487,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (27.20s) ama 4."
-              }
+              },
+              "lgbm_5y_prob": 7.3,
+              "lgbm_5y_score": 62
             },
             {
               "no": 3,
@@ -16380,7 +16634,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (27.74s) ama 3. · Düzlükte +4 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 12.2,
+              "lgbm_5y_score": 70
             },
             {
               "no": 4,
@@ -16486,7 +16742,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (24.96s) ama 5. · Düzlükte +6 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 28.0,
+              "lgbm_5y_score": 84
             },
             {
               "no": 5,
@@ -16627,7 +16885,9 @@
               "elo_rating": {
                 "elo": 1503.2,
                 "score": 66
-              }
+              },
+              "lgbm_5y_prob": 12.0,
+              "lgbm_5y_score": 70
             },
             {
               "no": 6,
@@ -16735,7 +16995,9 @@
                 "badge": "💥 Kaçak İntiharı",
                 "frontCount": 3,
                 "avgPos400": 1.75
-              }
+              },
+              "lgbm_5y_prob": 2.5,
+              "lgbm_5y_score": 44
             },
             {
               "no": 7,
@@ -16837,7 +17099,9 @@
                 "kisrakBabasiWinPct": 10.7,
                 "kisrakBabasiRuns": 18,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 3.5,
+              "lgbm_5y_score": 50
             },
             {
               "no": 8,
@@ -16950,7 +17214,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Düzlükte +9 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 8.6,
+              "lgbm_5y_score": 65
             },
             {
               "no": 9,
@@ -17085,7 +17351,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (25.61s) ama 4."
-              }
+              },
+              "lgbm_5y_prob": 10.8,
+              "lgbm_5y_score": 68
             },
             {
               "no": 10,
@@ -17194,7 +17462,9 @@
                 "badge": "⚡ Tempo Avcısı",
                 "frontCount": 3,
                 "avgPos400": 6
-              }
+              },
+              "lgbm_5y_prob": 2.7,
+              "lgbm_5y_score": 46
             },
             {
               "no": 11,
@@ -17306,7 +17576,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (27.31s) ama 5."
-              }
+              },
+              "lgbm_5y_prob": 2.9,
+              "lgbm_5y_score": 47
             },
             {
               "no": 12,
@@ -17429,7 +17701,9 @@
                 "badge": "⚡ Tempo Avcısı",
                 "frontCount": 3,
                 "avgPos400": 6.5
-              }
+              },
+              "lgbm_5y_prob": 3.0,
+              "lgbm_5y_score": 47
             }
           ]
         },
@@ -17602,7 +17876,9 @@
               "elo_rating": {
                 "elo": 1487,
                 "score": 62
-              }
+              },
+              "lgbm_5y_prob": 3.3,
+              "lgbm_5y_score": 48
             },
             {
               "no": 2,
@@ -17737,7 +18013,9 @@
               "elo_rating": {
                 "elo": 1532.4,
                 "score": 73
-              }
+              },
+              "lgbm_5y_prob": 25.9,
+              "lgbm_5y_score": 83
             },
             {
               "no": 3,
@@ -17855,7 +18133,9 @@
                 "kisrakBabasiWinPct": 16.2,
                 "kisrakBabasiRuns": 20,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 16.4,
+              "lgbm_5y_score": 75
             },
             {
               "no": 4,
@@ -17995,7 +18275,9 @@
               "elo_rating": {
                 "elo": 1570.8,
                 "score": 83
-              }
+              },
+              "lgbm_5y_prob": 5.7,
+              "lgbm_5y_score": 58
             },
             {
               "no": 5,
@@ -18112,7 +18394,9 @@
                 "kisrakBabasiWinPct": 9.4,
                 "kisrakBabasiRuns": 22,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 6.5,
+              "lgbm_5y_score": 60
             },
             {
               "no": 6,
@@ -18270,7 +18554,9 @@
                 ],
                 "isHedef": true,
                 "bonus": 1.5
-              }
+              },
+              "lgbm_5y_prob": 8.7,
+              "lgbm_5y_score": 65
             },
             {
               "no": 7,
@@ -18391,7 +18677,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (28.31s) ama 3. · Düzlükte +5 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 4.1,
+              "lgbm_5y_score": 52
             },
             {
               "no": 8,
@@ -18537,7 +18825,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Düzlükte +4 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 1.5,
+              "lgbm_5y_score": 36
             },
             {
               "no": 9,
@@ -18660,7 +18950,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Düzlükte +7 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 5.3,
+              "lgbm_5y_score": 57
             },
             {
               "no": 10,
@@ -18802,7 +19094,9 @@
               "elo_rating": {
                 "elo": 1447.1,
                 "score": 52
-              }
+              },
+              "lgbm_5y_prob": 5.1,
+              "lgbm_5y_score": 56
             },
             {
               "no": 11,
@@ -18917,7 +19211,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (31.38s) ama 3."
-              }
+              },
+              "lgbm_5y_prob": 2.9,
+              "lgbm_5y_score": 46
             },
             {
               "no": 12,
@@ -19048,7 +19344,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #1 (27.42s) ama 5. · Düzlükte +4 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 4.0,
+              "lgbm_5y_score": 52
             },
             {
               "no": 13,
@@ -19168,7 +19466,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (29.26s) ama 3."
-              }
+              },
+              "lgbm_5y_prob": 10.6,
+              "lgbm_5y_score": 68
             }
           ]
         },
@@ -19315,7 +19615,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Düzlükte +4 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 3.8,
+              "lgbm_5y_score": 51
             },
             {
               "no": 2,
@@ -19422,7 +19724,9 @@
                 "kisrakBabasiWinPct": 16.7,
                 "kisrakBabasiRuns": 37,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 9.2,
+              "lgbm_5y_score": 66
             },
             {
               "no": 3,
@@ -19530,7 +19834,9 @@
                 "kisrakBabasiWinPct": 10.7,
                 "kisrakBabasiRuns": 46,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 25.8,
+              "lgbm_5y_score": 83
             },
             {
               "no": 4,
@@ -19629,7 +19935,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (23.84s) ama 3."
-              }
+              },
+              "lgbm_5y_prob": 20.6,
+              "lgbm_5y_score": 79
             },
             {
               "no": 5,
@@ -19772,7 +20080,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (27.21s) ama 4. · Düzlükte +5 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 3.2,
+              "lgbm_5y_score": 48
             },
             {
               "no": 6,
@@ -19865,7 +20175,9 @@
                 "score": 98,
                 "samples": 2,
                 "avgStretchGain": 0
-              }
+              },
+              "lgbm_5y_prob": 20.6,
+              "lgbm_5y_score": 79
             },
             {
               "no": 7,
@@ -19967,7 +20279,9 @@
                 "kisrakBabasiWinPct": 5.2,
                 "kisrakBabasiRuns": 11,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 8.2,
+              "lgbm_5y_score": 64
             },
             {
               "no": 8,
@@ -20068,7 +20382,9 @@
                 "kisrakBabasiWinPct": 15.2,
                 "kisrakBabasiRuns": 68,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 8.7,
+              "lgbm_5y_score": 65
             }
           ]
         },
@@ -20223,7 +20539,9 @@
                 "badge": "💥 Kaçak İntiharı",
                 "frontCount": 3,
                 "avgPos400": 2.25
-              }
+              },
+              "lgbm_5y_prob": 18.7,
+              "lgbm_5y_score": 77
             },
             {
               "no": 2,
@@ -20340,7 +20658,9 @@
                 "badge": "💥 Kaçak İntiharı",
                 "frontCount": 3,
                 "avgPos400": 1.75
-              }
+              },
+              "lgbm_5y_prob": 2.8,
+              "lgbm_5y_score": 46
             },
             {
               "no": 3,
@@ -20456,7 +20776,9 @@
                 "kisrakBabasiWinPct": 7.3,
                 "kisrakBabasiRuns": 18,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 5.5,
+              "lgbm_5y_score": 57
             },
             {
               "no": 4,
@@ -20577,7 +20899,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (24.39s) ama 3."
-              }
+              },
+              "lgbm_5y_prob": 38.1,
+              "lgbm_5y_score": 89
             },
             {
               "no": 5,
@@ -20698,7 +21022,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #1 (24.60s) ama 3."
-              }
+              },
+              "lgbm_5y_prob": 5.8,
+              "lgbm_5y_score": 58
             },
             {
               "no": 6,
@@ -20810,7 +21136,9 @@
                 "kisrakBabasiWinPct": 17.6,
                 "kisrakBabasiRuns": 103,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 3.3,
+              "lgbm_5y_score": 49
             },
             {
               "no": 7,
@@ -20928,7 +21256,9 @@
                 "badge": "💥 Kaçak İntiharı",
                 "frontCount": 3,
                 "avgPos400": 2
-              }
+              },
+              "lgbm_5y_prob": 19.0,
+              "lgbm_5y_score": 78
             },
             {
               "no": 8,
@@ -21042,7 +21372,9 @@
                 "badge": "⚡ Tempo Avcısı",
                 "frontCount": 3,
                 "avgPos400": 8
-              }
+              },
+              "lgbm_5y_prob": 1.3,
+              "lgbm_5y_score": 35
             },
             {
               "no": 9,
@@ -21151,7 +21483,9 @@
                 "kisrakBabasiWinPct": 11.6,
                 "kisrakBabasiRuns": 7,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 5.6,
+              "lgbm_5y_score": 58
             }
           ]
         },
@@ -21327,7 +21661,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (29.02s) ama 5. · Düzlükte +7 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 23.0,
+              "lgbm_5y_score": 81
             },
             {
               "no": 2,
@@ -21443,7 +21779,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Düzlükte +4 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 2.9,
+              "lgbm_5y_score": 46
             },
             {
               "no": 3,
@@ -21567,7 +21905,9 @@
                 "badge": "👑 Yalnız Kaçak",
                 "frontCount": 1,
                 "avgPos400": 2
-              }
+              },
+              "lgbm_5y_prob": 39.6,
+              "lgbm_5y_score": 90
             },
             {
               "no": 4,
@@ -21685,7 +22025,9 @@
                 "kisrakBabasiWinPct": 12.9,
                 "kisrakBabasiRuns": 5,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 2.0,
+              "lgbm_5y_score": 40
             },
             {
               "no": 5,
@@ -21803,7 +22145,9 @@
                 "kisrakBabasiWinPct": 11,
                 "kisrakBabasiRuns": 144,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 7.5,
+              "lgbm_5y_score": 62
             },
             {
               "no": 6,
@@ -21917,7 +22261,9 @@
                 "kisrakBabasiWinPct": 8.4,
                 "kisrakBabasiRuns": 239,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 12.3,
+              "lgbm_5y_score": 70
             },
             {
               "no": 7,
@@ -22069,7 +22415,9 @@
               "elo_rating": {
                 "elo": 1470.6,
                 "score": 58
-              }
+              },
+              "lgbm_5y_prob": 1.2,
+              "lgbm_5y_score": 35
             },
             {
               "no": 8,
@@ -22195,7 +22543,9 @@
                 "kisrakBabasiWinPct": 12.9,
                 "kisrakBabasiRuns": 5,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 4.9,
+              "lgbm_5y_score": 55
             },
             {
               "no": 9,
@@ -22312,7 +22662,9 @@
                 "kisrakBabasiWinPct": 10.1,
                 "kisrakBabasiRuns": 129,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 2.0,
+              "lgbm_5y_score": 41
             },
             {
               "no": 10,
@@ -22456,7 +22808,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (26.52s) ama 3. · Düzlükte +5 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 4.6,
+              "lgbm_5y_score": 54
             }
           ]
         },
@@ -22607,7 +22961,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Düzlükte +4 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 9.0,
+              "lgbm_5y_score": 65
             },
             {
               "no": 2,
@@ -22727,7 +23083,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Düzlükte +5 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 3.2,
+              "lgbm_5y_score": 48
             },
             {
               "no": 3,
@@ -22844,7 +23202,9 @@
                 "kisrakBabasiWinPct": 10,
                 "kisrakBabasiRuns": 0,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 4.4,
+              "lgbm_5y_score": 54
             },
             {
               "no": 4,
@@ -22995,7 +23355,9 @@
                 ],
                 "isHedef": true,
                 "bonus": 1.5
-              }
+              },
+              "lgbm_5y_prob": 9.1,
+              "lgbm_5y_score": 65
             },
             {
               "no": 5,
@@ -23121,7 +23483,9 @@
                 "kisrakBabasiWinPct": 16.1,
                 "kisrakBabasiRuns": 151,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 11.8,
+              "lgbm_5y_score": 70
             },
             {
               "no": 6,
@@ -23231,7 +23595,9 @@
                 "kisrakBabasiWinPct": 11,
                 "kisrakBabasiRuns": 8,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 5.4,
+              "lgbm_5y_score": 57
             },
             {
               "no": 7,
@@ -23365,7 +23731,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Düzlükte +6 at geçti"
-              }
+              },
+              "lgbm_5y_prob": 3.7,
+              "lgbm_5y_score": 51
             },
             {
               "no": 8,
@@ -23482,7 +23850,9 @@
                 "kisrakBabasiWinPct": 16.3,
                 "kisrakBabasiRuns": 81,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 4.9,
+              "lgbm_5y_score": 55
             },
             {
               "no": 9,
@@ -23638,7 +24008,9 @@
                 ],
                 "isHedef": true,
                 "bonus": 1.5
-              }
+              },
+              "lgbm_5y_prob": 6.9,
+              "lgbm_5y_score": 61
             },
             {
               "no": 10,
@@ -23750,7 +24122,9 @@
                 "kisrakBabasiWinPct": 6.5,
                 "kisrakBabasiRuns": 22,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 14.2,
+              "lgbm_5y_score": 73
             },
             {
               "no": 11,
@@ -23866,7 +24240,9 @@
                 "kisrakBabasiWinPct": 10,
                 "kisrakBabasiRuns": 0,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 7.0,
+              "lgbm_5y_score": 61
             },
             {
               "no": 12,
@@ -23984,7 +24360,9 @@
                 "kisrakBabasiWinPct": 7.4,
                 "kisrakBabasiRuns": 31,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 6.0,
+              "lgbm_5y_score": 59
             },
             {
               "no": 13,
@@ -24113,7 +24491,9 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (26.69s) ama 5."
-              }
+              },
+              "lgbm_5y_prob": 1.2,
+              "lgbm_5y_score": 35
             },
             {
               "no": 14,
@@ -24239,7 +24619,9 @@
                 "kisrakBabasiWinPct": 9.7,
                 "kisrakBabasiRuns": 21,
                 "pist": "sentetik"
-              }
+              },
+              "lgbm_5y_prob": 9.3,
+              "lgbm_5y_score": 66
             },
             {
               "no": 15,
@@ -24374,7 +24756,9 @@
               "elo_rating": {
                 "elo": 1503.3,
                 "score": 66
-              }
+              },
+              "lgbm_5y_prob": 3.7,
+              "lgbm_5y_score": 51
             }
           ]
         }

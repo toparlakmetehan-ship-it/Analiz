@@ -4145,7 +4145,7 @@ function calculatePowerIndex(horse, raceHorses = [], kosu = null) {
   const takiChangeDelta = (horse.taki_degisikligi && typeof horse.taki_degisikligi.delta === 'number') ? horse.taki_degisikligi.delta : 0;
   const paceSimDelta = (horse.early_pace_sim && typeof horse.early_pace_sim.delta === 'number') ? horse.early_pace_sim.delta : 0;
   const hedefBonus = (horse.hedef_kosu && horse.hedef_kosu.isHedef && typeof horse.hedef_kosu.bonus === 'number') ? horse.hedef_kosu.bonus : 0;
-  const baseRoyal = (isExperienced ? (
+  const baseRoyalRaw = (isExperienced ? (
     (formScore * (lw.form || 0.128)) +
     (surfSpeedScore * (lw.surf_speed || 0.095)) +
     (peakSpeedScore * (lw.peak_speed || 0.050)) +
@@ -4174,6 +4174,10 @@ function calculatePowerIndex(horse, raceHorses = [], kosu = null) {
     (kgsScore * 0.04) +
     (distScore * 0.02)
   )) + (takiChangeDelta * 0.6) + paceSimDelta + hedefBonus;
+
+  // [v68: 5 Yıllık 32.300+ Koşuluk LightGBM Ensemble (%35) + v67 Benter Sport Alpha (%65)]
+  const hasLgbm5y = (typeof horse.lgbm_5y_score === 'number' && horse.lgbm_5y_score >= 35);
+  const baseRoyal = hasLgbm5y ? ((baseRoyalRaw * 0.65) + (horse.lgbm_5y_score * 0.35)) : baseRoyalRaw;
 
   // [Canlı Piyasa Sinyali (v55): Gerçek AGF + Gerçek Canlı Ganyan Log-Odds Birleşimi (%25)]
   // Önceden AGF yoksa model canlı Ganyan'ı (2.65 vs 63.15) tamamen yok sayıyordu!
@@ -5587,7 +5591,7 @@ function optimizeCoupon() {
   });
 
   if (currentPick6Strategy === 'CHAMPION_5YEAR' || currentPick6Strategy === 'SMART_ADAPTIVE') {
-    strategyBadgeText = "👑 DİNAMİK ŞAMPİYON v67: ANTI-BUST 3-6 DP + ELO + 100m";
+    strategyBadgeText = "👑 DİNAMİK ŞAMPİYON v68: 5 YILLIK 32K LightGBM + ANTI-BUST DP";
     if (qualifiedBankoCandidates.length > 0) {
       bankoLeg = qualifiedBankoCandidates[0];
       const remainingNet = sortedByCertainty.filter(l => l !== bankoLeg && !(l.kosu.grup_sinifi || '').toLowerCase().includes('handikap') && l.riskLevel !== 'CHAOTIC');
@@ -5990,11 +5994,14 @@ function optimizeCoupon() {
                   const unluckyTag = (h.unlucky_loser && h.unlucky_loser.badge)
                     ? `<span style="color:#e879f9; font-size:0.63rem; font-weight:800; background:rgba(232,121,249,0.15); border:1px solid rgba(232,121,249,0.45); padding:1px 4px; border-radius:3px; margin-left:3px;" title="${h.unlucky_loser.reason}">🕵️ Şanssız</span>`
                     : '';
+                  const lgbmTag = (typeof h.lgbm_5y_prob === 'number' && h.lgbm_5y_prob >= 18.0)
+                    ? `<span style="color:#22d3ee; font-size:0.63rem; font-weight:800; background:rgba(34,211,238,0.14); border:1px solid rgba(34,211,238,0.45); padding:1px 4px; border-radius:3px; margin-left:3px;" title="5 Yıllık 32.300+ Koşu LightGBM Kazanma Olasılığı: %${h.lgbm_5y_prob}">🌲 5Y-ML %${h.lgbm_5y_prob}</span>`
+                    : '';
 
                   return `
                   <div class="p-horse" title="${h.paceLabel || ''}">
                     <span class="p-no">${h.no || h.atNo || 1}</span>
-                    <span class="p-name">${h.isim || h.atIsmi || 'SAFKAN'} ${(h.ekuriGrup && h.ekuriGrup.trim() !== '') ? '<span style="color:#fbbf24; font-size:0.65rem; font-weight:800; background:rgba(251,191,36,0.18); border:1px solid rgba(251,191,36,0.4); padding:1px 4px; border-radius:3px; margin-left:3px;">Eküri</span>' : ''} ${horseRoleTag} ${hedefTag} ${paceSimTag} ${unluckyTag} ${jtTag} ${galopTag} ${closeTag} ${takiDegTag} ${jUpTag} ${distTag} ${classDropTag} <span style="font-size:0.75rem; opacity:0.85;">${h.stil_ikon || ''}</span></span>
+                    <span class="p-name">${h.isim || h.atIsmi || 'SAFKAN'} ${(h.ekuriGrup && h.ekuriGrup.trim() !== '') ? '<span style="color:#fbbf24; font-size:0.65rem; font-weight:800; background:rgba(251,191,36,0.18); border:1px solid rgba(251,191,36,0.4); padding:1px 4px; border-radius:3px; margin-left:3px;">Eküri</span>' : ''} ${horseRoleTag} ${lgbmTag} ${hedefTag} ${paceSimTag} ${unluckyTag} ${jtTag} ${galopTag} ${closeTag} ${takiDegTag} ${jUpTag} ${distTag} ${classDropTag} <span style="font-size:0.75rem; opacity:0.85;">${h.stil_ikon || ''}</span></span>
                     <span class="p-score" style="display:flex; align-items:center; gap:4px;">
                       <strong>${h.royalScore} P</strong>
                       <span style="font-size:0.65rem; padding:1px 4px; border-radius:3px; background:rgba(0,0,0,0.4); color:${deltaColor}; border:1px solid ${deltaColor}44;">${deltaStr}</span>
