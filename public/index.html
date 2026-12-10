@@ -2221,6 +2221,13 @@ function renderHipodroms() {
     btn.onclick = () => {
       currentHipIdx = idx;
       currentKosuIdx = 0;
+      const rSel = document.getElementById('robot-hipodrom-select');
+      if (rSel && String(rSel.value) !== String(idx)) {
+        rSel.value = String(idx);
+        currentAltiliPackage = 1;
+        renderAltiliPackageButtons();
+        optimizeCoupon();
+      }
       renderHipodroms();
     };
     container.appendChild(btn);
@@ -5366,6 +5373,13 @@ function selectAltiliPackage(pkgNum) {
 
 function onRobotHipodromChange() {
   releaseWinningCoupon();
+  const rSel = document.getElementById('robot-hipodrom-select');
+  const hipIdx = rSel ? (parseInt(rSel.value) || 0) : 0;
+  if (currentHipIdx !== hipIdx) {
+    currentHipIdx = hipIdx;
+    currentKosuIdx = 0;
+    renderHipodroms();
+  }
   currentAltiliPackage = 1;
   renderAltiliPackageButtons();
   optimizeCoupon();
@@ -6314,12 +6328,18 @@ async function syncTjkLiveNow() {
   if (dot) dot.style.background = "#eab308";
 
   try {
-    const res = await fetch('data/bulten_bugun.json?t=' + Date.now());
+    const fileUrl = (typeof currentDateKey !== 'undefined' && currentDateKey === 'yarin')
+      ? 'data/bulten_yarin.json?t=' + Date.now()
+      : 'data/bulten_bugun.json?t=' + Date.now();
+    const res = await fetch(fileUrl);
     if (res.ok) {
       bulten = await res.json();
       enrichBultenRunningStylesAndPace(bulten);
+      if (currentHipIdx >= (bulten.hipodromlar || []).length) currentHipIdx = 0;
       lastSyncTime = new Date().toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' });
       renderHipodroms();
+      const rSel = document.getElementById('robot-hipodrom-select');
+      if (rSel) rSel.value = String(currentHipIdx);
       if (typeof optimizeCoupon === 'function') optimizeCoupon();
 
       if (txt) txt.innerText = `🟢 TJK Resmî Canlı Senkron (${lastSyncTime}) · 5 Dk Periyot`;
