@@ -14,6 +14,13 @@ import sqlite3
 import statistics
 import glob
 from collections import defaultdict
+from self_learn_weights import (
+    build_galop_index,
+    score_galop_for_race,
+    build_closing_sprint_index,
+    score_closing_sprint,
+    parse_date_key,
+)
 
 ROOT_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 DB_PATH = os.path.join(ROOT_DIR, 'data', 'tjk_yaris_arsiv.db')
@@ -209,8 +216,15 @@ def build_stats_from_db():
             'isMudHater': is_hater
         }
 
+    galop_by_horse, med_split, med_by_dist = build_galop_index(cur)
+    closing_runs, med400, med800 = build_closing_sprint_index(cur)
+
     conn.close()
-    return horse_speed, horse_peak_speed, horse_surf_speed_avg, horse_purse_score, jockey_rates, trainer_rates, jt_rates, wet_stats, horse_last_jockey, horse_dist_hist
+    return (
+        horse_speed, horse_peak_speed, horse_surf_speed_avg, horse_purse_score,
+        jockey_rates, trainer_rates, jt_rates, wet_stats, horse_last_jockey, horse_dist_hist,
+        galop_by_horse, med_split, med_by_dist, closing_runs, med400, med800
+    )
 
 
 def deduplicate_races(hip):
@@ -303,7 +317,9 @@ def deduplicate_horses_across_day(data):
             kosu['atlar'] = final_atlar
 
 
-def enrich_file(path, horse_speed, horse_peak_speed, horse_surf_speed_avg, horse_purse_score, jockey_rates, trainer_rates, jt_rates, wet_stats, horse_last_jockey, horse_dist_hist):
+def enrich_file(path, horse_speed, horse_peak_speed, horse_surf_speed_avg, horse_purse_score,
+                jockey_rates, trainer_rates, jt_rates, wet_stats, horse_last_jockey, horse_dist_hist,
+                galop_by_horse, med_split, med_by_dist, closing_runs, med400, med800):
     if not os.path.exists(path):
         return 0, 0
     with open(path, 'r', encoding='utf-8') as f:
@@ -311,10 +327,13 @@ def enrich_file(path, horse_speed, horse_peak_speed, horse_surf_speed_avg, horse
 
     updated = 0
     dedup_removed = 0
+    race_tarih = data.get('tarih') or ''
+    race_dk = parse_date_key(race_tarih) if race_tarih else '99999999'
     for hip in data.get('hipodromlar', []):
         dedup_removed += deduplicate_races(hip)
     deduplicate_horses_across_day(data)
     for hip in data.get('hipodromlar', []):
+        hip_sehir = hip.get('sehir') or hip.get('isim') or ''
         for kosu in hip.get('kosular', []):
             race_mesafe = parse_mesafe(kosu.get('mesafe'))
             race_pist = norm_pist(kosu.get('pist') or kosu.get('pist_turu'))
@@ -348,6 +367,18 @@ def enrich_file(path, horse_speed, horse_peak_speed, horse_surf_speed_avg, horse
                     }
                 if hn in wet_stats:
                     at['wetTrack'] = wet_stats[hn]
+
+                # v61: Tam Galop Analizi (1200/1000/800/600/400/200m + Galop Pisti x Kosu Pisti Uyumu + Negatif Split + Tazelik)
+                g_cands = [g for g in galop_by_horse.get(hn, []) if g['idman_dk'] <= race_dk]
+                if g_cands:
+                    _, g_meta = score_galop_for_race(g_cands[0], race_pist, hip_sehir, race_tarih, med_split, med_by_dist)
+                    if g_meta:
+                        at['galop_analizi'] = g_meta
+
+                # v61: Accurace Son 400m/800m Kapanis Sprint Hizi
+                _, c_meta = score_closing_sprint(hn, race_dk, closing_runs, med400, med800)
+                if c_meta:
+                    at['closing_sprint'] = c_meta
 
                 # Jokey Terfisi (Jokey Upgrade) sinyali
                 if jn and hn in horse_last_jockey:
@@ -417,8 +448,12 @@ def enrich_file(path, horse_speed, horse_peak_speed, horse_surf_speed_avg, horse
 
 
 def main():
-    horse_speed, horse_peak_speed, horse_surf_speed_avg, horse_purse_score, jockey_rates, trainer_rates, jt_rates, wet_stats, horse_last_jockey, horse_dist_hist = build_stats_from_db()
-    print(f"DB Analizi (v58): {len(horse_speed)} at hiz, {len(jt_rates)} jokey-antrenor ekip, {len(horse_purse_score)} ikramiye sinif, {len(wet_stats)} islak pist.")
+    (
+        horse_speed, horse_peak_speed, horse_surf_speed_avg, horse_purse_score,
+        jockey_rates, trainer_rates, jt_rates, wet_stats, horse_last_jockey, horse_dist_hist,
+        galop_by_horse, med_split, med_by_dist, closing_runs, med400, med800
+    ) = build_stats_from_db()
+    print(f"DB Analizi (v61): {len(horse_speed)} at hiz, {len(jt_rates)} ekip, {len(galop_by_horse)} tam galop, {len(closing_runs)} kapanis sprint.")
     targets = [
         os.path.join(ROOT_DIR, 'public', 'data', 'bulten_bugun.json'),
         os.path.join(ROOT_DIR, 'public', 'data', 'bulten_yarin.json'),
@@ -426,7 +461,11 @@ def main():
     ]
     targets.extend(sorted(glob.glob(os.path.join(ROOT_DIR, 'public', 'data', 'bulten_2026_11_*.json'))))
     for t in targets:
-        cnt, rem = enrich_file(t, horse_speed, horse_peak_speed, horse_surf_speed_avg, horse_purse_score, jockey_rates, trainer_rates, jt_rates, wet_stats, horse_last_jockey, horse_dist_hist)
+        cnt, rem = enrich_file(
+            t, horse_speed, horse_peak_speed, horse_surf_speed_avg, horse_purse_score,
+            jockey_rates, trainer_rates, jt_rates, wet_stats, horse_last_jockey, horse_dist_hist,
+            galop_by_horse, med_split, med_by_dist, closing_runs, med400, med800
+        )
         extra = f" ({rem} mukerrer kosu temizlendi)" if rem else ""
         print(f"  {os.path.basename(t)}: {cnt} at guncellendi{extra}.")
 

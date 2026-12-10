@@ -142,6 +142,11 @@
                 "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 94,
+                "samples": 4,
+                "avgStretchGain": -4
               }
             },
             {
@@ -233,6 +238,11 @@
                 "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 98,
+                "samples": 4,
+                "avgStretchGain": -3
               }
             },
             {
@@ -315,6 +325,11 @@
                 "runs": 5,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 70,
+                "samples": 4,
+                "avgStretchGain": -0.5
               }
             },
             {
@@ -396,6 +411,11 @@
                 "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 98,
+                "samples": 4,
+                "avgStretchGain": 0.5
               }
             },
             {
@@ -485,6 +505,11 @@
                 "runs": 8,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 50,
+                "samples": 4,
+                "avgStretchGain": -2
               }
             },
             {
@@ -567,6 +592,11 @@
                 "runs": 2,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 98,
+                "samples": 4,
+                "avgStretchGain": -2.5
               }
             },
             {
@@ -644,7 +674,12 @@
               "jokey_kazanma_orani": 4.6,
               "jokey_tabela_orani": 13.9,
               "antrenor_kazanma_orani": 12.3,
-              "antrenor_tabela_orani": 28.7
+              "antrenor_tabela_orani": 28.7,
+              "closing_sprint": {
+                "score": 41,
+                "samples": 4,
+                "avgStretchGain": -0.5
+              }
             }
           ]
         },
@@ -751,7 +786,12 @@
               "jokey_kazanma_orani": 8.2,
               "jokey_tabela_orani": 29.8,
               "antrenor_kazanma_orani": 9.4,
-              "antrenor_tabela_orani": 27.5
+              "antrenor_tabela_orani": 27.5,
+              "closing_sprint": {
+                "score": 53,
+                "samples": 4,
+                "avgStretchGain": -5
+              }
             },
             {
               "no": 2,
@@ -834,6 +874,11 @@
                 "runs": 50,
                 "wins": 4,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 35,
+                "samples": 2,
+                "avgStretchGain": 4
               }
             },
             {
@@ -910,7 +955,12 @@
               "jokey_kazanma_orani": 15.2,
               "jokey_tabela_orani": 45.3,
               "antrenor_kazanma_orani": 15.7,
-              "antrenor_tabela_orani": 47.1
+              "antrenor_tabela_orani": 47.1,
+              "closing_sprint": {
+                "score": 98,
+                "samples": 2,
+                "avgStretchGain": 0
+              }
             },
             {
               "no": 4,
@@ -991,6 +1041,11 @@
                 "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 98,
+                "samples": 2,
+                "avgStretchGain": 2
               }
             },
             {
@@ -1068,7 +1123,12 @@
               "jokey_kazanma_orani": 7.1,
               "jokey_tabela_orani": 33.7,
               "antrenor_kazanma_orani": 5.2,
-              "antrenor_tabela_orani": 22.4
+              "antrenor_tabela_orani": 22.4,
+              "closing_sprint": {
+                "score": 44,
+                "samples": 3,
+                "avgStretchGain": 1
+              }
             },
             {
               "no": 6,
@@ -1150,6 +1210,11 @@
                 "runs": 30,
                 "wins": 1,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 98,
+                "samples": 4,
+                "avgStretchGain": 4
               }
             },
             {
@@ -1252,6 +1317,26 @@
                 "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 99,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum",
+                "hipodrom": "IZMIR",
+                "splitCount": 2,
+                "splits": {
+                  "800": 50.6,
+                  "400": 24.8
+                },
+                "kickBonus": 1.8,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "6.12.2026"
+              },
+              "closing_sprint": {
+                "score": 70,
+                "samples": 4,
+                "avgStretchGain": 0
               }
             },
             {
@@ -1342,6 +1427,11 @@
                 "runs": 2,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 60,
+                "samples": 2,
+                "avgStretchGain": 0
               }
             },
             {
@@ -1424,6 +1514,11 @@
                 "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 90,
+                "samples": 4,
+                "avgStretchGain": -0.5
               }
             }
           ]
@@ -1544,6 +1639,11 @@
                 "runs": 8,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 98,
+                "samples": 4,
+                "avgStretchGain": -1.5
               }
             },
             {
@@ -1634,6 +1734,11 @@
                 "runs": 20,
                 "wins": 3,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 82,
+                "samples": 4,
+                "avgStretchGain": -6
               }
             },
             {
@@ -1709,7 +1814,12 @@
               },
               "jokey_kazanma_orani": 17.0,
               "jokey_tabela_orani": 48.9,
-              "antrenor_kazanma_orani": 9.4
+              "antrenor_kazanma_orani": 9.4,
+              "closing_sprint": {
+                "score": 74,
+                "samples": 4,
+                "avgStretchGain": -1
+              }
             },
             {
               "no": 4,
@@ -1812,6 +1922,11 @@
                 "runs": 3,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 98,
+                "samples": 4,
+                "avgStretchGain": 2.5
               }
             },
             {
@@ -1901,6 +2016,26 @@
                 "runs": 16,
                 "wins": 2,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 99,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum",
+                "hipodrom": "ANKARA",
+                "splitCount": 2,
+                "splits": {
+                  "800": 50.2,
+                  "400": 24.2
+                },
+                "kickBonus": 3.2,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": 2,
+                "idmanTarihi": "18.11.2026"
+              },
+              "closing_sprint": {
+                "score": 87,
+                "samples": 4,
+                "avgStretchGain": 0.5
               }
             },
             {
@@ -1983,6 +2118,11 @@
                 "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 95,
+                "samples": 4,
+                "avgStretchGain": -1
               }
             },
             {
@@ -2073,6 +2213,27 @@
                 "runs": 5,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 99,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum",
+                "hipodrom": "BURSA",
+                "splitCount": 3,
+                "splits": {
+                  "1200": 77.0,
+                  "1000": 62.8,
+                  "400": 25.3
+                },
+                "kickBonus": 0.0,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": 5,
+                "idmanTarihi": "15.11.2026"
+              },
+              "closing_sprint": {
+                "score": 75,
+                "samples": 4,
+                "avgStretchGain": -1
               }
             },
             {
@@ -2164,6 +2325,11 @@
                 "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 76,
+                "samples": 4,
+                "avgStretchGain": 2.5
               }
             },
             {
@@ -2254,6 +2420,11 @@
                 "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 98,
+                "samples": 4,
+                "avgStretchGain": -3
               }
             },
             {
@@ -2336,6 +2507,11 @@
                 "runs": 4,
                 "wins": 1,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 37,
+                "samples": 4,
+                "avgStretchGain": 1
               }
             },
             {
@@ -2409,7 +2585,12 @@
               "jokey_kazanma_orani": 12.9,
               "jokey_tabela_orani": 24.3,
               "antrenor_kazanma_orani": 5.2,
-              "antrenor_tabela_orani": 22.4
+              "antrenor_tabela_orani": 22.4,
+              "closing_sprint": {
+                "score": 41,
+                "samples": 4,
+                "avgStretchGain": -2
+              }
             },
             {
               "no": 12,
@@ -2512,6 +2693,26 @@
                 "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 98,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum",
+                "hipodrom": "IZMIR",
+                "splitCount": 2,
+                "splits": {
+                  "1000": 64.3,
+                  "400": 25.3
+                },
+                "kickBonus": 0.0,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "6.12.2026"
+              },
+              "closing_sprint": {
+                "score": 97,
+                "samples": 4,
+                "avgStretchGain": -2
               }
             },
             {
@@ -2587,7 +2788,12 @@
               "jokey_kazanma_orani": 3.5,
               "jokey_tabela_orani": 20.9,
               "antrenor_kazanma_orani": 9.6,
-              "antrenor_tabela_orani": 40.4
+              "antrenor_tabela_orani": 40.4,
+              "closing_sprint": {
+                "score": 97,
+                "samples": 4,
+                "avgStretchGain": -1.5
+              }
             }
           ]
         },
@@ -2711,6 +2917,11 @@
                 "runs": 4,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 98,
+                "samples": 4,
+                "avgStretchGain": 3.5
               }
             },
             {
@@ -2794,6 +3005,11 @@
                 "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 84,
+                "samples": 4,
+                "avgStretchGain": -1.5
               }
             },
             {
@@ -2877,6 +3093,11 @@
                 "runs": 3,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 93,
+                "samples": 4,
+                "avgStretchGain": -1
               }
             },
             {
@@ -2959,6 +3180,11 @@
                 "runs": 55,
                 "wins": 8,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 67,
+                "samples": 4,
+                "avgStretchGain": 2
               }
             },
             {
@@ -3042,6 +3268,11 @@
                 "runs": 2,
                 "wins": 1,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 55,
+                "samples": 4,
+                "avgStretchGain": -0.5
               }
             },
             {
@@ -3123,6 +3354,11 @@
                 "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 98,
+                "samples": 4,
+                "avgStretchGain": -1.5
               }
             },
             {
@@ -3199,7 +3435,12 @@
               "jokey_kazanma_orani": 7.1,
               "jokey_tabela_orani": 33.5,
               "antrenor_kazanma_orani": 9.6,
-              "antrenor_tabela_orani": 28.9
+              "antrenor_tabela_orani": 28.9,
+              "closing_sprint": {
+                "score": 35,
+                "samples": 2,
+                "avgStretchGain": -1
+              }
             },
             {
               "no": 8,
@@ -3278,6 +3519,11 @@
                 "runs": 7,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 35,
+                "samples": 1,
+                "avgStretchGain": 0.0
               }
             },
             {
@@ -3351,7 +3597,12 @@
               "jokey_kazanma_orani": 3.5,
               "jokey_tabela_orani": 20.9,
               "antrenor_kazanma_orani": 9.6,
-              "antrenor_tabela_orani": 40.4
+              "antrenor_tabela_orani": 40.4,
+              "closing_sprint": {
+                "score": 67,
+                "samples": 2,
+                "avgStretchGain": -2
+              }
             },
             {
               "no": 10,
@@ -3454,6 +3705,26 @@
                 "runs": 4,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 99,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum",
+                "hipodrom": "IZMIR",
+                "splitCount": 2,
+                "splits": {
+                  "600": 39.8,
+                  "400": 26.2
+                },
+                "kickBonus": 2.5,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "8.12.2026"
+              },
+              "closing_sprint": {
+                "score": 41,
+                "samples": 4,
+                "avgStretchGain": 0.5
               }
             }
           ]
@@ -3586,6 +3857,26 @@
                 "runs": 1,
                 "wins": 1,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 99,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum-İç",
+                "hipodrom": "ANTALYA",
+                "splitCount": 2,
+                "splits": {
+                  "800": 51.0,
+                  "400": 25.0
+                },
+                "kickBonus": 1.8,
+                "pistUyum": "Kaba Kum Uyumu (+4)",
+                "daysAgo": null,
+                "idmanTarihi": "6.12.2026"
+              },
+              "closing_sprint": {
+                "score": 82,
+                "samples": 4,
+                "avgStretchGain": 0.5
               }
             },
             {
@@ -3669,6 +3960,11 @@
                 "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 92,
+                "samples": 4,
+                "avgStretchGain": -2
               }
             },
             {
@@ -3759,6 +4055,11 @@
                 "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 98,
+                "samples": 4,
+                "avgStretchGain": -0.5
               }
             },
             {
@@ -3836,7 +4137,12 @@
               "jokey_kazanma_orani": 8.2,
               "jokey_tabela_orani": 29.8,
               "antrenor_kazanma_orani": 8.2,
-              "antrenor_tabela_orani": 19.1
+              "antrenor_tabela_orani": 19.1,
+              "closing_sprint": {
+                "score": 98,
+                "samples": 4,
+                "avgStretchGain": -0.5
+              }
             },
             {
               "no": 5,
@@ -3919,6 +4225,11 @@
                 "runs": 4,
                 "wins": 1,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 57,
+                "samples": 4,
+                "avgStretchGain": 1
               }
             },
             {
@@ -4002,6 +4313,11 @@
                 "runs": 1,
                 "wins": 1,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 61,
+                "samples": 4,
+                "avgStretchGain": 0.5
               }
             },
             {
@@ -4079,7 +4395,12 @@
               "jokey_kazanma_orani": 9.9,
               "jokey_tabela_orani": 31.2,
               "antrenor_kazanma_orani": 14.7,
-              "antrenor_tabela_orani": 28.8
+              "antrenor_tabela_orani": 28.8,
+              "closing_sprint": {
+                "score": 79,
+                "samples": 4,
+                "avgStretchGain": 2.5
+              }
             }
           ]
         },
@@ -4193,6 +4514,11 @@
                 "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 36,
+                "samples": 4,
+                "avgStretchGain": -0.5
               }
             },
             {
@@ -4268,7 +4594,12 @@
                 }
               },
               "jokey_kazanma_orani": 3.9,
-              "jokey_tabela_orani": 21.0
+              "jokey_tabela_orani": 21.0,
+              "closing_sprint": {
+                "score": 87,
+                "samples": 4,
+                "avgStretchGain": 2
+              }
             },
             {
               "no": 3,
@@ -4350,6 +4681,26 @@
                 "runs": 7,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 41,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum-İç",
+                "hipodrom": "ANTALYA",
+                "splitCount": 2,
+                "splits": {
+                  "600": 43.5,
+                  "400": 29.0
+                },
+                "kickBonus": 0.0,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "2.12.2026"
+              },
+              "closing_sprint": {
+                "score": 35,
+                "samples": 4,
+                "avgStretchGain": -5.5
               }
             },
             {
@@ -4433,6 +4784,26 @@
                 "runs": 3,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 62,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum-İç",
+                "hipodrom": "ANTALYA",
+                "splitCount": 2,
+                "splits": {
+                  "600": 42.8,
+                  "400": 27.6
+                },
+                "kickBonus": 2.5,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": 2,
+                "idmanTarihi": "18.11.2026"
+              },
+              "closing_sprint": {
+                "score": 44,
+                "samples": 4,
+                "avgStretchGain": 3.5
               }
             },
             {
@@ -4525,6 +4896,11 @@
                 "runs": 4,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 35,
+                "samples": 4,
+                "avgStretchGain": -1
               }
             },
             {
@@ -4628,6 +5004,26 @@
                 "runs": 30,
                 "wins": 1,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 50,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum-İç",
+                "hipodrom": "ANTALYA",
+                "splitCount": 2,
+                "splits": {
+                  "600": 42.5,
+                  "400": 28.5
+                },
+                "kickBonus": 0.0,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "2.12.2026"
+              },
+              "closing_sprint": {
+                "score": 92,
+                "samples": 4,
+                "avgStretchGain": 3.5
               }
             },
             {
@@ -4709,6 +5105,11 @@
                 "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 35,
+                "samples": 4,
+                "avgStretchGain": -5
               }
             },
             {
@@ -4811,6 +5212,25 @@
                 "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 39,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum-İç",
+                "hipodrom": "ANTALYA",
+                "splitCount": 1,
+                "splits": {
+                  "400": 30.2
+                },
+                "kickBonus": 0.0,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "8.12.2026"
+              },
+              "closing_sprint": {
+                "score": 35,
+                "samples": 4,
+                "avgStretchGain": 1.5
               }
             },
             {
@@ -4893,6 +5313,25 @@
                 "runs": 10,
                 "wins": 3,
                 "isHotCombo": true
+              },
+              "galop_analizi": {
+                "score": 39,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum-İç",
+                "hipodrom": "BURSA",
+                "splitCount": 1,
+                "splits": {
+                  "400": 28.5
+                },
+                "kickBonus": 0.0,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": 40,
+                "idmanTarihi": "11.10.2026"
+              },
+              "closing_sprint": {
+                "score": 58,
+                "samples": 4,
+                "avgStretchGain": 1
               }
             },
             {
@@ -4983,6 +5422,25 @@
                 "runs": 2,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 40,
+                "galopPisti": "sentetik",
+                "pistRaw": "Sentetik",
+                "hipodrom": "ANTALYA",
+                "splitCount": 1,
+                "splits": {
+                  "400": 29.0
+                },
+                "kickBonus": 0.0,
+                "pistUyum": "Sentetik Uyumu (+4)",
+                "daysAgo": null,
+                "idmanTarihi": "2.12.2026"
+              },
+              "closing_sprint": {
+                "score": 75,
+                "samples": 4,
+                "avgStretchGain": -4.5
               }
             }
           ]
@@ -5103,6 +5561,11 @@
                 "runs": 20,
                 "wins": 3,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 64,
+                "samples": 4,
+                "avgStretchGain": 1.5
               }
             },
             {
@@ -5186,6 +5649,26 @@
                 "runs": 2,
                 "wins": 1,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 48,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum-İç",
+                "hipodrom": "ANTALYA",
+                "splitCount": 2,
+                "splits": {
+                  "800": 57.0,
+                  "400": 29.0
+                },
+                "kickBonus": 0.0,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "1.12.2026"
+              },
+              "closing_sprint": {
+                "score": 72,
+                "samples": 4,
+                "avgStretchGain": 1.5
               }
             },
             {
@@ -5276,6 +5759,11 @@
                 "runs": 4,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 69,
+                "samples": 4,
+                "avgStretchGain": 4
               }
             },
             {
@@ -5359,6 +5847,25 @@
                 "runs": 3,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 56,
+                "galopPisti": "sentetik",
+                "pistRaw": "Sentetik",
+                "hipodrom": "ANTALYA",
+                "splitCount": 1,
+                "splits": {
+                  "400": 27.3
+                },
+                "kickBonus": 0.0,
+                "pistUyum": "Sentetik Uyumu (+4)",
+                "daysAgo": null,
+                "idmanTarihi": "2.12.2026"
+              },
+              "closing_sprint": {
+                "score": 66,
+                "samples": 4,
+                "avgStretchGain": -0.5
               }
             },
             {
@@ -5441,6 +5948,11 @@
                 "runs": 2,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 35,
+                "samples": 4,
+                "avgStretchGain": 2
               }
             },
             {
@@ -5523,6 +6035,25 @@
                 "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 53,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum-İç",
+                "hipodrom": "ANTALYA",
+                "splitCount": 1,
+                "splits": {
+                  "400": 28.0
+                },
+                "kickBonus": 0.0,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "2.12.2026"
+              },
+              "closing_sprint": {
+                "score": 64,
+                "samples": 4,
+                "avgStretchGain": -2.5
               }
             },
             {
@@ -5605,6 +6136,26 @@
                 "runs": 5,
                 "wins": 1,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 45,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum-İç",
+                "hipodrom": "ANTALYA",
+                "splitCount": 2,
+                "splits": {
+                  "800": 57.5,
+                  "400": 28.9
+                },
+                "kickBonus": 0.0,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "2.12.2026"
+              },
+              "closing_sprint": {
+                "score": 36,
+                "samples": 4,
+                "avgStretchGain": 4
               }
             },
             {
@@ -5687,6 +6238,11 @@
                 "runs": 9,
                 "wins": 1,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 49,
+                "samples": 4,
+                "avgStretchGain": 1
               }
             },
             {
@@ -5770,6 +6326,11 @@
                 "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 35,
+                "samples": 4,
+                "avgStretchGain": 0.5
               }
             },
             {
@@ -5861,6 +6422,11 @@
                 "runs": 5,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 50,
+                "samples": 4,
+                "avgStretchGain": 0.5
               }
             },
             {
@@ -5943,6 +6509,11 @@
                 "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 46,
+                "samples": 4,
+                "avgStretchGain": 2
               }
             },
             {
@@ -6025,6 +6596,26 @@
                 "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 44,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum-İç",
+                "hipodrom": "ANTALYA",
+                "splitCount": 2,
+                "splits": {
+                  "600": 43.0,
+                  "400": 28.8
+                },
+                "kickBonus": 0.0,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "2.12.2026"
+              },
+              "closing_sprint": {
+                "score": 37,
+                "samples": 2,
+                "avgStretchGain": 0
               }
             },
             {
@@ -6108,6 +6699,11 @@
                 "runs": 11,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 52,
+                "samples": 4,
+                "avgStretchGain": 0.5
               }
             },
             {
@@ -6203,6 +6799,26 @@
                 "runs": 2,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 67,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum",
+                "hipodrom": "ANKARA",
+                "splitCount": 2,
+                "splits": {
+                  "600": 41.5,
+                  "400": 27.5
+                },
+                "kickBonus": 0.0,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "4.12.2026"
+              },
+              "closing_sprint": {
+                "score": 48,
+                "samples": 4,
+                "avgStretchGain": -2
               }
             }
           ]
@@ -6358,6 +6974,26 @@
                 "runs": 7,
                 "wins": 2,
                 "isHotCombo": true
+              },
+              "galop_analizi": {
+                "score": 96,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum",
+                "hipodrom": "IZMIR",
+                "splitCount": 2,
+                "splits": {
+                  "1000": 64.5,
+                  "400": 25.0
+                },
+                "kickBonus": 0.0,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "6.12.2026"
+              },
+              "closing_sprint": {
+                "score": 88,
+                "samples": 4,
+                "avgStretchGain": 3
               }
             },
             {
@@ -6456,6 +7092,26 @@
                 "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 99,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum",
+                "hipodrom": "IZMIR",
+                "splitCount": 2,
+                "splits": {
+                  "600": 37.3,
+                  "400": 24.5
+                },
+                "kickBonus": 2.5,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "3.12.2026"
+              },
+              "closing_sprint": {
+                "score": 87,
+                "samples": 4,
+                "avgStretchGain": 0.5
               }
             },
             {
@@ -6537,6 +7193,11 @@
                 "runs": 16,
                 "wins": 6,
                 "isHotCombo": true
+              },
+              "closing_sprint": {
+                "score": 80,
+                "samples": 4,
+                "avgStretchGain": 1.5
               }
             },
             {
@@ -6631,6 +7292,26 @@
                 "runs": 14,
                 "wins": 4,
                 "isHotCombo": true
+              },
+              "galop_analizi": {
+                "score": 99,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum",
+                "hipodrom": "IZMIR",
+                "splitCount": 2,
+                "splits": {
+                  "800": 50.5,
+                  "400": 25.0
+                },
+                "kickBonus": 0.0,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "8.12.2026"
+              },
+              "closing_sprint": {
+                "score": 42,
+                "samples": 4,
+                "avgStretchGain": -0.5
               }
             },
             {
@@ -6732,6 +7413,11 @@
                 "runs": 5,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 78,
+                "samples": 4,
+                "avgStretchGain": -0.5
               }
             }
           ]
@@ -6866,6 +7552,26 @@
                 "runs": 6,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 99,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum",
+                "hipodrom": "IZMIR",
+                "splitCount": 2,
+                "splits": {
+                  "800": 49.7,
+                  "400": 25.0
+                },
+                "kickBonus": 0.0,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": 131,
+                "idmanTarihi": "12.07.2026"
+              },
+              "closing_sprint": {
+                "score": 93,
+                "samples": 4,
+                "avgStretchGain": 4.5
               }
             },
             {
@@ -6951,6 +7657,11 @@
                 "runs": 17,
                 "wins": 3,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 66,
+                "samples": 4,
+                "avgStretchGain": -2
               }
             },
             {
@@ -7030,6 +7741,25 @@
                 "runs": 19,
                 "wins": 2,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 80,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum",
+                "hipodrom": "IZMIR",
+                "splitCount": 1,
+                "splits": {
+                  "400": 26.8
+                },
+                "kickBonus": 0.0,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "3.12.2026"
+              },
+              "closing_sprint": {
+                "score": 85,
+                "samples": 4,
+                "avgStretchGain": -2.5
               }
             },
             {
@@ -7113,6 +7843,25 @@
                 "runs": 7,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 99,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum",
+                "hipodrom": "IZMIR",
+                "splitCount": 1,
+                "splits": {
+                  "400": 25.5
+                },
+                "kickBonus": 0.0,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "2.12.2026"
+              },
+              "closing_sprint": {
+                "score": 43,
+                "samples": 2,
+                "avgStretchGain": -4
               }
             },
             {
@@ -7214,6 +7963,11 @@
                 "runs": 5,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 64,
+                "samples": 4,
+                "avgStretchGain": -1.5
               }
             },
             {
@@ -7388,6 +8142,11 @@
                 "runs": 17,
                 "wins": 4,
                 "isHotCombo": true
+              },
+              "closing_sprint": {
+                "score": 90,
+                "samples": 4,
+                "avgStretchGain": 1
               }
             },
             {
@@ -7483,6 +8242,26 @@
                 "runs": 10,
                 "wins": 1,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 92,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum",
+                "hipodrom": "IZMIR",
+                "splitCount": 2,
+                "splits": {
+                  "1000": 65.3,
+                  "400": 26.0
+                },
+                "kickBonus": 0.0,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "6.12.2026"
+              },
+              "closing_sprint": {
+                "score": 98,
+                "samples": 2,
+                "avgStretchGain": 2
               }
             }
           ]
@@ -7599,6 +8378,11 @@
                 "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 98,
+                "samples": 4,
+                "avgStretchGain": -1
               }
             },
             {
@@ -7690,6 +8474,11 @@
                 "runs": 3,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 98,
+                "samples": 4,
+                "avgStretchGain": 3
               }
             },
             {
@@ -7792,6 +8581,26 @@
                 "runs": 69,
                 "wins": 7,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 99,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum",
+                "hipodrom": "IZMIR",
+                "splitCount": 2,
+                "splits": {
+                  "600": 39.4,
+                  "400": 25.8
+                },
+                "kickBonus": 2.5,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "4.12.2026"
+              },
+              "closing_sprint": {
+                "score": 98,
+                "samples": 4,
+                "avgStretchGain": 3
               }
             },
             {
@@ -7902,6 +8711,26 @@
                 "runs": 2,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 99,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum",
+                "hipodrom": "BURSA",
+                "splitCount": 2,
+                "splits": {
+                  "600": 39.9,
+                  "400": 24.7
+                },
+                "kickBonus": 2.5,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "9.12.2026"
+              },
+              "closing_sprint": {
+                "score": 59,
+                "samples": 4,
+                "avgStretchGain": 0
               }
             },
             {
@@ -8004,6 +8833,26 @@
                 "runs": 25,
                 "wins": 2,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 99,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum-İç",
+                "hipodrom": "IZMIR",
+                "splitCount": 2,
+                "splits": {
+                  "600": 39.2,
+                  "400": 26.2
+                },
+                "kickBonus": 0.0,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": 2,
+                "idmanTarihi": "18.11.2026"
+              },
+              "closing_sprint": {
+                "score": 98,
+                "samples": 4,
+                "avgStretchGain": 0
               }
             },
             {
@@ -8105,6 +8954,26 @@
                 "runs": 17,
                 "wins": 3,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 99,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum",
+                "hipodrom": "IZMIR",
+                "splitCount": 2,
+                "splits": {
+                  "800": 50.0,
+                  "400": 24.4
+                },
+                "kickBonus": 2.2,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "4.12.2026"
+              },
+              "closing_sprint": {
+                "score": 54,
+                "samples": 4,
+                "avgStretchGain": -3.5
               }
             },
             {
@@ -8188,6 +9057,11 @@
                 "runs": 5,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 96,
+                "samples": 4,
+                "avgStretchGain": 0
               }
             },
             {
@@ -8278,6 +9152,11 @@
                 "runs": 13,
                 "wins": 1,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 75,
+                "samples": 4,
+                "avgStretchGain": -3.5
               }
             },
             {
@@ -8380,6 +9259,26 @@
                 "runs": 1,
                 "wins": 1,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 79,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum",
+                "hipodrom": "IZMIR",
+                "splitCount": 2,
+                "splits": {
+                  "600": 40.5,
+                  "400": 27.2
+                },
+                "kickBonus": 0.0,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "4.12.2026"
+              },
+              "closing_sprint": {
+                "score": 95,
+                "samples": 4,
+                "avgStretchGain": 1
               }
             },
             {
@@ -8464,6 +9363,11 @@
                 "runs": 11,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 90,
+                "samples": 4,
+                "avgStretchGain": -2.5
               }
             }
           ]
@@ -8584,6 +9488,11 @@
                 "runs": 18,
                 "wins": 3,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 36,
+                "samples": 4,
+                "avgStretchGain": -5
               }
             },
             {
@@ -8667,6 +9576,11 @@
                 "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 35,
+                "samples": 4,
+                "avgStretchGain": 1
               }
             },
             {
@@ -8749,6 +9663,11 @@
                 "runs": 2,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 98,
+                "samples": 4,
+                "avgStretchGain": 2.5
               }
             },
             {
@@ -8832,6 +9751,11 @@
                 "runs": 69,
                 "wins": 8,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 49,
+                "samples": 4,
+                "avgStretchGain": 0
               }
             },
             {
@@ -8934,6 +9858,11 @@
                 "runs": 12,
                 "wins": 2,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 66,
+                "samples": 4,
+                "avgStretchGain": 2
               }
             },
             {
@@ -9044,6 +9973,26 @@
                 "runs": 14,
                 "wins": 2,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 44,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum-İç",
+                "hipodrom": "ANTALYA",
+                "splitCount": 2,
+                "splits": {
+                  "600": 42.8,
+                  "400": 28.8
+                },
+                "kickBonus": 0.0,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "3.12.2026"
+              },
+              "closing_sprint": {
+                "score": 44,
+                "samples": 4,
+                "avgStretchGain": 2
               }
             },
             {
@@ -9121,7 +10070,12 @@
               "jokey_kazanma_orani": 13.6,
               "jokey_tabela_orani": 40.6,
               "antrenor_kazanma_orani": 9.7,
-              "antrenor_tabela_orani": 32.4
+              "antrenor_tabela_orani": 32.4,
+              "closing_sprint": {
+                "score": 41,
+                "samples": 4,
+                "avgStretchGain": -1
+              }
             },
             {
               "no": 8,
@@ -9197,7 +10151,12 @@
               "jokey_kazanma_orani": 14.1,
               "jokey_tabela_orani": 41.4,
               "antrenor_kazanma_orani": 7.0,
-              "antrenor_tabela_orani": 28.5
+              "antrenor_tabela_orani": 28.5,
+              "closing_sprint": {
+                "score": 84,
+                "samples": 4,
+                "avgStretchGain": 0
+              }
             }
           ]
         },
@@ -9304,7 +10263,12 @@
               "jokey_kazanma_orani": 20.4,
               "jokey_tabela_orani": 51.8,
               "antrenor_kazanma_orani": 5.6,
-              "antrenor_tabela_orani": 25.6
+              "antrenor_tabela_orani": 25.6,
+              "closing_sprint": {
+                "score": 79,
+                "samples": 4,
+                "avgStretchGain": 1.5
+              }
             },
             {
               "no": 2,
@@ -9406,6 +10370,26 @@
                 "runs": 12,
                 "wins": 4,
                 "isHotCombo": true
+              },
+              "galop_analizi": {
+                "score": 99,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum",
+                "hipodrom": "IZMIR",
+                "splitCount": 2,
+                "splits": {
+                  "600": 36.7,
+                  "400": 24.2
+                },
+                "kickBonus": 2.5,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "4.12.2026"
+              },
+              "closing_sprint": {
+                "score": 85,
+                "samples": 4,
+                "avgStretchGain": -0.5
               }
             },
             {
@@ -9497,6 +10481,11 @@
                 "runs": 16,
                 "wins": 6,
                 "isHotCombo": true
+              },
+              "closing_sprint": {
+                "score": 97,
+                "samples": 4,
+                "avgStretchGain": 1.5
               }
             },
             {
@@ -9599,6 +10588,26 @@
                 "runs": 9,
                 "wins": 2,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 99,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum",
+                "hipodrom": "IZMIR",
+                "splitCount": 2,
+                "splits": {
+                  "600": 36.6,
+                  "400": 24.2
+                },
+                "kickBonus": 2.5,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "4.12.2026"
+              },
+              "closing_sprint": {
+                "score": 91,
+                "samples": 4,
+                "avgStretchGain": 1
               }
             },
             {
@@ -9681,6 +10690,11 @@
                 "runs": 7,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 86,
+                "samples": 4,
+                "avgStretchGain": -0.5
               }
             },
             {
@@ -9759,7 +10773,12 @@
               "jokey_kazanma_orani": 8.6,
               "jokey_tabela_orani": 32.8,
               "antrenor_kazanma_orani": 10.5,
-              "antrenor_tabela_orani": 34.9
+              "antrenor_tabela_orani": 34.9,
+              "closing_sprint": {
+                "score": 83,
+                "samples": 4,
+                "avgStretchGain": -1
+              }
             },
             {
               "no": 7,
@@ -9849,6 +10868,11 @@
                 "runs": 6,
                 "wins": 1,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 95,
+                "samples": 4,
+                "avgStretchGain": -0.5
               }
             }
           ]
@@ -9960,6 +10984,11 @@
                 "runs": 6,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 89,
+                "samples": 2,
+                "avgStretchGain": 0
               }
             },
             {
@@ -10053,6 +11082,26 @@
                 "runs": 4,
                 "wins": 1,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 95,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum",
+                "hipodrom": "IZMIR",
+                "splitCount": 2,
+                "splits": {
+                  "1000": 64.8,
+                  "400": 25.0
+                },
+                "kickBonus": 0.0,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "6.12.2026"
+              },
+              "closing_sprint": {
+                "score": 69,
+                "samples": 2,
+                "avgStretchGain": 4
               }
             },
             {
@@ -10133,6 +11182,11 @@
                 "runs": 5,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 46,
+                "samples": 4,
+                "avgStretchGain": 1
               }
             },
             {
@@ -10235,6 +11289,11 @@
                 "runs": 15,
                 "wins": 3,
                 "isHotCombo": true
+              },
+              "closing_sprint": {
+                "score": 43,
+                "samples": 2,
+                "avgStretchGain": -3
               }
             },
             {
@@ -10317,6 +11376,11 @@
                 "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 62,
+                "samples": 4,
+                "avgStretchGain": -4.5
               }
             },
             {
@@ -10393,7 +11457,12 @@
               "jokey_kazanma_orani": 7.9,
               "jokey_tabela_orani": 28.9,
               "antrenor_kazanma_orani": 16.0,
-              "antrenor_tabela_orani": 46.7
+              "antrenor_tabela_orani": 46.7,
+              "closing_sprint": {
+                "score": 70,
+                "samples": 4,
+                "avgStretchGain": 0
+              }
             },
             {
               "no": 7,
@@ -10476,6 +11545,26 @@
                 "runs": 5,
                 "wins": 2,
                 "isHotCombo": true
+              },
+              "galop_analizi": {
+                "score": 99,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum",
+                "hipodrom": "IZMIR",
+                "splitCount": 2,
+                "splits": {
+                  "600": 39.0,
+                  "400": 25.5
+                },
+                "kickBonus": 2.5,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "2.12.2026"
+              },
+              "closing_sprint": {
+                "score": 79,
+                "samples": 4,
+                "avgStretchGain": 3.5
               }
             },
             {
@@ -10551,7 +11640,12 @@
               "jokey_kazanma_orani": 16.2,
               "jokey_tabela_orani": 45.3,
               "antrenor_kazanma_orani": 9.5,
-              "antrenor_tabela_orani": 44.6
+              "antrenor_tabela_orani": 44.6,
+              "closing_sprint": {
+                "score": 68,
+                "samples": 4,
+                "avgStretchGain": 1.5
+              }
             }
           ]
         },
@@ -10670,6 +11764,11 @@
                 "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 74,
+                "samples": 4,
+                "avgStretchGain": -4.5
               }
             },
             {
@@ -10773,6 +11872,26 @@
                 "runs": 5,
                 "wins": 1,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 43,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum",
+                "hipodrom": "BURSA",
+                "splitCount": 2,
+                "splits": {
+                  "1000": 72.0,
+                  "400": 28.2
+                },
+                "kickBonus": 0.0,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "6.12.2026"
+              },
+              "closing_sprint": {
+                "score": 35,
+                "samples": 4,
+                "avgStretchGain": -2
               }
             },
             {
@@ -10875,6 +11994,26 @@
                 "runs": 5,
                 "wins": 3,
                 "isHotCombo": true
+              },
+              "galop_analizi": {
+                "score": 71,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum",
+                "hipodrom": "IZMIR",
+                "splitCount": 2,
+                "splits": {
+                  "600": 41.5,
+                  "400": 27.4
+                },
+                "kickBonus": 2.5,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "4.12.2026"
+              },
+              "closing_sprint": {
+                "score": 54,
+                "samples": 4,
+                "avgStretchGain": -1.5
               }
             },
             {
@@ -10985,6 +12124,26 @@
                 "runs": 3,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 79,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum",
+                "hipodrom": "IZMIR",
+                "splitCount": 2,
+                "splits": {
+                  "600": 41.0,
+                  "400": 27.0
+                },
+                "kickBonus": 2.5,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "4.12.2026"
+              },
+              "closing_sprint": {
+                "score": 38,
+                "samples": 4,
+                "avgStretchGain": 2
               }
             },
             {
@@ -11075,6 +12234,26 @@
                 "runs": 2,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 65,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum",
+                "hipodrom": "IZMIR",
+                "splitCount": 2,
+                "splits": {
+                  "600": 41.3,
+                  "400": 27.7
+                },
+                "kickBonus": 0.0,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": 204,
+                "idmanTarihi": "30.04.2026"
+              },
+              "closing_sprint": {
+                "score": 48,
+                "samples": 4,
+                "avgStretchGain": 3.5
               }
             },
             {
@@ -11176,6 +12355,25 @@
                 "runs": 3,
                 "wins": 2,
                 "isHotCombo": false
+              },
+              "galop_analizi": {
+                "score": 52,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum",
+                "hipodrom": "IZMIR",
+                "splitCount": 1,
+                "splits": {
+                  "400": 28.0
+                },
+                "kickBonus": 0.0,
+                "pistUyum": "Kaba Kum Gücü->Sentetik (+2.5)",
+                "daysAgo": null,
+                "idmanTarihi": "2.12.2026"
+              },
+              "closing_sprint": {
+                "score": 46,
+                "samples": 4,
+                "avgStretchGain": 1.5
               }
             },
             {
@@ -11279,6 +12477,11 @@
                 "runs": 6,
                 "wins": 1,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 58,
+                "samples": 4,
+                "avgStretchGain": 2
               }
             },
             {
@@ -11360,6 +12563,11 @@
                 "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
+              },
+              "closing_sprint": {
+                "score": 38,
+                "samples": 4,
+                "avgStretchGain": -1
               }
             }
           ]

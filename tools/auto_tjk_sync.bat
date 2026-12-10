@@ -13,9 +13,10 @@ if %errorlevel% neq 0 (
   exit /b 1
 )
 node tools\snapshot_predictions.js >> data\auto_sync.log 2>&1
+python -X utf8 tools\self_learn_weights.py >> data\auto_sync.log 2>&1
 python -X utf8 tools\olasilik_kupon.py >> data\auto_sync.log 2>&1
 python -X utf8 tools\gercek_karne.py >> data\auto_sync.log 2>&1
-git add public\data\bulten_bugun.json public\data\bulten_yarin.json public\data\bulten_dun.json public\data\tahmin_kayitlari public\data\gercek_karne.json public\data\akilli_kupon.json public\data\bulten_20*.json >> data\auto_sync.log 2>&1
+git add public\data\bulten_bugun.json public\data\bulten_yarin.json public\data\bulten_dun.json public\data\tahmin_kayitlari public\data\gercek_karne.json public\data\akilli_kupon.json public\data\learned_weights.json public\data\bulten_20*.json >> data\auto_sync.log 2>&1
 git diff --cached --quiet
 if %errorlevel% neq 0 (
   git commit -m "chore(tjk): Otomatik yerel TJK canli senkronizasyonu" >> data\auto_sync.log 2>&1

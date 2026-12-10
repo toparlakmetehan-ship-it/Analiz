@@ -1,0 +1,68 @@
+{
+  "version": "v61-self-learning",
+  "updatedAt": "2026-12-10T15:56:03",
+  "trainedRaces": 146,
+  "pureSportCV": {
+    "races": 146,
+    "top1": 26.7,
+    "top2": 39.0,
+    "top3": 55.5,
+    "top5": 78.1,
+    "top6": 86.3,
+    "logLoss": 2.0576,
+    "weights": {
+      "form": 0.143,
+      "surf_speed": 0.1047,
+      "peak_speed": 0.055,
+      "jokey": 0.1962,
+      "jt_syn": 0.0739,
+      "trainer": 0.0552,
+      "hp": 0.1023,
+      "dist": 0.0686,
+      "kgs": 0.063,
+      "purse": 0.0534,
+      "galop_full": 0.0345,
+      "closing_sprint": 0.0502
+    }
+  },
+  "hybridCV": {
+    "races": 146,
+    "top1": 28.1,
+    "top2": 45.9,
+    "top3": 56.8,
+    "top5": 81.5,
+    "top6": 87.7,
+    "logLoss": 2.0013,
+    "weights": {
+      "form": 0.0705,
+      "surf_speed": 0.093,
+      "peak_speed": 0.0487,
+      "jokey": 0.148,
+      "jt_syn": 0.0609,
+      "trainer": 0.0456,
+      "hp": 0.0635,
+      "dist": 0.0499,
+      "kgs": 0.0591,
+      "purse": 0.0384,
+      "galop_full": 0.0374,
+      "closing_sprint": 0.0453,
+      "market": 0.24
+    }
+  },
+  "sportWeights": {
+    "form": 0.143,
+    "surf_speed": 0.1047,
+    "peak_speed": 0.055,
+    "jokey": 0.1962,
+    "jt_syn": 0.0739,
+    "trainer": 0.0552,
+    "hp": 0.1023,
+    "dist": 0.0686,
+    "kgs": 0.063,
+    "purse": 0.0534,
+    "galop_full": 0.0345,
+    "closing_sprint": 0.0502
+  },
+  "marketBlendWeight": 0.42,
+  "dpTemperature": 8.0
+}
