@@ -3971,15 +3971,11 @@ function calculatePowerIndex(horse, raceHorses = [], kosu = null) {
     formScore = Math.min(99, Math.max(30, Math.round(formScore * 0.65 + horse.speed_rating * 0.35)));
   }
 
-  // [Faktör 2: Pedigri & Anne Kardeşleri Başarısı + PİST YATKINLIĞI - %22]
-  let sireScore = 65;
-  const eliteSires = ['NATIVE KHAN', 'TOROK', 'LUXOR', 'VICTORY GALLOP', 'PAPA CLEM', 'KANEKO', 'DAREDEVIL', 'BODEMEISTER', 'KAIZBERT', 'ÖZHABER', 'SERHANTAY', 'MYBOYCHARLIE', 'TİZWAY', 'LION HEART', 'MENDIP', "FAST 'N' FAMOUS", 'JOKER'];
-  const eliteBroodmare = ['BATYSKAF', 'UNACCOUNTED FOR', 'ALWAY A CLASSIC', 'SRI PEKAN', 'ROYAL ABJAR', 'HABERBATUR', 'DEMİRKAZIK', 'BİRADER'];
-  const sireMatch = eliteSires.some(s => (horse.baba || '').toUpperCase().includes(s));
-  const mareSireMatch = eliteBroodmare.some(s => (horse.kisrak_babasi || '').toUpperCase().includes(s));
-  if (sireMatch && mareSireMatch) sireScore = 95;
-  else if (sireMatch) sireScore = 88;
-  else if (mareSireMatch) sireScore = 80;
+  // [Faktör 2: Gerçek DB Orijin (Baba & Kısrak Babası Pist Bazlı Bayesian Kazanma Oranı) + Anne Kardeşleri + Pist Yatkınlığı]
+  let sireScore = 64;
+  if (horse.pedigree_db && typeof horse.pedigree_db.score === 'number') {
+    sireScore = horse.pedigree_db.score;
+  }
 
   // Anne Kardeşleri Başarı Endeksi
   let siblingScore = 65;
@@ -4134,38 +4130,43 @@ function calculatePowerIndex(horse, raceHorses = [], kosu = null) {
   else if (takilar.length >= 2) takiScore = 82;
   else if (takilar.length === 1) takiScore = 72;
 
-  // v61 KENDİ KENDİNİ EĞİTEN (SELF-LEARNING) 5-KATLI CV AĞIRLIKLAR:
-  // public/data/learned_weights.json yüklendikçe yeni koşulardan otomatik öğrenen ağırlıkları kullanır.
-  const lw = (typeof learnedModelWeights !== 'undefined' && learnedModelWeights && learnedModelWeights.sportWeights)
-    ? learnedModelWeights.sportWeights
-    : { form: 0.143, surf_speed: 0.1047, peak_speed: 0.055, jokey: 0.1962, jt_syn: 0.0739, trainer: 0.0552, hp: 0.1023, dist: 0.0686, kgs: 0.063, purse: 0.0534, galop_full: 0.0345, closing_sprint: 0.0502 };
+  // v63 KOŞU TİPİNE GÖRE ÖZELLEŞTİRİLMİŞ SELF-LEARNING AĞIRLIKLAR (MAIDEN / HANDIKAP / ŞARTLI-GRUP):
+  const raceTypeKey = (raceClass.includes('maiden') || raceClass.includes('şartlı 1'))
+    ? 'MAIDEN'
+    : (isHandicap ? 'HANDIKAP' : 'SARTLI_GRUP');
+  const defaultWeights = { form: 0.1397, surf_speed: 0.1004, peak_speed: 0.0532, jokey: 0.1921, jt_syn: 0.0714, trainer: 0.0527, hp: 0.0984, dist: 0.0632, kgs: 0.0606, purse: 0.0519, galop_full: 0.0399, closing_sprint: 0.0445, pedigree_db: 0.032 };
+  const lw = (typeof learnedModelWeights !== 'undefined' && learnedModelWeights)
+    ? ((learnedModelWeights.raceTypeWeights && learnedModelWeights.raceTypeWeights[raceTypeKey]) || learnedModelWeights.sportWeights || defaultWeights)
+    : defaultWeights;
   const isExperienced = !horse.isYoungHorse && past.length >= 3;
-  const baseRoyal = isExperienced ? (
-    (formScore * (lw.form || 0.143)) +
-    (surfSpeedScore * (lw.surf_speed || 0.1047)) +
-    (peakSpeedScore * (lw.peak_speed || 0.055)) +
-    (jokeyScore * (lw.jokey || 0.1962)) +
-    (jtSynergyScore * (lw.jt_syn || 0.0739)) +
-    (trainerScore * (lw.trainer || 0.0552)) +
-    (handikapScore * (lw.hp || 0.1023)) +
-    (distScore * (lw.dist || 0.0686)) +
-    (kgsScore * (lw.kgs || 0.063)) +
-    (purseClassScore * (lw.purse || 0.0534)) +
-    (galopScore * (lw.galop_full || 0.0345)) +
-    (closingSprintScore * (lw.closing_sprint || 0.0502))
+  const takiChangeDelta = (horse.taki_degisikligi && typeof horse.taki_degisikligi.delta === 'number') ? horse.taki_degisikligi.delta : 0;
+  const baseRoyal = (isExperienced ? (
+    (formScore * (lw.form || 0.1397)) +
+    (surfSpeedScore * (lw.surf_speed || 0.1004)) +
+    (peakSpeedScore * (lw.peak_speed || 0.0532)) +
+    (jokeyScore * (lw.jokey || 0.1921)) +
+    (jtSynergyScore * (lw.jt_syn || 0.0714)) +
+    (trainerScore * (lw.trainer || 0.0527)) +
+    (handikapScore * (lw.hp || 0.0984)) +
+    (distScore * (lw.dist || 0.0632)) +
+    (kgsScore * (lw.kgs || 0.0606)) +
+    (purseClassScore * (lw.purse || 0.0519)) +
+    (galopScore * (lw.galop_full || 0.0399)) +
+    (closingSprintScore * (lw.closing_sprint || 0.0445)) +
+    (pedScore * (lw.pedigree_db || 0.032))
   ) : (
-    // Genç / az koşmuş taylarda Pedigri + Jokey + Ekip Sinerjisi + Tam Galop + Antrenör öne çıkar
-    (formScore * 0.15) +
+    // Genç / Maiden taylarda Gerçek DB Orijin + Tam Galop + Jokey + Ekip Sinerjisi öne çıkar
+    (formScore * 0.14) +
     (jokeyScore * 0.19) +
     (jtSynergyScore * 0.08) +
-    (trainerScore * 0.10) +
-    (pedScore * 0.18) +
-    (galopScore * 0.12) +
+    (trainerScore * 0.09) +
+    (pedScore * 0.21) +
+    (galopScore * 0.13) +
     (closingSprintScore * 0.04) +
-    (handikapScore * 0.07) +
-    (kgsScore * 0.05) +
+    (handikapScore * 0.06) +
+    (kgsScore * 0.04) +
     (distScore * 0.02)
-  );
+  )) + (takiChangeDelta * 0.6);
 
   // [Canlı Piyasa Sinyali (v55): Gerçek AGF + Gerçek Canlı Ganyan Log-Odds Birleşimi (%25)]
   // Önceden AGF yoksa model canlı Ganyan'ı (2.65 vs 63.15) tamamen yok sayıyordu!
@@ -5579,7 +5580,7 @@ function optimizeCoupon() {
   });
 
   if (currentPick6Strategy === 'CHAMPION_5YEAR' || currentPick6Strategy === 'SMART_ADAPTIVE') {
-    strategyBadgeText = "👑 DİNAMİK ŞAMPİYON v61: TAM GALOP + KAPANIŞ + SELF-LEARN DP";
+    strategyBadgeText = "👑 DİNAMİK ŞAMPİYON v63: DB ORİJİN + TAKI + SELF-LEARN DP";
     if (qualifiedBankoCandidates.length > 0) {
       bankoLeg = qualifiedBankoCandidates[0];
       const remainingNet = sortedByCertainty.filter(l => l !== bankoLeg && !(l.kosu.grup_sinifi || '').toLowerCase().includes('handikap') && l.riskLevel !== 'CHAOTIC');
@@ -5877,11 +5878,14 @@ function optimizeCoupon() {
                   const closeTag = (h.closing_sprint && h.closing_sprint.score >= 76)
                     ? `<span style="color:#f472b6; font-size:0.63rem; font-weight:800; background:rgba(244,114,182,0.15); border:1px solid rgba(244,114,182,0.45); padding:1px 4px; border-radius:3px; margin-left:3px;" title="Accurace Son 400/800m Kapanış Sprint Gücü: ${h.closing_sprint.score} P (Ort. +${h.closing_sprint.avgStretchGain} at geçiş)">⚡ Kapanış</span>`
                     : '';
+                  const takiDegTag = (h.taki_degisikligi && h.taki_degisikligi.badge)
+                    ? `<span style="color:#2dd4bf; font-size:0.63rem; font-weight:800; background:rgba(45,212,191,0.15); border:1px solid rgba(45,212,191,0.45); padding:1px 4px; border-radius:3px; margin-left:3px;" title="Son yarışına göre takı değişikliği: +${(h.taki_degisikligi.added || []).join(',')}">${h.taki_degisikligi.badge}</span>`
+                    : '';
 
                   return `
                   <div class="p-horse" title="${h.paceLabel || ''}">
                     <span class="p-no">${h.no || h.atNo || 1}</span>
-                    <span class="p-name">${h.isim || h.atIsmi || 'SAFKAN'} ${(h.ekuriGrup && h.ekuriGrup.trim() !== '') ? '<span style="color:#fbbf24; font-size:0.65rem; font-weight:800; background:rgba(251,191,36,0.18); border:1px solid rgba(251,191,36,0.4); padding:1px 4px; border-radius:3px; margin-left:3px;">Eküri</span>' : ''} ${horseRoleTag} ${jtTag} ${galopTag} ${closeTag} ${jUpTag} ${distTag} ${classDropTag} <span style="font-size:0.75rem; opacity:0.85;">${h.stil_ikon || ''}</span></span>
+                    <span class="p-name">${h.isim || h.atIsmi || 'SAFKAN'} ${(h.ekuriGrup && h.ekuriGrup.trim() !== '') ? '<span style="color:#fbbf24; font-size:0.65rem; font-weight:800; background:rgba(251,191,36,0.18); border:1px solid rgba(251,191,36,0.4); padding:1px 4px; border-radius:3px; margin-left:3px;">Eküri</span>' : ''} ${horseRoleTag} ${jtTag} ${galopTag} ${closeTag} ${takiDegTag} ${jUpTag} ${distTag} ${classDropTag} <span style="font-size:0.75rem; opacity:0.85;">${h.stil_ikon || ''}</span></span>
                     <span class="p-score" style="display:flex; align-items:center; gap:4px;">
                       <strong>${h.royalScore} P</strong>
                       <span style="font-size:0.65rem; padding:1px 4px; border-radius:3px; background:rgba(0,0,0,0.4); color:${deltaColor}; border:1px solid ${deltaColor}44;">${deltaStr}</span>

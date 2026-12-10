@@ -379,6 +379,134 @@ def score_closing_sprint(hn, before_dk, closing_runs, med400, med800):
     return avg_sc, {'score': int(round(avg_sc)), 'samples': len(scores), 'avgStretchGain': avg_gain}
 
 
+def parse_taki_set(raw):
+    """'KGDBSK', 'KG, DB', ['KG','DB'] gibi taki ifadelerini standart kume yapar."""
+    if not raw:
+        return set()
+    if isinstance(raw, list):
+        s = ''.join(str(x).upper() for x in raw)
+    else:
+        s = str(raw).upper()
+    out = set()
+    for code in ('SKG', 'KG', 'DB', 'SK', 'BB', 'GKR', 'YP', 'TGK'):
+        if code in s:
+            out.add(code)
+            s = s.replace(code, ' ')
+    return out
+
+
+def classify_race_type(cins):
+    c = (cins or '').lower()
+    if 'maiden' in c or 'şartlı 1' in c or 'sartli 1' in c:
+        return 'MAIDEN'
+    if 'handikap' in c:
+        return 'HANDIKAP'
+    return 'SARTLI_GRUP'
+
+
+def build_pedigree_index(cur, before_dk=None):
+    """DB'deki 40.329 kosu x 2.839 at uzerinden her baba ve kisrak babasinin pist bazli Bayesian orijin skorunu hesaplar."""
+    cur.execute("""
+        SELECT g.tarih, g.pist_turu, g.sira, a.baba_adi, a.kisrak_babasi_adi
+        FROM gecmis_yarislar g
+        JOIN atlar a ON a.id = g.at_id
+        WHERE g.sira IS NOT NULL AND g.sira > 0
+    """)
+    sire_all = defaultdict(lambda: [0, 0, 0])
+    sire_pist = defaultdict(lambda: [0, 0, 0])
+    mare_all = defaultdict(lambda: [0, 0, 0])
+    mare_pist = defaultdict(lambda: [0, 0, 0])
+
+    for tarih, pist, sira, baba, kb in cur.fetchall():
+        if before_dk and parse_date_key(tarih) >= before_dk:
+            continue
+        p = norm_pist(pist)
+        bn = norm_name(baba)
+        kn = norm_name(kb)
+        w = 1 if sira == 1 else 0
+        t3 = 1 if sira <= 3 else 0
+        if bn:
+            sire_all[bn][0] += 1; sire_all[bn][1] += w; sire_all[bn][2] += t3
+            sire_pist[(bn, p)][0] += 1; sire_pist[(bn, p)][1] += w; sire_pist[(bn, p)][2] += t3
+        if kn:
+            mare_all[kn][0] += 1; mare_all[kn][1] += w; mare_all[kn][2] += t3
+            mare_pist[(kn, p)][0] += 1; mare_pist[(kn, p)][1] += w; mare_pist[(kn, p)][2] += t3
+
+    return sire_all, sire_pist, mare_all, mare_pist
+
+
+def score_pedigree_db(baba, kisrak_babasi, race_pist, sire_all, sire_pist, mare_all, mare_pist):
+    """Baba + Kisrak Babasi gercek pist/genel Bayesian kazanma & tabela skoru (40..98)."""
+    p = norm_pist(race_pist)
+    bn = norm_name(baba)
+    kn = norm_name(kisrak_babasi)
+
+    def calc_rate(cnt_pist, cnt_all):
+        rp, wp, t3p = cnt_pist
+        ra, wa, t3a = cnt_all
+        # Pist ornegi varsa pisti agirlikli, yoksa geneli kullan (Bayesian prior: %10 W, %30 T3, k=12)
+        if rp >= 3:
+            w_pct = ((wp + 1.2) / (rp + 12.0)) * 100.0
+            t3_pct = ((t3p + 3.6) / (rp + 12.0)) * 100.0
+        elif ra >= 3:
+            w_pct = ((wa + 1.2) / (ra + 12.0)) * 100.0
+            t3_pct = ((t3a + 3.6) / (ra + 12.0)) * 100.0
+        else:
+            return 64.0, 0, 10.0, 30.0
+        sc = min(98.0, max(40.0, 40.0 + w_pct * 1.9 + t3_pct * 0.45))
+        return sc, (rp if rp >= 3 else ra), round(w_pct, 1), round(t3_pct, 1)
+
+    s_sc, s_runs, s_w, s_t3 = calc_rate(sire_pist.get((bn, p), (0, 0, 0)), sire_all.get(bn, (0, 0, 0)))
+    m_sc, m_runs, m_w, m_t3 = calc_rate(mare_pist.get((kn, p), (0, 0, 0)), mare_all.get(kn, (0, 0, 0)))
+    comb = int(round(s_sc * 0.62 + m_sc * 0.38))
+    return comb, {
+        'score': comb,
+        'babaWinPct': s_w,
+        'babaTop3Pct': s_t3,
+        'babaRuns': s_runs,
+        'kisrakBabasiWinPct': m_w,
+        'kisrakBabasiRuns': m_runs,
+        'pist': p
+    }
+
+
+def detect_equipment_change(today_taki_raw, last_taki_raw):
+    """Bugunku taki ile son yaristaki takiyi kiyaslar (Ilk Kez KG / DB / SK vb.)."""
+    cur_set = parse_taki_set(today_taki_raw)
+    prev_set = parse_taki_set(last_taki_raw)
+    added = sorted(cur_set - prev_set)
+    removed = sorted(prev_set - cur_set)
+    # En guclu uyandirici takilar: KG (Kapali Gozluk), DB (Dil Bagi), SKG (Startta Kapali Gozluk)
+    delta = 0
+    badge = None
+    if 'KG' in added and 'DB' in added:
+        delta = 4
+        badge = '🥽 İlk Kez KG+DB'
+    elif 'KG' in added:
+        delta = 3
+        badge = '🥽 İlk Kez KG'
+    elif 'DB' in added:
+        delta = 2
+        badge = '🥽 İlk Kez DB'
+    elif 'SKG' in added:
+        delta = 2
+        badge = '🥽 İlk Kez SKG'
+    elif 'SK' in added:
+        delta = 1
+        badge = '🥽 SK Eklendi'
+    elif 'KG' in removed and not added:
+        delta = 1
+        badge = '🥽 KG Çıktı'
+    if not added and not removed:
+        return None
+    return {
+        'added': added,
+        'removed': removed,
+        'delta': delta,
+        'badge': badge
+    }
+
+
 def main():
     conn = sqlite3.connect(DB_PATH)
     cur = conn.cursor()
@@ -386,30 +514,32 @@ def main():
     galop_by_horse, med_split, med_by_dist = build_galop_index(cur)
     closing_runs, med400, med800 = build_closing_sprint_index(cur)
 
-    # Historical race rows
+    # Historical race rows (with baba & kisrak_babasi for strict point-in-time DB pedigree!)
     cur.execute("""
         SELECT g.at_id, g.tarih, g.pist_turu, g.mesafe, g.derece_saniye, g.sira,
-               g.jokey_ad, g.antrenor_ad, g.ikramiye
+               g.jokey_ad, g.antrenor_ad, g.ikramiye, g.taki, a.baba_adi, a.kisrak_babasi_adi
         FROM gecmis_yarislar g
+        LEFT JOIN atlar a ON a.id = g.at_id
     """)
     all_hist = []
     hist_by_at = defaultdict(list)
     bucket_speeds = defaultdict(list)
     pist_speeds = defaultdict(list)
-    for at_id, tarih, pist, mesafe, sn, sira, j_ad, a_ad, ikr in cur.fetchall():
+    for at_id, tarih, pist, mesafe, sn, sira, j_ad, a_ad, ikr, taki, baba, kb in cur.fetchall():
         dk = parse_date_key(tarih)
         p = norm_pist(pist)
         jn, an = norm_name(j_ad), norm_name(a_ad)
+        bn, kn = norm_name(baba), norm_name(kb)
         rec = {
             'dk': dk, 'pist': p, 'mesafe': int(mesafe or 0),
             'sn': float(sn) if sn and 30 < sn < 300 else None,
             'sira': int(sira) if sira and sira > 0 else None,
-            'jokey': jn, 'antrenor': an,
+            'jokey': jn, 'antrenor': an, 'taki': taki or '',
             'ikramiye': float(ikr) if ikr and ikr > 0 else None,
         }
         hist_by_at[at_id].append(rec)
         if rec['sira']:
-            all_hist.append((dk, jn, an, rec['sira']))
+            all_hist.append((dk, jn, an, rec['sira'], p, bn, kn))
         if rec['sn'] and 800 <= rec['mesafe'] <= 3200:
             spd = rec['mesafe'] / rec['sn']
             bucket_speeds[(p, rec['mesafe'])].append(spd)
@@ -429,9 +559,9 @@ def main():
         return None
 
     cur.execute("""
-        SELECT k.id, k.tarih, h.sehir_adi, k.kosu_no, k.mesafe, k.pist_turu,
-               p.at_id, a.at_adi, p.jokey_ad, p.antrenor_ad, p.handikap_puani,
-               p.agf_orani, p.agf_raw, p.ganyan_oran, p.son_6_yaris, p.kgs, y.sira
+        SELECT k.id, k.tarih, h.sehir_adi, k.kosu_no, k.mesafe, k.pist_turu, k.kosu_cinsi,
+               p.at_id, a.at_adi, a.baba_adi, a.kisrak_babasi_adi, p.jokey_ad, p.antrenor_ad, p.handikap_puani,
+               p.agf_orani, p.agf_raw, p.ganyan_oran, p.son_6_yaris, p.kgs, p.takilar, y.sira
         FROM kosular k
         JOIN hipodromlar h ON h.id = k.hipodrom_id
         JOIN program_kayitlari p ON p.kosu_id = k.id
@@ -441,16 +571,19 @@ def main():
     """)
     races_dict = defaultdict(list)
     for row in cur.fetchall():
-        (kid, tarih, sehir, kno, mesafe, pist, at_id, at_adi, j_ad, a_ad, hp,
-         p_agf, p_agf_raw, p_gan, son6, kgs, y_sira) = row
+        (kid, tarih, sehir, kno, mesafe, pist, cins, at_id, at_adi, baba, kb, j_ad, a_ad, hp,
+         p_agf, p_agf_raw, p_gan, son6, kgs, takilar, y_sira) = row
         races_dict[(kid, tarih, sehir, kno)].append({
             'tarih': tarih, 'dk': parse_date_key(tarih), 'sehir': sehir,
             'mesafe': int(mesafe or 1400), 'pist': norm_pist(pist),
+            'race_type': classify_race_type(cins),
             'at_id': at_id, 'hn': norm_name(at_adi),
+            'baba': norm_name(baba), 'kb': norm_name(kb),
             'jokey': norm_name(j_ad), 'antrenor': norm_name(a_ad),
             'hp': float(hp or 0), 'p_agf': parse_agf(p_agf_raw, p_agf),
             'p_gan': float(p_gan) if p_gan and p_gan > 1.0 else None,
             'son6': (son6 or '').strip(), 'kgs': int(kgs) if kgs and kgs > 0 else 21,
+            'takilar': takilar or '',
             'sira': int(y_sira)
         })
     conn.close()
@@ -462,21 +595,33 @@ def main():
     j_cnt = defaultdict(lambda: [0, 0, 0])
     t_cnt = defaultdict(lambda: [0, 0, 0])
     jt_cnt = defaultdict(lambda: [0, 0, 0])
+    sire_all = defaultdict(lambda: [0, 0, 0])
+    sire_pist = defaultdict(lambda: [0, 0, 0])
+    mare_all = defaultdict(lambda: [0, 0, 0])
+    mare_pist = defaultdict(lambda: [0, 0, 0])
     ptr = 0
     n_hist = len(all_hist)
 
-    FEATS = ['form', 'surf_speed', 'peak_speed', 'jokey', 'jt_syn', 'trainer', 'hp', 'dist', 'kgs', 'purse', 'galop_full', 'closing_sprint', 'market']
+    FEATS = ['form', 'surf_speed', 'peak_speed', 'jokey', 'jt_syn', 'trainer', 'hp', 'dist', 'kgs', 'purse', 'galop_full', 'closing_sprint', 'pedigree_db', 'market']
 
     for horses in races:
         r_dk = horses[0]['dk']
         while ptr < n_hist and all_hist[ptr][0] < r_dk:
-            _, jn, an, sira = all_hist[ptr]
+            _, jn, an, sira, pp, bn, kn = all_hist[ptr]
+            w1 = 1 if sira == 1 else 0
+            t3 = 1 if sira <= 3 else 0
             if jn:
-                j_cnt[jn][0] += 1; j_cnt[jn][1] += (sira == 1); j_cnt[jn][2] += (sira <= 3)
+                j_cnt[jn][0] += 1; j_cnt[jn][1] += w1; j_cnt[jn][2] += t3
             if an:
-                t_cnt[an][0] += 1; t_cnt[an][1] += (sira == 1); t_cnt[an][2] += (sira <= 3)
+                t_cnt[an][0] += 1; t_cnt[an][1] += w1; t_cnt[an][2] += t3
             if jn and an:
-                jt_cnt[(jn, an)][0] += 1; jt_cnt[(jn, an)][1] += (sira == 1); jt_cnt[(jn, an)][2] += (sira <= 3)
+                jt_cnt[(jn, an)][0] += 1; jt_cnt[(jn, an)][1] += w1; jt_cnt[(jn, an)][2] += t3
+            if bn:
+                sire_all[bn][0] += 1; sire_all[bn][1] += w1; sire_all[bn][2] += t3
+                sire_pist[(bn, pp)][0] += 1; sire_pist[(bn, pp)][1] += w1; sire_pist[(bn, pp)][2] += t3
+            if kn:
+                mare_all[kn][0] += 1; mare_all[kn][1] += w1; mare_all[kn][2] += t3
+                mare_pist[(kn, pp)][0] += 1; mare_pist[(kn, pp)][1] += w1; mare_pist[(kn, pp)][2] += t3
             ptr += 1
 
         r_mesafe, r_pist, r_sehir, r_tar = horses[0]['mesafe'], horses[0]['pist'], horses[0]['sehir'], horses[0]['tarih']
@@ -544,6 +689,9 @@ def main():
             # NEW 2: Accurace + son_800 Closing Sprint (strictly < race_dk)
             f_close, _ = score_closing_sprint(h['hn'], r_dk, closing_runs, med400, med800)
 
+            # NEW 3: Real DB Pedigree (strictly < race_dk)
+            f_ped_db, _ = score_pedigree_db(h['baba'], h['kb'], r_pist, sire_all, sire_pist, mare_all, mare_pist)
+
             if raw_mp[idx] is not None and sum_mp > 0:
                 p_norm = max(0.01, raw_mp[idx] / sum_mp)
                 f_mkt = min(99.0, max(35.0, 67.0 + math.log(p_norm / 0.10) * 16.5))
@@ -554,7 +702,8 @@ def main():
                 'form': f_form, 'surf_speed': f_surf, 'peak_speed': f_peak,
                 'jokey': f_jokey, 'jt_syn': f_jt, 'trainer': f_trainer,
                 'hp': f_hp, 'dist': f_dist, 'kgs': f_kgs, 'purse': f_purse,
-                'galop_full': f_galop, 'closing_sprint': f_close, 'market': f_mkt
+                'galop_full': f_galop, 'closing_sprint': f_close, 'pedigree_db': float(f_ped_db),
+                'market': f_mkt
             }
 
         # Within-race Z-score
@@ -566,8 +715,8 @@ def main():
                 h.setdefault('z', {})[fn] = (h['f'][fn] - mu) / sd if sd > 1e-6 else 0.0
 
     # Standalone power of new features
-    print(f"=== SELF-LEARNING v61 ({len(races)} Real Races, Zero Leakage) ===")
-    for k in ['galop_full', 'closing_sprint']:
+    print(f"=== SELF-LEARNING v63 ({len(races)} Real Races, Zero Leakage) ===")
+    for k in ['galop_full', 'closing_sprint', 'pedigree_db']:
         t1 = t3 = t5 = 0
         for horses in races:
             ranked = sorted(horses, key=lambda h: h['f'][k], reverse=True)
@@ -643,18 +792,46 @@ def main():
     res_sport = run_cv(sport_feats)
     res_hybrid = run_cv(FEATS)
 
+    # Kosu tipine gore (YOUNG_MAIDEN / HANDIKAP / SARTLI_GRUP) uzman agirliklar
+    for horses in races:
+        r_dk = horses[0]['dk']
+        young_cnt = sum(1 for h in horses if len([r for r in hist_by_at.get(h['at_id'], []) if r['dk'] < r_dk]) <= 4)
+        hp_vals = [h['hp'] for h in horses if h['hp'] > 0]
+        if young_cnt >= len(horses) * 0.5:
+            rt = 'MAIDEN'
+        elif hp_vals and (max(hp_vals) - min(hp_vals)) >= 12:
+            rt = 'HANDIKAP'
+        else:
+            rt = 'SARTLI_GRUP'
+        horses[0]['race_type'] = rt
+
+    race_type_weights = {}
+    for rt_name in ('MAIDEN', 'HANDIKAP', 'SARTLI_GRUP'):
+        sub = [r for r in races if r[0]['race_type'] == rt_name]
+        if len(sub) >= 12:
+            w_sub = fit_z(sub, sport_feats, l2=0.55)
+            sw_sub = sum(w_sub) or 1.0
+            blended = {}
+            for f, ws_val in zip(sport_feats, w_sub):
+                blended[f] = round(0.50 * (ws_val / sw_sub) + 0.50 * res_sport['weights'][f], 4)
+            sb = sum(blended.values()) or 1.0
+            race_type_weights[rt_name] = {k: round(v / sb, 4) for k, v in blended.items()}
+            print(f"  RaceType {rt_name:11s} (N={len(sub):2d}): ped={race_type_weights[rt_name]['pedigree_db']:.3f}, galop={race_type_weights[rt_name]['galop_full']:.3f}, form={race_type_weights[rt_name]['form']:.3f}, jokey={race_type_weights[rt_name]['jokey']:.3f}, hp={race_type_weights[rt_name]['hp']:.3f}")
+        else:
+            race_type_weights[rt_name] = dict(res_sport['weights'])
+
     print(f"  Pure-Sport 5-Fold CV : Top-1 {res_sport['top1']}% | Top-3 {res_sport['top3']}% | Top-5 {res_sport['top5']}% | Top-6 {res_sport['top6']}% | LogLoss {res_sport['logLoss']}")
     print(f"  Hybrid     5-Fold CV : Top-1 {res_hybrid['top1']}% | Top-3 {res_hybrid['top3']}% | Top-5 {res_hybrid['top5']}% | Top-6 {res_hybrid['top6']}% | LogLoss {res_hybrid['logLoss']}")
     print("  Learned Sport Weights:", res_sport['weights'])
 
     payload = {
-        'version': 'v61-self-learning',
+        'version': 'v63-self-learning-specialized',
         'updatedAt': datetime.now().strftime('%Y-%m-%dT%H:%M:%S'),
         'trainedRaces': len(races),
         'pureSportCV': res_sport,
         'hybridCV': res_hybrid,
-        # Frontend calculatePowerIndex tarafindan okunan normalize agirliklar (toplam 1.00)
         'sportWeights': res_sport['weights'],
+        'raceTypeWeights': race_type_weights,
         'marketBlendWeight': 0.42,
         'dpTemperature': 8.0
     }

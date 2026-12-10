@@ -200,6 +200,15 @@
                 "score": 46,
                 "samples": 4,
                 "avgStretchGain": 4
+              },
+              "pedigree_db": {
+                "score": 79,
+                "babaWinPct": 7.9,
+                "babaTop3Pct": 35.3,
+                "babaRuns": 117,
+                "kisrakBabasiWinPct": 15.4,
+                "kisrakBabasiRuns": 184,
+                "pist": "kum"
               }
             },
             {
@@ -333,6 +342,15 @@
                 "score": 46,
                 "samples": 4,
                 "avgStretchGain": 1.5
+              },
+              "pedigree_db": {
+                "score": 82,
+                "babaWinPct": 11.3,
+                "babaTop3Pct": 39.7,
+                "babaRuns": 176,
+                "kisrakBabasiWinPct": 14.5,
+                "kisrakBabasiRuns": 93,
+                "pist": "kum"
               }
             },
             {
@@ -470,6 +488,15 @@
                 "score": 40,
                 "samples": 4,
                 "avgStretchGain": -3
+              },
+              "pedigree_db": {
+                "score": 78,
+                "babaWinPct": 8.9,
+                "babaTop3Pct": 38.5,
+                "babaRuns": 148,
+                "kisrakBabasiWinPct": 13.7,
+                "kisrakBabasiRuns": 70,
+                "pist": "kum"
               }
             },
             {
@@ -597,6 +624,15 @@
                 "score": 41,
                 "samples": 4,
                 "avgStretchGain": -1.5
+              },
+              "pedigree_db": {
+                "score": 81,
+                "babaWinPct": 15.5,
+                "babaTop3Pct": 36.7,
+                "babaRuns": 325,
+                "kisrakBabasiWinPct": 9.7,
+                "kisrakBabasiRuns": 104,
+                "pist": "kum"
               }
             },
             {
@@ -735,6 +771,15 @@
                 "score": 36,
                 "samples": 4,
                 "avgStretchGain": 1.5
+              },
+              "pedigree_db": {
+                "score": 72,
+                "babaWinPct": 10.3,
+                "babaTop3Pct": 32,
+                "babaRuns": 474,
+                "kisrakBabasiWinPct": 8.5,
+                "kisrakBabasiRuns": 14,
+                "pist": "kum"
               }
             },
             {
@@ -864,6 +909,15 @@
                 "score": 35,
                 "samples": 4,
                 "avgStretchGain": 0.5
+              },
+              "pedigree_db": {
+                "score": 70,
+                "babaWinPct": 8.3,
+                "babaTop3Pct": 33.6,
+                "babaRuns": 195,
+                "kisrakBabasiWinPct": 9.3,
+                "kisrakBabasiRuns": 33,
+                "pist": "kum"
               }
             },
             {
@@ -997,6 +1051,15 @@
                 "score": 35,
                 "samples": 4,
                 "avgStretchGain": -2
+              },
+              "pedigree_db": {
+                "score": 65,
+                "babaWinPct": 5.7,
+                "babaTop3Pct": 17.1,
+                "babaRuns": 9,
+                "kisrakBabasiWinPct": 11.5,
+                "kisrakBabasiRuns": 269,
+                "pist": "kum"
               }
             },
             {
@@ -1132,6 +1195,24 @@
                 "score": 39,
                 "samples": 4,
                 "avgStretchGain": 0.5
+              },
+              "pedigree_db": {
+                "score": 72,
+                "babaWinPct": 9.7,
+                "babaTop3Pct": 27.6,
+                "babaRuns": 186,
+                "kisrakBabasiWinPct": 8.6,
+                "kisrakBabasiRuns": 72,
+                "pist": "kum"
+              },
+              "taki_degisikligi": {
+                "added": [],
+                "removed": [
+                  "DB",
+                  "KG"
+                ],
+                "delta": 1,
+                "badge": "🥽 KG Çıktı"
               }
             }
           ]
@@ -1318,6 +1399,15 @@
                 "score": 47,
                 "samples": 4,
                 "avgStretchGain": -3
+              },
+              "pedigree_db": {
+                "score": 85,
+                "babaWinPct": 13.9,
+                "babaTop3Pct": 45.9,
+                "babaRuns": 242,
+                "kisrakBabasiWinPct": 15.8,
+                "kisrakBabasiRuns": 21,
+                "pist": "kum"
               }
             },
             {
@@ -1461,6 +1551,23 @@
                 "score": 97,
                 "samples": 4,
                 "avgStretchGain": -0.5
+              },
+              "pedigree_db": {
+                "score": 82,
+                "babaWinPct": 13.6,
+                "babaTop3Pct": 38.4,
+                "babaRuns": 78,
+                "kisrakBabasiWinPct": 12,
+                "kisrakBabasiRuns": 687,
+                "pist": "kum"
+              },
+              "taki_degisikligi": {
+                "added": [
+                  "DB"
+                ],
+                "removed": [],
+                "delta": 2,
+                "badge": "🥽 İlk Kez DB"
               }
             },
             {
@@ -1597,6 +1704,15 @@
                 "score": 70,
                 "samples": 4,
                 "avgStretchGain": -1.5
+              },
+              "pedigree_db": {
+                "score": 74,
+                "babaWinPct": 10.6,
+                "babaTop3Pct": 29.8,
+                "babaRuns": 37,
+                "kisrakBabasiWinPct": 12.4,
+                "kisrakBabasiRuns": 38,
+                "pist": "kum"
               }
             },
             {
@@ -1731,6 +1847,15 @@
                 "score": 63,
                 "samples": 4,
                 "avgStretchGain": 1.5
+              },
+              "pedigree_db": {
+                "score": 83,
+                "babaWinPct": 16.3,
+                "babaTop3Pct": 45.2,
+                "babaRuns": 69,
+                "kisrakBabasiWinPct": 9.3,
+                "kisrakBabasiRuns": 55,
+                "pist": "kum"
               }
             },
             {
@@ -1860,6 +1985,15 @@
                 "score": 91,
                 "samples": 4,
                 "avgStretchGain": 0
+              },
+              "pedigree_db": {
+                "score": 90,
+                "babaWinPct": 15.6,
+                "babaTop3Pct": 46.7,
+                "babaRuns": 15,
+                "kisrakBabasiWinPct": 15.8,
+                "kisrakBabasiRuns": 40,
+                "pist": "kum"
               }
             },
             {
@@ -1989,6 +2123,15 @@
                 "score": 92,
                 "samples": 4,
                 "avgStretchGain": -0.5
+              },
+              "pedigree_db": {
+                "score": 62,
+                "babaWinPct": 4.1,
+                "babaTop3Pct": 26.2,
+                "babaRuns": 17,
+                "kisrakBabasiWinPct": 5.5,
+                "kisrakBabasiRuns": 10,
+                "pist": "kum"
               }
             },
             {
@@ -2117,6 +2260,23 @@
                 "score": 91,
                 "samples": 4,
                 "avgStretchGain": 4.5
+              },
+              "pedigree_db": {
+                "score": 97,
+                "babaWinPct": 19.1,
+                "babaTop3Pct": 45.6,
+                "babaRuns": 31,
+                "kisrakBabasiWinPct": 23.6,
+                "kisrakBabasiRuns": 65,
+                "pist": "kum"
+              },
+              "taki_degisikligi": {
+                "added": [
+                  "DB"
+                ],
+                "removed": [],
+                "delta": 2,
+                "badge": "🥽 İlk Kez DB"
               }
             },
             {
@@ -2252,6 +2412,15 @@
                 "score": 88,
                 "samples": 4,
                 "avgStretchGain": 0.5
+              },
+              "pedigree_db": {
+                "score": 88,
+                "babaWinPct": 26.6,
+                "babaTop3Pct": 56.9,
+                "babaRuns": 128,
+                "kisrakBabasiWinPct": 8.3,
+                "kisrakBabasiRuns": 436,
+                "pist": "kum"
               }
             },
             {
@@ -2373,6 +2542,15 @@
                 "score": 84,
                 "samples": 4,
                 "avgStretchGain": -0.5
+              },
+              "pedigree_db": {
+                "score": 87,
+                "babaWinPct": 14.1,
+                "babaTop3Pct": 43.1,
+                "babaRuns": 103,
+                "kisrakBabasiWinPct": 14.1,
+                "kisrakBabasiRuns": 379,
+                "pist": "kum"
               }
             },
             {
@@ -2494,6 +2672,25 @@
                 "score": 86,
                 "samples": 4,
                 "avgStretchGain": 4.5
+              },
+              "pedigree_db": {
+                "score": 78,
+                "babaWinPct": 13.8,
+                "babaTop3Pct": 28.7,
+                "babaRuns": 4,
+                "kisrakBabasiWinPct": 12.4,
+                "kisrakBabasiRuns": 38,
+                "pist": "kum"
+              },
+              "taki_degisikligi": {
+                "added": [
+                  "SK"
+                ],
+                "removed": [
+                  "KG"
+                ],
+                "delta": 1,
+                "badge": "🥽 SK Eklendi"
               }
             },
             {
@@ -2629,6 +2826,15 @@
                 "score": 98,
                 "samples": 4,
                 "avgStretchGain": -0.5
+              },
+              "pedigree_db": {
+                "score": 84,
+                "babaWinPct": 16.4,
+                "babaTop3Pct": 46.4,
+                "babaRuns": 136,
+                "kisrakBabasiWinPct": 9.3,
+                "kisrakBabasiRuns": 55,
+                "pist": "kum"
               }
             }
           ]
@@ -2782,6 +2988,15 @@
                 "score": 93,
                 "samples": 4,
                 "avgStretchGain": 3
+              },
+              "pedigree_db": {
+                "score": 85,
+                "babaWinPct": 19.1,
+                "babaTop3Pct": 46.9,
+                "babaRuns": 288,
+                "kisrakBabasiWinPct": 6.8,
+                "kisrakBabasiRuns": 65,
+                "pist": "kum"
               }
             },
             {
@@ -2918,6 +3133,15 @@
                 "score": 65,
                 "samples": 4,
                 "avgStretchGain": 0
+              },
+              "pedigree_db": {
+                "score": 85,
+                "babaWinPct": 13.9,
+                "babaTop3Pct": 45.9,
+                "babaRuns": 242,
+                "kisrakBabasiWinPct": 12,
+                "kisrakBabasiRuns": 687,
+                "pist": "kum"
               }
             },
             {
@@ -3046,6 +3270,15 @@
                 "score": 82,
                 "samples": 4,
                 "avgStretchGain": 2
+              },
+              "pedigree_db": {
+                "score": 97,
+                "babaWinPct": 19.1,
+                "babaTop3Pct": 46.9,
+                "babaRuns": 288,
+                "kisrakBabasiWinPct": 19.8,
+                "kisrakBabasiRuns": 75,
+                "pist": "kum"
               }
             },
             {
@@ -3173,6 +3406,15 @@
                 "score": 60,
                 "samples": 4,
                 "avgStretchGain": -0.5
+              },
+              "pedigree_db": {
+                "score": 73,
+                "babaWinPct": 10.6,
+                "babaTop3Pct": 37.5,
+                "babaRuns": 453,
+                "kisrakBabasiWinPct": 8,
+                "kisrakBabasiRuns": 3,
+                "pist": "kum"
               }
             },
             {
@@ -3293,6 +3535,15 @@
                 "score": 56,
                 "samples": 4,
                 "avgStretchGain": -1
+              },
+              "pedigree_db": {
+                "score": 87,
+                "babaWinPct": 14.1,
+                "babaTop3Pct": 43.1,
+                "babaRuns": 103,
+                "kisrakBabasiWinPct": 15.7,
+                "kisrakBabasiRuns": 149,
+                "pist": "kum"
               }
             },
             {
@@ -3422,6 +3673,15 @@
                 "score": 79,
                 "samples": 4,
                 "avgStretchGain": -1.5
+              },
+              "pedigree_db": {
+                "score": 87,
+                "babaWinPct": 19.1,
+                "babaTop3Pct": 46.9,
+                "babaRuns": 288,
+                "kisrakBabasiWinPct": 10.5,
+                "kisrakBabasiRuns": 9,
+                "pist": "kum"
               }
             },
             {
@@ -3526,6 +3786,15 @@
                 "pistUyum": "İyi Kaba Kum Galobu (+4.0)",
                 "daysAgo": null,
                 "idmanTarihi": "9.12.2026"
+              },
+              "pedigree_db": {
+                "score": 96,
+                "babaWinPct": 17.6,
+                "babaTop3Pct": 45.9,
+                "babaRuns": 194,
+                "kisrakBabasiWinPct": 25,
+                "kisrakBabasiRuns": 293,
+                "pist": "kum"
               }
             },
             {
@@ -3623,6 +3892,15 @@
                 "pistUyum": "İyi Kaba Kum Galobu (+4.0)",
                 "daysAgo": null,
                 "idmanTarihi": "6.12.2026"
+              },
+              "pedigree_db": {
+                "score": 77,
+                "babaWinPct": 10.6,
+                "babaTop3Pct": 37.5,
+                "babaRuns": 453,
+                "kisrakBabasiWinPct": 10.8,
+                "kisrakBabasiRuns": 92,
+                "pist": "kum"
               }
             },
             {
@@ -3743,6 +4021,15 @@
                 "score": 82,
                 "samples": 2,
                 "avgStretchGain": 3
+              },
+              "pedigree_db": {
+                "score": 86,
+                "babaWinPct": 17.2,
+                "babaTop3Pct": 47.5,
+                "babaRuns": 303,
+                "kisrakBabasiWinPct": 9.7,
+                "kisrakBabasiRuns": 21,
+                "pist": "kum"
               }
             },
             {
@@ -3865,6 +4152,15 @@
                 "score": 84,
                 "samples": 2,
                 "avgStretchGain": -1
+              },
+              "pedigree_db": {
+                "score": 76,
+                "babaWinPct": 8.6,
+                "babaTop3Pct": 39.2,
+                "babaRuns": 130,
+                "kisrakBabasiWinPct": 11.3,
+                "kisrakBabasiRuns": 274,
+                "pist": "kum"
               }
             },
             {
@@ -3993,6 +4289,15 @@
                 "score": 78,
                 "samples": 4,
                 "avgStretchGain": 1.5
+              },
+              "pedigree_db": {
+                "score": 80,
+                "babaWinPct": 16.1,
+                "babaTop3Pct": 39.3,
+                "babaRuns": 76,
+                "kisrakBabasiWinPct": 8,
+                "kisrakBabasiRuns": 3,
+                "pist": "kum"
               }
             },
             {
@@ -4129,6 +4434,15 @@
                 "score": 54,
                 "samples": 4,
                 "avgStretchGain": -2.5
+              },
+              "pedigree_db": {
+                "score": 79,
+                "babaWinPct": 9.3,
+                "babaTop3Pct": 34.7,
+                "babaRuns": 33,
+                "kisrakBabasiWinPct": 13.7,
+                "kisrakBabasiRuns": 48,
+                "pist": "kum"
               }
             }
           ]
@@ -4294,6 +4608,15 @@
                 "score": 98,
                 "samples": 4,
                 "avgStretchGain": 0
+              },
+              "pedigree_db": {
+                "score": 91,
+                "babaWinPct": 19,
+                "babaTop3Pct": 46.4,
+                "babaRuns": 179,
+                "kisrakBabasiWinPct": 11.7,
+                "kisrakBabasiRuns": 24,
+                "pist": "kum"
               }
             },
             {
@@ -4425,6 +4748,15 @@
                 "score": 96,
                 "samples": 4,
                 "avgStretchGain": -2
+              },
+              "pedigree_db": {
+                "score": 70,
+                "babaWinPct": 8.2,
+                "babaTop3Pct": 30.6,
+                "babaRuns": 39,
+                "kisrakBabasiWinPct": 7.8,
+                "kisrakBabasiRuns": 93,
+                "pist": "kum"
               }
             },
             {
@@ -4567,6 +4899,15 @@
                 "score": 88,
                 "samples": 4,
                 "avgStretchGain": 0
+              },
+              "pedigree_db": {
+                "score": 77,
+                "babaWinPct": 8.5,
+                "babaTop3Pct": 34.4,
+                "babaRuns": 202,
+                "kisrakBabasiWinPct": 12.2,
+                "kisrakBabasiRuns": 55,
+                "pist": "kum"
               }
             },
             {
@@ -4703,6 +5044,15 @@
                 "score": 70,
                 "samples": 4,
                 "avgStretchGain": -1
+              },
+              "pedigree_db": {
+                "score": 85,
+                "babaWinPct": 13.6,
+                "babaTop3Pct": 38.4,
+                "babaRuns": 78,
+                "kisrakBabasiWinPct": 15.8,
+                "kisrakBabasiRuns": 324,
+                "pist": "kum"
               }
             },
             {
@@ -4826,6 +5176,15 @@
                 "score": 48,
                 "samples": 4,
                 "avgStretchGain": -2
+              },
+              "pedigree_db": {
+                "score": 81,
+                "babaWinPct": 12.2,
+                "babaTop3Pct": 33,
+                "babaRuns": 202,
+                "kisrakBabasiWinPct": 14,
+                "kisrakBabasiRuns": 260,
+                "pist": "kum"
               }
             },
             {
@@ -4963,6 +5322,15 @@
                 "score": 91,
                 "samples": 4,
                 "avgStretchGain": -1
+              },
+              "pedigree_db": {
+                "score": 82,
+                "babaWinPct": 16.4,
+                "babaTop3Pct": 46.4,
+                "babaRuns": 136,
+                "kisrakBabasiWinPct": 6.4,
+                "kisrakBabasiRuns": 100,
+                "pist": "kum"
               }
             },
             {
@@ -5100,6 +5468,15 @@
                 "score": 62,
                 "samples": 4,
                 "avgStretchGain": 2.5
+              },
+              "pedigree_db": {
+                "score": 73,
+                "babaWinPct": 8,
+                "babaTop3Pct": 35.4,
+                "babaRuns": 165,
+                "kisrakBabasiWinPct": 9.6,
+                "kisrakBabasiRuns": 11,
+                "pist": "kum"
               }
             },
             {
@@ -5229,6 +5606,15 @@
                 "score": 68,
                 "samples": 4,
                 "avgStretchGain": -2.5
+              },
+              "pedigree_db": {
+                "score": 78,
+                "babaWinPct": 9.4,
+                "babaTop3Pct": 29.3,
+                "babaRuns": 181,
+                "kisrakBabasiWinPct": 15.8,
+                "kisrakBabasiRuns": 324,
+                "pist": "kum"
               }
             }
           ]
@@ -5388,6 +5774,15 @@
                 "score": 49,
                 "samples": 4,
                 "avgStretchGain": 0.5
+              },
+              "pedigree_db": {
+                "score": 79,
+                "babaWinPct": 10.8,
+                "babaTop3Pct": 34.1,
+                "babaRuns": 424,
+                "kisrakBabasiWinPct": 13.7,
+                "kisrakBabasiRuns": 70,
+                "pist": "kum"
               }
             },
             {
@@ -5522,6 +5917,15 @@
                 "score": 38,
                 "samples": 4,
                 "avgStretchGain": -2.5
+              },
+              "pedigree_db": {
+                "score": 79,
+                "babaWinPct": 14,
+                "babaTop3Pct": 25.3,
+                "babaRuns": 18,
+                "kisrakBabasiWinPct": 13.3,
+                "kisrakBabasiRuns": 125,
+                "pist": "kum"
               }
             },
             {
@@ -5650,6 +6054,15 @@
                 "score": 62,
                 "samples": 4,
                 "avgStretchGain": 1.5
+              },
+              "pedigree_db": {
+                "score": 78,
+                "babaWinPct": 8.8,
+                "babaTop3Pct": 38.4,
+                "babaRuns": 13,
+                "kisrakBabasiWinPct": 13.6,
+                "kisrakBabasiRuns": 622,
+                "pist": "kum"
               }
             },
             {
@@ -5783,6 +6196,15 @@
                 "score": 35,
                 "samples": 4,
                 "avgStretchGain": -3
+              },
+              "pedigree_db": {
+                "score": 85,
+                "babaWinPct": 12.4,
+                "babaTop3Pct": 34.1,
+                "babaRuns": 22,
+                "kisrakBabasiWinPct": 18.7,
+                "kisrakBabasiRuns": 166,
+                "pist": "kum"
               }
             },
             {
@@ -5919,6 +6341,15 @@
                 "score": 36,
                 "samples": 4,
                 "avgStretchGain": -2
+              },
+              "pedigree_db": {
+                "score": 73,
+                "babaWinPct": 7.9,
+                "babaTop3Pct": 25.7,
+                "babaRuns": 41,
+                "kisrakBabasiWinPct": 14.4,
+                "kisrakBabasiRuns": 128,
+                "pist": "kum"
               }
             },
             {
@@ -6056,6 +6487,15 @@
                 "score": 37,
                 "samples": 4,
                 "avgStretchGain": 0
+              },
+              "pedigree_db": {
+                "score": 80,
+                "babaWinPct": 11.3,
+                "babaTop3Pct": 39.7,
+                "babaRuns": 176,
+                "kisrakBabasiWinPct": 12.5,
+                "kisrakBabasiRuns": 141,
+                "pist": "kum"
               }
             },
             {
@@ -6191,6 +6631,15 @@
                 "score": 51,
                 "samples": 4,
                 "avgStretchGain": 5
+              },
+              "pedigree_db": {
+                "score": 71,
+                "babaWinPct": 10.8,
+                "babaTop3Pct": 34.1,
+                "babaRuns": 424,
+                "kisrakBabasiWinPct": 10,
+                "kisrakBabasiRuns": 0,
+                "pist": "kum"
               }
             },
             {
@@ -6322,6 +6771,15 @@
                 "score": 37,
                 "samples": 4,
                 "avgStretchGain": 1
+              },
+              "pedigree_db": {
+                "score": 78,
+                "babaWinPct": 9.7,
+                "babaTop3Pct": 37.3,
+                "babaRuns": 507,
+                "kisrakBabasiWinPct": 13.1,
+                "kisrakBabasiRuns": 545,
+                "pist": "kum"
               }
             },
             {
@@ -6456,6 +6914,15 @@
                 "score": 35,
                 "samples": 4,
                 "avgStretchGain": 2
+              },
+              "pedigree_db": {
+                "score": 68,
+                "babaWinPct": 10.1,
+                "babaTop3Pct": 35.7,
+                "babaRuns": 228,
+                "kisrakBabasiWinPct": 3.9,
+                "kisrakBabasiRuns": 19,
+                "pist": "kum"
               }
             }
           ]
@@ -6630,6 +7097,15 @@
                 "score": 51,
                 "samples": 4,
                 "avgStretchGain": -7.5
+              },
+              "pedigree_db": {
+                "score": 71,
+                "babaWinPct": 9.4,
+                "babaTop3Pct": 29.3,
+                "babaRuns": 181,
+                "kisrakBabasiWinPct": 9.9,
+                "kisrakBabasiRuns": 61,
+                "pist": "kum"
               }
             },
             {
@@ -6758,6 +7234,15 @@
                 "score": 85,
                 "samples": 4,
                 "avgStretchGain": 1.5
+              },
+              "pedigree_db": {
+                "score": 75,
+                "babaWinPct": 12.4,
+                "babaTop3Pct": 41.6,
+                "babaRuns": 304,
+                "kisrakBabasiWinPct": 10,
+                "kisrakBabasiRuns": 0,
+                "pist": "kum"
               }
             },
             {
@@ -6897,6 +7382,15 @@
                 "score": 82,
                 "samples": 4,
                 "avgStretchGain": 1.5
+              },
+              "pedigree_db": {
+                "score": 87,
+                "babaWinPct": 14.1,
+                "babaTop3Pct": 43.1,
+                "babaRuns": 103,
+                "kisrakBabasiWinPct": 14.1,
+                "kisrakBabasiRuns": 379,
+                "pist": "kum"
               }
             },
             {
@@ -7024,6 +7518,15 @@
                 "score": 59,
                 "samples": 4,
                 "avgStretchGain": -4.5
+              },
+              "pedigree_db": {
+                "score": 85,
+                "babaWinPct": 12.6,
+                "babaTop3Pct": 37.7,
+                "babaRuns": 85,
+                "kisrakBabasiWinPct": 16,
+                "kisrakBabasiRuns": 58,
+                "pist": "kum"
               }
             },
             {
@@ -7153,6 +7656,15 @@
                 "score": 52,
                 "samples": 4,
                 "avgStretchGain": -1
+              },
+              "pedigree_db": {
+                "score": 71,
+                "babaWinPct": 10.6,
+                "babaTop3Pct": 29.8,
+                "babaRuns": 37,
+                "kisrakBabasiWinPct": 6.4,
+                "kisrakBabasiRuns": 100,
+                "pist": "kum"
               }
             },
             {
@@ -7295,6 +7807,15 @@
                 "score": 95,
                 "samples": 4,
                 "avgStretchGain": 1
+              },
+              "pedigree_db": {
+                "score": 70,
+                "babaWinPct": 8.6,
+                "babaTop3Pct": 38.5,
+                "babaRuns": 83,
+                "kisrakBabasiWinPct": 6.7,
+                "kisrakBabasiRuns": 6,
+                "pist": "kum"
               }
             },
             {
@@ -7429,6 +7950,15 @@
                 "score": 92,
                 "samples": 4,
                 "avgStretchGain": 0.5
+              },
+              "pedigree_db": {
+                "score": 85,
+                "babaWinPct": 17.2,
+                "babaTop3Pct": 47.5,
+                "babaRuns": 303,
+                "kisrakBabasiWinPct": 9.3,
+                "kisrakBabasiRuns": 55,
+                "pist": "kum"
               }
             },
             {
@@ -7558,6 +8088,15 @@
                 "score": 51,
                 "samples": 4,
                 "avgStretchGain": -5.5
+              },
+              "pedigree_db": {
+                "score": 82,
+                "babaWinPct": 8.5,
+                "babaTop3Pct": 34.4,
+                "babaRuns": 202,
+                "kisrakBabasiWinPct": 20.6,
+                "kisrakBabasiRuns": 81,
+                "pist": "kum"
               }
             }
           ]
@@ -7718,6 +8257,15 @@
                 "score": 89,
                 "samples": 4,
                 "avgStretchGain": 2
+              },
+              "pedigree_db": {
+                "score": 70,
+                "babaWinPct": 6.3,
+                "babaTop3Pct": 39.4,
+                "babaRuns": 86,
+                "kisrakBabasiWinPct": 8.3,
+                "kisrakBabasiRuns": 436,
+                "pist": "kum"
               }
             },
             {
@@ -7846,6 +8394,15 @@
                 "score": 97,
                 "samples": 2,
                 "avgStretchGain": -1
+              },
+              "pedigree_db": {
+                "score": 78,
+                "babaWinPct": 13.9,
+                "babaTop3Pct": 45.9,
+                "babaRuns": 242,
+                "kisrakBabasiWinPct": 10,
+                "kisrakBabasiRuns": 0,
+                "pist": "kum"
               }
             },
             {
@@ -7967,6 +8524,15 @@
                 "score": 70,
                 "samples": 2,
                 "avgStretchGain": -1
+              },
+              "pedigree_db": {
+                "score": 76,
+                "babaWinPct": 13.6,
+                "babaTop3Pct": 38.4,
+                "babaRuns": 78,
+                "kisrakBabasiWinPct": 10,
+                "kisrakBabasiRuns": 0,
+                "pist": "kum"
               }
             },
             {
@@ -8088,6 +8654,15 @@
                 "score": 78,
                 "samples": 4,
                 "avgStretchGain": -2
+              },
+              "pedigree_db": {
+                "score": 86,
+                "babaWinPct": 16.7,
+                "babaTop3Pct": 45.9,
+                "babaRuns": 349,
+                "kisrakBabasiWinPct": 9.6,
+                "kisrakBabasiRuns": 11,
+                "pist": "kum"
               }
             },
             {
@@ -8220,6 +8795,15 @@
                 "score": 98,
                 "samples": 2,
                 "avgStretchGain": 0
+              },
+              "pedigree_db": {
+                "score": 84,
+                "babaWinPct": 19.1,
+                "babaTop3Pct": 46.9,
+                "babaRuns": 288,
+                "kisrakBabasiWinPct": 7.1,
+                "kisrakBabasiRuns": 5,
+                "pist": "kum"
               }
             },
             {
@@ -8343,6 +8927,23 @@
                 "score": 88,
                 "samples": 4,
                 "avgStretchGain": 1
+              },
+              "pedigree_db": {
+                "score": 83,
+                "babaWinPct": 19.1,
+                "babaTop3Pct": 46.9,
+                "babaRuns": 288,
+                "kisrakBabasiWinPct": 5.7,
+                "kisrakBabasiRuns": 9,
+                "pist": "kum"
+              },
+              "taki_degisikligi": {
+                "added": [
+                  "SK"
+                ],
+                "removed": [],
+                "delta": 1,
+                "badge": "🥽 SK Eklendi"
               }
             },
             {
@@ -8463,6 +9064,25 @@
                 "score": 59,
                 "samples": 4,
                 "avgStretchGain": 0.5
+              },
+              "pedigree_db": {
+                "score": 79,
+                "babaWinPct": 10.6,
+                "babaTop3Pct": 37.5,
+                "babaRuns": 453,
+                "kisrakBabasiWinPct": 11.1,
+                "kisrakBabasiRuns": 134,
+                "pist": "kum"
+              },
+              "taki_degisikligi": {
+                "added": [
+                  "SK"
+                ],
+                "removed": [
+                  "DB"
+                ],
+                "delta": 1,
+                "badge": "🥽 SK Eklendi"
               }
             },
             {
@@ -8561,6 +9181,15 @@
                 "pistUyum": "İyi Kaba Kum Galobu (+2.0)",
                 "daysAgo": null,
                 "idmanTarihi": "6.12.2026"
+              },
+              "pedigree_db": {
+                "score": 91,
+                "babaWinPct": 17.7,
+                "babaTop3Pct": 41.5,
+                "babaRuns": 40,
+                "kisrakBabasiWinPct": 15.8,
+                "kisrakBabasiRuns": 324,
+                "pist": "kum"
               }
             },
             {
@@ -8688,6 +9317,15 @@
                 "score": 53,
                 "samples": 4,
                 "avgStretchGain": 1
+              },
+              "pedigree_db": {
+                "score": 80,
+                "babaWinPct": 16.8,
+                "babaTop3Pct": 38.4,
+                "babaRuns": 13,
+                "kisrakBabasiWinPct": 8,
+                "kisrakBabasiRuns": 3,
+                "pist": "kum"
               }
             },
             {
@@ -8814,6 +9452,15 @@
                 "score": 97,
                 "samples": 2,
                 "avgStretchGain": 1
+              },
+              "pedigree_db": {
+                "score": 70,
+                "babaWinPct": 9.3,
+                "babaTop3Pct": 34.7,
+                "babaRuns": 33,
+                "kisrakBabasiWinPct": 10,
+                "kisrakBabasiRuns": 0,
+                "pist": "kum"
               }
             },
             {
@@ -8944,6 +9591,15 @@
                 "score": 97,
                 "samples": 2,
                 "avgStretchGain": 3
+              },
+              "pedigree_db": {
+                "score": 94,
+                "babaWinPct": 26.6,
+                "babaTop3Pct": 56.9,
+                "babaRuns": 128,
+                "kisrakBabasiWinPct": 14.1,
+                "kisrakBabasiRuns": 379,
+                "pist": "kum"
               }
             },
             {
@@ -9064,6 +9720,15 @@
                 "score": 85,
                 "samples": 2,
                 "avgStretchGain": 1
+              },
+              "pedigree_db": {
+                "score": 86,
+                "babaWinPct": 15.6,
+                "babaTop3Pct": 46.7,
+                "babaRuns": 15,
+                "kisrakBabasiWinPct": 12.8,
+                "kisrakBabasiRuns": 13,
+                "pist": "kum"
               }
             },
             {
@@ -9194,6 +9859,15 @@
                 "score": 96,
                 "samples": 2,
                 "avgStretchGain": -1
+              },
+              "pedigree_db": {
+                "score": 81,
+                "babaWinPct": 15.6,
+                "babaTop3Pct": 46.7,
+                "babaRuns": 15,
+                "kisrakBabasiWinPct": 7.9,
+                "kisrakBabasiRuns": 54,
+                "pist": "kum"
               }
             }
           ]
@@ -9362,6 +10036,23 @@
                 "score": 47,
                 "samples": 4,
                 "avgStretchGain": -0.5
+              },
+              "pedigree_db": {
+                "score": 78,
+                "babaWinPct": 12.4,
+                "babaTop3Pct": 41.6,
+                "babaRuns": 304,
+                "kisrakBabasiWinPct": 8.3,
+                "kisrakBabasiRuns": 436,
+                "pist": "kum"
+              },
+              "taki_degisikligi": {
+                "added": [
+                  "DB"
+                ],
+                "removed": [],
+                "delta": 2,
+                "badge": "🥽 İlk Kez DB"
               }
             }
           ]
@@ -9546,6 +10237,15 @@
                 "score": 35,
                 "samples": 4,
                 "avgStretchGain": -2
+              },
+              "pedigree_db": {
+                "score": 79,
+                "babaWinPct": 11.9,
+                "babaTop3Pct": 35.8,
+                "babaRuns": 40,
+                "kisrakBabasiWinPct": 11.9,
+                "kisrakBabasiRuns": 267,
+                "pist": "kum"
               }
             },
             {
@@ -9683,6 +10383,15 @@
                 "score": 39,
                 "samples": 4,
                 "avgStretchGain": 2.5
+              },
+              "pedigree_db": {
+                "score": 74,
+                "babaWinPct": 9,
+                "babaTop3Pct": 35.1,
+                "babaRuns": 212,
+                "kisrakBabasiWinPct": 11.3,
+                "kisrakBabasiRuns": 34,
+                "pist": "kum"
               }
             },
             {
@@ -9818,6 +10527,15 @@
                 "score": 47,
                 "samples": 4,
                 "avgStretchGain": 0.5
+              },
+              "pedigree_db": {
+                "score": 84,
+                "babaWinPct": 12.2,
+                "babaTop3Pct": 37.9,
+                "babaRuns": 153,
+                "kisrakBabasiWinPct": 16.6,
+                "kisrakBabasiRuns": 116,
+                "pist": "kum"
               }
             },
             {
@@ -9960,6 +10678,15 @@
                 "score": 35,
                 "samples": 4,
                 "avgStretchGain": 2.5
+              },
+              "pedigree_db": {
+                "score": 74,
+                "babaWinPct": 8.5,
+                "babaTop3Pct": 26.8,
+                "babaRuns": 61,
+                "kisrakBabasiWinPct": 13.6,
+                "kisrakBabasiRuns": 622,
+                "pist": "kum"
               }
             },
             {
@@ -10082,6 +10809,15 @@
                 "score": 67,
                 "samples": 4,
                 "avgStretchGain": 3.5
+              },
+              "pedigree_db": {
+                "score": 77,
+                "babaWinPct": 13.9,
+                "babaTop3Pct": 39.6,
+                "babaRuns": 320,
+                "kisrakBabasiWinPct": 10,
+                "kisrakBabasiRuns": 0,
+                "pist": "kum"
               }
             },
             {
@@ -10219,6 +10955,15 @@
                 "score": 37,
                 "samples": 4,
                 "avgStretchGain": 1
+              },
+              "pedigree_db": {
+                "score": 77,
+                "babaWinPct": 10.3,
+                "babaTop3Pct": 32,
+                "babaRuns": 474,
+                "kisrakBabasiWinPct": 13.1,
+                "kisrakBabasiRuns": 545,
+                "pist": "kum"
               }
             },
             {
@@ -10353,6 +11098,15 @@
                 "score": 35,
                 "samples": 4,
                 "avgStretchGain": -4
+              },
+              "pedigree_db": {
+                "score": 77,
+                "babaWinPct": 10.2,
+                "babaTop3Pct": 35.3,
+                "babaRuns": 117,
+                "kisrakBabasiWinPct": 12.6,
+                "kisrakBabasiRuns": 125,
+                "pist": "kum"
               }
             },
             {
@@ -10466,6 +11220,15 @@
                 "score": 50,
                 "samples": 4,
                 "avgStretchGain": -1.5
+              },
+              "pedigree_db": {
+                "score": 74,
+                "babaWinPct": 11.5,
+                "babaTop3Pct": 39.8,
+                "babaRuns": 163,
+                "kisrakBabasiWinPct": 10,
+                "kisrakBabasiRuns": 0,
+                "pist": "kum"
               }
             },
             {
@@ -10601,6 +11364,15 @@
                 "score": 51,
                 "samples": 4,
                 "avgStretchGain": 6
+              },
+              "pedigree_db": {
+                "score": 77,
+                "babaWinPct": 13.8,
+                "babaTop3Pct": 41.9,
+                "babaRuns": 171,
+                "kisrakBabasiWinPct": 10,
+                "kisrakBabasiRuns": 0,
+                "pist": "kum"
               }
             }
           ]
@@ -10757,6 +11529,15 @@
                 "score": 61,
                 "samples": 4,
                 "avgStretchGain": -2
+              },
+              "pedigree_db": {
+                "score": 68,
+                "babaWinPct": 10.3,
+                "babaTop3Pct": 35,
+                "babaRuns": 224,
+                "kisrakBabasiWinPct": 4.6,
+                "kisrakBabasiRuns": 14,
+                "pist": "kum"
               }
             },
             {
@@ -10880,6 +11661,23 @@
                 "score": 39,
                 "samples": 2,
                 "avgStretchGain": -4
+              },
+              "pedigree_db": {
+                "score": 85,
+                "babaWinPct": 26.6,
+                "babaTop3Pct": 56.9,
+                "babaRuns": 128,
+                "kisrakBabasiWinPct": 10,
+                "kisrakBabasiRuns": 0,
+                "pist": "kum"
+              },
+              "taki_degisikligi": {
+                "added": [
+                  "DB"
+                ],
+                "removed": [],
+                "delta": 2,
+                "badge": "🥽 İlk Kez DB"
               }
             },
             {
@@ -10995,6 +11793,23 @@
                 "score": 35,
                 "samples": 2,
                 "avgStretchGain": 0
+              },
+              "pedigree_db": {
+                "score": 84,
+                "babaWinPct": 17.7,
+                "babaTop3Pct": 41.5,
+                "babaRuns": 40,
+                "kisrakBabasiWinPct": 8.3,
+                "kisrakBabasiRuns": 436,
+                "pist": "kum"
+              },
+              "taki_degisikligi": {
+                "added": [
+                  "DB"
+                ],
+                "removed": [],
+                "delta": 2,
+                "badge": "🥽 İlk Kez DB"
               }
             },
             {
@@ -11137,6 +11952,15 @@
                 "score": 90,
                 "samples": 4,
                 "avgStretchGain": -1.5
+              },
+              "pedigree_db": {
+                "score": 75,
+                "babaWinPct": 12.4,
+                "babaTop3Pct": 41.6,
+                "babaRuns": 304,
+                "kisrakBabasiWinPct": 10,
+                "kisrakBabasiRuns": 0,
+                "pist": "kum"
               }
             },
             {
@@ -11257,6 +12081,15 @@
                 "score": 59,
                 "samples": 2,
                 "avgStretchGain": 1
+              },
+              "pedigree_db": {
+                "score": 83,
+                "babaWinPct": 10.6,
+                "babaTop3Pct": 37.5,
+                "babaRuns": 453,
+                "kisrakBabasiWinPct": 16.6,
+                "kisrakBabasiRuns": 140,
+                "pist": "kum"
               }
             },
             {
@@ -11394,6 +12227,15 @@
                 "score": 89,
                 "samples": 4,
                 "avgStretchGain": 0
+              },
+              "pedigree_db": {
+                "score": 79,
+                "babaWinPct": 13.1,
+                "babaTop3Pct": 40.1,
+                "babaRuns": 294,
+                "kisrakBabasiWinPct": 12.1,
+                "kisrakBabasiRuns": 31,
+                "pist": "kum"
               }
             },
             {
@@ -11515,6 +12357,15 @@
                 "score": 48,
                 "samples": 2,
                 "avgStretchGain": -1
+              },
+              "pedigree_db": {
+                "score": 69,
+                "babaWinPct": 10,
+                "babaTop3Pct": 30,
+                "babaRuns": 0,
+                "kisrakBabasiWinPct": 11,
+                "kisrakBabasiRuns": 8,
+                "pist": "kum"
               }
             },
             {
@@ -11622,6 +12473,15 @@
                 "score": 50,
                 "samples": 4,
                 "avgStretchGain": -0.5
+              },
+              "pedigree_db": {
+                "score": 63,
+                "babaWinPct": 6.7,
+                "babaTop3Pct": 20,
+                "babaRuns": 6,
+                "kisrakBabasiWinPct": 10,
+                "kisrakBabasiRuns": 0,
+                "pist": "kum"
               }
             },
             {
@@ -11751,6 +12611,23 @@
                 "score": 70,
                 "samples": 4,
                 "avgStretchGain": 1.5
+              },
+              "pedigree_db": {
+                "score": 63,
+                "babaWinPct": 8.2,
+                "babaTop3Pct": 24.6,
+                "babaRuns": 27,
+                "kisrakBabasiWinPct": 4.6,
+                "kisrakBabasiRuns": 14,
+                "pist": "kum"
+              },
+              "taki_degisikligi": {
+                "added": [
+                  "SK"
+                ],
+                "removed": [],
+                "delta": 1,
+                "badge": "🥽 SK Eklendi"
               }
             }
           ]
@@ -11911,6 +12788,15 @@
                 "score": 97,
                 "samples": 4,
                 "avgStretchGain": 0.5
+              },
+              "pedigree_db": {
+                "score": 95,
+                "babaWinPct": 17.9,
+                "babaTop3Pct": 43.4,
+                "babaRuns": 162,
+                "kisrakBabasiWinPct": 20.3,
+                "kisrakBabasiRuns": 48,
+                "pist": "kum"
               }
             },
             {
@@ -12042,6 +12928,15 @@
                 "score": 95,
                 "samples": 4,
                 "avgStretchGain": 0.5
+              },
+              "pedigree_db": {
+                "score": 76,
+                "babaWinPct": 11.8,
+                "babaTop3Pct": 30.9,
+                "babaRuns": 32,
+                "kisrakBabasiWinPct": 11.8,
+                "kisrakBabasiRuns": 32,
+                "pist": "kum"
               }
             },
             {
@@ -12162,6 +13057,15 @@
                 "score": 92,
                 "samples": 4,
                 "avgStretchGain": -0.5
+              },
+              "pedigree_db": {
+                "score": 78,
+                "babaWinPct": 12.1,
+                "babaTop3Pct": 41.3,
+                "babaRuns": 205,
+                "kisrakBabasiWinPct": 9.9,
+                "kisrakBabasiRuns": 61,
+                "pist": "kum"
               }
             },
             {
@@ -12297,6 +13201,15 @@
                 "score": 95,
                 "samples": 4,
                 "avgStretchGain": 0
+              },
+              "pedigree_db": {
+                "score": 77,
+                "babaWinPct": 11.6,
+                "babaTop3Pct": 36.5,
+                "babaRuns": 50,
+                "kisrakBabasiWinPct": 10.2,
+                "kisrakBabasiRuns": 49,
+                "pist": "kum"
               }
             },
             {
@@ -12427,6 +13340,15 @@
                 "score": 53,
                 "samples": 4,
                 "avgStretchGain": 1
+              },
+              "pedigree_db": {
+                "score": 78,
+                "babaWinPct": 10.3,
+                "babaTop3Pct": 35,
+                "babaRuns": 224,
+                "kisrakBabasiWinPct": 12,
+                "kisrakBabasiRuns": 687,
+                "pist": "kum"
               }
             },
             {
@@ -12563,6 +13485,15 @@
                 "score": 86,
                 "samples": 4,
                 "avgStretchGain": 2
+              },
+              "pedigree_db": {
+                "score": 76,
+                "babaWinPct": 12.2,
+                "babaTop3Pct": 33,
+                "babaRuns": 202,
+                "kisrakBabasiWinPct": 9.9,
+                "kisrakBabasiRuns": 61,
+                "pist": "kum"
               }
             },
             {
@@ -12700,6 +13631,15 @@
                 "score": 89,
                 "samples": 4,
                 "avgStretchGain": -1
+              },
+              "pedigree_db": {
+                "score": 93,
+                "babaWinPct": 17.2,
+                "babaTop3Pct": 47.5,
+                "babaRuns": 303,
+                "kisrakBabasiWinPct": 16.6,
+                "kisrakBabasiRuns": 140,
+                "pist": "kum"
               }
             },
             {
@@ -12836,6 +13776,15 @@
                 "score": 94,
                 "samples": 4,
                 "avgStretchGain": 1.5
+              },
+              "pedigree_db": {
+                "score": 81,
+                "babaWinPct": 11.9,
+                "babaTop3Pct": 33.3,
+                "babaRuns": 149,
+                "kisrakBabasiWinPct": 14.1,
+                "kisrakBabasiRuns": 379,
+                "pist": "kum"
               }
             },
             {
@@ -12971,6 +13920,15 @@
                 "score": 37,
                 "samples": 2,
                 "avgStretchGain": 0
+              },
+              "pedigree_db": {
+                "score": 98,
+                "babaWinPct": 29.2,
+                "babaTop3Pct": 50.2,
+                "babaRuns": 47,
+                "kisrakBabasiWinPct": 25,
+                "kisrakBabasiRuns": 293,
+                "pist": "kum"
               }
             }
           ]
@@ -13152,6 +14110,15 @@
                 "score": 38,
                 "samples": 4,
                 "avgStretchGain": -5
+              },
+              "pedigree_db": {
+                "score": 71,
+                "babaWinPct": 9.7,
+                "babaTop3Pct": 37.3,
+                "babaRuns": 507,
+                "kisrakBabasiWinPct": 10,
+                "kisrakBabasiRuns": 0,
+                "pist": "kum"
               }
             },
             {
@@ -13289,6 +14256,15 @@
                 "score": 46,
                 "samples": 4,
                 "avgStretchGain": 0
+              },
+              "pedigree_db": {
+                "score": 80,
+                "babaWinPct": 16.3,
+                "babaTop3Pct": 42.2,
+                "babaRuns": 186,
+                "kisrakBabasiWinPct": 10,
+                "kisrakBabasiRuns": 0,
+                "pist": "kum"
               }
             },
             {
@@ -13412,6 +14388,15 @@
                 "score": 35,
                 "samples": 4,
                 "avgStretchGain": 1.5
+              },
+              "pedigree_db": {
+                "score": 75,
+                "babaWinPct": 9.7,
+                "babaTop3Pct": 37.3,
+                "babaRuns": 507,
+                "kisrakBabasiWinPct": 9.5,
+                "kisrakBabasiRuns": 127,
+                "pist": "kum"
               }
             },
             {
@@ -13548,6 +14533,15 @@
                 "score": 42,
                 "samples": 4,
                 "avgStretchGain": -2.5
+              },
+              "pedigree_db": {
+                "score": 78,
+                "babaWinPct": 12,
+                "babaTop3Pct": 36.5,
+                "babaRuns": 173,
+                "kisrakBabasiWinPct": 10.6,
+                "kisrakBabasiRuns": 452,
+                "pist": "kum"
               }
             },
             {
@@ -13695,6 +14689,15 @@
                 "score": 60,
                 "samples": 4,
                 "avgStretchGain": -3
+              },
+              "pedigree_db": {
+                "score": 81,
+                "babaWinPct": 14.4,
+                "babaTop3Pct": 35.8,
+                "babaRuns": 135,
+                "kisrakBabasiWinPct": 10.6,
+                "kisrakBabasiRuns": 452,
+                "pist": "kum"
               }
             },
             {
@@ -13827,6 +14830,15 @@
                 "score": 67,
                 "samples": 4,
                 "avgStretchGain": 2
+              },
+              "pedigree_db": {
+                "score": 75,
+                "babaWinPct": 10.1,
+                "babaTop3Pct": 35.7,
+                "babaRuns": 228,
+                "kisrakBabasiWinPct": 10.8,
+                "kisrakBabasiRuns": 27,
+                "pist": "kum"
               }
             },
             {
@@ -13961,6 +14973,15 @@
                 "score": 61,
                 "samples": 4,
                 "avgStretchGain": -1.5
+              },
+              "pedigree_db": {
+                "score": 84,
+                "babaWinPct": 14.4,
+                "babaTop3Pct": 35.8,
+                "babaRuns": 135,
+                "kisrakBabasiWinPct": 13.6,
+                "kisrakBabasiRuns": 622,
+                "pist": "kum"
               }
             }
           ]
@@ -14140,6 +15161,15 @@
                 "score": 98,
                 "samples": 4,
                 "avgStretchGain": 3
+              },
+              "pedigree_db": {
+                "score": 85,
+                "babaWinPct": 10.6,
+                "babaTop3Pct": 37.5,
+                "babaRuns": 453,
+                "kisrakBabasiWinPct": 19.8,
+                "kisrakBabasiRuns": 242,
+                "pist": "kum"
               }
             },
             {
@@ -14283,6 +15313,15 @@
                 "score": 98,
                 "samples": 4,
                 "avgStretchGain": 0
+              },
+              "pedigree_db": {
+                "score": 88,
+                "babaWinPct": 19.1,
+                "babaTop3Pct": 45.6,
+                "babaRuns": 31,
+                "kisrakBabasiWinPct": 9.3,
+                "kisrakBabasiRuns": 33,
+                "pist": "kum"
               }
             },
             {
@@ -14410,6 +15449,15 @@
                 "score": 94,
                 "samples": 4,
                 "avgStretchGain": -1.5
+              },
+              "pedigree_db": {
+                "score": 75,
+                "babaWinPct": 7.8,
+                "babaTop3Pct": 25.9,
+                "babaRuns": 29,
+                "kisrakBabasiWinPct": 16.8,
+                "kisrakBabasiRuns": 25,
+                "pist": "kum"
               }
             },
             {
@@ -14536,6 +15584,15 @@
                 "score": 92,
                 "samples": 4,
                 "avgStretchGain": -1
+              },
+              "pedigree_db": {
+                "score": 82,
+                "babaWinPct": 10,
+                "babaTop3Pct": 41.5,
+                "babaRuns": 40,
+                "kisrakBabasiWinPct": 17.1,
+                "kisrakBabasiRuns": 71,
+                "pist": "kum"
               }
             },
             {
@@ -14650,6 +15707,24 @@
                 "score": 48,
                 "samples": 4,
                 "avgStretchGain": 0
+              },
+              "pedigree_db": {
+                "score": 62,
+                "babaWinPct": 6.7,
+                "babaTop3Pct": 20,
+                "babaRuns": 6,
+                "kisrakBabasiWinPct": 6.7,
+                "kisrakBabasiRuns": 6,
+                "pist": "kum"
+              },
+              "taki_degisikligi": {
+                "added": [
+                  "DB",
+                  "GKR"
+                ],
+                "removed": [],
+                "delta": 2,
+                "badge": "🥽 İlk Kez DB"
               }
             }
           ]
@@ -14823,6 +15898,15 @@
                 "score": 97,
                 "samples": 4,
                 "avgStretchGain": 0
+              },
+              "pedigree_db": {
+                "score": 83,
+                "babaWinPct": 8.6,
+                "babaTop3Pct": 39.2,
+                "babaRuns": 130,
+                "kisrakBabasiWinPct": 20.6,
+                "kisrakBabasiRuns": 81,
+                "pist": "kum"
               }
             },
             {
@@ -14952,6 +16036,15 @@
                 "score": 97,
                 "samples": 4,
                 "avgStretchGain": 0.5
+              },
+              "pedigree_db": {
+                "score": 76,
+                "babaWinPct": 9.3,
+                "babaTop3Pct": 34.7,
+                "babaRuns": 33,
+                "kisrakBabasiWinPct": 12,
+                "kisrakBabasiRuns": 687,
+                "pist": "kum"
               }
             },
             {
@@ -15080,6 +16173,15 @@
                 "score": 51,
                 "samples": 4,
                 "avgStretchGain": 0.5
+              },
+              "pedigree_db": {
+                "score": 83,
+                "babaWinPct": 14.4,
+                "babaTop3Pct": 36.3,
+                "babaRuns": 31,
+                "kisrakBabasiWinPct": 12,
+                "kisrakBabasiRuns": 687,
+                "pist": "kum"
               }
             },
             {
@@ -15217,6 +16319,15 @@
                 "score": 98,
                 "samples": 4,
                 "avgStretchGain": 0
+              },
+              "pedigree_db": {
+                "score": 82,
+                "babaWinPct": 13.1,
+                "babaTop3Pct": 40.1,
+                "babaRuns": 294,
+                "kisrakBabasiWinPct": 13.1,
+                "kisrakBabasiRuns": 309,
+                "pist": "kum"
               }
             },
             {
@@ -15347,6 +16458,15 @@
                 "score": 98,
                 "samples": 4,
                 "avgStretchGain": 1.5
+              },
+              "pedigree_db": {
+                "score": 72,
+                "babaWinPct": 8.4,
+                "babaTop3Pct": 35.5,
+                "babaRuns": 122,
+                "kisrakBabasiWinPct": 7.8,
+                "kisrakBabasiRuns": 93,
+                "pist": "kum"
               }
             },
             {
@@ -15475,6 +16595,15 @@
                 "score": 98,
                 "samples": 4,
                 "avgStretchGain": 0.5
+              },
+              "pedigree_db": {
+                "score": 81,
+                "babaWinPct": 12,
+                "babaTop3Pct": 48.8,
+                "babaRuns": 106,
+                "kisrakBabasiWinPct": 9.7,
+                "kisrakBabasiRuns": 21,
+                "pist": "kum"
               }
             },
             {
@@ -15619,6 +16748,15 @@
                 "score": 98,
                 "samples": 4,
                 "avgStretchGain": 2.5
+              },
+              "pedigree_db": {
+                "score": 78,
+                "babaWinPct": 12.1,
+                "babaTop3Pct": 41.3,
+                "babaRuns": 205,
+                "kisrakBabasiWinPct": 10.4,
+                "kisrakBabasiRuns": 38,
+                "pist": "kum"
               }
             },
             {
@@ -15754,6 +16892,15 @@
                 "score": 98,
                 "samples": 4,
                 "avgStretchGain": 2.5
+              },
+              "pedigree_db": {
+                "score": 79,
+                "babaWinPct": 12.2,
+                "babaTop3Pct": 33,
+                "babaRuns": 202,
+                "kisrakBabasiWinPct": 11.3,
+                "kisrakBabasiRuns": 274,
+                "pist": "kum"
               }
             },
             {
@@ -15881,6 +17028,15 @@
                 "score": 93,
                 "samples": 4,
                 "avgStretchGain": 3.5
+              },
+              "pedigree_db": {
+                "score": 73,
+                "babaWinPct": 12.2,
+                "babaTop3Pct": 33,
+                "babaRuns": 202,
+                "kisrakBabasiWinPct": 10,
+                "kisrakBabasiRuns": 0,
+                "pist": "kum"
               }
             },
             {
@@ -16010,6 +17166,15 @@
                 "score": 89,
                 "samples": 4,
                 "avgStretchGain": 1.5
+              },
+              "pedigree_db": {
+                "score": 77,
+                "babaWinPct": 8.6,
+                "babaTop3Pct": 39.2,
+                "babaRuns": 130,
+                "kisrakBabasiWinPct": 12,
+                "kisrakBabasiRuns": 687,
+                "pist": "kum"
               }
             },
             {
@@ -16139,6 +17304,15 @@
                 "score": 37,
                 "samples": 4,
                 "avgStretchGain": 0
+              },
+              "pedigree_db": {
+                "score": 64,
+                "babaWinPct": 6.7,
+                "babaTop3Pct": 25.6,
+                "babaRuns": 6,
+                "kisrakBabasiWinPct": 6.7,
+                "kisrakBabasiRuns": 6,
+                "pist": "kum"
               }
             }
           ]

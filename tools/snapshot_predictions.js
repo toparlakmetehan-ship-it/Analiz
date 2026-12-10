@@ -46,6 +46,14 @@ function loadModel() {
   sandbox.window = sandbox;
   vm.createContext(sandbox);
   vm.runInContext(script, sandbox);
+  // v63: Self-learned agirliklari Node sandbox'a enjekte et (frontend ile %100 ayni skor!)
+  const lwPath = path.join(dataDir, 'learned_weights.json');
+  if (fs.existsSync(lwPath)) {
+    try {
+      const lwJson = JSON.parse(fs.readFileSync(lwPath, 'utf8'));
+      vm.runInContext(`learnedModelWeights = ${JSON.stringify(lwJson)};`, sandbox);
+    } catch (e) {}
+  }
   const swPath = path.join(rootDir, 'public', 'sw.js');
   const sw = fs.existsSync(swPath) ? fs.readFileSync(swPath, 'utf8') : '';
   const swVer = (sw.match(/v\d+[-\w]*\d{8}/) || ['bilinmiyor'])[0];

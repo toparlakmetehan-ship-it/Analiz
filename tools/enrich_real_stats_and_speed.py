@@ -19,6 +19,9 @@ from self_learn_weights import (
     score_galop_for_race,
     build_closing_sprint_index,
     score_closing_sprint,
+    build_pedigree_index,
+    score_pedigree_db,
+    detect_equipment_change,
     parse_date_key,
 )
 
@@ -123,7 +126,7 @@ def build_stats_from_db():
 
     # 3. At bazli tum gecmis kosular (tarih sirali: en yeni ilk)
     cur.execute("""
-        SELECT a.at_adi, g.pist_turu, g.pist_durumu, g.mesafe, g.derece_saniye, g.sira, g.jokey_ad, g.tarih, g.ikramiye
+        SELECT a.at_adi, g.pist_turu, g.pist_durumu, g.mesafe, g.derece_saniye, g.sira, g.jokey_ad, g.tarih, g.ikramiye, g.taki
         FROM gecmis_yarislar g
         JOIN atlar a ON a.id = g.at_id
         ORDER BY substr(g.tarih,7,4)||substr(g.tarih,4,2)||substr(g.tarih,1,2) DESC
@@ -132,11 +135,12 @@ def build_stats_from_db():
     horse_surf_speeds = defaultdict(lambda: defaultdict(list))  # hn -> pist -> list of ratings
     horse_purse_logs = defaultdict(list)
     horse_last_jockey = {}
+    horse_last_taki = {}
     horse_dist_hist = defaultdict(list)  # hn -> list of (mesafe, sira)
     wet_counts = {}
     wet_keywords = ('nemli', 'ıslak', 'islak', 'sulu', 'yumuşak', 'yumusak', 'ağır', 'agir')
 
-    for at_adi, pist_raw, pd, mesafe, sn, sira, j_ad, tarih, ikramiye in cur.fetchall():
+    for at_adi, pist_raw, pd, mesafe, sn, sira, j_ad, tarih, ikramiye, taki in cur.fetchall():
         hn = norm_name(at_adi)
         if not hn:
             continue
@@ -146,6 +150,10 @@ def build_stats_from_db():
             jn = norm_name(j_ad)
             if jn:
                 horse_last_jockey[hn] = jn
+
+        # Son kosudaki taki (taki degisikligi dedektoru icin)
+        if hn not in horse_last_taki:
+            horse_last_taki[hn] = taki or ''
 
         # Mesafe gecmisi
         if mesafe and sira is not None and sira > 0:
@@ -218,12 +226,14 @@ def build_stats_from_db():
 
     galop_by_horse, med_split, med_by_dist = build_galop_index(cur)
     closing_runs, med400, med800 = build_closing_sprint_index(cur)
+    sire_all, sire_pist, mare_all, mare_pist = build_pedigree_index(cur)
 
     conn.close()
     return (
         horse_speed, horse_peak_speed, horse_surf_speed_avg, horse_purse_score,
-        jockey_rates, trainer_rates, jt_rates, wet_stats, horse_last_jockey, horse_dist_hist,
-        galop_by_horse, med_split, med_by_dist, closing_runs, med400, med800
+        jockey_rates, trainer_rates, jt_rates, wet_stats, horse_last_jockey, horse_last_taki, horse_dist_hist,
+        galop_by_horse, med_split, med_by_dist, closing_runs, med400, med800,
+        sire_all, sire_pist, mare_all, mare_pist
     )
 
 
@@ -318,8 +328,9 @@ def deduplicate_horses_across_day(data):
 
 
 def enrich_file(path, horse_speed, horse_peak_speed, horse_surf_speed_avg, horse_purse_score,
-                jockey_rates, trainer_rates, jt_rates, wet_stats, horse_last_jockey, horse_dist_hist,
-                galop_by_horse, med_split, med_by_dist, closing_runs, med400, med800):
+                jockey_rates, trainer_rates, jt_rates, wet_stats, horse_last_jockey, horse_last_taki, horse_dist_hist,
+                galop_by_horse, med_split, med_by_dist, closing_runs, med400, med800,
+                sire_all, sire_pist, mare_all, mare_pist):
     if not os.path.exists(path):
         return 0, 0
     with open(path, 'r', encoding='utf-8') as f:
@@ -379,6 +390,19 @@ def enrich_file(path, horse_speed, horse_peak_speed, horse_surf_speed_avg, horse
                 _, c_meta = score_closing_sprint(hn, race_dk, closing_runs, med400, med800)
                 if c_meta:
                     at['closing_sprint'] = c_meta
+
+                # v63: Gercek DB Orijin (Baba & Kisrak Babasi pist bazli Bayesian skoru)
+                _, ped_meta = score_pedigree_db(at.get('baba'), at.get('kisrak_babasi'), race_pist, sire_all, sire_pist, mare_all, mare_pist)
+                if ped_meta and (ped_meta['babaRuns'] > 0 or ped_meta['kisrakBabasiRuns'] > 0):
+                    at['pedigree_db'] = ped_meta
+
+                # v63: Taki Degisikligi Dedektoru (Ilk Kez KG / DB / SKG vb.)
+                if hn in horse_last_taki:
+                    td = detect_equipment_change(at.get('takilar'), horse_last_taki[hn])
+                    if td and td.get('badge'):
+                        at['taki_degisikligi'] = td
+                    else:
+                        at.pop('taki_degisikligi', None)
 
                 # Jokey Terfisi (Jokey Upgrade) sinyali
                 if jn and hn in horse_last_jockey:
@@ -450,10 +474,11 @@ def enrich_file(path, horse_speed, horse_peak_speed, horse_surf_speed_avg, horse
 def main():
     (
         horse_speed, horse_peak_speed, horse_surf_speed_avg, horse_purse_score,
-        jockey_rates, trainer_rates, jt_rates, wet_stats, horse_last_jockey, horse_dist_hist,
-        galop_by_horse, med_split, med_by_dist, closing_runs, med400, med800
+        jockey_rates, trainer_rates, jt_rates, wet_stats, horse_last_jockey, horse_last_taki, horse_dist_hist,
+        galop_by_horse, med_split, med_by_dist, closing_runs, med400, med800,
+        sire_all, sire_pist, mare_all, mare_pist
     ) = build_stats_from_db()
-    print(f"DB Analizi (v61): {len(horse_speed)} at hiz, {len(jt_rates)} ekip, {len(galop_by_horse)} tam galop, {len(closing_runs)} kapanis sprint.")
+    print(f"DB Analizi (v63): {len(horse_speed)} at hiz, {len(jt_rates)} ekip, {len(galop_by_horse)} tam galop, {len(closing_runs)} kapanis, {len(sire_all)} baba orijin.")
     targets = [
         os.path.join(ROOT_DIR, 'public', 'data', 'bulten_bugun.json'),
         os.path.join(ROOT_DIR, 'public', 'data', 'bulten_yarin.json'),
@@ -463,8 +488,9 @@ def main():
     for t in targets:
         cnt, rem = enrich_file(
             t, horse_speed, horse_peak_speed, horse_surf_speed_avg, horse_purse_score,
-            jockey_rates, trainer_rates, jt_rates, wet_stats, horse_last_jockey, horse_dist_hist,
-            galop_by_horse, med_split, med_by_dist, closing_runs, med400, med800
+            jockey_rates, trainer_rates, jt_rates, wet_stats, horse_last_jockey, horse_last_taki, horse_dist_hist,
+            galop_by_horse, med_split, med_by_dist, closing_runs, med400, med800,
+            sire_all, sire_pist, mare_all, mare_pist
         )
         extra = f" ({rem} mukerrer kosu temizlendi)" if rem else ""
         print(f"  {os.path.basename(t)}: {cnt} at guncellendi{extra}.")
