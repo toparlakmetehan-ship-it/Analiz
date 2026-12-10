@@ -5615,9 +5615,37 @@ function optimizeCoupon() {
       if (rem.length > 0) lockLegs = [rem[0]];
     }
   } else {
-    // MULTI_COVER
-    strategyBadgeText = "💎 MEGA İKRAMİYE v55 (+EV SÜRPRİZ VE BOMBA KORUMASI)";
+    // MULTI_COVER: Gerçek Benter +EV (P_sport / P_market) Mega İkramiye Avcısı!
+    strategyBadgeText = "💎 MEGA İKRAMİYE v66: GERÇEK +EV DEĞER & BOMBA AVCISI";
     bankoLeg = null;
+    // Her ayaktaki atları P_hybrid * (P_sport / P_market)^0.50 ile yeniden sırala (ucuz favori yerine yüksek ikramiyeli +EV değerleri öne al!)
+    ratedLegs.forEach(l => {
+      const hs = l.horses || [];
+      if (hs.length < 3) return;
+      const sMax = Math.max(...hs.map(h => h.baseRoyalScore || h.royalScore || 60));
+      const sExps = hs.map(h => Math.exp(((h.baseRoyalScore || h.royalScore || 60) - sMax) / 7.5));
+      const sSum = sExps.reduce((a, b) => a + b, 0) || 1;
+      const mRaw = hs.map(h => {
+        const g = parseFloat(h.ganyan);
+        const a = parseFloat(h.agf_orani);
+        if (g > 1.0 && String(h.ganyan) !== '3.50') return 1.0 / g;
+        if (a > 0 && !(a === 10 && String(h.ganyan) === '3.50')) return a / 100.0;
+        return 0.08;
+      });
+      const mSum = mRaw.reduce((a, b) => a + b, 0) || 1;
+      const hMax = Math.max(...hs.map(h => h.royalScore || 60));
+      const hExps = hs.map(h => Math.exp(((h.royalScore || 60) - hMax) / 8.0));
+      const hSum = hExps.reduce((a, b) => a + b, 0) || 1;
+      hs.forEach((h, i) => {
+        const ps = sExps[i] / sSum;
+        const pm = Math.max(0.015, mRaw[i] / mSum);
+        const ph = hExps[i] / hSum;
+        const evRatio = Math.min(3.5, Math.max(0.35, ps / pm));
+        h._evRatio = evRatio;
+        h._evUtil = ph * Math.pow(evRatio, 0.50);
+      });
+      hs.sort((a, b) => (b._evUtil || 0) - (a._evUtil || 0));
+    });
   }
 
   // 2. Başlangıç atları (Banko varsa 1 at, diğerlerinde 2 at)
