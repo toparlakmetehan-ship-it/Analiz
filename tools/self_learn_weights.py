@@ -185,18 +185,27 @@ def score_galop_for_race(galop_rec, race_pist, race_sehir, race_date_str, med_sp
         den += w
     base_sc = (num / den) if den > 0 else 62.0
 
-    # Negatif split (son 400m'de hizlanma bonusu: orn. 800m=50.60, son 400m=24.60 -> ilk 400m 26.00 -> +hizlanma!)
+    # Kalite Kapisi (Quality Gate): Sadece medyanin uzerinde IYI galop yapan atlar pozitif pist/tazelik bonusu alir!
+    # Yavas/kotu galoba sirf ayni pistte veya taze diye bedava puan eklenmez.
+    if base_sc >= 74.0:
+        quality_mult = 1.0      # Keskin / cok iyi galop -> tam bonus
+    elif base_sc >= 68.0:
+        quality_mult = 0.5      # Ortalama ustu iyi galop -> yarim bonus
+    else:
+        quality_mult = 0.0      # Medyan alti / zayif galop -> SIFIR pozitif bonus!
+
+    # Negatif split (son 400m'de hizlanma bonusu — yalnizca genel galop iyi ise gecerli)
     kick_bonus = 0.0
-    if 800 in splits and 400 in splits and splits[800] > splits[400] + 15.0:
-        first_400 = splits[800] - splits[400]
-        diff = first_400 - splits[400]  # pozitif = son 400 daha hizli!
-        if diff >= 0.8:
-            kick_bonus = min(5.0, diff * 1.8)
-    elif 600 in splits and 400 in splits and splits[600] > splits[400] + 6.0:
-        # son 400 hizi vs ilk 200 hizi
-        first_200_pace = (splits[600] - splits[400]) * 2.0
-        if first_200_pace - splits[400] >= 0.6:
-            kick_bonus = 2.5
+    if quality_mult > 0:
+        if 800 in splits and 400 in splits and splits[800] > splits[400] + 15.0:
+            first_400 = splits[800] - splits[400]
+            diff = first_400 - splits[400]
+            if diff >= 0.8:
+                kick_bonus = min(5.0, diff * 1.8) * quality_mult
+        elif 600 in splits and 400 in splits and splits[600] > splits[400] + 6.0:
+            first_200_pace = (splits[600] - splits[400]) * 2.0
+            if first_200_pace - splits[400] >= 0.6:
+                kick_bonus = 2.5 * quality_mult
 
     # Pist Uyumu (Galop Pisti x Bugunku Kosu Pisti & Hipodrom)
     pist_bonus = 0.0
@@ -204,49 +213,66 @@ def score_galop_for_race(galop_rec, race_pist, race_sehir, race_date_str, med_sp
     rp = norm_pist(race_pist)
     if rp == 'kum':
         if gp == 'kaba_kum':
-            pist_bonus += 4.0
-            pist_match_label = 'Kaba Kum Uyumu (+4)'
+            if quality_mult > 0:
+                pist_bonus += 4.0 * quality_mult
+                pist_match_label = f'İyi Kaba Kum Galobu (+{4.0 * quality_mult:.1f})'
+            elif base_sc < 58.0:
+                pist_bonus -= 2.0
+                pist_match_label = 'Yavaş Kaba Kum Galobu (-2.0)'
+            else:
+                pist_match_label = 'Sıradan Kaba Kum Galobu (0)'
         elif gp == 'kum_ic':
-            pist_bonus += 2.0
-            pist_match_label = 'İç Kum Uyumu (+2)'
+            if quality_mult > 0:
+                pist_bonus += 2.0 * quality_mult
+                pist_match_label = f'İyi İç Kum Galobu (+{2.0 * quality_mult:.1f})'
+            else:
+                pist_match_label = 'Sıradan İç Kum Galobu (0)'
         elif gp == 'sentetik':
             pist_bonus -= 3.5
             pist_match_label = 'Sentetik->Kaba Kum Dikkat (-3.5)'
     elif rp == 'sentetik':
         if gp == 'sentetik':
-            pist_bonus += 4.0
-            pist_match_label = 'Sentetik Uyumu (+4)'
+            if quality_mult > 0:
+                pist_bonus += 4.0 * quality_mult
+                pist_match_label = f'İyi Sentetik Galobu (+{4.0 * quality_mult:.1f})'
+            elif base_sc < 58.0:
+                pist_bonus -= 2.0
+                pist_match_label = 'Yavaş Sentetik Galobu (-2.0)'
         elif gp == 'kaba_kum':
-            pist_bonus += 2.5
-            pist_match_label = 'Kaba Kum Gücü->Sentetik (+2.5)'
+            if quality_mult > 0:
+                pist_bonus += 2.5 * quality_mult
+                pist_match_label = f'Güçlü Kaba Kum->Sentetik (+{2.5 * quality_mult:.1f})'
     elif rp == 'cim':
         if gp == 'cim':
-            pist_bonus += 4.5
-            pist_match_label = 'Çim Galop Uyumu (+4.5)'
+            if quality_mult > 0:
+                pist_bonus += 4.5 * quality_mult
+                pist_match_label = f'İyi Çim Galobu (+{4.5 * quality_mult:.1f})'
         elif gp == 'kaba_kum':
-            pist_bonus += 1.5
-            pist_match_label = 'Kaba Kum Kondisyon (+1.5)'
+            if quality_mult > 0:
+                pist_bonus += 1.5 * quality_mult
+                pist_match_label = f'İyi Kaba Kum Kondisyon (+{1.5 * quality_mult:.1f})'
 
-    # Ayni hipodromda idman bonusu
-    if race_sehir and galop_rec['hip'] and galop_rec['hip'] == norm_name(race_sehir):
-        pist_bonus += 1.5
+    # Ayni hipodromda idman bonusu (sadece iyi galopta)
+    if quality_mult > 0 and race_sehir and galop_rec['hip'] and galop_rec['hip'] == norm_name(race_sehir):
+        pist_bonus += 1.5 * quality_mult
 
-    # Idman tazeligi (2-6 gun once = zirve keskinlik)
+    # Idman tazeligi (2-6 gun once = sadece iyi galopta bonus; >15 gun bayat idman ceza)
     fresh_bonus = 0.0
     d_race = parse_date_obj(race_date_str)
     d_idman = parse_date_obj(galop_rec['idman_tarihi'])
     days_ago = None
     if d_race and d_idman:
         days_ago = (d_race - d_idman).days
-        if 2 <= days_ago <= 6:
-            fresh_bonus = 2.5
-        elif 7 <= days_ago <= 10:
-            fresh_bonus = 1.0
-        elif days_ago > 15:
+        if quality_mult > 0:
+            if 2 <= days_ago <= 6:
+                fresh_bonus = 2.5 * quality_mult
+            elif 7 <= days_ago <= 10:
+                fresh_bonus = 1.0 * quality_mult
+        if days_ago > 15:
             fresh_bonus = -2.0
 
-    # Coklu derece derinligi (800m+1000m+1200m uzun galop yapmis at kondisyonludur)
-    depth_bonus = 1.5 if any(d >= 800 for d in splits) else 0.0
+    # Coklu derece derinligi (800m+ uzun ve IYI galop yapmis at kondisyonludur)
+    depth_bonus = (1.5 * quality_mult) if (quality_mult > 0 and any(d >= 800 for d in splits)) else 0.0
 
     final_sc = max(35.0, min(99.0, base_sc + kick_bonus + pist_bonus + fresh_bonus + depth_bonus))
     meta = {
