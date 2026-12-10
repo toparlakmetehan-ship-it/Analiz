@@ -3493,6 +3493,8 @@ function calculateMudTrackDelta(horse, kosu, condition = currentTrackCondition) 
   }
 
   // 4. CANLI OTOMATİK ZEMİN & HAVA UYARLAMASI (CANLI MODU)
+  const wetDirtSires = ['BODEMEISTER', 'DAREDEVIL', 'MENDIP', 'LION HEART', 'CORINTHIAN', 'KAIZBERT', 'TÜMÖZ BEY', 'ÖZHABER', 'VICTORY GALLOP', 'PAPA CLEM', 'KANEKO'];
+  const turfLovers = ['NATIVE KHAN', 'LUXOR', 'TOROK'];
   const pistType = (kosu?.pist || '').toLowerCase();
   const trackChanged = kosu?.pist_degisti || (kosu?.aciklama && (kosu.aciklama.toLowerCase().includes('kuma alındı') || kosu.aciklama.toLowerCase().includes('pist değişti')));
   
