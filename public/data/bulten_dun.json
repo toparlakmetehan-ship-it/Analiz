@@ -146,7 +146,8 @@
               },
               "jokey_kazanma_orani": 7.4,
               "jokey_tabela_orani": 30.9,
-              "antrenor_kazanma_orani": 4
+              "antrenor_kazanma_orani": 4,
+              "antrenor_tabela_orani": 26.6
             },
             {
               "no": 2,
@@ -227,7 +228,8 @@
               },
               "jokey_kazanma_orani": 6.8,
               "jokey_tabela_orani": 25.8,
-              "antrenor_kazanma_orani": 10.4
+              "antrenor_kazanma_orani": 10.4,
+              "antrenor_tabela_orani": 37.6
             },
             {
               "no": 3,
@@ -308,7 +310,8 @@
               },
               "jokey_kazanma_orani": 22.1,
               "jokey_tabela_orani": 47.9,
-              "antrenor_kazanma_orani": 14.3
+              "antrenor_kazanma_orani": 14.3,
+              "antrenor_tabela_orani": 32.7
             },
             {
               "no": 4,
@@ -397,7 +400,8 @@
                 "top3": 0,
                 "isMudMonster": false,
                 "isMudHater": false
-              }
+              },
+              "antrenor_tabela_orani": 30.5
             },
             {
               "no": 5,
@@ -475,7 +479,8 @@
               },
               "jokey_kazanma_orani": 8.3,
               "jokey_tabela_orani": 36.1,
-              "antrenor_kazanma_orani": 12.4
+              "antrenor_kazanma_orani": 12.4,
+              "antrenor_tabela_orani": 44.6
             },
             {
               "no": 6,
@@ -565,7 +570,8 @@
                 "top3": 1,
                 "isMudMonster": false,
                 "isMudHater": false
-              }
+              },
+              "antrenor_tabela_orani": 27
             },
             {
               "no": 7,
@@ -655,7 +661,8 @@
                 "top3": 0,
                 "isMudMonster": false,
                 "isMudHater": false
-              }
+              },
+              "antrenor_tabela_orani": 27
             },
             {
               "no": 8,
@@ -735,7 +742,8 @@
               },
               "jokey_kazanma_orani": 11,
               "jokey_tabela_orani": 34.8,
-              "antrenor_kazanma_orani": 19.8
+              "antrenor_kazanma_orani": 19.8,
+              "antrenor_tabela_orani": 40.6
             },
             {
               "no": 9,
@@ -816,7 +824,8 @@
               },
               "jokey_kazanma_orani": 22.1,
               "jokey_tabela_orani": 56.4,
-              "antrenor_kazanma_orani": 10
+              "antrenor_kazanma_orani": 10,
+              "antrenor_tabela_orani": 36.7
             },
             {
               "no": 10,
@@ -898,7 +907,8 @@
               },
               "jokey_kazanma_orani": 9.4,
               "jokey_tabela_orani": 28.2,
-              "antrenor_kazanma_orani": 10.6
+              "antrenor_kazanma_orani": 10.6,
+              "antrenor_tabela_orani": 34.2
             }
           ]
         },
@@ -1015,7 +1025,8 @@
               },
               "jokey_kazanma_orani": 19.2,
               "jokey_tabela_orani": 48.1,
-              "antrenor_kazanma_orani": 10
+              "antrenor_kazanma_orani": 10,
+              "antrenor_tabela_orani": 34.8
             },
             {
               "no": 2,
@@ -1095,7 +1106,8 @@
               },
               "jokey_kazanma_orani": 22.1,
               "jokey_tabela_orani": 56.4,
-              "antrenor_kazanma_orani": 5
+              "antrenor_kazanma_orani": 5,
+              "antrenor_tabela_orani": 25
             },
             {
               "no": 3,
@@ -1185,6 +1197,24 @@
                 "top3": 1,
                 "isMudMonster": true,
                 "isMudHater": false
+              },
+              "antrenor_tabela_orani": 30.7,
+              "jokey_upgrade": {
+                "delta": -10.7,
+                "isUpgrade": false,
+                "isDowngrade": true,
+                "curWinPct": 11.4,
+                "prevWinPct": 22.1,
+                "prevJokey": "I.AKYAVUZ"
+              },
+              "mesafe_bandi_stats": {
+                "mesafe": 1200,
+                "runs": 10,
+                "wins": 1,
+                "top3": 4,
+                "score": 69,
+                "isMesafeUzman": true,
+                "isMesafeZayif": false
               }
             },
             {
@@ -1267,7 +1297,8 @@
               },
               "jokey_kazanma_orani": 9.4,
               "jokey_tabela_orani": 32.2,
-              "antrenor_kazanma_orani": 6.6
+              "antrenor_kazanma_orani": 6.6,
+              "antrenor_tabela_orani": 30.5
             },
             {
               "no": 5,
@@ -1362,6 +1393,16 @@
                 "top3": 3,
                 "isMudMonster": true,
                 "isMudHater": false
+              },
+              "antrenor_tabela_orani": 44.6,
+              "mesafe_bandi_stats": {
+                "mesafe": 1200,
+                "runs": 6,
+                "wins": 2,
+                "top3": 4,
+                "score": 87,
+                "isMesafeUzman": true,
+                "isMesafeZayif": false
               }
             },
             {
@@ -1453,6 +1494,16 @@
                 "top3": 2,
                 "isMudMonster": true,
                 "isMudHater": false
+              },
+              "antrenor_tabela_orani": 44.6,
+              "mesafe_bandi_stats": {
+                "mesafe": 1200,
+                "runs": 2,
+                "wins": 1,
+                "top3": 2,
+                "score": 86,
+                "isMesafeUzman": true,
+                "isMesafeZayif": false
               }
             },
             {
@@ -1533,7 +1584,8 @@
               },
               "jokey_kazanma_orani": 14.5,
               "jokey_tabela_orani": 41.1,
-              "antrenor_kazanma_orani": 5.6
+              "antrenor_kazanma_orani": 5.6,
+              "antrenor_tabela_orani": 27
             }
           ]
         },
@@ -1653,7 +1705,8 @@
                 "top3": 1,
                 "isMudMonster": true,
                 "isMudHater": false
-              }
+              },
+              "antrenor_tabela_orani": 34.8
             },
             {
               "no": 2,
@@ -1734,7 +1787,8 @@
               },
               "jokey_kazanma_orani": 19.2,
               "jokey_tabela_orani": 48.1,
-              "antrenor_kazanma_orani": 10.4
+              "antrenor_kazanma_orani": 10.4,
+              "antrenor_tabela_orani": 37.6
             },
             {
               "no": 3,
@@ -1815,7 +1869,8 @@
               },
               "jokey_kazanma_orani": 9.4,
               "jokey_tabela_orani": 32.2,
-              "antrenor_kazanma_orani": 5.6
+              "antrenor_kazanma_orani": 5.6,
+              "antrenor_tabela_orani": 27
             },
             {
               "no": 4,
@@ -1902,7 +1957,8 @@
               },
               "jokey_kazanma_orani": 9.4,
               "jokey_tabela_orani": 35.4,
-              "antrenor_kazanma_orani": 12.4
+              "antrenor_kazanma_orani": 12.4,
+              "antrenor_tabela_orani": 44.6
             },
             {
               "no": 5,
@@ -1980,7 +2036,8 @@
               },
               "jokey_kazanma_orani": 22.1,
               "jokey_tabela_orani": 47.9,
-              "antrenor_kazanma_orani": 11.2
+              "antrenor_kazanma_orani": 11.2,
+              "antrenor_tabela_orani": 33.6
             },
             {
               "no": 6,
@@ -2060,7 +2117,8 @@
               },
               "jokey_kazanma_orani": 9.7,
               "jokey_tabela_orani": 39.9,
-              "antrenor_kazanma_orani": 19.8
+              "antrenor_kazanma_orani": 19.8,
+              "antrenor_tabela_orani": 40.6
             },
             {
               "no": 7,
@@ -2138,7 +2196,8 @@
               },
               "jokey_kazanma_orani": 7.4,
               "jokey_tabela_orani": 30.9,
-              "antrenor_kazanma_orani": 10
+              "antrenor_kazanma_orani": 10,
+              "antrenor_tabela_orani": 34.8
             },
             {
               "no": 8,
@@ -2226,7 +2285,8 @@
               },
               "jokey_kazanma_orani": 9.9,
               "jokey_tabela_orani": 37.8,
-              "antrenor_kazanma_orani": 8.8
+              "antrenor_kazanma_orani": 8.8,
+              "antrenor_tabela_orani": 30.7
             },
             {
               "no": 9,
@@ -2321,7 +2381,8 @@
                 "top3": 0,
                 "isMudMonster": false,
                 "isMudHater": false
-              }
+              },
+              "antrenor_tabela_orani": 30.5
             },
             {
               "no": 10,
@@ -2402,7 +2463,8 @@
               },
               "jokey_kazanma_orani": 14.5,
               "jokey_tabela_orani": 41.1,
-              "antrenor_kazanma_orani": 10.2
+              "antrenor_kazanma_orani": 10.2,
+              "antrenor_tabela_orani": 37.5
             }
           ]
         },
@@ -2526,7 +2588,8 @@
                 "top3": 0,
                 "isMudMonster": false,
                 "isMudHater": true
-              }
+              },
+              "antrenor_tabela_orani": 27
             },
             {
               "no": 2,
@@ -2614,7 +2677,8 @@
               },
               "jokey_kazanma_orani": 14.5,
               "jokey_tabela_orani": 41.1,
-              "antrenor_kazanma_orani": 5.6
+              "antrenor_kazanma_orani": 5.6,
+              "antrenor_tabela_orani": 27
             },
             {
               "no": 3,
@@ -2709,7 +2773,8 @@
                 "top3": 2,
                 "isMudMonster": false,
                 "isMudHater": false
-              }
+              },
+              "antrenor_tabela_orani": 34.2
             },
             {
               "no": 4,
@@ -2798,6 +2863,16 @@
                 "top3": 1,
                 "isMudMonster": false,
                 "isMudHater": false
+              },
+              "antrenor_tabela_orani": 33.8,
+              "mesafe_bandi_stats": {
+                "mesafe": 1500,
+                "runs": 19,
+                "wins": 1,
+                "top3": 8,
+                "score": 69,
+                "isMesafeUzman": true,
+                "isMesafeZayif": false
               }
             },
             {
@@ -2879,7 +2954,8 @@
               },
               "jokey_kazanma_orani": 6.8,
               "jokey_tabela_orani": 25.8,
-              "antrenor_kazanma_orani": 10.4
+              "antrenor_kazanma_orani": 10.4,
+              "antrenor_tabela_orani": 37.6
             },
             {
               "no": 6,
@@ -2960,7 +3036,8 @@
               },
               "jokey_kazanma_orani": 22.1,
               "jokey_tabela_orani": 47.9,
-              "antrenor_kazanma_orani": 11.2
+              "antrenor_kazanma_orani": 11.2,
+              "antrenor_tabela_orani": 33.6
             },
             {
               "no": 7,
@@ -3050,7 +3127,8 @@
                 "top3": 0,
                 "isMudMonster": false,
                 "isMudHater": true
-              }
+              },
+              "antrenor_tabela_orani": 31.3
             },
             {
               "no": 8,
@@ -3140,6 +3218,16 @@
                 "top3": 2,
                 "isMudMonster": false,
                 "isMudHater": false
+              },
+              "antrenor_tabela_orani": 21.2,
+              "mesafe_bandi_stats": {
+                "mesafe": 1500,
+                "runs": 14,
+                "wins": 0,
+                "top3": 5,
+                "score": 62,
+                "isMesafeUzman": false,
+                "isMesafeZayif": false
               }
             },
             {
@@ -3230,7 +3318,8 @@
                 "top3": 1,
                 "isMudMonster": false,
                 "isMudHater": false
-              }
+              },
+              "antrenor_tabela_orani": 33.6
             },
             {
               "no": 10,
@@ -3319,6 +3408,24 @@
                 "top3": 2,
                 "isMudMonster": true,
                 "isMudHater": false
+              },
+              "antrenor_tabela_orani": 37.6,
+              "jokey_upgrade": {
+                "delta": -5.1,
+                "isUpgrade": false,
+                "isDowngrade": true,
+                "curWinPct": 9.4,
+                "prevWinPct": 14.5,
+                "prevJokey": "N.ALTIN"
+              },
+              "mesafe_bandi_stats": {
+                "mesafe": 1500,
+                "runs": 14,
+                "wins": 1,
+                "top3": 3,
+                "score": 58,
+                "isMesafeUzman": true,
+                "isMesafeZayif": false
               }
             },
             {
@@ -3409,7 +3516,8 @@
                 "top3": 2,
                 "isMudMonster": true,
                 "isMudHater": false
-              }
+              },
+              "antrenor_tabela_orani": 37.6
             },
             {
               "no": 12,
@@ -3496,7 +3604,8 @@
               },
               "jokey_kazanma_orani": 19.2,
               "jokey_tabela_orani": 48.1,
-              "antrenor_kazanma_orani": 11.2
+              "antrenor_kazanma_orani": 11.2,
+              "antrenor_tabela_orani": 33.6
             }
           ]
         },
@@ -3619,7 +3728,8 @@
               },
               "jokey_kazanma_orani": 9.1,
               "jokey_tabela_orani": 33.1,
-              "antrenor_kazanma_orani": 9.7
+              "antrenor_kazanma_orani": 9.7,
+              "antrenor_tabela_orani": 26.4
             },
             {
               "no": 2,
@@ -3700,7 +3810,8 @@
               },
               "jokey_kazanma_orani": 22.1,
               "jokey_tabela_orani": 47.9,
-              "antrenor_kazanma_orani": 12.4
+              "antrenor_kazanma_orani": 12.4,
+              "antrenor_tabela_orani": 44.6
             },
             {
               "no": 3,
@@ -3790,6 +3901,16 @@
                 "top3": 2,
                 "isMudMonster": false,
                 "isMudHater": false
+              },
+              "antrenor_tabela_orani": 39.5,
+              "mesafe_bandi_stats": {
+                "mesafe": 2000,
+                "runs": 34,
+                "wins": 1,
+                "top3": 11,
+                "score": 62,
+                "isMesafeUzman": true,
+                "isMesafeZayif": false
               }
             },
             {
@@ -3879,7 +4000,8 @@
                 "top3": 2,
                 "isMudMonster": false,
                 "isMudHater": false
-              }
+              },
+              "antrenor_tabela_orani": 27
             },
             {
               "no": 5,
@@ -3961,7 +4083,8 @@
               },
               "jokey_kazanma_orani": 9.9,
               "jokey_tabela_orani": 37.8,
-              "antrenor_kazanma_orani": 12.4
+              "antrenor_kazanma_orani": 12.4,
+              "antrenor_tabela_orani": 44.6
             },
             {
               "no": 6,
@@ -4042,7 +4165,8 @@
               },
               "jokey_kazanma_orani": 11.4,
               "jokey_tabela_orani": 32.7,
-              "antrenor_kazanma_orani": 5.6
+              "antrenor_kazanma_orani": 5.6,
+              "antrenor_tabela_orani": 27
             },
             {
               "no": 7,
@@ -4132,7 +4256,8 @@
                 "top3": 1,
                 "isMudMonster": false,
                 "isMudHater": false
-              }
+              },
+              "antrenor_tabela_orani": 21.2
             },
             {
               "no": 8,
@@ -4221,6 +4346,16 @@
                 "top3": 1,
                 "isMudMonster": false,
                 "isMudHater": false
+              },
+              "antrenor_tabela_orani": 37.6,
+              "mesafe_bandi_stats": {
+                "mesafe": 2000,
+                "runs": 13,
+                "wins": 3,
+                "top3": 7,
+                "score": 83,
+                "isMesafeUzman": true,
+                "isMesafeZayif": false
               }
             },
             {
@@ -4302,7 +4437,8 @@
               },
               "jokey_kazanma_orani": 9.4,
               "jokey_tabela_orani": 35.4,
-              "antrenor_kazanma_orani": 8.8
+              "antrenor_kazanma_orani": 8.8,
+              "antrenor_tabela_orani": 27.4
             },
             {
               "no": 10,
@@ -4398,7 +4534,8 @@
                 "top3": 0,
                 "isMudMonster": false,
                 "isMudHater": false
-              }
+              },
+              "antrenor_tabela_orani": 34.9
             },
             {
               "no": 11,
@@ -4478,9 +4615,9 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "jokey_kazanma_orani": 8.9,
-              "jokey_tabela_orani": 31.5,
-              "antrenor_kazanma_orani": 7.9,
+              "jokey_kazanma_orani": 9.4,
+              "jokey_tabela_orani": 32.2,
+              "antrenor_kazanma_orani": 5,
               "speed_rating": 68,
               "wetTrack": {
                 "runs": 7,
@@ -4488,7 +4625,8 @@
                 "top3": 3,
                 "isMudMonster": false,
                 "isMudHater": false
-              }
+              },
+              "antrenor_tabela_orani": 25
             },
             {
               "no": 12,
@@ -4570,7 +4708,8 @@
               },
               "jokey_kazanma_orani": 9.4,
               "jokey_tabela_orani": 28.2,
-              "antrenor_kazanma_orani": 10.6
+              "antrenor_kazanma_orani": 10.6,
+              "antrenor_tabela_orani": 34.2
             },
             {
               "no": 13,
@@ -4650,7 +4789,8 @@
               },
               "jokey_kazanma_orani": 3.6,
               "jokey_tabela_orani": 29.8,
-              "antrenor_kazanma_orani": 10
+              "antrenor_kazanma_orani": 10,
+              "antrenor_tabela_orani": 36.7
             }
           ]
         },
@@ -4773,7 +4913,8 @@
               },
               "jokey_kazanma_orani": 11.4,
               "jokey_tabela_orani": 32.7,
-              "antrenor_kazanma_orani": 14.3
+              "antrenor_kazanma_orani": 14.3,
+              "antrenor_tabela_orani": 32.7
             },
             {
               "no": 2,
@@ -4855,7 +4996,8 @@
               },
               "jokey_kazanma_orani": 14.5,
               "jokey_tabela_orani": 41.1,
-              "antrenor_kazanma_orani": 11.2
+              "antrenor_kazanma_orani": 11.2,
+              "antrenor_tabela_orani": 33.6
             },
             {
               "no": 3,
@@ -4936,7 +5078,8 @@
               },
               "jokey_kazanma_orani": 8.2,
               "jokey_tabela_orani": 29.4,
-              "antrenor_kazanma_orani": 9
+              "antrenor_kazanma_orani": 9,
+              "antrenor_tabela_orani": 31.7
             },
             {
               "no": 4,
@@ -5017,7 +5160,8 @@
               },
               "jokey_kazanma_orani": 9.9,
               "jokey_tabela_orani": 37.8,
-              "antrenor_kazanma_orani": 5
+              "antrenor_kazanma_orani": 5,
+              "antrenor_tabela_orani": 25
             },
             {
               "no": 5,
@@ -5099,7 +5243,8 @@
               },
               "jokey_kazanma_orani": 9.1,
               "jokey_tabela_orani": 33.1,
-              "antrenor_kazanma_orani": 9.7
+              "antrenor_kazanma_orani": 9.7,
+              "antrenor_tabela_orani": 26.4
             },
             {
               "no": 6,
@@ -5181,7 +5326,8 @@
               },
               "jokey_kazanma_orani": 11,
               "jokey_tabela_orani": 34.8,
-              "antrenor_kazanma_orani": 10.4
+              "antrenor_kazanma_orani": 10.4,
+              "antrenor_tabela_orani": 37.6
             },
             {
               "no": 7,
@@ -5262,7 +5408,8 @@
               },
               "jokey_kazanma_orani": 19.2,
               "jokey_tabela_orani": 48.1,
-              "antrenor_kazanma_orani": 14.3
+              "antrenor_kazanma_orani": 14.3,
+              "antrenor_tabela_orani": 32.7
             },
             {
               "no": 8,
@@ -5344,7 +5491,8 @@
               },
               "jokey_kazanma_orani": 22.1,
               "jokey_tabela_orani": 56.4,
-              "antrenor_kazanma_orani": 12.4
+              "antrenor_kazanma_orani": 12.4,
+              "antrenor_tabela_orani": 44.6
             },
             {
               "no": 9,
@@ -5425,7 +5573,8 @@
               },
               "jokey_kazanma_orani": 9.4,
               "jokey_tabela_orani": 28.2,
-              "antrenor_kazanma_orani": 10.6
+              "antrenor_kazanma_orani": 10.6,
+              "antrenor_tabela_orani": 34.2
             }
           ]
         },
@@ -5543,7 +5692,8 @@
               },
               "jokey_kazanma_orani": 11,
               "jokey_tabela_orani": 34.8,
-              "antrenor_kazanma_orani": 5.6
+              "antrenor_kazanma_orani": 5.6,
+              "antrenor_tabela_orani": 27
             },
             {
               "no": 2,
@@ -5626,7 +5776,8 @@
               },
               "jokey_kazanma_orani": 19.2,
               "jokey_tabela_orani": 48.1,
-              "antrenor_kazanma_orani": 9
+              "antrenor_kazanma_orani": 9,
+              "antrenor_tabela_orani": 31.7
             },
             {
               "no": 3,
@@ -5707,7 +5858,8 @@
               },
               "jokey_kazanma_orani": 10.7,
               "jokey_tabela_orani": 33.2,
-              "antrenor_kazanma_orani": 10.4
+              "antrenor_kazanma_orani": 10.4,
+              "antrenor_tabela_orani": 37.6
             },
             {
               "no": 4,
@@ -5790,7 +5942,8 @@
               },
               "jokey_kazanma_orani": 9.4,
               "jokey_tabela_orani": 35.4,
-              "antrenor_kazanma_orani": 8.8
+              "antrenor_kazanma_orani": 8.8,
+              "antrenor_tabela_orani": 27.4
             },
             {
               "no": 5,
@@ -5880,6 +6033,24 @@
                 "top3": 1,
                 "isMudMonster": false,
                 "isMudHater": false
+              },
+              "antrenor_tabela_orani": 37.6,
+              "jokey_upgrade": {
+                "delta": 12,
+                "isUpgrade": true,
+                "isDowngrade": false,
+                "curWinPct": 22.1,
+                "prevWinPct": 10.1,
+                "prevJokey": "M.SAKIR"
+              },
+              "mesafe_bandi_stats": {
+                "mesafe": 1200,
+                "runs": 11,
+                "wins": 3,
+                "top3": 4,
+                "score": 75,
+                "isMesafeUzman": true,
+                "isMesafeZayif": false
               }
             },
             {
@@ -5970,7 +6141,8 @@
                 "top3": 3,
                 "isMudMonster": false,
                 "isMudHater": false
-              }
+              },
+              "antrenor_tabela_orani": 37
             },
             {
               "no": 7,
@@ -6059,6 +6231,16 @@
                 "top3": 2,
                 "isMudMonster": true,
                 "isMudHater": false
+              },
+              "antrenor_tabela_orani": 44.6,
+              "mesafe_bandi_stats": {
+                "mesafe": 1200,
+                "runs": 18,
+                "wins": 3,
+                "top3": 6,
+                "score": 69,
+                "isMesafeUzman": true,
+                "isMesafeZayif": false
               }
             },
             {
@@ -6155,7 +6337,8 @@
                 "top3": 0,
                 "isMudMonster": false,
                 "isMudHater": false
-              }
+              },
+              "antrenor_tabela_orani": 26.4
             },
             {
               "no": 9,
@@ -6237,7 +6420,8 @@
               },
               "jokey_kazanma_orani": 11.4,
               "jokey_tabela_orani": 32.7,
-              "antrenor_kazanma_orani": 14.3
+              "antrenor_kazanma_orani": 14.3,
+              "antrenor_tabela_orani": 32.7
             },
             {
               "no": 10,
@@ -6331,6 +6515,16 @@
                 "top3": 0,
                 "isMudMonster": false,
                 "isMudHater": false
+              },
+              "antrenor_tabela_orani": 27,
+              "mesafe_bandi_stats": {
+                "mesafe": 1200,
+                "runs": 13,
+                "wins": 1,
+                "top3": 6,
+                "score": 72,
+                "isMesafeUzman": true,
+                "isMesafeZayif": false
               }
             }
           ]
@@ -6440,7 +6634,8 @@
               },
               "jokey_kazanma_orani": 7.4,
               "jokey_tabela_orani": 30.9,
-              "antrenor_kazanma_orani": 8.8
+              "antrenor_kazanma_orani": 8.8,
+              "antrenor_tabela_orani": 27.4
             },
             {
               "no": 2,
@@ -6522,7 +6717,8 @@
               },
               "jokey_kazanma_orani": 9.4,
               "jokey_tabela_orani": 28.2,
-              "antrenor_kazanma_orani": 12.4
+              "antrenor_kazanma_orani": 12.4,
+              "antrenor_tabela_orani": 44.6
             },
             {
               "no": 3,
@@ -6611,7 +6807,8 @@
                 "top3": 1,
                 "isMudMonster": false,
                 "isMudHater": false
-              }
+              },
+              "antrenor_tabela_orani": 37.6
             },
             {
               "no": 4,
@@ -6693,7 +6890,8 @@
               },
               "jokey_kazanma_orani": 22.1,
               "jokey_tabela_orani": 47.9,
-              "antrenor_kazanma_orani": 8.8
+              "antrenor_kazanma_orani": 8.8,
+              "antrenor_tabela_orani": 27.4
             },
             {
               "no": 5,
@@ -6777,7 +6975,8 @@
               },
               "jokey_kazanma_orani": 7.9,
               "jokey_tabela_orani": 28.5,
-              "antrenor_kazanma_orani": 13.5
+              "antrenor_kazanma_orani": 13.5,
+              "antrenor_tabela_orani": 35.9
             },
             {
               "no": 6,
@@ -6867,7 +7066,8 @@
                 "top3": 0,
                 "isMudMonster": false,
                 "isMudHater": true
-              }
+              },
+              "antrenor_tabela_orani": 27
             },
             {
               "no": 7,
@@ -6949,7 +7149,8 @@
               },
               "jokey_kazanma_orani": 9.1,
               "jokey_tabela_orani": 33.1,
-              "antrenor_kazanma_orani": 10.6
+              "antrenor_kazanma_orani": 10.6,
+              "antrenor_tabela_orani": 34.2
             },
             {
               "no": 8,
@@ -7037,7 +7238,8 @@
                 "top3": 1,
                 "isMudMonster": false,
                 "isMudHater": false
-              }
+              },
+              "antrenor_tabela_orani": 32.7
             },
             {
               "no": 9,
@@ -7126,7 +7328,8 @@
                 "top3": 0,
                 "isMudMonster": false,
                 "isMudHater": false
-              }
+              },
+              "antrenor_tabela_orani": 27
             },
             {
               "no": 10,
@@ -7208,7 +7411,8 @@
               },
               "jokey_kazanma_orani": 19.2,
               "jokey_tabela_orani": 48.1,
-              "antrenor_kazanma_orani": 10
+              "antrenor_kazanma_orani": 10,
+              "antrenor_tabela_orani": 34.8
             },
             {
               "no": 11,
@@ -7289,7 +7493,8 @@
               },
               "jokey_kazanma_orani": 9.4,
               "jokey_tabela_orani": 35.4,
-              "antrenor_kazanma_orani": 12.4
+              "antrenor_kazanma_orani": 12.4,
+              "antrenor_tabela_orani": 44.6
             }
           ]
         },
@@ -7410,7 +7615,8 @@
                 "top3": 3,
                 "isMudMonster": true,
                 "isMudHater": false
-              }
+              },
+              "antrenor_tabela_orani": 30.5
             },
             {
               "no": 2,
@@ -7498,7 +7704,8 @@
                 "top3": 3,
                 "isMudMonster": true,
                 "isMudHater": false
-              }
+              },
+              "antrenor_tabela_orani": 29.1
             },
             {
               "no": 3,
@@ -7579,7 +7786,8 @@
               },
               "jokey_kazanma_orani": 8.2,
               "jokey_tabela_orani": 29.4,
-              "antrenor_kazanma_orani": 5.6
+              "antrenor_kazanma_orani": 5.6,
+              "antrenor_tabela_orani": 27
             },
             {
               "no": 4,
@@ -7661,7 +7869,8 @@
               },
               "jokey_kazanma_orani": 11,
               "jokey_tabela_orani": 34.8,
-              "antrenor_kazanma_orani": 14.3
+              "antrenor_kazanma_orani": 14.3,
+              "antrenor_tabela_orani": 32.7
             },
             {
               "no": 5,
@@ -7746,9 +7955,10 @@
                 "text": "Anne Kardeşleri: SEYRAN ABLA (1 Galibiyet / 10 Koşu)",
                 "badge": "⭐ Tabela Gören Kardeşler (Anne Kardeşleri: SEYRAN ABLA (1 Galibiyet / 10 Koşu))"
               },
-              "jokey_kazanma_orani": 8.9,
-              "jokey_tabela_orani": 31.5,
-              "antrenor_kazanma_orani": 7.9
+              "jokey_kazanma_orani": 9.4,
+              "jokey_tabela_orani": 32.2,
+              "antrenor_kazanma_orani": 5,
+              "antrenor_tabela_orani": 25
             },
             {
               "no": 6,
@@ -7829,7 +8039,8 @@
               },
               "jokey_kazanma_orani": 9.7,
               "jokey_tabela_orani": 39.9,
-              "antrenor_kazanma_orani": 6.2
+              "antrenor_kazanma_orani": 6.2,
+              "antrenor_tabela_orani": 31.2
             },
             {
               "no": 7,
@@ -7918,7 +8129,8 @@
                 "top3": 0,
                 "isMudMonster": false,
                 "isMudHater": true
-              }
+              },
+              "antrenor_tabela_orani": 30.7
             },
             {
               "no": 8,
@@ -8008,7 +8220,8 @@
                 "top3": 2,
                 "isMudMonster": false,
                 "isMudHater": false
-              }
+              },
+              "antrenor_tabela_orani": 34.2
             },
             {
               "no": 9,
@@ -8098,7 +8311,8 @@
                 "top3": 7,
                 "isMudMonster": true,
                 "isMudHater": false
-              }
+              },
+              "antrenor_tabela_orani": 27
             },
             {
               "no": 10,
@@ -8194,6 +8408,16 @@
                 "top3": 1,
                 "isMudMonster": false,
                 "isMudHater": false
+              },
+              "antrenor_tabela_orani": 21.6,
+              "mesafe_bandi_stats": {
+                "mesafe": 1200,
+                "runs": 18,
+                "wins": 5,
+                "top3": 10,
+                "score": 88,
+                "isMesafeUzman": true,
+                "isMesafeZayif": false
               }
             },
             {
@@ -8281,7 +8505,8 @@
               },
               "jokey_kazanma_orani": 9.4,
               "jokey_tabela_orani": 28.2,
-              "antrenor_kazanma_orani": 12.4
+              "antrenor_kazanma_orani": 12.4,
+              "antrenor_tabela_orani": 44.6
             },
             {
               "no": 12,
@@ -8362,7 +8587,8 @@
               },
               "jokey_kazanma_orani": 7.9,
               "jokey_tabela_orani": 28.5,
-              "antrenor_kazanma_orani": 8.8
+              "antrenor_kazanma_orani": 8.8,
+              "antrenor_tabela_orani": 34.9
             },
             {
               "no": 13,
@@ -8442,7 +8668,8 @@
               },
               "jokey_kazanma_orani": 8.3,
               "jokey_tabela_orani": 36.1,
-              "antrenor_kazanma_orani": 5.6
+              "antrenor_kazanma_orani": 5.6,
+              "antrenor_tabela_orani": 27
             },
             {
               "no": 14,
@@ -8531,7 +8758,25 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 6.8,
               "jokey_tabela_orani": 25.8,
-              "antrenor_kazanma_orani": 5.6
+              "antrenor_kazanma_orani": 5.6,
+              "antrenor_tabela_orani": 27,
+              "jokey_upgrade": {
+                "delta": -12.4,
+                "isUpgrade": false,
+                "isDowngrade": true,
+                "curWinPct": 6.8,
+                "prevWinPct": 19.2,
+                "prevJokey": "F.YARDIMCI"
+              },
+              "mesafe_bandi_stats": {
+                "mesafe": 1200,
+                "runs": 8,
+                "wins": 0,
+                "top3": 3,
+                "score": 63,
+                "isMesafeUzman": false,
+                "isMesafeZayif": false
+              }
             }
           ]
         }
@@ -8677,7 +8922,8 @@
               },
               "jokey_kazanma_orani": 11.1,
               "jokey_tabela_orani": 29.5,
-              "antrenor_kazanma_orani": 11.6
+              "antrenor_kazanma_orani": 11.6,
+              "antrenor_tabela_orani": 34.3
             },
             {
               "no": 2,
@@ -8767,7 +9013,8 @@
                 "top3": 0,
                 "isMudMonster": false,
                 "isMudHater": true
-              }
+              },
+              "antrenor_tabela_orani": 21.2
             },
             {
               "no": 3,
@@ -8855,6 +9102,24 @@
                 "top3": 0,
                 "isMudMonster": false,
                 "isMudHater": false
+              },
+              "antrenor_tabela_orani": 37.3,
+              "jokey_upgrade": {
+                "delta": -5.2,
+                "isUpgrade": false,
+                "isDowngrade": true,
+                "curWinPct": 8.4,
+                "prevWinPct": 13.6,
+                "prevJokey": "A.YILDIZ"
+              },
+              "mesafe_bandi_stats": {
+                "mesafe": 1400,
+                "runs": 3,
+                "wins": 0,
+                "top3": 0,
+                "score": 53,
+                "isMesafeUzman": false,
+                "isMesafeZayif": true
               }
             },
             {
@@ -8933,7 +9198,8 @@
               },
               "jokey_kazanma_orani": 12.3,
               "jokey_tabela_orani": 34.9,
-              "antrenor_kazanma_orani": 9.8
+              "antrenor_kazanma_orani": 9.8,
+              "antrenor_tabela_orani": 30.8
             },
             {
               "no": 5,
@@ -9014,7 +9280,8 @@
               },
               "jokey_kazanma_orani": 16.5,
               "jokey_tabela_orani": 46.5,
-              "antrenor_kazanma_orani": 8.3
+              "antrenor_kazanma_orani": 8.3,
+              "antrenor_tabela_orani": 25
             },
             {
               "no": 6,
@@ -9096,7 +9363,8 @@
               },
               "jokey_kazanma_orani": 6.4,
               "jokey_tabela_orani": 24.7,
-              "antrenor_kazanma_orani": 9.7
+              "antrenor_kazanma_orani": 9.7,
+              "antrenor_tabela_orani": 43.1
             },
             {
               "no": 7,
@@ -9174,7 +9442,8 @@
               },
               "jokey_kazanma_orani": 8.1,
               "jokey_tabela_orani": 29.8,
-              "antrenor_kazanma_orani": 5.6
+              "antrenor_kazanma_orani": 5.6,
+              "antrenor_tabela_orani": 16.2
             },
             {
               "no": 8,
@@ -9257,7 +9526,8 @@
               "jokey_kazanma_orani": 13.6,
               "jokey_tabela_orani": 40.6,
               "antrenor_kazanma_orani": 14.4,
-              "speed_rating": 54
+              "speed_rating": 54,
+              "antrenor_tabela_orani": 35.6
             },
             {
               "no": 9,
@@ -9362,7 +9632,8 @@
                 "isMudHater": true
               },
               "jokey_kazanma_orani": 9.4,
-              "jokey_tabela_orani": 28.1
+              "jokey_tabela_orani": 28.1,
+              "antrenor_tabela_orani": 25.9
             },
             {
               "no": 10,
@@ -9446,7 +9717,8 @@
               "jokey_kazanma_orani": 11.9,
               "jokey_tabela_orani": 38.4,
               "antrenor_kazanma_orani": 13.1,
-              "speed_rating": 35
+              "speed_rating": 35,
+              "antrenor_tabela_orani": 34.7
             }
           ]
         },
@@ -9566,7 +9838,17 @@
               "speed_rating": 38,
               "jokey_kazanma_orani": 14.1,
               "jokey_tabela_orani": 41.4,
-              "antrenor_kazanma_orani": 5.1
+              "antrenor_kazanma_orani": 5.1,
+              "antrenor_tabela_orani": 30.4,
+              "mesafe_bandi_stats": {
+                "mesafe": 1400,
+                "runs": 1,
+                "wins": 0,
+                "top3": 0,
+                "score": 59,
+                "isMesafeUzman": false,
+                "isMesafeZayif": false
+              }
             },
             {
               "no": 2,
@@ -9657,6 +9939,16 @@
                 "top3": 1,
                 "isMudMonster": false,
                 "isMudHater": false
+              },
+              "antrenor_tabela_orani": 35.9,
+              "mesafe_bandi_stats": {
+                "mesafe": 1400,
+                "runs": 28,
+                "wins": 3,
+                "top3": 11,
+                "score": 70,
+                "isMesafeUzman": true,
+                "isMesafeZayif": false
               }
             },
             {
@@ -9739,7 +10031,8 @@
               },
               "jokey_kazanma_orani": 13.6,
               "jokey_tabela_orani": 40.6,
-              "antrenor_kazanma_orani": 12.9
+              "antrenor_kazanma_orani": 12.9,
+              "antrenor_tabela_orani": 45
             },
             {
               "no": 4,
@@ -9827,7 +10120,8 @@
               },
               "jokey_kazanma_orani": 21.7,
               "jokey_tabela_orani": 53,
-              "antrenor_kazanma_orani": 9.6
+              "antrenor_kazanma_orani": 9.6,
+              "antrenor_tabela_orani": 35.1
             },
             {
               "no": 5,
@@ -9907,7 +10201,8 @@
               },
               "jokey_kazanma_orani": 11.9,
               "jokey_tabela_orani": 38.4,
-              "antrenor_kazanma_orani": 6.6
+              "antrenor_kazanma_orani": 6.6,
+              "antrenor_tabela_orani": 25
             },
             {
               "no": 6,
@@ -9987,7 +10282,8 @@
               },
               "jokey_kazanma_orani": 12.4,
               "jokey_tabela_orani": 32.4,
-              "antrenor_kazanma_orani": 12.9
+              "antrenor_kazanma_orani": 12.9,
+              "antrenor_tabela_orani": 45
             },
             {
               "no": 7,
@@ -10070,7 +10366,17 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 6.4,
               "jokey_tabela_orani": 24.7,
-              "antrenor_kazanma_orani": 9.7
+              "antrenor_kazanma_orani": 9.7,
+              "antrenor_tabela_orani": 43.1,
+              "mesafe_bandi_stats": {
+                "mesafe": 1400,
+                "runs": 1,
+                "wins": 0,
+                "top3": 0,
+                "score": 59,
+                "isMesafeUzman": false,
+                "isMesafeZayif": false
+              }
             },
             {
               "no": 8,
@@ -10152,7 +10458,8 @@
               },
               "jokey_kazanma_orani": 3.4,
               "jokey_tabela_orani": 23.6,
-              "antrenor_kazanma_orani": 5.4
+              "antrenor_kazanma_orani": 5.4,
+              "antrenor_tabela_orani": 23.2
             }
           ]
         },
@@ -10272,6 +10579,16 @@
                 "top3": 1,
                 "isMudMonster": true,
                 "isMudHater": false
+              },
+              "antrenor_tabela_orani": 27.4,
+              "mesafe_bandi_stats": {
+                "mesafe": 1400,
+                "runs": 7,
+                "wins": 0,
+                "top3": 5,
+                "score": 78,
+                "isMesafeUzman": true,
+                "isMesafeZayif": false
               }
             },
             {
@@ -10362,6 +10679,24 @@
                 "top3": 0,
                 "isMudMonster": false,
                 "isMudHater": false
+              },
+              "antrenor_tabela_orani": 38.7,
+              "jokey_upgrade": {
+                "delta": -5.2,
+                "isUpgrade": false,
+                "isDowngrade": true,
+                "curWinPct": 8.4,
+                "prevWinPct": 13.6,
+                "prevJokey": "A.YILDIZ"
+              },
+              "mesafe_bandi_stats": {
+                "mesafe": 1400,
+                "runs": 8,
+                "wins": 0,
+                "top3": 2,
+                "score": 58,
+                "isMesafeUzman": false,
+                "isMesafeZayif": false
               }
             },
             {
@@ -10444,7 +10779,8 @@
               "jokey_kazanma_orani": 11.4,
               "jokey_tabela_orani": 32.4,
               "antrenor_kazanma_orani": 6.9,
-              "speed_rating": 41
+              "speed_rating": 41,
+              "antrenor_tabela_orani": 34.3
             },
             {
               "no": 4,
@@ -10532,7 +10868,8 @@
               },
               "jokey_kazanma_orani": 8.6,
               "jokey_tabela_orani": 23.8,
-              "antrenor_kazanma_orani": 11.2
+              "antrenor_kazanma_orani": 11.2,
+              "antrenor_tabela_orani": 30.9
             },
             {
               "no": 5,
@@ -10622,6 +10959,24 @@
                 "top3": 0,
                 "isMudMonster": false,
                 "isMudHater": false
+              },
+              "antrenor_tabela_orani": 30.9,
+              "jokey_upgrade": {
+                "delta": 4.1,
+                "isUpgrade": true,
+                "isDowngrade": false,
+                "curWinPct": 7.5,
+                "prevWinPct": 3.4,
+                "prevJokey": "GOK.BEKTAS"
+              },
+              "mesafe_bandi_stats": {
+                "mesafe": 1400,
+                "runs": 4,
+                "wins": 0,
+                "top3": 1,
+                "score": 59,
+                "isMesafeUzman": false,
+                "isMesafeZayif": false
               }
             },
             {
@@ -10703,7 +11058,8 @@
               },
               "jokey_kazanma_orani": 7.3,
               "jokey_tabela_orani": 23.1,
-              "antrenor_kazanma_orani": 5.1
+              "antrenor_kazanma_orani": 5.1,
+              "antrenor_tabela_orani": 30.4
             },
             {
               "no": 7,
@@ -10790,7 +11146,8 @@
               },
               "jokey_kazanma_orani": 10.1,
               "jokey_tabela_orani": 34.7,
-              "antrenor_kazanma_orani": 9.3
+              "antrenor_kazanma_orani": 9.3,
+              "antrenor_tabela_orani": 33.1
             },
             {
               "no": 8,
@@ -10871,7 +11228,8 @@
               },
               "jokey_kazanma_orani": 17.1,
               "jokey_tabela_orani": 44.2,
-              "antrenor_kazanma_orani": 7.6
+              "antrenor_kazanma_orani": 7.6,
+              "antrenor_tabela_orani": 16.7
             },
             {
               "no": 9,
@@ -10960,7 +11318,8 @@
                 "top3": 0,
                 "isMudMonster": false,
                 "isMudHater": false
-              }
+              },
+              "antrenor_tabela_orani": 37.9
             },
             {
               "no": 10,
@@ -11042,7 +11401,8 @@
               "jokey_kazanma_orani": 10.6,
               "jokey_tabela_orani": 36.3,
               "antrenor_kazanma_orani": 11,
-              "speed_rating": 43
+              "speed_rating": 43,
+              "antrenor_tabela_orani": 30.6
             },
             {
               "no": 11,
@@ -11129,7 +11489,8 @@
               },
               "jokey_kazanma_orani": 18,
               "jokey_tabela_orani": 42.8,
-              "antrenor_kazanma_orani": 6.9
+              "antrenor_kazanma_orani": 6.9,
+              "antrenor_tabela_orani": 34.3
             }
           ]
         },
@@ -11246,7 +11607,8 @@
               },
               "jokey_kazanma_orani": 8.6,
               "jokey_tabela_orani": 23.8,
-              "antrenor_kazanma_orani": 18.8
+              "antrenor_kazanma_orani": 18.8,
+              "antrenor_tabela_orani": 50
             },
             {
               "no": 2,
@@ -11334,7 +11696,8 @@
               },
               "jokey_kazanma_orani": 16.5,
               "jokey_tabela_orani": 46.5,
-              "antrenor_kazanma_orani": 5.8
+              "antrenor_kazanma_orani": 5.8,
+              "antrenor_tabela_orani": 21.2
             },
             {
               "no": 3,
@@ -11423,6 +11786,16 @@
                 "top3": 0,
                 "isMudMonster": false,
                 "isMudHater": false
+              },
+              "antrenor_tabela_orani": 30.6,
+              "mesafe_bandi_stats": {
+                "mesafe": 2200,
+                "runs": 6,
+                "wins": 1,
+                "top3": 2,
+                "score": 68,
+                "isMesafeUzman": true,
+                "isMesafeZayif": false
               }
             },
             {
@@ -11504,7 +11877,8 @@
               },
               "jokey_kazanma_orani": 8.1,
               "jokey_tabela_orani": 29.8,
-              "antrenor_kazanma_orani": 15.2
+              "antrenor_kazanma_orani": 15.2,
+              "antrenor_tabela_orani": 39.9
             },
             {
               "no": 5,
@@ -11593,6 +11967,16 @@
                 "top3": 0,
                 "isMudMonster": false,
                 "isMudHater": false
+              },
+              "antrenor_tabela_orani": 41.4,
+              "mesafe_bandi_stats": {
+                "mesafe": 2200,
+                "runs": 10,
+                "wins": 1,
+                "top3": 2,
+                "score": 59,
+                "isMesafeUzman": true,
+                "isMesafeZayif": false
               }
             },
             {
@@ -11674,7 +12058,8 @@
               },
               "jokey_kazanma_orani": 12.4,
               "jokey_tabela_orani": 32.4,
-              "antrenor_kazanma_orani": 10.5
+              "antrenor_kazanma_orani": 10.5,
+              "antrenor_tabela_orani": 39.5
             },
             {
               "no": 7,
@@ -11755,7 +12140,8 @@
               },
               "jokey_kazanma_orani": 12.3,
               "jokey_tabela_orani": 34.9,
-              "antrenor_kazanma_orani": 5.1
+              "antrenor_kazanma_orani": 5.1,
+              "antrenor_tabela_orani": 30.4
             },
             {
               "no": 8,
@@ -11837,7 +12223,8 @@
               },
               "jokey_kazanma_orani": 11.4,
               "jokey_tabela_orani": 32.4,
-              "antrenor_kazanma_orani": 9.8
+              "antrenor_kazanma_orani": 9.8,
+              "antrenor_tabela_orani": 30.8
             },
             {
               "no": 9,
@@ -11925,6 +12312,16 @@
                 "top3": 0,
                 "isMudMonster": false,
                 "isMudHater": false
+              },
+              "antrenor_tabela_orani": 25,
+              "mesafe_bandi_stats": {
+                "mesafe": 2200,
+                "runs": 10,
+                "wins": 0,
+                "top3": 2,
+                "score": 55,
+                "isMesafeUzman": false,
+                "isMesafeZayif": false
               }
             },
             {
@@ -12007,7 +12404,8 @@
               },
               "jokey_kazanma_orani": 4.2,
               "jokey_tabela_orani": 20.8,
-              "antrenor_kazanma_orani": 15.2
+              "antrenor_kazanma_orani": 15.2,
+              "antrenor_tabela_orani": 39.9
             },
             {
               "no": 11,
@@ -12088,7 +12486,8 @@
               },
               "jokey_kazanma_orani": 11.1,
               "jokey_tabela_orani": 29.5,
-              "antrenor_kazanma_orani": 5.6
+              "antrenor_kazanma_orani": 5.6,
+              "antrenor_tabela_orani": 16.2
             },
             {
               "no": 12,
@@ -12170,7 +12569,8 @@
               "speed_rating": 98,
               "jokey_kazanma_orani": 3.4,
               "jokey_tabela_orani": 23.6,
-              "antrenor_kazanma_orani": 9.8
+              "antrenor_kazanma_orani": 9.8,
+              "antrenor_tabela_orani": 30.8
             }
           ]
         },
@@ -12293,7 +12693,8 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 12.4,
               "jokey_tabela_orani": 32.4,
-              "antrenor_kazanma_orani": 26.2
+              "antrenor_kazanma_orani": 26.2,
+              "antrenor_tabela_orani": 50
             },
             {
               "no": 2,
@@ -12376,7 +12777,17 @@
               "speed_rating": 59,
               "jokey_kazanma_orani": 16.9,
               "jokey_tabela_orani": 46.1,
-              "antrenor_kazanma_orani": 16.8
+              "antrenor_kazanma_orani": 16.8,
+              "antrenor_tabela_orani": 48.5,
+              "mesafe_bandi_stats": {
+                "mesafe": 1400,
+                "runs": 3,
+                "wins": 1,
+                "top3": 2,
+                "score": 80,
+                "isMesafeUzman": true,
+                "isMesafeZayif": false
+              }
             },
             {
               "no": 3,
@@ -12458,7 +12869,8 @@
               },
               "jokey_kazanma_orani": 13.6,
               "jokey_tabela_orani": 40.6,
-              "antrenor_kazanma_orani": 9.6
+              "antrenor_kazanma_orani": 9.6,
+              "antrenor_tabela_orani": 35.1
             },
             {
               "no": 4,
@@ -12547,6 +12959,16 @@
                 "top3": 1,
                 "isMudMonster": true,
                 "isMudHater": false
+              },
+              "antrenor_tabela_orani": 34.7,
+              "mesafe_bandi_stats": {
+                "mesafe": 1400,
+                "runs": 7,
+                "wins": 1,
+                "top3": 5,
+                "score": 84,
+                "isMesafeUzman": true,
+                "isMesafeZayif": false
               }
             },
             {
@@ -12628,7 +13050,8 @@
               },
               "jokey_kazanma_orani": 12.3,
               "jokey_tabela_orani": 34.9,
-              "antrenor_kazanma_orani": 17.3
+              "antrenor_kazanma_orani": 17.3,
+              "antrenor_tabela_orani": 50
             },
             {
               "no": 6,
@@ -12718,7 +13141,25 @@
               "speed_rating": 48,
               "jokey_kazanma_orani": 10.1,
               "jokey_tabela_orani": 34.7,
-              "antrenor_kazanma_orani": 16.4
+              "antrenor_kazanma_orani": 16.4,
+              "antrenor_tabela_orani": 38.8,
+              "jokey_upgrade": {
+                "delta": 4.2,
+                "isUpgrade": true,
+                "isDowngrade": false,
+                "curWinPct": 10.1,
+                "prevWinPct": 5.9,
+                "prevJokey": "B.CETIN"
+              },
+              "mesafe_bandi_stats": {
+                "mesafe": 1400,
+                "runs": 12,
+                "wins": 1,
+                "top3": 2,
+                "score": 56,
+                "isMesafeUzman": true,
+                "isMesafeZayif": false
+              }
             },
             {
               "no": 7,
@@ -12805,7 +13246,8 @@
               },
               "jokey_kazanma_orani": 17.1,
               "jokey_tabela_orani": 44.2,
-              "antrenor_kazanma_orani": 5.1
+              "antrenor_kazanma_orani": 5.1,
+              "antrenor_tabela_orani": 20.8
             },
             {
               "no": 8,
@@ -12887,7 +13329,17 @@
               "speed_rating": 60,
               "jokey_kazanma_orani": 11.9,
               "jokey_tabela_orani": 38.4,
-              "antrenor_kazanma_orani": 3.7
+              "antrenor_kazanma_orani": 3.7,
+              "antrenor_tabela_orani": 18.7,
+              "mesafe_bandi_stats": {
+                "mesafe": 1400,
+                "runs": 13,
+                "wins": 1,
+                "top3": 2,
+                "score": 55,
+                "isMesafeUzman": true,
+                "isMesafeZayif": false
+              }
             },
             {
               "no": 9,
@@ -12970,7 +13422,8 @@
               "speed_rating": 36,
               "jokey_kazanma_orani": 13.8,
               "jokey_tabela_orani": 38.3,
-              "antrenor_kazanma_orani": 6.9
+              "antrenor_kazanma_orani": 6.9,
+              "antrenor_tabela_orani": 26.1
             },
             {
               "no": 10,
@@ -13052,7 +13505,25 @@
               "speed_rating": 40,
               "jokey_kazanma_orani": 8.4,
               "jokey_tabela_orani": 32,
-              "antrenor_kazanma_orani": 11.2
+              "antrenor_kazanma_orani": 11.2,
+              "antrenor_tabela_orani": 30.9,
+              "jokey_upgrade": {
+                "delta": -8.1,
+                "isUpgrade": false,
+                "isDowngrade": true,
+                "curWinPct": 8.4,
+                "prevWinPct": 16.5,
+                "prevJokey": "ER.CANKILIC"
+              },
+              "mesafe_bandi_stats": {
+                "mesafe": 1400,
+                "runs": 5,
+                "wins": 0,
+                "top3": 0,
+                "score": 50,
+                "isMesafeUzman": false,
+                "isMesafeZayif": true
+              }
             },
             {
               "no": 11,
@@ -13133,7 +13604,8 @@
               },
               "jokey_kazanma_orani": 14.1,
               "jokey_tabela_orani": 42.5,
-              "antrenor_kazanma_orani": 12.5
+              "antrenor_kazanma_orani": 12.5,
+              "antrenor_tabela_orani": 37.5
             },
             {
               "no": 12,
@@ -13223,6 +13695,16 @@
                 "top3": 1,
                 "isMudMonster": true,
                 "isMudHater": false
+              },
+              "antrenor_tabela_orani": 28.9,
+              "mesafe_bandi_stats": {
+                "mesafe": 1400,
+                "runs": 9,
+                "wins": 0,
+                "top3": 2,
+                "score": 56,
+                "isMesafeUzman": false,
+                "isMesafeZayif": false
               }
             },
             {
@@ -13303,7 +13785,8 @@
               },
               "jokey_kazanma_orani": 14.1,
               "jokey_tabela_orani": 41.4,
-              "antrenor_kazanma_orani": 8.6
+              "antrenor_kazanma_orani": 8.6,
+              "antrenor_tabela_orani": 34.9
             }
           ]
         },
@@ -13425,7 +13908,8 @@
               },
               "jokey_kazanma_orani": 13.6,
               "jokey_tabela_orani": 40.6,
-              "antrenor_kazanma_orani": 8.6
+              "antrenor_kazanma_orani": 8.6,
+              "antrenor_tabela_orani": 34.9
             },
             {
               "no": 2,
@@ -13511,7 +13995,8 @@
               },
               "jokey_kazanma_orani": 14.1,
               "jokey_tabela_orani": 41.4,
-              "antrenor_kazanma_orani": 8.6
+              "antrenor_kazanma_orani": 8.6,
+              "antrenor_tabela_orani": 34.9
             },
             {
               "no": 3,
@@ -13598,7 +14083,8 @@
               },
               "jokey_kazanma_orani": 16.6,
               "jokey_tabela_orani": 50.4,
-              "antrenor_kazanma_orani": 5.8
+              "antrenor_kazanma_orani": 5.8,
+              "antrenor_tabela_orani": 21.2
             },
             {
               "no": 4,
@@ -13678,7 +14164,8 @@
               },
               "jokey_kazanma_orani": 21.7,
               "jokey_tabela_orani": 53,
-              "antrenor_kazanma_orani": 11
+              "antrenor_kazanma_orani": 11,
+              "antrenor_tabela_orani": 37
             },
             {
               "no": 5,
@@ -13766,6 +14253,16 @@
                 "top3": 3,
                 "isMudMonster": true,
                 "isMudHater": false
+              },
+              "antrenor_tabela_orani": 25.6,
+              "mesafe_bandi_stats": {
+                "mesafe": 1400,
+                "runs": 10,
+                "wins": 1,
+                "top3": 4,
+                "score": 69,
+                "isMesafeUzman": true,
+                "isMesafeZayif": false
               }
             },
             {
@@ -13847,7 +14344,8 @@
               },
               "jokey_kazanma_orani": 17.1,
               "jokey_tabela_orani": 44.2,
-              "antrenor_kazanma_orani": 12.9
+              "antrenor_kazanma_orani": 12.9,
+              "antrenor_tabela_orani": 45
             },
             {
               "no": 7,
@@ -13928,7 +14426,8 @@
               },
               "jokey_kazanma_orani": 11.4,
               "jokey_tabela_orani": 32.4,
-              "antrenor_kazanma_orani": 17.1
+              "antrenor_kazanma_orani": 17.1,
+              "antrenor_tabela_orani": 43.3
             },
             {
               "no": 8,
@@ -14008,7 +14507,8 @@
               },
               "jokey_kazanma_orani": 9.9,
               "jokey_tabela_orani": 31.2,
-              "antrenor_kazanma_orani": 11.2
+              "antrenor_kazanma_orani": 11.2,
+              "antrenor_tabela_orani": 30.9
             }
           ]
         },
@@ -14121,7 +14621,8 @@
               },
               "jokey_kazanma_orani": 16.6,
               "jokey_tabela_orani": 50.4,
-              "antrenor_kazanma_orani": 7.5
+              "antrenor_kazanma_orani": 7.5,
+              "antrenor_tabela_orani": 31.3
             },
             {
               "no": 2,
@@ -14202,7 +14703,8 @@
               },
               "jokey_kazanma_orani": 8.4,
               "jokey_tabela_orani": 32,
-              "antrenor_kazanma_orani": 16.3
+              "antrenor_kazanma_orani": 16.3,
+              "antrenor_tabela_orani": 31.9
             },
             {
               "no": 3,
@@ -14282,7 +14784,8 @@
               },
               "jokey_kazanma_orani": 17.1,
               "jokey_tabela_orani": 44.2,
-              "antrenor_kazanma_orani": 11
+              "antrenor_kazanma_orani": 11,
+              "antrenor_tabela_orani": 30.6
             },
             {
               "no": 4,
@@ -14363,7 +14866,8 @@
               },
               "jokey_kazanma_orani": 21.7,
               "jokey_tabela_orani": 53,
-              "antrenor_kazanma_orani": 9.6
+              "antrenor_kazanma_orani": 9.6,
+              "antrenor_tabela_orani": 35.1
             },
             {
               "no": 5,
@@ -14444,7 +14948,8 @@
               },
               "jokey_kazanma_orani": 6.4,
               "jokey_tabela_orani": 24.7,
-              "antrenor_kazanma_orani": 9.3
+              "antrenor_kazanma_orani": 9.3,
+              "antrenor_tabela_orani": 27.8
             },
             {
               "no": 6,
@@ -14526,7 +15031,8 @@
               },
               "jokey_kazanma_orani": 10.6,
               "jokey_tabela_orani": 36.3,
-              "antrenor_kazanma_orani": 5.6
+              "antrenor_kazanma_orani": 5.6,
+              "antrenor_tabela_orani": 16.2
             },
             {
               "no": 7,
@@ -14608,7 +15114,8 @@
               },
               "jokey_kazanma_orani": 13.6,
               "jokey_tabela_orani": 40.6,
-              "antrenor_kazanma_orani": 8.3
+              "antrenor_kazanma_orani": 8.3,
+              "antrenor_tabela_orani": 25
             },
             {
               "no": 8,
@@ -14689,7 +15196,8 @@
               },
               "jokey_kazanma_orani": 9.9,
               "jokey_tabela_orani": 31.2,
-              "antrenor_kazanma_orani": 17.6
+              "antrenor_kazanma_orani": 17.6,
+              "antrenor_tabela_orani": 40.1
             },
             {
               "no": 9,
@@ -14895,6 +15403,16 @@
                 "top3": 0,
                 "isMudMonster": false,
                 "isMudHater": false
+              },
+              "antrenor_tabela_orani": 37.3,
+              "mesafe_bandi_stats": {
+                "mesafe": 1400,
+                "runs": 9,
+                "wins": 0,
+                "top3": 2,
+                "score": 56,
+                "isMesafeUzman": false,
+                "isMesafeZayif": false
               }
             },
             {
@@ -14977,7 +15495,8 @@
               },
               "jokey_kazanma_orani": 10.1,
               "jokey_tabela_orani": 34.7,
-              "antrenor_kazanma_orani": 9.3
+              "antrenor_kazanma_orani": 9.3,
+              "antrenor_tabela_orani": 37.9
             },
             {
               "no": 3,
@@ -15059,7 +15578,8 @@
               },
               "jokey_kazanma_orani": 14.1,
               "jokey_tabela_orani": 41.4,
-              "antrenor_kazanma_orani": 11
+              "antrenor_kazanma_orani": 11,
+              "antrenor_tabela_orani": 30.6
             },
             {
               "no": 4,
@@ -15141,7 +15661,8 @@
               },
               "jokey_kazanma_orani": 8.4,
               "jokey_tabela_orani": 32,
-              "antrenor_kazanma_orani": 16.1
+              "antrenor_kazanma_orani": 16.1,
+              "antrenor_tabela_orani": 35.9
             },
             {
               "no": 5,
@@ -15222,7 +15743,8 @@
               },
               "jokey_kazanma_orani": 14.1,
               "jokey_tabela_orani": 42.5,
-              "antrenor_kazanma_orani": 8.6
+              "antrenor_kazanma_orani": 8.6,
+              "antrenor_tabela_orani": 28.9
             },
             {
               "no": 6,
@@ -15300,7 +15822,8 @@
               },
               "jokey_kazanma_orani": 12.3,
               "jokey_tabela_orani": 34.9,
-              "antrenor_kazanma_orani": 9.8
+              "antrenor_kazanma_orani": 9.8,
+              "antrenor_tabela_orani": 30.8
             },
             {
               "no": 7,
@@ -15383,7 +15906,25 @@
               "speed_rating": 35,
               "jokey_kazanma_orani": 7.5,
               "jokey_tabela_orani": 31,
-              "antrenor_kazanma_orani": 11.2
+              "antrenor_kazanma_orani": 11.2,
+              "antrenor_tabela_orani": 30.9,
+              "jokey_upgrade": {
+                "delta": -3.9,
+                "isUpgrade": false,
+                "isDowngrade": false,
+                "curWinPct": 7.5,
+                "prevWinPct": 11.4,
+                "prevJokey": "A.KACMAZ"
+              },
+              "mesafe_bandi_stats": {
+                "mesafe": 1400,
+                "runs": 2,
+                "wins": 0,
+                "top3": 0,
+                "score": 56,
+                "isMesafeUzman": false,
+                "isMesafeZayif": false
+              }
             },
             {
               "no": 8,
@@ -15473,7 +16014,8 @@
                 "top3": 1,
                 "isMudMonster": true,
                 "isMudHater": false
-              }
+              },
+              "antrenor_tabela_orani": 26.5
             },
             {
               "no": 9,
@@ -15554,7 +16096,8 @@
               },
               "jokey_kazanma_orani": 9.9,
               "jokey_tabela_orani": 31.2,
-              "antrenor_kazanma_orani": 13.5
+              "antrenor_kazanma_orani": 13.5,
+              "antrenor_tabela_orani": 30.2
             },
             {
               "no": 10,
@@ -15643,6 +16186,16 @@
                 "top3": 1,
                 "isMudMonster": false,
                 "isMudHater": false
+              },
+              "antrenor_tabela_orani": 27.2,
+              "mesafe_bandi_stats": {
+                "mesafe": 1400,
+                "runs": 14,
+                "wins": 0,
+                "top3": 3,
+                "score": 54,
+                "isMesafeUzman": false,
+                "isMesafeZayif": false
               }
             }
           ]
@@ -15755,7 +16308,8 @@
               },
               "jokey_kazanma_orani": 7.3,
               "jokey_tabela_orani": 23.1,
-              "antrenor_kazanma_orani": 11.2
+              "antrenor_kazanma_orani": 11.2,
+              "antrenor_tabela_orani": 30.9
             },
             {
               "no": 2,
@@ -15835,7 +16389,8 @@
               },
               "jokey_kazanma_orani": 8.9,
               "jokey_tabela_orani": 28.4,
-              "antrenor_kazanma_orani": 5.1
+              "antrenor_kazanma_orani": 5.1,
+              "antrenor_tabela_orani": 20.8
             },
             {
               "no": 3,
@@ -15916,7 +16471,8 @@
               },
               "jokey_kazanma_orani": 10.6,
               "jokey_tabela_orani": 36.3,
-              "antrenor_kazanma_orani": 11.1
+              "antrenor_kazanma_orani": 11.1,
+              "antrenor_tabela_orani": 36.1
             },
             {
               "no": 4,
@@ -16005,6 +16561,16 @@
                 "top3": 2,
                 "isMudMonster": true,
                 "isMudHater": false
+              },
+              "antrenor_tabela_orani": 39.1,
+              "mesafe_bandi_stats": {
+                "mesafe": 1400,
+                "runs": 14,
+                "wins": 2,
+                "top3": 7,
+                "score": 77,
+                "isMesafeUzman": true,
+                "isMesafeZayif": false
               }
             },
             {
@@ -16095,7 +16661,8 @@
                 "top3": 3,
                 "isMudMonster": true,
                 "isMudHater": false
-              }
+              },
+              "antrenor_tabela_orani": 34.7
             },
             {
               "no": 6,
@@ -16175,7 +16742,8 @@
               },
               "jokey_kazanma_orani": 16.6,
               "jokey_tabela_orani": 50.4,
-              "antrenor_kazanma_orani": 9.4
+              "antrenor_kazanma_orani": 9.4,
+              "antrenor_tabela_orani": 28.1
             },
             {
               "no": 7,
@@ -16269,7 +16837,8 @@
                 "top3": 3,
                 "isMudMonster": false,
                 "isMudHater": false
-              }
+              },
+              "antrenor_tabela_orani": 34.9
             },
             {
               "no": 8,
@@ -16350,7 +16919,8 @@
               },
               "jokey_kazanma_orani": 13.6,
               "jokey_tabela_orani": 40.6,
-              "antrenor_kazanma_orani": 13.3
+              "antrenor_kazanma_orani": 13.3,
+              "antrenor_tabela_orani": 37.3
             },
             {
               "no": 9,
@@ -16440,6 +17010,16 @@
                 "top3": 0,
                 "isMudMonster": false,
                 "isMudHater": true
+              },
+              "antrenor_tabela_orani": 30.9,
+              "mesafe_bandi_stats": {
+                "mesafe": 1400,
+                "runs": 21,
+                "wins": 2,
+                "top3": 13,
+                "score": 83,
+                "isMesafeUzman": true,
+                "isMesafeZayif": false
               }
             },
             {
@@ -16522,7 +17102,8 @@
               },
               "jokey_kazanma_orani": 21.7,
               "jokey_tabela_orani": 53,
-              "antrenor_kazanma_orani": 7.5
+              "antrenor_kazanma_orani": 7.5,
+              "antrenor_tabela_orani": 27.5
             },
             {
               "no": 11,
@@ -16602,7 +17183,8 @@
               },
               "jokey_kazanma_orani": 9.9,
               "jokey_tabela_orani": 31.2,
-              "antrenor_kazanma_orani": 3.7
+              "antrenor_kazanma_orani": 3.7,
+              "antrenor_tabela_orani": 18.7
             },
             {
               "no": 12,
@@ -16690,7 +17272,8 @@
               },
               "jokey_kazanma_orani": 12.3,
               "jokey_tabela_orani": 34.9,
-              "antrenor_kazanma_orani": 11.6
+              "antrenor_kazanma_orani": 11.6,
+              "antrenor_tabela_orani": 34.3
             },
             {
               "no": 13,
@@ -16780,7 +17363,8 @@
                 "top3": 0,
                 "isMudMonster": false,
                 "isMudHater": false
-              }
+              },
+              "antrenor_tabela_orani": 25
             },
             {
               "no": 14,
@@ -16870,7 +17454,8 @@
                 "top3": 1,
                 "isMudMonster": true,
                 "isMudHater": false
-              }
+              },
+              "antrenor_tabela_orani": 39.5
             },
             {
               "no": 15,
@@ -16953,7 +17538,17 @@
               "speed_rating": 98,
               "jokey_kazanma_orani": 11.4,
               "jokey_tabela_orani": 32.4,
-              "antrenor_kazanma_orani": 11
+              "antrenor_kazanma_orani": 11,
+              "antrenor_tabela_orani": 30.6,
+              "mesafe_bandi_stats": {
+                "mesafe": 1400,
+                "runs": 1,
+                "wins": 0,
+                "top3": 0,
+                "score": 59,
+                "isMesafeUzman": false,
+                "isMesafeZayif": false
+              }
             }
           ]
         }

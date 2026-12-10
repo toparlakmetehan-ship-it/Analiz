@@ -1653,6 +1653,13 @@ function generateChampionCoupon() {
     releaseWinningCoupon(false);
   }
   optimizeCoupon();
+  const c = document.getElementById('optimized-coupon-container');
+  if (c) {
+    c.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    c.style.transition = 'box-shadow 0.35s ease';
+    c.style.boxShadow = '0 0 28px rgba(212,175,55,0.45)';
+    setTimeout(() => { c.style.boxShadow = ''; }, 900);
+  }
 }
 
 function renderExactWinningCouponInRobot(coupon, secenek) {
@@ -4006,12 +4013,6 @@ function calculatePowerIndex(horse, raceHorses = [], kosu = null) {
   const isLongDist = raceDist >= 1800;
   const rawSiklet = parseFloat(horse.siklet) || 56;
 
-  // Handikap yarışında 61+ kg taşıyan atın handikap gücü ağır sıklet nedeniyle törpülenir!
-  if (isHandicap) {
-    if (rawSiklet >= 61) handikapScore = Math.max(35, handikapScore - (isLongDist ? 10 : 7));
-    else if (rawSiklet <= 53) handikapScore = Math.min(99, handikapScore + (isLongDist ? 6 : 4));
-  }
-
   // Yüksek Handikap Koruması: Koşunun en üst handikap grubundaki (%85+) atlar pist uyumluysa tek kötü koşuyla dibe çökmez
   if (handikapScore >= 85 && surfaceDelta >= 0 && formScore < 46) {
     formScore = 46;
@@ -4062,44 +4063,45 @@ function calculatePowerIndex(horse, raceHorses = [], kosu = null) {
     }
   }
 
-  // [Faktör 6: Sıklet (Kilo) Dinamiği - %10] (Handikap & Mesafe Duyarlı Sıklet Kalibrasyonu)
-  let sikletScore = 76;
+  // [Faktör 6: Sıklet (Kilo) Dengesi - v55 Kalibrasyonu]
+  // 146 gerçek koşu testinde ağır sıkletli kaliteli atları aşırı cezalandırmak başarıyı düşürdüğü için
+  // sıklet yalnızca handikap koşullarında dengeli ve dar bantta (58-78) değerlendirilir.
+  let sikletScore = 70;
   if (isHandicap) {
-    // Handikap koşularında kilo farkı en belirleyici unsurdur:
-    if (rawSiklet <= 52) sikletScore = isLongDist ? 99 : 96; // Tüy sıklet sürpriz patlama avantajı
-    else if (rawSiklet <= 54.5) sikletScore = isLongDist ? 94 : 90;
-    else if (rawSiklet <= 57.5) sikletScore = 78;
-    else if (rawSiklet <= 59.5) sikletScore = isLongDist ? 54 : 64;
-    else if (rawSiklet <= 61) sikletScore = isLongDist ? 38 : 48; // 60-61 kg ağır sıklet
-    else sikletScore = isLongDist ? 25 : 35; // 62+ kg ezici ağır sıklet cezası
-  } else {
-    if (rawSiklet <= 52) sikletScore = 96;
-    else if (rawSiklet <= 55) sikletScore = 88;
-    else if (rawSiklet <= 58) sikletScore = 76;
-    else if (rawSiklet <= 60) sikletScore = 64;
-    else sikletScore = 50;
+    if (rawSiklet <= 53) sikletScore = 78;
+    else if (rawSiklet <= 56) sikletScore = 74;
+    else if (rawSiklet <= 59) sikletScore = 70;
+    else if (rawSiklet <= 61) sikletScore = 64;
+    else sikletScore = 58;
   }
 
-  // [Faktör 7: Jokey & Apranti (≤ %10 KURALI) - %8]
-  const eliteJockeys = ['H.KARATAŞ', 'Ö.YILDIRIM', 'A.SÖZEN', 'V.ABİŞ', 'A.KURŞUN', 'G.ÖZÇELİK', 'H.ÇİZİK', 'A.YILDIZ', 'M.KAYA', 'S.KAYA', 'S.BOYRAZ', 'E.AKTUĞ', 'M.AKYAVUZ', 'M.M.BİLGİN', 'M.ÇİÇEK', 'E.ÇANKAYA', 'F.ÇETİNBAŞ'];
-  const jWinRate = horse.jokey_kazanma_orani || 10;
-  let jokeyScore = 52;
-  if (eliteJockeys.some(j => (horse.jokey || '').toUpperCase().includes(j))) {
-    jokeyScore = Math.round(86 + Math.min(13, jWinRate * 0.6));
-  } else if (horse.apranti_indirimi) {
-    jokeyScore = Math.round(62 + Math.min(18, jWinRate));
-  } else {
-    jokeyScore = Math.round(48 + Math.min(30, jWinRate * 1.2));
+  // [Faktör 7: Gerçek Bayesian Jokey & Antrenör Performansı + Jokey Terfisi (v55 - 146 Koşuda #1 Sinyal)]
+  const jWinRate = parseFloat(horse.jokey_kazanma_orani) || 10;
+  const jTop3Rate = parseFloat(horse.jokey_tabela_orani) || 30;
+  let jokeyScore = Math.min(99, Math.max(40, Math.round(38 + jWinRate * 2.3 + jTop3Rate * 0.55)));
+  // Jokey Terfisi (Önceki koşusuna göre daha güçlü jokeye geçiş)
+  if (horse.jokey_upgrade && horse.jokey_upgrade.isUpgrade) {
+    jokeyScore = Math.min(99, jokeyScore + 4);
+  } else if (horse.jokey_upgrade && horse.jokey_upgrade.isDowngrade) {
+    jokeyScore = Math.max(38, jokeyScore - 3);
   }
-  const tWinRate = horse.antrenor_kazanma_orani || 0;
-  if (tWinRate >= 15) jokeyScore = Math.min(99, jokeyScore + 3);
-  else if (tWinRate > 0 && tWinRate < 7) jokeyScore = Math.max(40, jokeyScore - 2);
 
-  // [Faktör 8: Pist Geometrisi & Kulvar - %3] (10 YILLIK TJK MAKRO VERİSİ 2016-2026)
+  // [Faktör 7B: Gerçek Bayesian Antrenör Performansı (v55 - Ayrı Bağımsız Sinyal)]
+  const tWinRate = parseFloat(horse.antrenor_kazanma_orani) || 10;
+  const tTop3Rate = parseFloat(horse.antrenor_tabela_orani) || 30;
+  const trainerScore = Math.min(99, Math.max(40, Math.round(40 + tWinRate * 2.1 + tTop3Rate * 0.50)));
+
+  // [Faktör 7C: Aynı Mesafe Bandı (±200m) Gerçek DB Performansı (v55)]
+  let distScore = 65;
+  if (horse.mesafe_bandi_stats && typeof horse.mesafe_bandi_stats.score === 'number') {
+    distScore = horse.mesafe_bandi_stats.score;
+  }
+
+  // [Faktör 8: Pist Geometrisi & Kulvar - %1] (10 YILLIK TJK MAKRO VERİSİ 2016-2026)
   const drawBias = calculate10YearDrawBiasScore(horse, kosu, raceHorses);
   const trackScore = drawBias.score;
 
-  // [Faktör 9: Ekipman & Takı Biyomekaniği - %3]
+  // [Faktör 9: Ekipman & Takı Biyomekaniği - %1]
   let takiScore = 65;
   const takilar = horse.takilar || [];
   if (takilar.includes('KG') && takilar.includes('DB') && takilar.includes('SK')) takiScore = 95;
@@ -4107,48 +4109,63 @@ function calculatePowerIndex(horse, raceHorses = [], kosu = null) {
   else if (takilar.length >= 2) takiScore = 82;
   else if (takilar.length === 1) takiScore = 72;
 
-  // Uzun mesafe (1800m+) hafif sıklet + taze tabela sinerjisi (son 2 yarışında ilk 3'te ve <= 53.5 kg)
-  if (isLongDist && rawSiklet <= 53.5 && past.length > 0) {
-    const lastTwo = past.slice(-2).split('');
-    if (lastTwo.some(r => ['1', '2', '3'].includes(r))) {
-      formScore = Math.min(99, formScore + 4);
-    }
-  }
-
-  // DENEYİMLİ VS GENÇ SAFKAN DİNAMİK AĞIRLIKLANDIRMASI (TOPLAM %100):
-  // Koşmuş atlarda Soy ağırlığı %20'den %8'e düşürülüp gerçek Form (%32) + Sıklet (%14-17) öne alınır.
+  // v55 OUT-OF-SAMPLE KALİBRE AĞIRLIKLAR (146 Gerçek Koşu / 1.552 Start 5-Katlı CV):
+  // Deneyimli atlarda: Form+Hız (%28) + Jokey&Terfi (%22) + Antrenör (%13) + Handikap (%10) + Mesafe Bandı (%7) + KGS (%7) + Galop (%5) + Pedigri/Pist (%4) + Sıklet/Kulvar/Takı (%4)
   const isExperienced = !horse.isYoungHorse && past.length >= 3;
-  let wForm = 0.26, wPed = 0.20, wHp = 0.12, wSiklet = 0.10;
-  if (isExperienced && isHandicap && isLongDist) {
-    wForm = 0.32; wPed = 0.08; wHp = 0.11; wSiklet = 0.17;
-  } else if (isExperienced) {
-    wForm = 0.32; wPed = 0.08; wHp = 0.14; wSiklet = 0.14;
-  }
-
-  const baseRoyal = (
-    (formScore * wForm) +
-    (pedScore * wPed) +
-    (handikapScore * wHp) +
-    (sikletScore * wSiklet) +
-    (jokeyScore * 0.08) +
-    (kgsScore * 0.09) +
-    (galopScore * 0.09) +
-    (trackScore * 0.03) +
-    (takiScore * 0.03)
+  const baseRoyal = isExperienced ? (
+    (formScore * 0.28) +
+    (jokeyScore * 0.22) +
+    (trainerScore * 0.13) +
+    (handikapScore * 0.10) +
+    (distScore * 0.07) +
+    (kgsScore * 0.07) +
+    (galopScore * 0.05) +
+    (pedScore * 0.04) +
+    (sikletScore * 0.02) +
+    (trackScore * 0.01) +
+    (takiScore * 0.01)
+  ) : (
+    // Genç / az koşmuş taylarda Pedigri + Jokey + Antrenör + Galop öne çıkar
+    (formScore * 0.18) +
+    (jokeyScore * 0.20) +
+    (trainerScore * 0.14) +
+    (pedScore * 0.18) +
+    (galopScore * 0.10) +
+    (handikapScore * 0.08) +
+    (kgsScore * 0.06) +
+    (distScore * 0.03) +
+    (trackScore * 0.02) +
+    (takiScore * 0.01)
   );
 
-  // [Canlı AGF / Akıllı Para Sinyali - Sadece Gerçek AGF Açıldığında %12]
-  const realAgfList = activeRaceHorses
-    .filter(h => h.agf_orani && !(Number(h.agf_orani) === 10 && String(h.ganyan) === '3.50'))
-    .map(h => parseFloat(h.agf_orani) || 0);
+  // [Canlı Piyasa Sinyali (v55): Gerçek AGF + Gerçek Canlı Ganyan Log-Odds Birleşimi (%25)]
+  // Önceden AGF yoksa model canlı Ganyan'ı (2.65 vs 63.15) tamamen yok sayıyordu!
+  const isPlaceholderHorse = (h) => Number(h.agf_orani) === 10 && String(h.ganyan) === '3.50';
+  const validAgfHorses = activeRaceHorses.filter(h => parseFloat(h.agf_orani) > 0 && !isPlaceholderHorse(h));
+  const distinctAgf = new Set(validAgfHorses.map(h => parseFloat(h.agf_orani)));
+  const hasRealAgf = activeRaceHorses.length > 0 && validAgfHorses.length >= activeRaceHorses.length * 0.7 && distinctAgf.size > 1;
+
+  const validGanHorses = activeRaceHorses.filter(h => parseFloat(h.ganyan) > 1.0 && !isPlaceholderHorse(h) && String(h.ganyan) !== '3.50');
+  const distinctGan = new Set(validGanHorses.map(h => parseFloat(h.ganyan)));
+  const hasRealGan = activeRaceHorses.length > 0 && validGanHorses.length >= activeRaceHorses.length * 0.7 && distinctGan.size > 1;
+
   let royalScore = Math.round(baseRoyal);
-  if (activeRaceHorses.length > 0 && realAgfList.length >= activeRaceHorses.length * 0.7) {
-    const maxAgf = Math.max(1, ...realAgfList);
-    const myAgf = (horse.agf_orani && !(Number(horse.agf_orani) === 10 && String(horse.ganyan) === '3.50'))
-      ? (parseFloat(horse.agf_orani) || 0)
-      : 0;
-    const agfScore = Math.min(98, Math.max(42, Math.round(42 + (myAgf / maxAgf) * 56)));
-    royalScore = Math.round((baseRoyal * 0.88) + (agfScore * 0.12));
+  if (hasRealAgf || hasRealGan) {
+    const getRawMarketProb = (h) => {
+      const aVal = (hasRealAgf && parseFloat(h.agf_orani) > 0) ? parseFloat(h.agf_orani) : null;
+      const gVal = (hasRealGan && parseFloat(h.ganyan) > 1.0) ? (100.0 / parseFloat(h.ganyan)) : null;
+      if (aVal !== null && gVal !== null) return 0.60 * aVal + 0.40 * gVal;
+      if (aVal !== null) return aVal;
+      if (gVal !== null) return gVal;
+      return 2.0;
+    };
+    const totalRawProb = activeRaceHorses.reduce((acc, h) => acc + getRawMarketProb(h), 0);
+    if (totalRawProb > 0) {
+      const myNormProb = Math.max(0.01, getRawMarketProb(horse) / totalRawProb);
+      // Log-odds ölçekleme: p=0.02 -> ~41, p=0.10 -> 67, p=0.25 -> 82, p=0.45 -> 92
+      const marketScore = Math.min(99, Math.max(35, Math.round(67 + Math.log(myNormProb / 0.10) * 16.5)));
+      royalScore = Math.round((baseRoyal * 0.75) + (marketScore * 0.25));
+    }
   }
 
   return {
@@ -4160,6 +4177,8 @@ function calculatePowerIndex(horse, raceHorses = [], kosu = null) {
     galopScore,
     sikletScore,
     jokeyScore,
+    trainerScore,
+    distScore,
     trackScore,
     drawBiasReason: drawBias.reason,
     kulvar: drawBias.kulvar,
@@ -5494,47 +5513,51 @@ function optimizeCoupon() {
   let lockLegs = [];
   let strategyBadgeText = "";
 
-  // Doğrulanmış Asil Banko Kriteri:
-  // Puan farkı >= 3, lider güç puanı >= 75 P, pist adaptasyon deltası >= 0, Kaotik olmayan net koşular
+  // Doğrulanmış Asil Banko Kriteri (v55):
+  // Puan farkı >= 3, lider güç puanı >= 75 P, pist adaptasyon deltası >= 0, Kaotik olmayan net koşular.
+  // 1. Ayak Sigortası AÇIK ise 1. ayak asla tek banko tuzağına bırakılmaz!
   const qualifiedBankoCandidates = sortedByCertainty.filter(l => {
+    if (leg1ShieldEnabled && l.legIndex === 1) return false;
     const topH = l.horses[0];
     const isPistMismatch = (topH?.pist_aptitude_analizi?.delta < 0);
     const isHandikap = (l.kosu.grup_sinifi || '').toLowerCase().includes('handikap');
     const isChaotic = (l.riskLevel === 'CHAOTIC');
-    return l.diff >= 3 && (topH?.royalScore >= 75) && !isPistMismatch && !isHandikap && !isChaotic;
+    const ganVal = parseFloat(topH?.ganyan);
+    const isLongshotBanko = (ganVal > 7.5 && String(topH?.ganyan) !== '3.50');
+    return l.diff >= 3 && (topH?.royalScore >= 75) && !isPistMismatch && !isHandikap && !isChaotic && !isLongshotBanko;
   });
 
   if (currentPick6Strategy === 'CHAMPION_5YEAR' || currentPick6Strategy === 'SMART_ADAPTIVE') {
-    strategyBadgeText = "👑 DİNAMİK ŞAMPİYON: İKRAMİYE & +EV AVCISI";
+    strategyBadgeText = "👑 DİNAMİK ŞAMPİYON v55: DP OLASILIK + +EV AVCISI";
     if (qualifiedBankoCandidates.length > 0) {
       bankoLeg = qualifiedBankoCandidates[0];
       const remainingNet = sortedByCertainty.filter(l => l !== bankoLeg && !(l.kosu.grup_sinifi || '').toLowerCase().includes('handikap') && l.riskLevel !== 'CHAOTIC');
       if (remainingNet.length > 0) lockLegs = [remainingNet[0]];
     } else {
-      // Nitelikli banko yoksa en net 2 ayak kilitlenir (Çifte Sigorta)
       const nonHandikaps = sortedByCertainty.filter(l => !(l.kosu.grup_sinifi || '').toLowerCase().includes('handikap') && l.riskLevel !== 'CHAOTIC');
       lockLegs = nonHandikaps.length >= 2 ? [nonHandikaps[0], nonHandikaps[1]] : [sortedByCertainty[0], sortedByCertainty[1]];
     }
   } else if (currentPick6Strategy === 'MAX_ACCURACY') {
-    strategyBadgeText = "🎯 EN YÜKSEK İSABET: ÇİFTE KİLİT KASA";
+    strategyBadgeText = "🎯 EN YÜKSEK İSABET v55: ÇİFTE KİLİT KASA";
     const nonHandikaps = sortedByCertainty.filter(l => !(l.kosu.grup_sinifi || '').toLowerCase().includes('handikap') && l.riskLevel !== 'CHAOTIC');
     lockLegs = nonHandikaps.length >= 2 ? [nonHandikaps[0], nonHandikaps[1]] : [sortedByCertainty[0], sortedByCertainty[1]];
     bankoLeg = null;
   } else if (currentPick6Strategy === 'SINGLE_BANKO') {
-    strategyBadgeText = "🛡️ TEK BANKOLU EKONOMİK KASA (DÜŞÜK BÜTÇEYLE YÜKSEK VERİM)";
+    strategyBadgeText = "🛡️ TEK BANKOLU v55 (DP BÜTÇE OPTİMİZASYONU)";
+    const safeFallback = sortedByCertainty.find(l => !(leg1ShieldEnabled && l.legIndex === 1)) || sortedByCertainty[0];
     if (qualifiedBankoCandidates.length >= 2 && targetBudget <= 600) {
       bankoLeg = qualifiedBankoCandidates[0];
       bankoLeg2 = qualifiedBankoCandidates[1];
       const rem = sortedByCertainty.filter(l => l !== bankoLeg && l !== bankoLeg2 && !(l.kosu.grup_sinifi || '').toLowerCase().includes('handikap') && l.riskLevel !== 'CHAOTIC');
       if (rem.length > 0) lockLegs = [rem[0]];
     } else {
-      bankoLeg = qualifiedBankoCandidates.length > 0 ? qualifiedBankoCandidates[0] : sortedByCertainty[0];
+      bankoLeg = qualifiedBankoCandidates.length > 0 ? qualifiedBankoCandidates[0] : safeFallback;
       const rem = sortedByCertainty.filter(l => l !== bankoLeg && !(l.kosu.grup_sinifi || '').toLowerCase().includes('handikap') && l.riskLevel !== 'CHAOTIC');
       if (rem.length > 0) lockLegs = [rem[0]];
     }
   } else {
     // MULTI_COVER
-    strategyBadgeText = "💎 MEGA İKRAMİYE & TEVZİAT AVCISI (+EV SÜRPRİZ VE BOMBA KORUMASI)";
+    strategyBadgeText = "💎 MEGA İKRAMİYE v55 (+EV SÜRPRİZ VE BOMBA KORUMASI)";
     bankoLeg = null;
   }
 
@@ -5599,10 +5622,9 @@ function optimizeCoupon() {
     }
   }
 
-  // 3. BÜTÇEYİ DENGELİ ROUND-ROBIN ŞAMPİYON MODELLE DAĞIT
-  // Pass 1: Dengeli dağılım (Kaotik ayaklar 8, diğerleri 7 safkana kadar)
-  // Pass 2: Büyük bütçede (örn. 1200-2500 TL) kalan bütçe ile Kaotik/Yüksek Riskli ayakları HEPSİ'ye kadar genişlet
-  // Ayrıca her Kaotik/Yüksek Riskli ayakta 5+ safkana çıkarken hafif kilolu & formda "Sürpriz Kontenjanı" seçer.
+  // 3. v57 KALİBRE SOFTMAX OLASILIKLI DİNAMİK PROGRAMLAMA (DP) BÜTÇE OPTİMİZASYONU
+  // Her atın puanından Softmax kazanma olasılığı P(i) üretir ve bütçe içinde
+  // 6/6 tutma olasılığını (Π P_ayak(k)) MATEMATİKSEL OLARAK MAKSMİMİZE eden dağılımı bulur!
   function isLightweightInFormSurprise(h, legHorses) {
     const w = parseFloat(h.siklet) || 56;
     const maxW = Math.max(...legHorses.map(x => parseFloat(x.siklet) || 56));
@@ -5612,88 +5634,91 @@ function optimizeCoupon() {
     return w <= 53.5 && (maxW - w) >= 4 && hasTop3;
   }
 
-  for (let pass = 1; pass <= 2; pass++) {
-    let added = true;
-    while (added && calcCost() <= targetBudget) {
-      added = false;
-      const candidateLegs = [...ratedLegs]
-        .filter((l, i) => {
-          if (l === bankoLeg || l === bankoLeg2) return false;
-          const cap = pass === 1
-            ? (l.riskLevel === 'CHAOTIC' ? Math.min(8, l.horses.length) : Math.min(7, l.horses.length))
-            : ((l.riskLevel === 'CHAOTIC' || l.riskLevel === 'HIGH_RISK') ? l.horses.length : Math.min(8, l.horses.length));
-          return picks[i].length < cap;
-        })
-        .sort((a, b) => {
-          const countA = picks[ratedLegs.indexOf(a)].length;
-          const countB = picks[ratedLegs.indexOf(b)].length;
-          const isLockA = lockLegs.includes(a);
-          const isLockB = lockLegs.includes(b);
+  const maxCombs = Math.max(1, Math.floor(targetBudget / cityUnitCost));
+  const legProbs = ratedLegs.map(l => {
+    const mx = l.horses.length ? Math.max(...l.horses.map(h => h.royalScore || 50)) : 70;
+    const exps = l.horses.map(h => Math.exp(((h.royalScore || 50) - mx) / 6.5));
+    const sumE = exps.reduce((a, b) => a + b, 0) || 1;
+    const probs = exps.map(e => e / sumE);
+    const cum = [];
+    let s = 0;
+    for (let i = 0; i < probs.length; i++) {
+      s += probs[i];
+      cum.push(Math.min(0.999, s));
+    }
+    return cum;
+  });
 
-          const nonLockCounts = picks.filter((p, idx) => ratedLegs[idx] !== bankoLeg && ratedLegs[idx] !== bankoLeg2 && !lockLegs.includes(ratedLegs[idx])).map(p => p.length);
-          const minOtherCount = nonLockCounts.length > 0 ? Math.min(...nonLockCounts) : 6;
-          if (isLockA && countA >= 2 && minOtherCount < 6) return 1;
-          if (isLockB && countB >= 2 && minOtherCount < 6) return -1;
+  // DP: states[comb] = { lp: logProb, ks: [k1..k6] }
+  let dpStates = new Map([[1, { lp: 0, ks: [] }]]);
+  for (let i = 0; i < ratedLegs.length; i++) {
+    const leg = ratedLegs[i];
+    const cum = legProbs[i];
+    const nHorses = leg.horses.length;
+    const isBanko = (leg === bankoLeg || leg === bankoLeg2);
+    const isLock = lockLegs.includes(leg);
+    const kMin = isBanko ? 1 : (leg1ShieldEnabled && i === 0 ? Math.min(2, nHorses) : 1);
+    const kMax = isBanko ? 1 : Math.min(nHorses, isLock && targetBudget < 1000 ? 3 : 10);
 
-          // 1. Ayak Sigortası: İlk ayak kaotik veya yüksek riskli ise erken elenmeyi önlemek için 9 safkana kadar öncelik alır
-          const idxA = ratedLegs.indexOf(a);
-          const idxB = ratedLegs.indexOf(b);
-          if (leg1ShieldEnabled) {
-            const needShieldA = (idxA === 0 && (a.riskLevel === 'CHAOTIC' || a.riskLevel === 'HIGH_RISK') && countA < Math.min(9, a.horses.length));
-            const needShieldB = (idxB === 0 && (b.riskLevel === 'CHAOTIC' || b.riskLevel === 'HIGH_RISK') && countB < Math.min(9, b.horses.length));
-            if (needShieldA && !needShieldB) return -1;
-            if (needShieldB && !needShieldA) return 1;
-          }
-
-          // Kaotik ayak önceliği: 6 safkana ulaşana kadar bütçe önceliğini alır
-          if (a.riskLevel === 'CHAOTIC' && b.riskLevel !== 'CHAOTIC' && countA < 6) return -1;
-          if (b.riskLevel === 'CHAOTIC' && a.riskLevel !== 'CHAOTIC' && countB < 6) return 1;
-
-          if (countA !== countB) return countA - countB;
-
-          const riskWeight = { 'CHAOTIC': 4, 'HIGH_RISK': 3, 'NORMAL': 2, 'LOW_RISK': 1 };
-          return (riskWeight[b.riskLevel] - riskWeight[a.riskLevel]) || (a.diff - b.diff);
-        });
-
-      for (const leg of candidateLegs) {
-        const legIdx = ratedLegs.indexOf(leg);
-        const currentPickedNos = new Set(picks[legIdx].map(p => p.no));
-        const unpicked = leg.horses.filter(h => !currentPickedNos.has(h.no));
-        if (unpicked.length === 0) continue;
-
-        let candidateHorse = unpicked[0];
-        if ((leg.riskLevel === 'CHAOTIC' || leg.riskLevel === 'HIGH_RISK') && picks[legIdx].length >= 4) {
-          const alreadyHasSurprise = picks[legIdx].some(p => p.isSurpriseSlot);
-          if (!alreadyHasSurprise) {
-            const surpriseMatch = unpicked.find(h => isLightweightInFormSurprise(h, leg.horses));
-            if (surpriseMatch) {
-              candidateHorse = { ...surpriseMatch, isSurpriseSlot: true };
-            }
-          }
-        }
-
-        picks[legIdx].push(candidateHorse);
-        let partnerAdded = null;
-        if (candidateHorse.ekuriGrup && candidateHorse.ekuriGrup.trim() !== '') {
-          const legHorses = ratedLegs[legIdx].horses;
-          const partner = legHorses.find(other => other.no !== candidateHorse.no && other.ekuriGrup === candidateHorse.ekuriGrup);
-          if (partner && !picks[legIdx].some(p => p.no === partner.no)) {
-            picks[legIdx].push(partner);
-            partnerAdded = partner;
-          }
-        }
-
-        if (calcCost() > targetBudget) {
-          picks[legIdx].pop();
-          if (partnerAdded) {
-            const pIdx = picks[legIdx].indexOf(partnerAdded);
-            if (pIdx !== -1) picks[legIdx].splice(pIdx, 1);
-          }
-        } else {
-          added = true;
-          break;
+    const nextMap = new Map();
+    for (const [c, st] of dpStates.entries()) {
+      for (let k = kMin; k <= kMax; k++) {
+        const nc = c * k;
+        if (nc > maxCombs) continue;
+        // 1. Ayak Sigortası: ilk ayakta kaotik/yüksek riskte erken elenmemek için hafif ek ağırlık
+        const shieldBoost = (leg1ShieldEnabled && i === 0 && (leg.riskLevel === 'CHAOTIC' || leg.riskLevel === 'HIGH_RISK')) ? 1.15 : 1.0;
+        const nlp = st.lp + shieldBoost * Math.log(Math.max(1e-6, cum[k - 1] || 0.01));
+        const prev = nextMap.get(nc);
+        if (!prev || nlp > prev.lp) {
+          nextMap.set(nc, { lp: nlp, ks: [...st.ks, k] });
         }
       }
+    }
+    // Baskın olmayan durumları buda (daha yüksek kombinasyon ama daha düşük olasılık elenir)
+    const sortedCombs = Array.from(nextMap.keys()).sort((a, b) => a - b);
+    const pruned = new Map();
+    let bestLp = -Infinity;
+    for (const c of sortedCombs) {
+      const st = nextMap.get(c);
+      if (st.lp > bestLp + 1e-9) {
+        bestLp = st.lp;
+        pruned.set(c, st);
+      }
+    }
+    if (pruned.size > 0) dpStates = pruned;
+  }
+
+  let bestState = null;
+  for (const st of dpStates.values()) {
+    if (!bestState || st.lp > bestState.lp) bestState = st;
+  }
+
+  if (bestState && bestState.ks.length === ratedLegs.length) {
+    for (let i = 0; i < ratedLegs.length; i++) {
+      const leg = ratedLegs[i];
+      const targetK = bestState.ks[i];
+      const chosen = leg.horses.slice(0, targetK).map(h => ({ ...h }));
+
+      // Kaotik / Yüksek Riskli 5+ atlı ayaklarda son slota hafif kilolu formda Sürpriz Kontenjanı kontrolü
+      if ((leg.riskLevel === 'CHAOTIC' || leg.riskLevel === 'HIGH_RISK') && targetK >= 5 && targetK < leg.horses.length) {
+        const chosenNos = new Set(chosen.map(x => x.no));
+        const surpriseMatch = leg.horses.slice(targetK).find(h => !chosenNos.has(h.no) && isLightweightInFormSurprise(h, leg.horses));
+        if (surpriseMatch) {
+          chosen[chosen.length - 1] = { ...surpriseMatch, isSurpriseSlot: true };
+        }
+      }
+
+      // Eküri bedava sigorta: seçili atların eküri ortaklarını 0 TL maliyetle ekle
+      const addedEkuris = [];
+      chosen.forEach(h => {
+        if (h.ekuriGrup && h.ekuriGrup.trim() !== '') {
+          const partner = leg.horses.find(other => other.no !== h.no && other.ekuriGrup === h.ekuriGrup);
+          if (partner && !chosen.some(p => p.no === partner.no) && !addedEkuris.some(p => p.no === partner.no)) {
+            addedEkuris.push({ ...partner });
+          }
+        }
+      });
+      picks[i] = [...chosen, ...addedEkuris];
     }
   }
 
@@ -5708,9 +5733,13 @@ function optimizeCoupon() {
   const budgetCompliance = Math.min(100, Math.round((finalCost / targetBudget) * 100));
 
   const allLegHorses = ratedLegs.flatMap(l => l.horses || []);
-  const placeholderAgfCount = allLegHorses.filter(h => h.agf_orani == null || (Number(h.agf_orani) === 10 && String(h.ganyan) === '3.50')).length;
+  const placeholderMarketCount = allLegHorses.filter(h => {
+    const hasAgf = h.agf_orani != null && parseFloat(h.agf_orani) > 0 && !(Number(h.agf_orani) === 10 && String(h.ganyan) === '3.50');
+    const hasGan = h.ganyan != null && parseFloat(h.ganyan) > 1.0 && String(h.ganyan) !== '3.50';
+    return !hasAgf && !hasGan;
+  }).length;
   const missingGalopCount = allLegHorses.filter(h => !h.son_galop || h.son_galop.durum_kodu === 'Kayıtsız').length;
-  const isAgfMissing = allLegHorses.length > 0 && (placeholderAgfCount / allLegHorses.length) >= 0.8;
+  const isAgfMissing = allLegHorses.length > 0 && (placeholderMarketCount / allLegHorses.length) >= 0.8;
   const isGalopSparse = allLegHorses.length > 0 && (missingGalopCount / allLegHorses.length) >= 0.4;
   const missingDataWarningHtml = (isAgfMissing || isGalopSparse)
     ? `<div style="margin:0.8rem 0; padding:0.75rem 1rem; border-radius:10px; background:rgba(245,158,11,0.14); border:1px solid rgba(245,158,11,0.55); color:#fde68a; font-size:0.78rem; line-height:1.45;">
@@ -5733,7 +5762,7 @@ function optimizeCoupon() {
           </div>
         </div>
         <div class="coupon-math-info">
-          Hedef: ${targetBudget} ₺ | Hesaplanan: ${finalCost.toFixed(2)} ₺ (` + (misliCount > 1 ? misliCount + ' Misli' : '%100 Uyum') + `)
+          Hedef: ${targetBudget} ₺ | Hesaplanan: ${finalCost.toFixed(2)} ₺ (` + (misliCount > 1 ? misliCount + ' Misli' : '%' + budgetCompliance + ' Uyum') + `)
         </div>
       </div>
       ${missingDataWarningHtml}
@@ -5782,11 +5811,17 @@ function optimizeCoupon() {
                   const classDropTag = (h.sinif_analizi && h.sinif_analizi.grup_tabela_sayisi > 0)
                     ? `<span style="color:#60a5fa; font-size:0.65rem; font-weight:800; background:rgba(59,130,246,0.15); border:1px solid rgba(59,130,246,0.4); padding:1px 4px; border-radius:3px; margin-left:3px;" title="Üst Grup Deneyimli (Tabelalı · Puan Nötr)">💎 Üst Grup</span>`
                     : '';
+                  const jUpTag = (h.jokey_upgrade && h.jokey_upgrade.isUpgrade)
+                    ? `<span style="color:#34d399; font-size:0.63rem; font-weight:800; background:rgba(16,185,129,0.15); border:1px solid rgba(16,185,129,0.4); padding:1px 4px; border-radius:3px; margin-left:3px;" title="Jokey Terfisi: +${h.jokey_upgrade.delta}% kazanma artışı">⬆️ Jokey+</span>`
+                    : '';
+                  const distTag = (h.mesafe_bandi_stats && h.mesafe_bandi_stats.isMesafeUzman)
+                    ? `<span style="color:#fbbf24; font-size:0.63rem; font-weight:800; background:rgba(251,191,36,0.15); border:1px solid rgba(251,191,36,0.4); padding:1px 4px; border-radius:3px; margin-left:3px;" title="Aynı Mesafe Bandı (±200m): ${h.mesafe_bandi_stats.wins}G / ${h.mesafe_bandi_stats.top3}T (${h.mesafe_bandi_stats.runs} koşu)">📏 Mesafe</span>`
+                    : '';
 
                   return `
                   <div class="p-horse" title="${h.paceLabel || ''}">
                     <span class="p-no">${h.no || h.atNo || 1}</span>
-                    <span class="p-name">${h.isim || h.atIsmi || 'SAFKAN'} ${(h.ekuriGrup && h.ekuriGrup.trim() !== '') ? '<span style="color:#fbbf24; font-size:0.65rem; font-weight:800; background:rgba(251,191,36,0.18); border:1px solid rgba(251,191,36,0.4); padding:1px 4px; border-radius:3px; margin-left:3px;">Eküri</span>' : ''} ${horseRoleTag} ${classDropTag} <span style="font-size:0.75rem; opacity:0.85;">${h.stil_ikon || ''}</span></span>
+                    <span class="p-name">${h.isim || h.atIsmi || 'SAFKAN'} ${(h.ekuriGrup && h.ekuriGrup.trim() !== '') ? '<span style="color:#fbbf24; font-size:0.65rem; font-weight:800; background:rgba(251,191,36,0.18); border:1px solid rgba(251,191,36,0.4); padding:1px 4px; border-radius:3px; margin-left:3px;">Eküri</span>' : ''} ${horseRoleTag} ${jUpTag} ${distTag} ${classDropTag} <span style="font-size:0.75rem; opacity:0.85;">${h.stil_ikon || ''}</span></span>
                     <span class="p-score" style="display:flex; align-items:center; gap:4px;">
                       <strong>${h.royalScore} P</strong>
                       <span style="font-size:0.65rem; padding:1px 4px; border-radius:3px; background:rgba(0,0,0,0.4); color:${deltaColor}; border:1px solid ${deltaColor}44;">${deltaStr}</span>
