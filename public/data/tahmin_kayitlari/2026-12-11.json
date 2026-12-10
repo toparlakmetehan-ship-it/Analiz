@@ -1,0 +1,1291 @@
+{
+ "tarih": "2026-12-11",
+ "kosular": {
+  "Bursa#1": {
+   "sehir": "Bursa",
+   "kosuNo": 1,
+   "saat": "14:00",
+   "mesafe": 1900,
+   "pist": "Kum",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [],
+   "kayitZamani": "2026-12-10T09:39:54.108Z",
+   "kosuBaslangic": "2026-12-11T11:00:00.000Z",
+   "modelVersiyon": "v56-akilli-kupon-20261129#a9a9a2549149",
+   "atSayisi": 8,
+   "atlar": [
+    {
+     "no": 1,
+     "isim": "ERSELEFE",
+     "modelSira": 1,
+     "royalScore": 75,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 2,
+     "isim": "ÇUBUKLU",
+     "modelSira": 2,
+     "royalScore": 74,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 4,
+     "isim": "İHTİMAL",
+     "modelSira": 3,
+     "royalScore": 68,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 6,
+     "isim": "DERMANCAN",
+     "modelSira": 4,
+     "royalScore": 65,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 3,
+     "isim": "NOTİON",
+     "modelSira": 5,
+     "royalScore": 62,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 7,
+     "isim": "DİYARLI DELİBAŞ",
+     "modelSira": 6,
+     "royalScore": 62,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 8,
+     "isim": "GÜNDEĞER",
+     "modelSira": 7,
+     "royalScore": 62,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "ELİFLİ",
+     "modelSira": 8,
+     "royalScore": 61,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "Bursa#2": {
+   "sehir": "Bursa",
+   "kosuNo": 2,
+   "saat": "14:30",
+   "mesafe": 1400,
+   "pist": "Kum",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 1,
+     "ayakNo": 1
+    }
+   ],
+   "kayitZamani": "2026-12-10T09:39:54.108Z",
+   "kosuBaslangic": "2026-12-11T11:30:00.000Z",
+   "modelVersiyon": "v56-akilli-kupon-20261129#a9a9a2549149",
+   "atSayisi": 11,
+   "atlar": [
+    {
+     "no": 8,
+     "isim": "STEEL HUNTER",
+     "modelSira": 1,
+     "royalScore": 80,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 11,
+     "isim": "OLD GUARD",
+     "modelSira": 2,
+     "royalScore": 79,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 2,
+     "isim": "NALDÖKEN",
+     "modelSira": 3,
+     "royalScore": 77,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 3,
+     "isim": "ÇORLİ",
+     "modelSira": 4,
+     "royalScore": 77,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 4,
+     "isim": "ÇİLLİ CAFER",
+     "modelSira": 5,
+     "royalScore": 77,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 9,
+     "isim": "SELLY SU",
+     "modelSira": 6,
+     "royalScore": 77,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 7,
+     "isim": "ROGER KING",
+     "modelSira": 7,
+     "royalScore": 75,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 6,
+     "isim": "REBEL HOOF",
+     "modelSira": 8,
+     "royalScore": 74,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 1,
+     "isim": "DRAGON VICTORY",
+     "modelSira": 9,
+     "royalScore": 73,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "ASALETHAN",
+     "modelSira": 10,
+     "royalScore": 72,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 10,
+     "isim": "ALTIN KELEBEK",
+     "modelSira": 11,
+     "royalScore": 72,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "Bursa#3": {
+   "sehir": "Bursa",
+   "kosuNo": 3,
+   "saat": "15:00",
+   "mesafe": 1300,
+   "pist": "Kum",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 1,
+     "ayakNo": 2
+    }
+   ],
+   "kayitZamani": "2026-12-10T09:39:54.108Z",
+   "kosuBaslangic": "2026-12-11T12:00:00.000Z",
+   "modelVersiyon": "v56-akilli-kupon-20261129#a9a9a2549149",
+   "atSayisi": 12,
+   "atlar": [
+    {
+     "no": 1,
+     "isim": "LITTLE FLORENTINA",
+     "modelSira": 1,
+     "royalScore": 83,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 2,
+     "isim": "ZEY ZEY",
+     "modelSira": 2,
+     "royalScore": 79,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 11,
+     "isim": "TOUCH THE LEONI",
+     "modelSira": 3,
+     "royalScore": 77,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 3,
+     "isim": "CATCOOL",
+     "modelSira": 4,
+     "royalScore": 75,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 6,
+     "isim": "LADY GALA",
+     "modelSira": 5,
+     "royalScore": 75,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 4,
+     "isim": "DREAM SHIP",
+     "modelSira": 6,
+     "royalScore": 72,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 9,
+     "isim": "QUEEN AFRA",
+     "modelSira": 7,
+     "royalScore": 71,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 7,
+     "isim": "MAJESTIC WIND",
+     "modelSira": 8,
+     "royalScore": 70,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 10,
+     "isim": "STAR OF VICTORY",
+     "modelSira": 9,
+     "royalScore": 68,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 12,
+     "isim": "YOSEMITE GIRL",
+     "modelSira": 10,
+     "royalScore": 68,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 8,
+     "isim": "NERISSA ROSE",
+     "modelSira": 11,
+     "royalScore": 67,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "EYLÜL MASALI",
+     "modelSira": 12,
+     "royalScore": 65,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "Bursa#4": {
+   "sehir": "Bursa",
+   "kosuNo": 4,
+   "saat": "15:30",
+   "mesafe": 2000,
+   "pist": "Kum",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 1,
+     "ayakNo": 3
+    }
+   ],
+   "kayitZamani": "2026-12-10T09:39:54.108Z",
+   "kosuBaslangic": "2026-12-11T12:30:00.000Z",
+   "modelVersiyon": "v56-akilli-kupon-20261129#a9a9a2549149",
+   "atSayisi": 8,
+   "atlar": [
+    {
+     "no": 4,
+     "isim": "CROWN JEWEL",
+     "modelSira": 1,
+     "royalScore": 81,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 6,
+     "isim": "BOREAL",
+     "modelSira": 2,
+     "royalScore": 81,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 7,
+     "isim": "BLACK BLAZE",
+     "modelSira": 3,
+     "royalScore": 80,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 3,
+     "isim": "İCRA",
+     "modelSira": 4,
+     "royalScore": 78,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 2,
+     "isim": "GENÇAY NALAN",
+     "modelSira": 5,
+     "royalScore": 77,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 1,
+     "isim": "MEGA LOVE",
+     "modelSira": 6,
+     "royalScore": 75,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 8,
+     "isim": "YAĞIZ BİKE",
+     "modelSira": 7,
+     "royalScore": 73,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "MIDNIGHT BOURBON",
+     "modelSira": 8,
+     "royalScore": 67,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "Bursa#5": {
+   "sehir": "Bursa",
+   "kosuNo": 5,
+   "saat": "16:00",
+   "mesafe": 2100,
+   "pist": "Kum",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 1,
+     "ayakNo": 4
+    }
+   ],
+   "kayitZamani": "2026-12-10T09:39:54.108Z",
+   "kosuBaslangic": "2026-12-11T13:00:00.000Z",
+   "modelVersiyon": "v56-akilli-kupon-20261129#a9a9a2549149",
+   "atSayisi": 9,
+   "atlar": [
+    {
+     "no": 1,
+     "isim": "SÜTLİMAN",
+     "modelSira": 1,
+     "royalScore": 75,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 3,
+     "isim": "AL SEHER",
+     "modelSira": 2,
+     "royalScore": 75,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 2,
+     "isim": "KOPUK UÇURTMA",
+     "modelSira": 3,
+     "royalScore": 68,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 6,
+     "isim": "GEWRE",
+     "modelSira": 4,
+     "royalScore": 67,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 4,
+     "isim": "PRENSES MEHLİKA",
+     "modelSira": 5,
+     "royalScore": 66,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 7,
+     "isim": "KURUÇAY",
+     "modelSira": 6,
+     "royalScore": 66,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "BEDİZ DE FAUST",
+     "modelSira": 7,
+     "royalScore": 64,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 8,
+     "isim": "MEVHİDE HANIM",
+     "modelSira": 8,
+     "royalScore": 64,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 9,
+     "isim": "NEFESİMOL",
+     "modelSira": 9,
+     "royalScore": 60,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "Bursa#6": {
+   "sehir": "Bursa",
+   "kosuNo": 6,
+   "saat": "16:30",
+   "mesafe": 2100,
+   "pist": "Kum",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 1,
+     "ayakNo": 5
+    }
+   ],
+   "kayitZamani": "2026-12-10T09:39:54.108Z",
+   "kosuBaslangic": "2026-12-11T13:30:00.000Z",
+   "modelVersiyon": "v56-akilli-kupon-20261129#a9a9a2549149",
+   "atSayisi": 8,
+   "atlar": [
+    {
+     "no": 3,
+     "isim": "BORN HERO",
+     "modelSira": 1,
+     "royalScore": 87,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 2,
+     "isim": "YILMAKENAN",
+     "modelSira": 2,
+     "royalScore": 79,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 7,
+     "isim": "MEVLÜDE HATUN",
+     "modelSira": 3,
+     "royalScore": 77,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 1,
+     "isim": "AFTER BURNER",
+     "modelSira": 4,
+     "royalScore": 73,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 4,
+     "isim": "LAKE EAGLE",
+     "modelSira": 5,
+     "royalScore": 73,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 6,
+     "isim": "RUS FARUK",
+     "modelSira": 6,
+     "royalScore": 73,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 8,
+     "isim": "GIPSY THUNDER",
+     "modelSira": 7,
+     "royalScore": 73,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "MY LIFE FIRE",
+     "modelSira": 8,
+     "royalScore": 72,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "Bursa#7": {
+   "sehir": "Bursa",
+   "kosuNo": 7,
+   "saat": "17:00",
+   "mesafe": 1300,
+   "pist": "Kum",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 1,
+     "ayakNo": 6
+    }
+   ],
+   "kayitZamani": "2026-12-10T09:39:54.108Z",
+   "kosuBaslangic": "2026-12-11T14:00:00.000Z",
+   "modelVersiyon": "v56-akilli-kupon-20261129#a9a9a2549149",
+   "atSayisi": 13,
+   "atlar": [
+    {
+     "no": 4,
+     "isim": "GOLDEN RHYTHM",
+     "modelSira": 1,
+     "royalScore": 86,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 1,
+     "isim": "NOBIL BIGTIME",
+     "modelSira": 2,
+     "royalScore": 82,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 2,
+     "isim": "AVŞARCAN",
+     "modelSira": 3,
+     "royalScore": 77,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 12,
+     "isim": "SURPRISE ME",
+     "modelSira": 4,
+     "royalScore": 76,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 13,
+     "isim": "WE ARE LEGENDS",
+     "modelSira": 5,
+     "royalScore": 74,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 11,
+     "isim": "SUNSET LADY",
+     "modelSira": 6,
+     "royalScore": 73,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 6,
+     "isim": "GOOD LUCK LADY",
+     "modelSira": 7,
+     "royalScore": 72,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 10,
+     "isim": "SELLY ELA",
+     "modelSira": 8,
+     "royalScore": 72,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 8,
+     "isim": "MILENIUM ANGEL",
+     "modelSira": 9,
+     "royalScore": 67,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "GOLDEN STARFIRE",
+     "modelSira": 10,
+     "royalScore": 64,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 7,
+     "isim": "MAYS ARE OURS",
+     "modelSira": 11,
+     "royalScore": 64,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 9,
+     "isim": "MUSHU",
+     "modelSira": 12,
+     "royalScore": 62,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 3,
+     "isim": "DİANAA",
+     "modelSira": 13,
+     "royalScore": 61,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "İzmir#1": {
+   "sehir": "İzmir",
+   "kosuNo": 1,
+   "saat": "18:30",
+   "mesafe": 1400,
+   "pist": "Kum",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [],
+   "kayitZamani": "2026-12-10T09:39:54.108Z",
+   "kosuBaslangic": "2026-12-11T15:30:00.000Z",
+   "modelVersiyon": "v56-akilli-kupon-20261129#a9a9a2549149",
+   "atSayisi": 8,
+   "atlar": [
+    {
+     "no": 6,
+     "isim": "RAŞAMO",
+     "modelSira": 1,
+     "royalScore": 80,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 4,
+     "isim": "MIO ZIO",
+     "modelSira": 2,
+     "royalScore": 76,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 8,
+     "isim": "ICE BEAUTY",
+     "modelSira": 3,
+     "royalScore": 75,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "MÖSYÖ DENİZ",
+     "modelSira": 4,
+     "royalScore": 69,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 7,
+     "isim": "SİFOĞLU",
+     "modelSira": 5,
+     "royalScore": 67,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 2,
+     "isim": "İZMİR KARTALI",
+     "modelSira": 6,
+     "royalScore": 65,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 3,
+     "isim": "LAMPO NERO",
+     "modelSira": 7,
+     "royalScore": 64,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 1,
+     "isim": "ARCHER BOY",
+     "modelSira": 8,
+     "royalScore": 62,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "İzmir#2": {
+   "sehir": "İzmir",
+   "kosuNo": 2,
+   "saat": "19:00",
+   "mesafe": 1600,
+   "pist": "Kum",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 1,
+     "ayakNo": 1
+    }
+   ],
+   "kayitZamani": "2026-12-10T09:39:54.108Z",
+   "kosuBaslangic": "2026-12-11T16:00:00.000Z",
+   "modelVersiyon": "v56-akilli-kupon-20261129#a9a9a2549149",
+   "atSayisi": 9,
+   "atlar": [
+    {
+     "no": 3,
+     "isim": "ERGEN",
+     "modelSira": 1,
+     "royalScore": 79,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 4,
+     "isim": "KIVILCIM ATEŞİ",
+     "modelSira": 2,
+     "royalScore": 74,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 2,
+     "isim": "BABY ARYA",
+     "modelSira": 3,
+     "royalScore": 71,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "BENDEME",
+     "modelSira": 4,
+     "royalScore": 70,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 6,
+     "isim": "ÖZGÜNSULTAN",
+     "modelSira": 5,
+     "royalScore": 70,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 9,
+     "isim": "AŞKBAZ",
+     "modelSira": 6,
+     "royalScore": 67,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 7,
+     "isim": "DERYADİL",
+     "modelSira": 7,
+     "royalScore": 64,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 8,
+     "isim": "EFOR",
+     "modelSira": 8,
+     "royalScore": 64,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 1,
+     "isim": "SOSAN YILDIZI",
+     "modelSira": 9,
+     "royalScore": 62,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "İzmir#3": {
+   "sehir": "İzmir",
+   "kosuNo": 3,
+   "saat": "19:30",
+   "mesafe": 1400,
+   "pist": "Kum",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 1,
+     "ayakNo": 2
+    }
+   ],
+   "kayitZamani": "2026-12-10T09:39:54.108Z",
+   "kosuBaslangic": "2026-12-11T16:30:00.000Z",
+   "modelVersiyon": "v56-akilli-kupon-20261129#a9a9a2549149",
+   "atSayisi": 9,
+   "atlar": [
+    {
+     "no": 4,
+     "isim": "SENORNO",
+     "modelSira": 1,
+     "royalScore": 79,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 6,
+     "isim": "SHADOW",
+     "modelSira": 2,
+     "royalScore": 78,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 9,
+     "isim": "THE BLACK SONYA",
+     "modelSira": 3,
+     "royalScore": 72,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 1,
+     "isim": "ALÇITEPE",
+     "modelSira": 4,
+     "royalScore": 69,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 8,
+     "isim": "SABIRLI TINAS",
+     "modelSira": 5,
+     "royalScore": 69,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 2,
+     "isim": "BARNADELLI",
+     "modelSira": 6,
+     "royalScore": 64,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "SEROL HAN",
+     "modelSira": 7,
+     "royalScore": 64,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 3,
+     "isim": "CAN AYDINIM",
+     "modelSira": 8,
+     "royalScore": 61,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 7,
+     "isim": "VENTO NERO",
+     "modelSira": 9,
+     "royalScore": 58,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "İzmir#4": {
+   "sehir": "İzmir",
+   "kosuNo": 4,
+   "saat": "20:00",
+   "mesafe": 2100,
+   "pist": "Kum",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 1,
+     "ayakNo": 3
+    }
+   ],
+   "kayitZamani": "2026-12-10T09:39:54.108Z",
+   "kosuBaslangic": "2026-12-11T17:00:00.000Z",
+   "modelVersiyon": "v56-akilli-kupon-20261129#a9a9a2549149",
+   "atSayisi": 9,
+   "atlar": [
+    {
+     "no": 1,
+     "isim": "AĞUSTOS AHMET",
+     "modelSira": 1,
+     "royalScore": 84,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 8,
+     "isim": "ENGİNTRON",
+     "modelSira": 2,
+     "royalScore": 84,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 7,
+     "isim": "CHUMLEE",
+     "modelSira": 3,
+     "royalScore": 82,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 2,
+     "isim": "DISTANCE RUNNER",
+     "modelSira": 4,
+     "royalScore": 75,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 3,
+     "isim": "AGE OF FIRE",
+     "modelSira": 5,
+     "royalScore": 74,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "NORTHERN SHOT",
+     "modelSira": 6,
+     "royalScore": 73,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 9,
+     "isim": "MİRBEY",
+     "modelSira": 7,
+     "royalScore": 71,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 4,
+     "isim": "BARİ",
+     "modelSira": 8,
+     "royalScore": 69,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 6,
+     "isim": "DOĞU ASLANI",
+     "modelSira": 9,
+     "royalScore": 69,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "İzmir#5": {
+   "sehir": "İzmir",
+   "kosuNo": 5,
+   "saat": "20:30",
+   "mesafe": 2000,
+   "pist": "Kum",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 1,
+     "ayakNo": 4
+    }
+   ],
+   "kayitZamani": "2026-12-10T09:39:54.108Z",
+   "kosuBaslangic": "2026-12-11T17:30:00.000Z",
+   "modelVersiyon": "v56-akilli-kupon-20261129#a9a9a2549149",
+   "atSayisi": 7,
+   "atlar": [
+    {
+     "no": 7,
+     "isim": "SİNOPLU MERVE",
+     "modelSira": 1,
+     "royalScore": 73,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 4,
+     "isim": "ÇAĞDAŞ ALAÇAT",
+     "modelSira": 2,
+     "royalScore": 70,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "DAYANIKLI TAY",
+     "modelSira": 3,
+     "royalScore": 68,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 6,
+     "isim": "PRENSES DI",
+     "modelSira": 4,
+     "royalScore": 67,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 2,
+     "isim": "TILISIM",
+     "modelSira": 5,
+     "royalScore": 61,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 1,
+     "isim": "EDİZBARIŞ",
+     "modelSira": 6,
+     "royalScore": 58,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 3,
+     "isim": "KAZANCI",
+     "modelSira": 7,
+     "royalScore": 58,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "İzmir#6": {
+   "sehir": "İzmir",
+   "kosuNo": 6,
+   "saat": "21:00",
+   "mesafe": 1400,
+   "pist": "Kum",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 1,
+     "ayakNo": 5
+    }
+   ],
+   "kayitZamani": "2026-12-10T09:39:54.108Z",
+   "kosuBaslangic": "2026-12-11T18:00:00.000Z",
+   "modelVersiyon": "v56-akilli-kupon-20261129#a9a9a2549149",
+   "atSayisi": 5,
+   "atlar": [
+    {
+     "no": 1,
+     "isim": "GOLDEN CITY",
+     "modelSira": 1,
+     "royalScore": 88,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 2,
+     "isim": "EMPEROR",
+     "modelSira": 2,
+     "royalScore": 83,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 3,
+     "isim": "BEAUTY ALYA",
+     "modelSira": 3,
+     "royalScore": 80,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 4,
+     "isim": "ROLYANA",
+     "modelSira": 4,
+     "royalScore": 80,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "RED WHITE BLACK",
+     "modelSira": 5,
+     "royalScore": 61,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "İzmir#7": {
+   "sehir": "İzmir",
+   "kosuNo": 7,
+   "saat": "21:30",
+   "mesafe": 1400,
+   "pist": "Kum",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 1,
+     "ayakNo": 6
+    }
+   ],
+   "kayitZamani": "2026-12-10T09:39:54.108Z",
+   "kosuBaslangic": "2026-12-11T18:30:00.000Z",
+   "modelVersiyon": "v56-akilli-kupon-20261129#a9a9a2549149",
+   "atSayisi": 11,
+   "atlar": [
+    {
+     "no": 6,
+     "isim": "ROSİLDA",
+     "modelSira": 1,
+     "royalScore": 82,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "RAMONA",
+     "modelSira": 2,
+     "royalScore": 79,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 4,
+     "isim": "SUPERTRAMP",
+     "modelSira": 3,
+     "royalScore": 78,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 2,
+     "isim": "AMONİ",
+     "modelSira": 4,
+     "royalScore": 76,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 8,
+     "isim": "GRAY EMPRESS",
+     "modelSira": 5,
+     "royalScore": 76,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 7,
+     "isim": "EASTERN EXPRESS",
+     "modelSira": 6,
+     "royalScore": 73,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 3,
+     "isim": "PELOŞ MY LOVE",
+     "modelSira": 7,
+     "royalScore": 72,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 1,
+     "isim": "FASTEST ÇINAR",
+     "modelSira": 8,
+     "royalScore": 71,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 9,
+     "isim": "GULAZER",
+     "modelSira": 9,
+     "royalScore": 65,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 10,
+     "isim": "BEYOND THE SEA",
+     "modelSira": 10,
+     "royalScore": 64,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 11,
+     "isim": "VALLEY OF HONOUR",
+     "modelSira": 11,
+     "royalScore": 63,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  }
+ }
+}
