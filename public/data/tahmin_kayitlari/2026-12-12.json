@@ -1,0 +1,2029 @@
+{
+ "tarih": "2026-12-12",
+ "kosular": {
+  "Adana#1": {
+   "sehir": "Adana",
+   "kosuNo": 1,
+   "saat": "14:00",
+   "mesafe": 1400,
+   "pist": "Sentetik",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 1,
+     "ayakNo": 1
+    }
+   ],
+   "kayitZamani": "2026-12-11T11:08:08.503Z",
+   "kosuBaslangic": "2026-12-12T11:00:00.000Z",
+   "modelVersiyon": "v69-rain-wetdirt-hotfix-20261210#81b3325689c6",
+   "atSayisi": 12,
+   "atlar": [
+    {
+     "no": 9,
+     "isim": "GÖKLERDE ESEN",
+     "modelSira": 1,
+     "royalScore": 80,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "ŞANSÖLYE",
+     "modelSira": 2,
+     "royalScore": 79,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 7,
+     "isim": "BACK TO LOVE",
+     "modelSira": 3,
+     "royalScore": 76,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 4,
+     "isim": "SAMRUK",
+     "modelSira": 4,
+     "royalScore": 75,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 6,
+     "isim": "YENİ İCAT",
+     "modelSira": 5,
+     "royalScore": 71,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 1,
+     "isim": "ATTRACKER",
+     "modelSira": 6,
+     "royalScore": 68,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 12,
+     "isim": "PERLA DEL MAR",
+     "modelSira": 7,
+     "royalScore": 68,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 10,
+     "isim": "I AM NO ANGEL",
+     "modelSira": 8,
+     "royalScore": 66,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 8,
+     "isim": "FLAWLESS BEAUTY",
+     "modelSira": 9,
+     "royalScore": 65,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 11,
+     "isim": "MYGIRLPOWER",
+     "modelSira": 10,
+     "royalScore": 63,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 2,
+     "isim": "BEYBLADE",
+     "modelSira": 11,
+     "royalScore": 62,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 3,
+     "isim": "JARNAC",
+     "modelSira": 12,
+     "royalScore": 62,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "Adana#2": {
+   "sehir": "Adana",
+   "kosuNo": 2,
+   "saat": "14:30",
+   "mesafe": 1500,
+   "pist": "Sentetik",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 1,
+     "ayakNo": 2
+    }
+   ],
+   "kayitZamani": "2026-12-11T11:08:08.503Z",
+   "kosuBaslangic": "2026-12-12T11:30:00.000Z",
+   "modelVersiyon": "v69-rain-wetdirt-hotfix-20261210#81b3325689c6",
+   "atSayisi": 14,
+   "atlar": [
+    {
+     "no": 4,
+     "isim": "SERDENİZ",
+     "modelSira": 1,
+     "royalScore": 83,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 8,
+     "isim": "AKMERİÇ",
+     "modelSira": 2,
+     "royalScore": 73,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 6,
+     "isim": "EPARVEN",
+     "modelSira": 3,
+     "royalScore": 71,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 11,
+     "isim": "YAĞIZALP",
+     "modelSira": 4,
+     "royalScore": 71,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 13,
+     "isim": "FUNDO",
+     "modelSira": 5,
+     "royalScore": 67,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 9,
+     "isim": "KASAP ENDER",
+     "modelSira": 6,
+     "royalScore": 65,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 12,
+     "isim": "BIÇKIN KRAL",
+     "modelSira": 7,
+     "royalScore": 63,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 3,
+     "isim": "KRAL YAZICI",
+     "modelSira": 8,
+     "royalScore": 62,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "ALÇİN SULTAN",
+     "modelSira": 9,
+     "royalScore": 62,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 14,
+     "isim": "YETİM AMCA",
+     "modelSira": 10,
+     "royalScore": 60,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 2,
+     "isim": "FERMANDER",
+     "modelSira": 11,
+     "royalScore": 57,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 7,
+     "isim": "GÜNGELDİ AĞA",
+     "modelSira": 12,
+     "royalScore": 53,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 1,
+     "isim": "ÇABUK",
+     "modelSira": 13,
+     "royalScore": 51,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 10,
+     "isim": "DUMANLIGÖZ",
+     "modelSira": 14,
+     "royalScore": 49,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "Adana#3": {
+   "sehir": "Adana",
+   "kosuNo": 3,
+   "saat": "15:00",
+   "mesafe": 1400,
+   "pist": "Sentetik",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 1,
+     "ayakNo": 3
+    }
+   ],
+   "kayitZamani": "2026-12-11T11:08:08.503Z",
+   "kosuBaslangic": "2026-12-12T12:00:00.000Z",
+   "modelVersiyon": "v69-rain-wetdirt-hotfix-20261210#81b3325689c6",
+   "atSayisi": 10,
+   "atlar": [
+    {
+     "no": 5,
+     "isim": "LORD SEYFO",
+     "modelSira": 1,
+     "royalScore": 82,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 6,
+     "isim": "BON CHEVAL",
+     "modelSira": 2,
+     "royalScore": 79,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 8,
+     "isim": "MARCO KING",
+     "modelSira": 3,
+     "royalScore": 79,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 10,
+     "isim": "STRONG HEARD",
+     "modelSira": 4,
+     "royalScore": 78,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 9,
+     "isim": "KINDNESS",
+     "modelSira": 5,
+     "royalScore": 77,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 2,
+     "isim": "BABA RACİ",
+     "modelSira": 6,
+     "royalScore": 76,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 1,
+     "isim": "RÜZGAR UĞUR",
+     "modelSira": 7,
+     "royalScore": 74,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 4,
+     "isim": "SIMAZE",
+     "modelSira": 8,
+     "royalScore": 71,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 3,
+     "isim": "PRINCESS QALİ",
+     "modelSira": 9,
+     "royalScore": 70,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 7,
+     "isim": "ŞEV",
+     "modelSira": 10,
+     "royalScore": 58,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "Adana#4": {
+   "sehir": "Adana",
+   "kosuNo": 4,
+   "saat": "15:30",
+   "mesafe": 1300,
+   "pist": "Sentetik",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 1,
+     "ayakNo": 4
+    },
+    {
+     "paketNo": 2,
+     "ayakNo": 1
+    }
+   ],
+   "kayitZamani": "2026-12-11T11:08:08.503Z",
+   "kosuBaslangic": "2026-12-12T12:30:00.000Z",
+   "modelVersiyon": "v69-rain-wetdirt-hotfix-20261210#81b3325689c6",
+   "atSayisi": 12,
+   "atlar": [
+    {
+     "no": 3,
+     "isim": "LADY GROUND",
+     "modelSira": 1,
+     "royalScore": 85,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 4,
+     "isim": "DOLCE MARE",
+     "modelSira": 2,
+     "royalScore": 85,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 6,
+     "isim": "SILLAGE",
+     "modelSira": 3,
+     "royalScore": 84,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 2,
+     "isim": "KNOW WORTH",
+     "modelSira": 4,
+     "royalScore": 83,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "RÜZGAR AGAH",
+     "modelSira": 5,
+     "royalScore": 80,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 7,
+     "isim": "SCHATZ",
+     "modelSira": 6,
+     "royalScore": 77,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 12,
+     "isim": "MY SON BERA",
+     "modelSira": 7,
+     "royalScore": 75,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 9,
+     "isim": "SIEGREICH",
+     "modelSira": 8,
+     "royalScore": 73,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 1,
+     "isim": "GARBIN AFAKI",
+     "modelSira": 9,
+     "royalScore": 71,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 8,
+     "isim": "GÜNEYİM",
+     "modelSira": 10,
+     "royalScore": 66,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 10,
+     "isim": "QUEEN AZRA",
+     "modelSira": 11,
+     "royalScore": 65,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 11,
+     "isim": "BORGA",
+     "modelSira": 12,
+     "royalScore": 58,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "Adana#5": {
+   "sehir": "Adana",
+   "kosuNo": 5,
+   "saat": "16:00",
+   "mesafe": 1400,
+   "pist": "Sentetik",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 1,
+     "ayakNo": 5
+    },
+    {
+     "paketNo": 2,
+     "ayakNo": 2
+    }
+   ],
+   "kayitZamani": "2026-12-11T11:08:08.503Z",
+   "kosuBaslangic": "2026-12-12T13:00:00.000Z",
+   "modelVersiyon": "v69-rain-wetdirt-hotfix-20261210#81b3325689c6",
+   "atSayisi": 12,
+   "atlar": [
+    {
+     "no": 3,
+     "isim": "DIAMOND CHILD",
+     "modelSira": 1,
+     "royalScore": 80,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 8,
+     "isim": "EOUATI ON",
+     "modelSira": 2,
+     "royalScore": 79,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "LHERARY",
+     "modelSira": 3,
+     "royalScore": 76,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 1,
+     "isim": "ARES BEY",
+     "modelSira": 4,
+     "royalScore": 74,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 4,
+     "isim": "KESKİN KILIÇ",
+     "modelSira": 5,
+     "royalScore": 73,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 12,
+     "isim": "SAADETİM",
+     "modelSira": 6,
+     "royalScore": 73,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 2,
+     "isim": "CANDY TİTAN",
+     "modelSira": 7,
+     "royalScore": 67,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 6,
+     "isim": "MR SHAHEN",
+     "modelSira": 8,
+     "royalScore": 65,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 11,
+     "isim": "GRACE OF SUN",
+     "modelSira": 9,
+     "royalScore": 65,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 9,
+     "isim": "FINAL STROKE",
+     "modelSira": 10,
+     "royalScore": 64,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 10,
+     "isim": "FLASH OF POWER",
+     "modelSira": 11,
+     "royalScore": 64,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 7,
+     "isim": "CHUPA CHUPS",
+     "modelSira": 12,
+     "royalScore": 62,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "Adana#6": {
+   "sehir": "Adana",
+   "kosuNo": 6,
+   "saat": "16:30",
+   "mesafe": 1300,
+   "pist": "Kum",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 1,
+     "ayakNo": 6
+    },
+    {
+     "paketNo": 2,
+     "ayakNo": 3
+    }
+   ],
+   "kayitZamani": "2026-12-11T11:08:08.503Z",
+   "kosuBaslangic": "2026-12-12T13:30:00.000Z",
+   "modelVersiyon": "v69-rain-wetdirt-hotfix-20261210#81b3325689c6",
+   "atSayisi": 13,
+   "atlar": [
+    {
+     "no": 6,
+     "isim": "GÜLSENEM",
+     "modelSira": 1,
+     "royalScore": 77,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 1,
+     "isim": "ÜNAL GÖZ",
+     "modelSira": 2,
+     "royalScore": 75,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 3,
+     "isim": "BOZALAN",
+     "modelSira": 3,
+     "royalScore": 74,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 10,
+     "isim": "KURT BAKIŞLI",
+     "modelSira": 4,
+     "royalScore": 74,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 8,
+     "isim": "GÜZEL DEFNE",
+     "modelSira": 5,
+     "royalScore": 67,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 7,
+     "isim": "AKİFBERK",
+     "modelSira": 6,
+     "royalScore": 64,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 9,
+     "isim": "KAĞANPU",
+     "modelSira": 7,
+     "royalScore": 64,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 12,
+     "isim": "ATLAS HAN",
+     "modelSira": 8,
+     "royalScore": 64,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 13,
+     "isim": "NATROSE",
+     "modelSira": 9,
+     "royalScore": 63,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 4,
+     "isim": "HERKÜLBEY",
+     "modelSira": 10,
+     "royalScore": 62,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "ASİ KADIN",
+     "modelSira": 11,
+     "royalScore": 62,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 11,
+     "isim": "ARKANBERK",
+     "modelSira": 12,
+     "royalScore": 60,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 2,
+     "isim": "EYLÜLSEL",
+     "modelSira": 13,
+     "royalScore": 56,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "Adana#7": {
+   "sehir": "Adana",
+   "kosuNo": 7,
+   "saat": "17:00",
+   "mesafe": 1300,
+   "pist": "Kum",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 2,
+     "ayakNo": 4
+    }
+   ],
+   "kayitZamani": "2026-12-11T11:08:08.503Z",
+   "kosuBaslangic": "2026-12-12T14:00:00.000Z",
+   "modelVersiyon": "v69-rain-wetdirt-hotfix-20261210#81b3325689c6",
+   "atSayisi": 9,
+   "atlar": [
+    {
+     "no": 2,
+     "isim": "LOVESICK GRILS",
+     "modelSira": 1,
+     "royalScore": 88,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 3,
+     "isim": "MYSTIC RUNNER",
+     "modelSira": 2,
+     "royalScore": 85,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 4,
+     "isim": "ZELAL HANIM",
+     "modelSira": 3,
+     "royalScore": 84,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 7,
+     "isim": "BELIEVER",
+     "modelSira": 4,
+     "royalScore": 83,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 9,
+     "isim": "ROLLER DEĞİŞTİ",
+     "modelSira": 5,
+     "royalScore": 79,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "ADARYAM",
+     "modelSira": 6,
+     "royalScore": 75,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 1,
+     "isim": "OKLOHAMA",
+     "modelSira": 7,
+     "royalScore": 72,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 8,
+     "isim": "BLACK AS NIGHT",
+     "modelSira": 8,
+     "royalScore": 70,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 6,
+     "isim": "PEARL OF GOD",
+     "modelSira": 9,
+     "royalScore": 67,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "Adana#8": {
+   "sehir": "Adana",
+   "kosuNo": 8,
+   "saat": "17:30",
+   "mesafe": 1400,
+   "pist": "Sentetik",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 2,
+     "ayakNo": 5
+    }
+   ],
+   "kayitZamani": "2026-12-11T11:08:08.503Z",
+   "kosuBaslangic": "2026-12-12T14:30:00.000Z",
+   "modelVersiyon": "v69-rain-wetdirt-hotfix-20261210#81b3325689c6",
+   "atSayisi": 12,
+   "atlar": [
+    {
+     "no": 2,
+     "isim": "AUTHORION",
+     "modelSira": 1,
+     "royalScore": 78,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 3,
+     "isim": "CEYHAN",
+     "modelSira": 2,
+     "royalScore": 76,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 11,
+     "isim": "NANOVİTSA",
+     "modelSira": 3,
+     "royalScore": 76,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 9,
+     "isim": "MONEY FAST",
+     "modelSira": 4,
+     "royalScore": 73,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 10,
+     "isim": "MYNEMOSYNE",
+     "modelSira": 5,
+     "royalScore": 72,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 7,
+     "isim": "SUPERIOR SAVIOR",
+     "modelSira": 6,
+     "royalScore": 71,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 1,
+     "isim": "ARCTICA",
+     "modelSira": 7,
+     "royalScore": 69,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 8,
+     "isim": "LULUAT ALBAHRAYN",
+     "modelSira": 8,
+     "royalScore": 69,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "MY HEDBAN",
+     "modelSira": 9,
+     "royalScore": 65,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 6,
+     "isim": "SHADOW OF FIRE",
+     "modelSira": 10,
+     "royalScore": 65,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 4,
+     "isim": "ISLAND WARRIOR",
+     "modelSira": 11,
+     "royalScore": 64,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 12,
+     "isim": "THAT BLOOD",
+     "modelSira": 12,
+     "royalScore": 64,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "Adana#9": {
+   "sehir": "Adana",
+   "kosuNo": 9,
+   "saat": "18:00",
+   "mesafe": 2000,
+   "pist": "Sentetik",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 2,
+     "ayakNo": 6
+    }
+   ],
+   "kayitZamani": "2026-12-11T11:08:08.503Z",
+   "kosuBaslangic": "2026-12-12T15:00:00.000Z",
+   "modelVersiyon": "v69-rain-wetdirt-hotfix-20261210#81b3325689c6",
+   "atSayisi": 18,
+   "atlar": [
+    {
+     "no": 11,
+     "isim": "TAKEACHANCEONME",
+     "modelSira": 1,
+     "royalScore": 83,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 7,
+     "isim": "KARAMAÇABEY",
+     "modelSira": 2,
+     "royalScore": 78,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 4,
+     "isim": "AKIN BEYLİ",
+     "modelSira": 3,
+     "royalScore": 77,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 15,
+     "isim": "SPRINT MASTER",
+     "modelSira": 4,
+     "royalScore": 76,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 6,
+     "isim": "COMPETITOR",
+     "modelSira": 5,
+     "royalScore": 75,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 10,
+     "isim": "O PAPATYA",
+     "modelSira": 6,
+     "royalScore": 74,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 12,
+     "isim": "GOOD LUCK CHARM",
+     "modelSira": 7,
+     "royalScore": 74,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "QUEEN SEÇİL",
+     "modelSira": 8,
+     "royalScore": 71,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 8,
+     "isim": "KING OF PROTI",
+     "modelSira": 9,
+     "royalScore": 71,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 1,
+     "isim": "SOUTHERN SECRET",
+     "modelSira": 10,
+     "royalScore": 70,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 2,
+     "isim": "ALPHECCA",
+     "modelSira": 11,
+     "royalScore": 70,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 17,
+     "isim": "MY FAIRY",
+     "modelSira": 12,
+     "royalScore": 68,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 13,
+     "isim": "MISS ELLEN",
+     "modelSira": 13,
+     "royalScore": 67,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 14,
+     "isim": "NAMASTE",
+     "modelSira": 14,
+     "royalScore": 65,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 9,
+     "isim": "MY LOVE GÖKSU",
+     "modelSira": 15,
+     "royalScore": 62,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 3,
+     "isim": "SİGUEME",
+     "modelSira": 16,
+     "royalScore": 60,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 16,
+     "isim": "MAXIMUS WOLF",
+     "modelSira": 17,
+     "royalScore": 60,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 18,
+     "isim": "BUSINESS",
+     "modelSira": 18,
+     "royalScore": 56,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "İstanbul#1": {
+   "sehir": "İstanbul",
+   "kosuNo": 1,
+   "saat": "17:15",
+   "mesafe": 1200,
+   "pist": "Sentetik",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 1,
+     "ayakNo": 1
+    }
+   ],
+   "kayitZamani": "2026-12-11T11:08:08.503Z",
+   "kosuBaslangic": "2026-12-12T14:15:00.000Z",
+   "modelVersiyon": "v69-rain-wetdirt-hotfix-20261210#81b3325689c6",
+   "atSayisi": 12,
+   "atlar": [
+    {
+     "no": 2,
+     "isim": "NORTH BRIDE",
+     "modelSira": 1,
+     "royalScore": 93,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 1,
+     "isim": "KIMDRAKA",
+     "modelSira": 2,
+     "royalScore": 80,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 3,
+     "isim": "ADALINEBOWMAN",
+     "modelSira": 3,
+     "royalScore": 80,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 8,
+     "isim": "GRAVITAS",
+     "modelSira": 4,
+     "royalScore": 77,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "DRAGON STRONG",
+     "modelSira": 5,
+     "royalScore": 74,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 6,
+     "isim": "ELYSIUM",
+     "modelSira": 6,
+     "royalScore": 73,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 12,
+     "isim": "ZERYA",
+     "modelSira": 7,
+     "royalScore": 68,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 4,
+     "isim": "BAKÜLÜ BALASI",
+     "modelSira": 8,
+     "royalScore": 64,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 9,
+     "isim": "GUENNS MIRACLE",
+     "modelSira": 9,
+     "royalScore": 58,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 10,
+     "isim": "LADY OF HONOUR",
+     "modelSira": 10,
+     "royalScore": 58,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 11,
+     "isim": "NORTHERN LOVE",
+     "modelSira": 11,
+     "royalScore": 56,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 7,
+     "isim": "FINAL LADY",
+     "modelSira": 12,
+     "royalScore": 55,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "İstanbul#2": {
+   "sehir": "İstanbul",
+   "kosuNo": 2,
+   "saat": "17:45",
+   "mesafe": 2100,
+   "pist": "Sentetik",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 1,
+     "ayakNo": 2
+    }
+   ],
+   "kayitZamani": "2026-12-11T11:08:08.503Z",
+   "kosuBaslangic": "2026-12-12T14:45:00.000Z",
+   "modelVersiyon": "v69-rain-wetdirt-hotfix-20261210#81b3325689c6",
+   "atSayisi": 9,
+   "atlar": [
+    {
+     "no": 2,
+     "isim": "ZİNAMIN",
+     "modelSira": 1,
+     "royalScore": 76,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 1,
+     "isim": "RAZKAN",
+     "modelSira": 2,
+     "royalScore": 73,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 4,
+     "isim": "AÇAKIZ",
+     "modelSira": 3,
+     "royalScore": 73,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 3,
+     "isim": "IĞDIR KIZI",
+     "modelSira": 4,
+     "royalScore": 71,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "PELİTSIRTI",
+     "modelSira": 5,
+     "royalScore": 63,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 7,
+     "isim": "CÜDA",
+     "modelSira": 6,
+     "royalScore": 62,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 6,
+     "isim": "ALLER GÜLÜ",
+     "modelSira": 7,
+     "royalScore": 57,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 9,
+     "isim": "GRİBULUT",
+     "modelSira": 8,
+     "royalScore": 56,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 8,
+     "isim": "GÖK MİLA",
+     "modelSira": 9,
+     "royalScore": 49,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "İstanbul#3": {
+   "sehir": "İstanbul",
+   "kosuNo": 3,
+   "saat": "18:30",
+   "mesafe": 1200,
+   "pist": "Sentetik",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 1,
+     "ayakNo": 3
+    }
+   ],
+   "kayitZamani": "2026-12-11T11:08:08.503Z",
+   "kosuBaslangic": "2026-12-12T15:30:00.000Z",
+   "modelVersiyon": "v69-rain-wetdirt-hotfix-20261210#81b3325689c6",
+   "atSayisi": 12,
+   "atlar": [
+    {
+     "no": 9,
+     "isim": "SUNLIGHT POWER",
+     "modelSira": 1,
+     "royalScore": 88,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 12,
+     "isim": "YONCAHAN",
+     "modelSira": 2,
+     "royalScore": 82,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "QUEEN ISLAND",
+     "modelSira": 3,
+     "royalScore": 80,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 1,
+     "isim": "ELF STORM",
+     "modelSira": 4,
+     "royalScore": 79,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 8,
+     "isim": "SONHATIRA",
+     "modelSira": 5,
+     "royalScore": 71,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 2,
+     "isim": "MI VOILA",
+     "modelSira": 6,
+     "royalScore": 67,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 11,
+     "isim": "XLENCE",
+     "modelSira": 7,
+     "royalScore": 67,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 10,
+     "isim": "TONCHI",
+     "modelSira": 8,
+     "royalScore": 66,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 6,
+     "isim": "QUEEN KANIKEY",
+     "modelSira": 9,
+     "royalScore": 64,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 7,
+     "isim": "SHADOW STORM",
+     "modelSira": 10,
+     "royalScore": 62,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 4,
+     "isim": "OLUNIA",
+     "modelSira": 11,
+     "royalScore": 60,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 3,
+     "isim": "MILKYWAY",
+     "modelSira": 12,
+     "royalScore": 58,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "İstanbul#4": {
+   "sehir": "İstanbul",
+   "kosuNo": 4,
+   "saat": "19:00",
+   "mesafe": 1500,
+   "pist": "Sentetik",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 1,
+     "ayakNo": 4
+    },
+    {
+     "paketNo": 2,
+     "ayakNo": 1
+    }
+   ],
+   "kayitZamani": "2026-12-11T11:08:08.503Z",
+   "kosuBaslangic": "2026-12-12T16:00:00.000Z",
+   "modelVersiyon": "v69-rain-wetdirt-hotfix-20261210#81b3325689c6",
+   "atSayisi": 10,
+   "atlar": [
+    {
+     "no": 7,
+     "isim": "SARAFİM",
+     "modelSira": 1,
+     "royalScore": 86,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 4,
+     "isim": "ŞENALPTUĞ",
+     "modelSira": 2,
+     "royalScore": 83,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 9,
+     "isim": "TORHAN TAY",
+     "modelSira": 3,
+     "royalScore": 75,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 1,
+     "isim": "ŞIKTURBO",
+     "modelSira": 4,
+     "royalScore": 74,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "KAYIPSIZ",
+     "modelSira": 5,
+     "royalScore": 73,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 3,
+     "isim": "SANCAR",
+     "modelSira": 6,
+     "royalScore": 70,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 6,
+     "isim": "ELLİYEDİ",
+     "modelSira": 7,
+     "royalScore": 70,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 2,
+     "isim": "ALATTİN",
+     "modelSira": 8,
+     "royalScore": 66,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 8,
+     "isim": "ORMANCIBEY",
+     "modelSira": 9,
+     "royalScore": 65,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 10,
+     "isim": "TURNADAĞ",
+     "modelSira": 10,
+     "royalScore": 59,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "İstanbul#5": {
+   "sehir": "İstanbul",
+   "kosuNo": 5,
+   "saat": "19:30",
+   "mesafe": 1200,
+   "pist": "Sentetik",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 1,
+     "ayakNo": 5
+    },
+    {
+     "paketNo": 2,
+     "ayakNo": 2
+    }
+   ],
+   "kayitZamani": "2026-12-11T11:08:08.503Z",
+   "kosuBaslangic": "2026-12-12T16:30:00.000Z",
+   "modelVersiyon": "v69-rain-wetdirt-hotfix-20261210#81b3325689c6",
+   "atSayisi": 12,
+   "atlar": [
+    {
+     "no": 6,
+     "isim": "IMAGINE OF YAZ",
+     "modelSira": 1,
+     "royalScore": 87,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "EYLÜL IŞIĞI",
+     "modelSira": 2,
+     "royalScore": 81,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 12,
+     "isim": "SUNDAY BREAKFAST",
+     "modelSira": 3,
+     "royalScore": 78,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 2,
+     "isim": "BATTLE QUEEN",
+     "modelSira": 4,
+     "royalScore": 71,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 11,
+     "isim": "SECRET TIME",
+     "modelSira": 5,
+     "royalScore": 71,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 3,
+     "isim": "BRISE DOR",
+     "modelSira": 6,
+     "royalScore": 68,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 4,
+     "isim": "CRAFTY WARRIOR",
+     "modelSira": 7,
+     "royalScore": 68,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 1,
+     "isim": "ALDANA",
+     "modelSira": 8,
+     "royalScore": 66,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 8,
+     "isim": "MISS MELİZ",
+     "modelSira": 9,
+     "royalScore": 66,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 10,
+     "isim": "ROYAL SPLENDOR",
+     "modelSira": 10,
+     "royalScore": 66,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 7,
+     "isim": "LAKEWOOD",
+     "modelSira": 11,
+     "royalScore": 63,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 9,
+     "isim": "PERSEVERANT WINNER",
+     "modelSira": 12,
+     "royalScore": 60,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "İstanbul#6": {
+   "sehir": "İstanbul",
+   "kosuNo": 6,
+   "saat": "20:00",
+   "mesafe": 1400,
+   "pist": "Sentetik",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 1,
+     "ayakNo": 6
+    },
+    {
+     "paketNo": 2,
+     "ayakNo": 3
+    }
+   ],
+   "kayitZamani": "2026-12-11T11:08:08.503Z",
+   "kosuBaslangic": "2026-12-12T17:00:00.000Z",
+   "modelVersiyon": "v69-rain-wetdirt-hotfix-20261210#81b3325689c6",
+   "atSayisi": 9,
+   "atlar": [
+    {
+     "no": 4,
+     "isim": "LIVE YOUR FREEDOM",
+     "modelSira": 1,
+     "royalScore": 88,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 8,
+     "isim": "PRENS LAUTARO",
+     "modelSira": 2,
+     "royalScore": 87,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 3,
+     "isim": "BIG HONEY",
+     "modelSira": 3,
+     "royalScore": 86,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 7,
+     "isim": "HOLA Y CHAO",
+     "modelSira": 4,
+     "royalScore": 82,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 6,
+     "isim": "BOAZ",
+     "modelSira": 5,
+     "royalScore": 73,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 1,
+     "isim": "DARK MONEY",
+     "modelSira": 6,
+     "royalScore": 72,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 9,
+     "isim": "YARGIÇ",
+     "modelSira": 7,
+     "royalScore": 71,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "STRAKHOV",
+     "modelSira": 8,
+     "royalScore": 67,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 2,
+     "isim": "ALBAYRAK",
+     "modelSira": 9,
+     "royalScore": 62,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "İstanbul#7": {
+   "sehir": "İstanbul",
+   "kosuNo": 7,
+   "saat": "20:30",
+   "mesafe": 1300,
+   "pist": "Sentetik",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 2,
+     "ayakNo": 4
+    }
+   ],
+   "kayitZamani": "2026-12-11T11:08:08.503Z",
+   "kosuBaslangic": "2026-12-12T17:30:00.000Z",
+   "modelVersiyon": "v69-rain-wetdirt-hotfix-20261210#81b3325689c6",
+   "atSayisi": 6,
+   "atlar": [
+    {
+     "no": 6,
+     "isim": "ZOHAR",
+     "modelSira": 1,
+     "royalScore": 87,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "KARTAL",
+     "modelSira": 2,
+     "royalScore": 85,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 1,
+     "isim": "BATURALP CAN",
+     "modelSira": 3,
+     "royalScore": 82,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 2,
+     "isim": "HARUN REİS",
+     "modelSira": 4,
+     "royalScore": 79,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 3,
+     "isim": "HAVASUPAI",
+     "modelSira": 5,
+     "royalScore": 79,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 4,
+     "isim": "HAWK",
+     "modelSira": 6,
+     "royalScore": 77,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "İstanbul#8": {
+   "sehir": "İstanbul",
+   "kosuNo": 8,
+   "saat": "21:00",
+   "mesafe": 1400,
+   "pist": "Sentetik",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 2,
+     "ayakNo": 5
+    }
+   ],
+   "kayitZamani": "2026-12-11T11:08:08.503Z",
+   "kosuBaslangic": "2026-12-12T18:00:00.000Z",
+   "modelVersiyon": "v69-rain-wetdirt-hotfix-20261210#81b3325689c6",
+   "atSayisi": 10,
+   "atlar": [
+    {
+     "no": 6,
+     "isim": "SONG RISING",
+     "modelSira": 1,
+     "royalScore": 85,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 2,
+     "isim": "BULL MAN",
+     "modelSira": 2,
+     "royalScore": 83,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 1,
+     "isim": "DRAGON HERO",
+     "modelSira": 3,
+     "royalScore": 81,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 4,
+     "isim": "TURKISH PUNCH",
+     "modelSira": 4,
+     "royalScore": 79,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 9,
+     "isim": "AIBHILIN AGAIN",
+     "modelSira": 5,
+     "royalScore": 79,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 3,
+     "isim": "DIAMOND BROTHERS",
+     "modelSira": 6,
+     "royalScore": 78,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 7,
+     "isim": "WINNER GETS IT ALL",
+     "modelSira": 7,
+     "royalScore": 77,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 8,
+     "isim": "POLPOO",
+     "modelSira": 8,
+     "royalScore": 72,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 10,
+     "isim": "MERAXES",
+     "modelSira": 9,
+     "royalScore": 67,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "DESERT POINT",
+     "modelSira": 10,
+     "royalScore": 56,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  },
+  "İstanbul#9": {
+   "sehir": "İstanbul",
+   "kosuNo": 9,
+   "saat": "21:30",
+   "mesafe": 1200,
+   "pist": "Sentetik",
+   "birimFiyat": 1.25,
+   "altiliPaketleri": [
+    {
+     "paketNo": 2,
+     "ayakNo": 6
+    }
+   ],
+   "kayitZamani": "2026-12-11T11:08:08.503Z",
+   "kosuBaslangic": "2026-12-12T18:30:00.000Z",
+   "modelVersiyon": "v69-rain-wetdirt-hotfix-20261210#81b3325689c6",
+   "atSayisi": 13,
+   "atlar": [
+    {
+     "no": 2,
+     "isim": "ÖZGÜR",
+     "modelSira": 1,
+     "royalScore": 78,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 10,
+     "isim": "ÖZGÜN BAŞKAN",
+     "modelSira": 2,
+     "royalScore": 77,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 3,
+     "isim": "ESDRAGON",
+     "modelSira": 3,
+     "royalScore": 76,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 6,
+     "isim": "DAĞYIKAN",
+     "modelSira": 4,
+     "royalScore": 72,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 1,
+     "isim": "HULUSİBEY",
+     "modelSira": 5,
+     "royalScore": 69,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 4,
+     "isim": "ÇINARALTI KIZI",
+     "modelSira": 6,
+     "royalScore": 68,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 7,
+     "isim": "ERÇETİN",
+     "modelSira": 7,
+     "royalScore": 65,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 9,
+     "isim": "LA MIRAGE",
+     "modelSira": 8,
+     "royalScore": 62,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 12,
+     "isim": "TAŞKARA",
+     "modelSira": 9,
+     "royalScore": 62,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 13,
+     "isim": "CİHAN KIZ",
+     "modelSira": 10,
+     "royalScore": 61,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 8,
+     "isim": "KARAT",
+     "modelSira": 11,
+     "royalScore": 60,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 5,
+     "isim": "AHSURBİKE",
+     "modelSira": 12,
+     "royalScore": 58,
+     "agf": null,
+     "ganyan": null
+    },
+    {
+     "no": 11,
+     "isim": "TİBET ASLANI",
+     "modelSira": 13,
+     "royalScore": 54,
+     "agf": null,
+     "ganyan": null
+    }
+   ]
+  }
+ }
+}
