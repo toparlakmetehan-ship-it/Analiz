@@ -6,8 +6,8 @@
     "Adana",
     "İzmir"
   ],
-  "guncellemeZamani": "2026-12-11T21:46:33.315633",
-  "sonSenkronizasyon": "21:46:33",
+  "guncellemeZamani": "2026-12-12T02:29:45.092827",
+  "sonSenkronizasyon": "02:29:45",
   "kaynak": "TJK Resmî Yarış Programı ve İstatistik Veritabanı (Canlı Resmî Veri Akışı)",
   "hipodromlar": [
     {
@@ -57,21 +57,26 @@
             }
           ],
           "tempo_senaryosu": {
-            "tempo_sinifi": "Süratli / Tempolu",
-            "tempo_kodu": "SURATLI",
-            "tempo_skoru": 84,
-            "liderlik_baskisi_sayisi": 1,
-            "on_grup_baskisi_sayisi": 5,
+            "tempo_sinifi": "Çok Hızlı / Yüksek Baskı",
+            "tempo_kodu": "COK_HIZLI",
+            "tempo_skoru": 99,
+            "liderlik_baskisi_sayisi": 2,
+            "on_grup_baskisi_sayisi": 3,
             "avantajli_stiller": [
-              "Diri Presçi (🏹)",
-              "Sabırlı Orta Grup (🛡️)"
+              "Pusu Presçisi (🏹), Sabırlı Orta Grup (🛡️)",
+              "Sprinter (🚀)"
             ],
-            "senaryo_yorumu": "Önde #2 STAR WIZARD tempolu başlayacak ve hemen arkasında #3 STREMTSİ, #4 BOBİDİK, #5 OTTANTOTTO pusu pozisyonu alacaktır. Tempolu akışta ön gruptan hemen sonra yer tutan Presçi ve Orta Grup safkanları viraj üstünde liderliği devralmaya en yakındır. Taktik kanıtı: 3 at tam (3+ ölçüm), 4 at sınırlı (1-2 ölçüm) ara-pozisyon verisine dayanıyor.",
+            "senaryo_yorumu": "Önde liderlik mücadelesine girişecek 2 kaçak safkan (#2 STAR WIZARD, #4 BOBİDİK) ve arkalarında 3 presçi bulunuyor. Erken temponun ilk metrelerden itibaren çok süratli olması ve ön grubun yıpranması beklenir. Öndeki kapışmaya girmeden pusuda bekleyen Presçiler (3.-4. sıra) ve sabırlı Orta Grup safkanları viraj çıkışında büyük avantaja sahiptir. Taktik kanıtı: 3 at tam (3+ ölçüm), 4 at sınırlı (1-2 ölçüm) ara-pozisyon verisine dayanıyor.",
             "olasi_kacanlar": [
               {
                 "no": 2,
                 "isim": "STAR WIZARD",
                 "st": 5
+              },
+              {
+                "no": 4,
+                "isim": "BOBİDİK",
+                "st": 1
               }
             ]
           },
@@ -80,7 +85,7 @@
               "no": 1,
               "isim": "FALCON POWER",
               "yas": 2,
-              "cinsiyet": "2 y  de",
+              "cinsiyet": "2y d  e",
               "irk": "İngiliz",
               "baba": "SİNCLAR",
               "anne": "ZEYNEPMİNA",
@@ -127,19 +132,19 @@
               "antrenor": "Y.TUNCAY",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🔥 SENTETİK PİST DENEYİMLİ (1G / 3T)",
-                "delta": 1,
-                "color": "#10b981",
-                "desc": "Sentetikte 3 koşuda 1G/3T elde etti; sentetik zemine ayak uyumu yüksektir.",
+                "badge": "🏟️ Sentetik Pist Uyumlu (Dengeli Hat)",
+                "delta": 0,
+                "color": "#f3e5ab",
+                "desc": "Sentetik pist tecrübesi mevcut; koşu sınıfına göre performansını sahaya yansıtması beklenir.",
                 "dirtStats": {
                   "runs": 0,
                   "wins": 0,
                   "top4": 0
                 },
                 "synStats": {
-                  "runs": 3,
-                  "wins": 1,
-                  "top4": 3
+                  "runs": 0,
+                  "wins": 0,
+                  "top4": 0
                 },
                 "turfStats": {
                   "runs": 0,
@@ -153,18 +158,14 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 97,
-              "peak_speed_rating": 98,
-              "surface_speed_rating": 97,
-              "purse_class_score": 73,
-              "jokey_kazanma_orani": 16.2,
-              "jokey_tabela_orani": 44.9,
-              "antrenor_kazanma_orani": 8.6,
-              "antrenor_tabela_orani": 32,
+              "jokey_kazanma_orani": 16,
+              "jokey_tabela_orani": 44.7,
+              "antrenor_kazanma_orani": 8.4,
+              "antrenor_tabela_orani": 32.1,
               "jt_synergy": {
-                "win_pct": 8.3,
-                "runs": 14,
-                "wins": 1,
+                "win_pct": 4.3,
+                "runs": 13,
+                "wins": 0,
                 "isHotCombo": false
               },
               "galop_analizi": {
@@ -188,38 +189,13 @@
                 "avgStretchGain": 3
               },
               "pedigree_db": {
-                "score": 81,
-                "babaWinPct": 14.7,
-                "babaTop3Pct": 30.7,
-                "babaRuns": 3,
-                "kisrakBabasiWinPct": 13.6,
-                "kisrakBabasiRuns": 41,
+                "score": 69,
+                "babaWinPct": 7.1,
+                "babaTop3Pct": 21.2,
+                "babaRuns": 5,
+                "kisrakBabasiWinPct": 12.4,
+                "kisrakBabasiRuns": 38,
                 "pist": "sentetik"
-              },
-              "elo_rating": {
-                "elo": 1518.7,
-                "score": 70
-              },
-              "unlucky_loser": {
-                "badge": "🕵️ Şanssız",
-                "reason": "Son 400m #2 (26.01s) ama 4."
-              },
-              "jokey_upgrade": {
-                "delta": 9,
-                "isUpgrade": true,
-                "isDowngrade": false,
-                "curWinPct": 16.2,
-                "prevWinPct": 7.2,
-                "prevJokey": "N.DEMIR"
-              },
-              "mesafe_bandi_stats": {
-                "mesafe": 1200,
-                "runs": 3,
-                "wins": 1,
-                "top3": 1,
-                "score": 71,
-                "isMesafeUzman": true,
-                "isMesafeZayif": false
               }
             },
             {
@@ -304,7 +280,7 @@
               "peak_speed_rating": 98,
               "purse_class_score": 75,
               "jokey_kazanma_orani": 7.2,
-              "jokey_tabela_orani": 26.9,
+              "jokey_tabela_orani": 27,
               "antrenor_kazanma_orani": 7.6,
               "antrenor_tabela_orani": 28.8,
               "jt_synergy": {
@@ -390,7 +366,7 @@
               "no": 3,
               "isim": "STREMTSİ",
               "yas": 2,
-              "cinsiyet": "2 y  ad",
+              "cinsiyet": "2y a  d",
               "irk": "Arap",
               "baba": "KIRCAALİ",
               "anne": "DERRÜŞ",
@@ -406,12 +382,12 @@
                 "SK"
               ],
               "isYoungHorse": false,
-              "taktik_durumu": "GUNCEL",
-              "kosu_stili": "Presçi",
-              "stil_ikon": "🏹",
-              "stil_renk": "#f97316",
-              "stil_bg": "#f973161f",
-              "stil_border": "#f9731659",
+              "taktik_durumu": "DEGISKEN",
+              "kosu_stili": "Orta Grup",
+              "stil_ikon": "🛡️",
+              "stil_renk": "#3b82f6",
+              "stil_bg": "#3b82f61f",
+              "stil_border": "#3b82f659",
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
@@ -429,9 +405,9 @@
                 "d_200": "",
                 "durum_kodu": "Adana Kum"
               },
-              "taktik_yorum": "Son 4 sınıflandırılabilir geçmiş koşunun 2 tanesinde (%70.0) yarış içi ara-pozisyon ölçümleri Presçi stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
+              "taktik_yorum": "Geçmiş ara-pozisyon ölçümü olmadığı için dengeli 'Orta Grup' taktiği atandı.",
               "tempo_delta": 1,
-              "kulvar_yorumu": "👑 Altın Kulvar (Bariyer dibi pususu, viraja en kısa yoldan girer)",
+              "kulvar_yorumu": "Bariyer dibi avantajlı (Erken yer tutma kolaylığı)",
               "sahip": "FEDAİ KAHRAMAN",
               "antrenor": "MÜC.KAYA",
               "ekuriGrup": "",
@@ -451,9 +427,9 @@
                   "top4": 0
                 },
                 "turfStats": {
-                  "runs": 4,
-                  "wins": 1,
-                  "top4": 2
+                  "runs": 0,
+                  "wins": 0,
+                  "top4": 0
                 }
               },
               "sinif_analizi": null,
@@ -462,13 +438,10 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 98,
-              "peak_speed_rating": 98,
-              "purse_class_score": 84,
               "jokey_kazanma_orani": 17.4,
               "jokey_tabela_orani": 47.9,
-              "antrenor_kazanma_orani": 13.6,
-              "antrenor_tabela_orani": 37,
+              "antrenor_kazanma_orani": 12.7,
+              "antrenor_tabela_orani": 38,
               "jt_synergy": {
                 "win_pct": 16.7,
                 "runs": 2,
@@ -503,34 +476,13 @@
                 "kisrakBabasiWinPct": 12,
                 "kisrakBabasiRuns": 23,
                 "pist": "sentetik"
-              },
-              "elo_rating": {
-                "elo": 1498.5,
-                "score": 65
-              },
-              "jokey_upgrade": {
-                "delta": -4.5,
-                "isUpgrade": false,
-                "isDowngrade": true,
-                "curWinPct": 17.4,
-                "prevWinPct": 21.9,
-                "prevJokey": "V.ABIS"
-              },
-              "mesafe_bandi_stats": {
-                "mesafe": 1200,
-                "runs": 4,
-                "wins": 1,
-                "top3": 1,
-                "score": 67,
-                "isMesafeUzman": true,
-                "isMesafeZayif": false
               }
             },
             {
               "no": 4,
               "isim": "BOBİDİK",
               "yas": 2,
-              "cinsiyet": "2 y  de",
+              "cinsiyet": "2y d  e",
               "irk": "İngiliz",
               "baba": "HAKEEM (USA)",
               "anne": "PORTAKAL",
@@ -547,12 +499,12 @@
                 "SK"
               ],
               "isYoungHorse": false,
-              "taktik_durumu": "DEGISKEN",
-              "kosu_stili": "Presçi",
-              "stil_ikon": "🏹",
-              "stil_renk": "#f97316",
-              "stil_bg": "#f973161f",
-              "stil_border": "#f9731659",
+              "taktik_durumu": "GUNCEL",
+              "kosu_stili": "Kaçak / Lider",
+              "stil_ikon": "⚡",
+              "stil_renk": "#eab308",
+              "stil_bg": "#eab3081f",
+              "stil_border": "#eab30859",
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
@@ -570,21 +522,21 @@
                 "d_200": "",
                 "durum_kodu": "Adana Kum"
               },
-              "taktik_yorum": "Son 5 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Presçi (%46.7). Baskın taktik Presçi kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
-              "tempo_delta": 1,
-              "kulvar_yorumu": "👑 Altın Kulvar (Bariyer dibi pususu, viraja en kısa yoldan girer)",
+              "taktik_yorum": "Son 4 sınıflandırılabilir geçmiş koşunun 2 tanesinde (%70.0) yarış içi ara-pozisyon ölçümleri Kaçak / Lider stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
+              "tempo_delta": -2,
+              "kulvar_yorumu": "⚡ Avantajlı Kulvar (Bariyer dibinden efor sarf etmeden kafayı alır)",
               "sahip": "BİRKAN BORA AKARSU",
               "antrenor": "V.YILDIRIM",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "⚖️ ÇİFT PİST UYUMLU (Kum & Sentetik Formu Yüksek)",
+                "badge": "🔥 SENTETİK PİST DENEYİMLİ (1G / 2T)",
                 "delta": 1,
-                "color": "#34d399",
-                "desc": "Her iki zeminde de tabela ve galibiyet tecrübesi bulunuyor, sentetik zemine sorunsuz uyum sağlar.",
+                "color": "#10b981",
+                "desc": "Sentetikte 2 koşuda 1G/2T elde etti; sentetik zemine ayak uyumu yüksektir.",
                 "dirtStats": {
-                  "runs": 3,
+                  "runs": 2,
                   "wins": 0,
-                  "top4": 2
+                  "top4": 1
                 },
                 "synStats": {
                   "runs": 2,
@@ -606,11 +558,11 @@
               "speed_rating": 98,
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
-              "purse_class_score": 75,
-              "jokey_kazanma_orani": 5.2,
-              "jokey_tabela_orani": 14.5,
-              "antrenor_kazanma_orani": 12.4,
-              "antrenor_tabela_orani": 48.9,
+              "purse_class_score": 79,
+              "jokey_kazanma_orani": 5.1,
+              "jokey_tabela_orani": 14.2,
+              "antrenor_kazanma_orani": 12.5,
+              "antrenor_tabela_orani": 49.5,
               "galop_analizi": {
                 "score": 99,
                 "galopPisti": "kaba_kum",
@@ -626,9 +578,9 @@
                 "idmanTarihi": "11.12.2026"
               },
               "closing_sprint": {
-                "score": 66,
+                "score": 95,
                 "samples": 4,
-                "avgStretchGain": -0.5
+                "avgStretchGain": -1
               },
               "pedigree_db": {
                 "score": 80,
@@ -640,23 +592,15 @@
                 "pist": "sentetik"
               },
               "elo_rating": {
-                "elo": 1514,
+                "elo": 1513.8,
                 "score": 68
-              },
-              "jokey_upgrade": {
-                "delta": -5.7,
-                "isUpgrade": false,
-                "isDowngrade": true,
-                "curWinPct": 5.2,
-                "prevWinPct": 10.9,
-                "prevJokey": "M.A.SOLMAZ"
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1200,
-                "runs": 5,
+                "runs": 4,
                 "wins": 1,
                 "top3": 2,
-                "score": 71,
+                "score": 75,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
               }
@@ -795,8 +739,14 @@
                 "pist": "sentetik"
               },
               "elo_rating": {
-                "elo": 1508,
+                "elo": 1507.7,
                 "score": 67
+              },
+              "early_pace_sim": {
+                "delta": 3,
+                "badge": "👑 Yalnız Kaçak",
+                "frontCount": 1,
+                "avgPos400": 2
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1200,
@@ -925,8 +875,8 @@
                 "pist": "sentetik"
               },
               "elo_rating": {
-                "elo": 1534.7,
-                "score": 74
+                "elo": 1517.4,
+                "score": 69
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
@@ -1021,10 +971,10 @@
               },
               "speed_rating": 59,
               "peak_speed_rating": 98,
-              "surface_speed_rating": 80,
+              "surface_speed_rating": 79,
               "purse_class_score": 67,
-              "jokey_kazanma_orani": 10.9,
-              "jokey_tabela_orani": 35.1,
+              "jokey_kazanma_orani": 11.1,
+              "jokey_tabela_orani": 35.5,
               "antrenor_kazanma_orani": 14.4,
               "antrenor_tabela_orani": 34.4,
               "wetTrack": {
@@ -1070,14 +1020,6 @@
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Düzlükte +4 at geçti"
-              },
-              "jokey_upgrade": {
-                "delta": 4.2,
-                "isUpgrade": true,
-                "isDowngrade": false,
-                "curWinPct": 10.9,
-                "prevWinPct": 6.7,
-                "prevJokey": "M.A.AKTURK"
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1200,
@@ -1172,9 +1114,9 @@
               "surface_speed_rating": 94,
               "purse_class_score": 70,
               "jokey_kazanma_orani": 7.8,
-              "jokey_tabela_orani": 25.3,
-              "antrenor_kazanma_orani": 8.6,
-              "antrenor_tabela_orani": 26.9,
+              "jokey_tabela_orani": 25.5,
+              "antrenor_kazanma_orani": 8.8,
+              "antrenor_tabela_orani": 28,
               "jt_synergy": {
                 "win_pct": 9.1,
                 "runs": 1,
@@ -1360,8 +1302,8 @@
               "speed_rating": 98,
               "peak_speed_rating": 98,
               "purse_class_score": 87,
-              "jokey_kazanma_orani": 20,
-              "jokey_tabela_orani": 52.2,
+              "jokey_kazanma_orani": 19.8,
+              "jokey_tabela_orani": 52,
               "antrenor_kazanma_orani": 4.1,
               "antrenor_tabela_orani": 32.3,
               "jt_synergy": {
@@ -1404,10 +1346,10 @@
                 "score": 71
               },
               "jokey_upgrade": {
-                "delta": 9.1,
+                "delta": 8.9,
                 "isUpgrade": true,
                 "isDowngrade": false,
-                "curWinPct": 20,
+                "curWinPct": 19.8,
                 "prevWinPct": 10.9,
                 "prevJokey": "M.A.SOLMAZ"
               },
@@ -1502,8 +1444,8 @@
               "speed_rating": 98,
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
-              "jokey_kazanma_orani": 9.6,
-              "jokey_tabela_orani": 32.4,
+              "jokey_kazanma_orani": 10.1,
+              "jokey_tabela_orani": 32.7,
               "antrenor_kazanma_orani": 11.5,
               "antrenor_tabela_orani": 42.3,
               "wetTrack": {
@@ -1547,11 +1489,11 @@
                 "score": 64
               },
               "jokey_upgrade": {
-                "delta": -4.7,
+                "delta": -4.3,
                 "isUpgrade": false,
                 "isDowngrade": true,
-                "curWinPct": 9.6,
-                "prevWinPct": 14.3,
+                "curWinPct": 10.1,
+                "prevWinPct": 14.4,
                 "prevJokey": "MUS.CELIK"
               },
               "mesafe_bandi_stats": {
@@ -1678,15 +1620,15 @@
                 "pist": "sentetik"
               },
               "elo_rating": {
-                "elo": 1534.8,
+                "elo": 1534.6,
                 "score": 74
               },
               "jokey_upgrade": {
-                "delta": 6.7,
+                "delta": 6.6,
                 "isUpgrade": true,
                 "isDowngrade": false,
                 "curWinPct": 17.4,
-                "prevWinPct": 10.7,
+                "prevWinPct": 10.8,
                 "prevJokey": "SAL.CELIK"
               },
               "mesafe_bandi_stats": {
@@ -1784,8 +1726,8 @@
               "speed_rating": 98,
               "peak_speed_rating": 98,
               "purse_class_score": 59,
-              "jokey_kazanma_orani": 10.9,
-              "jokey_tabela_orani": 35.1,
+              "jokey_kazanma_orani": 11.1,
+              "jokey_tabela_orani": 35.5,
               "antrenor_kazanma_orani": 7.9,
               "antrenor_tabela_orani": 25.4,
               "jt_synergy": {
@@ -1915,8 +1857,8 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "jokey_kazanma_orani": 21.9,
-              "jokey_tabela_orani": 52.8,
+              "jokey_kazanma_orani": 22.1,
+              "jokey_tabela_orani": 53.3,
               "antrenor_kazanma_orani": 4.1,
               "antrenor_tabela_orani": 32.3,
               "jt_synergy": {
@@ -2078,8 +2020,8 @@
                 "pist": "sentetik"
               },
               "elo_rating": {
-                "elo": 1447.9,
-                "score": 52
+                "elo": 1444.9,
+                "score": 51
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1500,
@@ -2172,7 +2114,7 @@
               "speed_rating": 97,
               "peak_speed_rating": 98,
               "purse_class_score": 79,
-              "jokey_kazanma_orani": 10.7,
+              "jokey_kazanma_orani": 10.8,
               "jokey_tabela_orani": 31.7,
               "antrenor_kazanma_orani": 7.9,
               "antrenor_tabela_orani": 25.4,
@@ -2312,8 +2254,8 @@
               },
               "speed_rating": 98,
               "peak_speed_rating": 98,
-              "jokey_kazanma_orani": 6.7,
-              "jokey_tabela_orani": 28.5,
+              "jokey_kazanma_orani": 7.2,
+              "jokey_tabela_orani": 29.1,
               "antrenor_kazanma_orani": 8.7,
               "antrenor_tabela_orani": 38.4,
               "jt_synergy": {
@@ -2356,11 +2298,11 @@
                 "score": 64
               },
               "jokey_upgrade": {
-                "delta": -7.9,
+                "delta": -7.2,
                 "isUpgrade": false,
                 "isDowngrade": true,
-                "curWinPct": 6.7,
-                "prevWinPct": 14.6,
+                "curWinPct": 7.2,
+                "prevWinPct": 14.4,
                 "prevJokey": "H.CIZIK"
               },
               "mesafe_bandi_stats": {
@@ -2462,8 +2404,8 @@
               "speed_rating": 98,
               "peak_speed_rating": 98,
               "purse_class_score": 79,
-              "jokey_kazanma_orani": 10.8,
-              "jokey_tabela_orani": 30.2,
+              "jokey_kazanma_orani": 10.7,
+              "jokey_tabela_orani": 30,
               "antrenor_kazanma_orani": 11.6,
               "antrenor_tabela_orani": 32.9,
               "jt_synergy": {
@@ -2622,10 +2564,16 @@
               "speed_rating": 98,
               "peak_speed_rating": 98,
               "purse_class_score": 67,
-              "jokey_kazanma_orani": 12.1,
-              "jokey_tabela_orani": 41,
-              "antrenor_kazanma_orani": 20.5,
-              "antrenor_tabela_orani": 45.5,
+              "jokey_kazanma_orani": 12,
+              "jokey_tabela_orani": 41.1,
+              "antrenor_kazanma_orani": 20.9,
+              "antrenor_tabela_orani": 46.6,
+              "jt_synergy": {
+                "win_pct": 8.3,
+                "runs": 2,
+                "wins": 0,
+                "isHotCombo": false
+              },
               "galop_analizi": {
                 "score": 99,
                 "galopPisti": "sentetik",
@@ -2642,15 +2590,15 @@
                 "idmanTarihi": "11.12.2026"
               },
               "closing_sprint": {
-                "score": 82,
+                "score": 81,
                 "samples": 2,
                 "avgStretchGain": -1
               },
               "pedigree_db": {
                 "score": 62,
-                "babaWinPct": 4.8,
-                "babaTop3Pct": 26.4,
-                "babaRuns": 13,
+                "babaWinPct": 4.6,
+                "babaTop3Pct": 25.4,
+                "babaRuns": 14,
                 "kisrakBabasiWinPct": 10,
                 "kisrakBabasiRuns": 0,
                 "pist": "sentetik"
@@ -2738,8 +2686,8 @@
               },
               "speed_rating": 98,
               "peak_speed_rating": 98,
-              "jokey_kazanma_orani": 14.3,
-              "jokey_tabela_orani": 41.8,
+              "jokey_kazanma_orani": 14.4,
+              "jokey_tabela_orani": 42.2,
               "antrenor_kazanma_orani": 19.6,
               "antrenor_tabela_orani": 43.9,
               "jt_synergy": {
@@ -2776,10 +2724,6 @@
                 "kisrakBabasiWinPct": 16.8,
                 "kisrakBabasiRuns": 13,
                 "pist": "sentetik"
-              },
-              "elo_rating": {
-                "elo": 1482,
-                "score": 60
               }
             },
             {
@@ -2864,7 +2808,7 @@
               "surface_speed_rating": 98,
               "purse_class_score": 66,
               "jokey_kazanma_orani": 10.9,
-              "jokey_tabela_orani": 41.8,
+              "jokey_tabela_orani": 42,
               "antrenor_kazanma_orani": 11.9,
               "antrenor_tabela_orani": 35.7,
               "wetTrack": {
@@ -2904,8 +2848,8 @@
                 "pist": "sentetik"
               },
               "elo_rating": {
-                "elo": 1493.8,
-                "score": 63
+                "elo": 1488.7,
+                "score": 62
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
@@ -3008,7 +2952,7 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "jokey_kazanma_orani": 7.8,
-              "jokey_tabela_orani": 25.3,
+              "jokey_tabela_orani": 25.5,
               "antrenor_kazanma_orani": 4.2,
               "antrenor_tabela_orani": 31.4,
               "jt_synergy": {
@@ -3055,7 +2999,7 @@
                 "badge": "🥽 İlk Kez DB"
               },
               "elo_rating": {
-                "elo": 1456.3,
+                "elo": 1456.6,
                 "score": 54
               },
               "jokey_upgrade": {
@@ -3223,10 +3167,10 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 96,
-              "jokey_kazanma_orani": 14.3,
-              "jokey_tabela_orani": 41.8,
-              "antrenor_kazanma_orani": 10.2,
-              "antrenor_tabela_orani": 33.6,
+              "jokey_kazanma_orani": 14.4,
+              "jokey_tabela_orani": 42.2,
+              "antrenor_kazanma_orani": 10.5,
+              "antrenor_tabela_orani": 34.4,
               "jt_synergy": {
                 "win_pct": 18.8,
                 "runs": 22,
@@ -3278,14 +3222,6 @@
                 "badge": "💥 Kaçak İntiharı",
                 "frontCount": 5,
                 "avgPos400": 2.25
-              },
-              "jokey_upgrade": {
-                "delta": -3.5,
-                "isUpgrade": false,
-                "isDowngrade": false,
-                "curWinPct": 14.3,
-                "prevWinPct": 17.8,
-                "prevJokey": "O.YILDIRIM"
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1300,
@@ -3396,8 +3332,8 @@
               "purse_class_score": 83,
               "jokey_kazanma_orani": 17.4,
               "jokey_tabela_orani": 47.9,
-              "antrenor_kazanma_orani": 12.4,
-              "antrenor_tabela_orani": 48.9,
+              "antrenor_kazanma_orani": 12.5,
+              "antrenor_tabela_orani": 49.5,
               "jt_synergy": {
                 "win_pct": 18.2,
                 "runs": 1,
@@ -3440,7 +3376,7 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1629,
+                "elo": 1628.8,
                 "score": 97
               },
               "early_pace_sim": {
@@ -3554,8 +3490,8 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 82,
-              "jokey_kazanma_orani": 12.1,
-              "jokey_tabela_orani": 41,
+              "jokey_kazanma_orani": 12,
+              "jokey_tabela_orani": 41.1,
               "antrenor_kazanma_orani": 22.1,
               "antrenor_tabela_orani": 45,
               "jt_synergy": {
@@ -3631,11 +3567,11 @@
                 "bonus": 1.5
               },
               "jokey_upgrade": {
-                "delta": -4.1,
+                "delta": -4,
                 "isUpgrade": false,
                 "isDowngrade": true,
-                "curWinPct": 12.1,
-                "prevWinPct": 16.2,
+                "curWinPct": 12,
+                "prevWinPct": 16,
                 "prevJokey": "M.AKYAVUZ"
               },
               "mesafe_bandi_stats": {
@@ -3736,10 +3672,10 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 80,
-              "jokey_kazanma_orani": 21.9,
-              "jokey_tabela_orani": 52.8,
-              "antrenor_kazanma_orani": 12.4,
-              "antrenor_tabela_orani": 48.9,
+              "jokey_kazanma_orani": 22.1,
+              "jokey_tabela_orani": 53.3,
+              "antrenor_kazanma_orani": 12.5,
+              "antrenor_tabela_orani": 49.5,
               "jt_synergy": {
                 "win_pct": 12.5,
                 "runs": 6,
@@ -3890,7 +3826,7 @@
               "peak_speed_rating": 98,
               "purse_class_score": 80,
               "jokey_kazanma_orani": 10.9,
-              "jokey_tabela_orani": 41.8,
+              "jokey_tabela_orani": 42,
               "antrenor_kazanma_orani": 7.1,
               "antrenor_tabela_orani": 35.7,
               "wetTrack": {
@@ -4026,7 +3962,7 @@
                 "grup_tabela_sayisi": 2,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (KV-8/9 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 3 kez elit açık/grup (KV-8/9, KV-7) koşularda boy göstermiştir (2 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 3 kez elit açık/grup (KV-7, KV-8/9) koşularda boy göstermiştir (2 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
@@ -4037,8 +3973,8 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 90,
-              "jokey_kazanma_orani": 20,
-              "jokey_tabela_orani": 52.2,
+              "jokey_kazanma_orani": 19.8,
+              "jokey_tabela_orani": 52,
               "antrenor_kazanma_orani": 8.1,
               "antrenor_tabela_orani": 34.4,
               "jt_synergy": {
@@ -4203,10 +4139,10 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 88,
-              "jokey_kazanma_orani": 16.2,
-              "jokey_tabela_orani": 44.9,
-              "antrenor_kazanma_orani": 16.1,
-              "antrenor_tabela_orani": 49.4,
+              "jokey_kazanma_orani": 16,
+              "jokey_tabela_orani": 44.7,
+              "antrenor_kazanma_orani": 15.1,
+              "antrenor_tabela_orani": 45.4,
               "wetTrack": {
                 "runs": 1,
                 "wins": 0,
@@ -4244,7 +4180,7 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1537.6,
+                "elo": 1537.8,
                 "score": 74
               },
               "early_pace_sim": {
@@ -4344,7 +4280,7 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 74,
-              "jokey_kazanma_orani": 10.7,
+              "jokey_kazanma_orani": 10.8,
               "jokey_tabela_orani": 31.7,
               "antrenor_kazanma_orani": 8.1,
               "antrenor_tabela_orani": 34.4,
@@ -4523,13 +4459,13 @@
                 "badge": ""
               },
               "speed_rating": 62,
-              "peak_speed_rating": 74,
+              "peak_speed_rating": 73,
               "surface_speed_rating": 65,
               "purse_class_score": 72,
               "jokey_kazanma_orani": 5.4,
               "jokey_tabela_orani": 22.5,
-              "antrenor_kazanma_orani": 8.6,
-              "antrenor_tabela_orani": 32,
+              "antrenor_kazanma_orani": 8.4,
+              "antrenor_tabela_orani": 32.1,
               "jt_synergy": {
                 "win_pct": 8.3,
                 "runs": 2,
@@ -4573,7 +4509,7 @@
                 "pist": "sentetik"
               },
               "elo_rating": {
-                "elo": 1573.1,
+                "elo": 1573.3,
                 "score": 83
               },
               "unlucky_loser": {
@@ -4672,8 +4608,8 @@
               "peak_speed_rating": 74,
               "surface_speed_rating": 57,
               "purse_class_score": 81,
-              "jokey_kazanma_orani": 16.2,
-              "jokey_tabela_orani": 44.9,
+              "jokey_kazanma_orani": 16,
+              "jokey_tabela_orani": 44.7,
               "antrenor_kazanma_orani": 9,
               "antrenor_tabela_orani": 31.2,
               "jt_synergy": {
@@ -4719,7 +4655,7 @@
                 "pist": "sentetik"
               },
               "elo_rating": {
-                "elo": 1503.5,
+                "elo": 1504.6,
                 "score": 66
               },
               "unlucky_loser": {
@@ -4823,10 +4759,10 @@
               },
               "speed_rating": 53,
               "peak_speed_rating": 61,
-              "surface_speed_rating": 57,
+              "surface_speed_rating": 56,
               "purse_class_score": 81,
-              "jokey_kazanma_orani": 5.2,
-              "jokey_tabela_orani": 14.5,
+              "jokey_kazanma_orani": 5.1,
+              "jokey_tabela_orani": 14.2,
               "antrenor_kazanma_orani": 6.8,
               "antrenor_tabela_orani": 23.2,
               "jt_synergy": {
@@ -4872,7 +4808,7 @@
                 "pist": "sentetik"
               },
               "elo_rating": {
-                "elo": 1480.6,
+                "elo": 1480.7,
                 "score": 60
               },
               "mesafe_bandi_stats": {
@@ -4970,11 +4906,11 @@
                 "badge": "👑 ŞAMPİYON ANNE HATTI (Anne Kardeşleri: KAYIP İNCİ, ATLAS HAN (9 Galibiyet, Elit Açık/Grup Başarısı))"
               },
               "speed_rating": 52,
-              "peak_speed_rating": 69,
-              "surface_speed_rating": 69,
+              "peak_speed_rating": 68,
+              "surface_speed_rating": 68,
               "purse_class_score": 74,
-              "jokey_kazanma_orani": 14.3,
-              "jokey_tabela_orani": 41.8,
+              "jokey_kazanma_orani": 14.4,
+              "jokey_tabela_orani": 42.2,
               "antrenor_kazanma_orani": 11,
               "antrenor_tabela_orani": 31,
               "wetTrack": {
@@ -5005,15 +4941,15 @@
               },
               "pedigree_db": {
                 "score": 79,
-                "babaWinPct": 11.1,
-                "babaTop3Pct": 37.9,
-                "babaRuns": 161,
+                "babaWinPct": 10.7,
+                "babaTop3Pct": 38.3,
+                "babaRuns": 167,
                 "kisrakBabasiWinPct": 12.4,
                 "kisrakBabasiRuns": 30,
                 "pist": "sentetik"
               },
               "elo_rating": {
-                "elo": 1539.6,
+                "elo": 1539.7,
                 "score": 75
               },
               "unlucky_loser": {
@@ -5021,11 +4957,11 @@
                 "reason": "Düzlükte +7 at geçti"
               },
               "jokey_upgrade": {
-                "delta": 4.4,
+                "delta": 4.6,
                 "isUpgrade": true,
                 "isDowngrade": false,
-                "curWinPct": 14.3,
-                "prevWinPct": 9.9,
+                "curWinPct": 14.4,
+                "prevWinPct": 9.8,
                 "prevJokey": "F.CETINBAS"
               },
               "mesafe_bandi_stats": {
@@ -5123,11 +5059,11 @@
                 "badge": "👑 ŞAMPİYON ANNE HATTI (Anne Kardeşleri: BAY TOSUNOĞLU(1), ARDANUÇDAN (6 Galibiyet, Elit Açık/Grup Başarısı))"
               },
               "speed_rating": 51,
-              "peak_speed_rating": 63,
-              "surface_speed_rating": 46,
+              "peak_speed_rating": 62,
+              "surface_speed_rating": 45,
               "purse_class_score": 74,
-              "jokey_kazanma_orani": 21.9,
-              "jokey_tabela_orani": 52.8,
+              "jokey_kazanma_orani": 22.1,
+              "jokey_tabela_orani": 53.3,
               "antrenor_kazanma_orani": 8.7,
               "antrenor_tabela_orani": 38.4,
               "jt_synergy": {
@@ -5173,7 +5109,7 @@
                 "pist": "sentetik"
               },
               "elo_rating": {
-                "elo": 1531.5,
+                "elo": 1531.8,
                 "score": 73
               },
               "unlucky_loser": {
@@ -5181,11 +5117,11 @@
                 "reason": "Son 400m #2 (29.25s) ama 5."
               },
               "jokey_upgrade": {
-                "delta": 7.3,
+                "delta": 7.7,
                 "isUpgrade": true,
                 "isDowngrade": false,
-                "curWinPct": 21.9,
-                "prevWinPct": 14.6,
+                "curWinPct": 22.1,
+                "prevWinPct": 14.4,
                 "prevJokey": "H.CIZIK"
               },
               "mesafe_bandi_stats": {
@@ -5283,12 +5219,12 @@
                 "text": "Anne Kardeşleri: ZEYTİN GÜLÜ (1 Galibiyet / 3 Koşu)",
                 "badge": "⭐ Tabela Gören Kardeşler (Anne Kardeşleri: ZEYTİN GÜLÜ (1 Galibiyet / 3 Koşu))"
               },
-              "speed_rating": 47,
-              "peak_speed_rating": 64,
-              "surface_speed_rating": 51,
+              "speed_rating": 46,
+              "peak_speed_rating": 63,
+              "surface_speed_rating": 50,
               "purse_class_score": 82,
               "jokey_kazanma_orani": 10.9,
-              "jokey_tabela_orani": 41.8,
+              "jokey_tabela_orani": 42,
               "antrenor_kazanma_orani": 7.9,
               "antrenor_tabela_orani": 25.4,
               "jt_synergy": {
@@ -5334,7 +5270,7 @@
                 "pist": "sentetik"
               },
               "elo_rating": {
-                "elo": 1425.4,
+                "elo": 1425.6,
                 "score": 46
               },
               "unlucky_loser": {
@@ -5342,11 +5278,11 @@
                 "reason": "Düzlükte +5 at geçti"
               },
               "jokey_upgrade": {
-                "delta": 4.5,
+                "delta": 4.2,
                 "isUpgrade": true,
                 "isDowngrade": false,
                 "curWinPct": 10.9,
-                "prevWinPct": 6.4,
+                "prevWinPct": 6.7,
                 "prevJokey": "E.ATLAMAZ"
               },
               "mesafe_bandi_stats": {
@@ -5437,13 +5373,13 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 56,
-              "peak_speed_rating": 70,
-              "surface_speed_rating": 59,
+              "peak_speed_rating": 69,
+              "surface_speed_rating": 58,
               "purse_class_score": 77,
               "jokey_kazanma_orani": 8.5,
               "jokey_tabela_orani": 23.2,
-              "antrenor_kazanma_orani": 8.6,
-              "antrenor_tabela_orani": 26.9,
+              "antrenor_kazanma_orani": 8.8,
+              "antrenor_tabela_orani": 28,
               "jt_synergy": {
                 "win_pct": 8.3,
                 "runs": 2,
@@ -5491,11 +5427,11 @@
                 "score": 57
               },
               "jokey_upgrade": {
-                "delta": -11.3,
+                "delta": -11.2,
                 "isUpgrade": false,
                 "isDowngrade": true,
                 "curWinPct": 8.5,
-                "prevWinPct": 19.8,
+                "prevWinPct": 19.7,
                 "prevJokey": "I.AKYAVUZ"
               },
               "mesafe_bandi_stats": {
@@ -5596,8 +5532,8 @@
               "peak_speed_rating": 59,
               "surface_speed_rating": 35,
               "purse_class_score": 72,
-              "jokey_kazanma_orani": 6.7,
-              "jokey_tabela_orani": 28.5,
+              "jokey_kazanma_orani": 7.2,
+              "jokey_tabela_orani": 29.1,
               "antrenor_kazanma_orani": 8.7,
               "antrenor_tabela_orani": 30,
               "wetTrack": {
@@ -5637,7 +5573,7 @@
                 "pist": "sentetik"
               },
               "elo_rating": {
-                "elo": 1474.7,
+                "elo": 1476.1,
                 "score": 59
               },
               "unlucky_loser": {
@@ -5735,8 +5671,8 @@
               "speed_rating": 36,
               "peak_speed_rating": 38,
               "purse_class_score": 95,
-              "jokey_kazanma_orani": 7.1,
-              "jokey_tabela_orani": 21.4,
+              "jokey_kazanma_orani": 6.2,
+              "jokey_tabela_orani": 18.8,
               "antrenor_kazanma_orani": 7.9,
               "antrenor_tabela_orani": 23.7,
               "wetTrack": {
@@ -5768,9 +5704,9 @@
               },
               "pedigree_db": {
                 "score": 80,
-                "babaWinPct": 15.4,
-                "babaTop3Pct": 41.1,
-                "babaRuns": 184,
+                "babaWinPct": 15.3,
+                "babaTop3Pct": 40.9,
+                "babaRuns": 185,
                 "kisrakBabasiWinPct": 7.1,
                 "kisrakBabasiRuns": 117,
                 "pist": "sentetik"
@@ -5788,11 +5724,11 @@
                 "score": 45
               },
               "jokey_upgrade": {
-                "delta": -3.6,
+                "delta": -4.6,
                 "isUpgrade": false,
-                "isDowngrade": false,
-                "curWinPct": 7.1,
-                "prevWinPct": 10.7,
+                "isDowngrade": true,
+                "curWinPct": 6.2,
+                "prevWinPct": 10.8,
                 "prevJokey": "SAL.CELIK"
               }
             },
@@ -5884,8 +5820,8 @@
               "peak_speed_rating": 35,
               "surface_speed_rating": 35,
               "purse_class_score": 62,
-              "jokey_kazanma_orani": 10.9,
-              "jokey_tabela_orani": 35.1,
+              "jokey_kazanma_orani": 11.1,
+              "jokey_tabela_orani": 35.5,
               "antrenor_kazanma_orani": 8.7,
               "antrenor_tabela_orani": 30,
               "jt_synergy": {
@@ -5931,7 +5867,7 @@
                 "pist": "sentetik"
               },
               "elo_rating": {
-                "elo": 1442.9,
+                "elo": 1443.1,
                 "score": 51
               },
               "unlucky_loser": {
@@ -6026,12 +5962,12 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 55,
-              "peak_speed_rating": 65,
-              "surface_speed_rating": 65,
+              "speed_rating": 54,
+              "peak_speed_rating": 64,
+              "surface_speed_rating": 64,
               "purse_class_score": 66,
-              "jokey_kazanma_orani": 10.8,
-              "jokey_tabela_orani": 30.2,
+              "jokey_kazanma_orani": 10.7,
+              "jokey_tabela_orani": 30,
               "antrenor_kazanma_orani": 10,
               "antrenor_tabela_orani": 39.4,
               "wetTrack": {
@@ -6079,11 +6015,11 @@
                 "reason": "Son 400m #2 (27.38s) ama 4. · Düzlükte +5 at geçti"
               },
               "jokey_upgrade": {
-                "delta": 4.1,
-                "isUpgrade": true,
+                "delta": 3.5,
+                "isUpgrade": false,
                 "isDowngrade": false,
-                "curWinPct": 10.8,
-                "prevWinPct": 6.7,
+                "curWinPct": 10.7,
+                "prevWinPct": 7.2,
                 "prevJokey": "M.KESKIN"
               },
               "mesafe_bandi_stats": {
@@ -6359,8 +6295,8 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 54,
-              "jokey_kazanma_orani": 10.9,
-              "jokey_tabela_orani": 35.1,
+              "jokey_kazanma_orani": 11.1,
+              "jokey_tabela_orani": 35.5,
               "antrenor_kazanma_orani": 8.2,
               "antrenor_tabela_orani": 34.6,
               "wetTrack": {
@@ -6505,8 +6441,8 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 94,
               "purse_class_score": 75,
-              "jokey_kazanma_orani": 21.9,
-              "jokey_tabela_orani": 52.8,
+              "jokey_kazanma_orani": 22.1,
+              "jokey_tabela_orani": 53.3,
               "antrenor_kazanma_orani": 8.7,
               "antrenor_tabela_orani": 38.4,
               "jt_synergy": {
@@ -6552,14 +6488,14 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1483.6,
-                "score": 61
+                "elo": 1490,
+                "score": 62
               },
               "jokey_upgrade": {
-                "delta": 14.1,
+                "delta": 14.3,
                 "isUpgrade": true,
                 "isDowngrade": false,
-                "curWinPct": 21.9,
+                "curWinPct": 22.1,
                 "prevWinPct": 7.8,
                 "prevJokey": "M.A.AKGOBEK"
               },
@@ -6655,8 +6591,8 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 81,
               "purse_class_score": 73,
-              "jokey_kazanma_orani": 5.2,
-              "jokey_tabela_orani": 14.5,
+              "jokey_kazanma_orani": 5.1,
+              "jokey_tabela_orani": 14.2,
               "antrenor_kazanma_orani": 8.8,
               "antrenor_tabela_orani": 32.4,
               "wetTrack": {
@@ -6714,10 +6650,10 @@
                 "reason": "Düzlükte +4 at geçti"
               },
               "jokey_upgrade": {
-                "delta": -5,
+                "delta": -5.1,
                 "isUpgrade": false,
                 "isDowngrade": true,
-                "curWinPct": 5.2,
+                "curWinPct": 5.1,
                 "prevWinPct": 10.2,
                 "prevJokey": "C.ALTUN"
               },
@@ -6819,7 +6755,7 @@
               "surface_speed_rating": 98,
               "purse_class_score": 68,
               "jokey_kazanma_orani": 10.9,
-              "jokey_tabela_orani": 41.8,
+              "jokey_tabela_orani": 42,
               "antrenor_kazanma_orani": 9.4,
               "antrenor_tabela_orani": 28.1,
               "wetTrack": {
@@ -6858,8 +6794,8 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1493.6,
-                "score": 63
+                "elo": 1495.4,
+                "score": 64
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1300,
@@ -6953,8 +6889,8 @@
               "surface_speed_rating": 74,
               "jokey_kazanma_orani": 4.7,
               "jokey_tabela_orani": 14.1,
-              "antrenor_kazanma_orani": 10.7,
-              "antrenor_tabela_orani": 27.6,
+              "antrenor_kazanma_orani": 11.6,
+              "antrenor_tabela_orani": 28.2,
               "wetTrack": {
                 "runs": 1,
                 "wins": 0,
@@ -6987,8 +6923,8 @@
                 "babaWinPct": 18.6,
                 "babaTop3Pct": 41.7,
                 "babaRuns": 59,
-                "kisrakBabasiWinPct": 11.6,
-                "kisrakBabasiRuns": 551,
+                "kisrakBabasiWinPct": 11.7,
+                "kisrakBabasiRuns": 552,
                 "pist": "kum"
               },
               "taki_degisikligi": {
@@ -7103,7 +7039,7 @@
               "surface_speed_rating": 85,
               "purse_class_score": 67,
               "jokey_kazanma_orani": 7.2,
-              "jokey_tabela_orani": 26.9,
+              "jokey_tabela_orani": 27,
               "antrenor_kazanma_orani": 17.1,
               "antrenor_tabela_orani": 47.7,
               "wetTrack": {
@@ -7139,7 +7075,7 @@
                 "babaTop3Pct": 37.5,
                 "babaRuns": 131,
                 "kisrakBabasiWinPct": 8,
-                "kisrakBabasiRuns": 354,
+                "kisrakBabasiRuns": 355,
                 "pist": "kum"
               },
               "elo_rating": {
@@ -7147,11 +7083,11 @@
                 "score": 54
               },
               "jokey_upgrade": {
-                "delta": -12.6,
+                "delta": -12.5,
                 "isUpgrade": false,
                 "isDowngrade": true,
                 "curWinPct": 7.2,
-                "prevWinPct": 19.8,
+                "prevWinPct": 19.7,
                 "prevJokey": "I.AKYAVUZ"
               },
               "mesafe_bandi_stats": {
@@ -7250,8 +7186,8 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 94,
               "purse_class_score": 60,
-              "jokey_kazanma_orani": 9.6,
-              "jokey_tabela_orani": 32.4,
+              "jokey_kazanma_orani": 10.1,
+              "jokey_tabela_orani": 32.7,
               "antrenor_kazanma_orani": 16.5,
               "antrenor_tabela_orani": 40.3,
               "wetTrack": {
@@ -7401,10 +7337,16 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 71,
-              "jokey_kazanma_orani": 12.1,
-              "jokey_tabela_orani": 41,
-              "antrenor_kazanma_orani": 20.5,
-              "antrenor_tabela_orani": 45.5,
+              "jokey_kazanma_orani": 12,
+              "jokey_tabela_orani": 41.1,
+              "antrenor_kazanma_orani": 20.9,
+              "antrenor_tabela_orani": 46.6,
+              "jt_synergy": {
+                "win_pct": 8.3,
+                "runs": 2,
+                "wins": 0,
+                "isHotCombo": false
+              },
               "wetTrack": {
                 "runs": 2,
                 "wins": 0,
@@ -7460,11 +7402,11 @@
                 "reason": "Son 400m #1 (25.28s) ama 3."
               },
               "jokey_upgrade": {
-                "delta": -9.8,
+                "delta": -10.1,
                 "isUpgrade": false,
                 "isDowngrade": true,
-                "curWinPct": 12.1,
-                "prevWinPct": 21.9,
+                "curWinPct": 12,
+                "prevWinPct": 22.1,
                 "prevJokey": "V.ABIS"
               },
               "mesafe_bandi_stats": {
@@ -7559,7 +7501,7 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 84,
-              "jokey_kazanma_orani": 10.7,
+              "jokey_kazanma_orani": 10.8,
               "jokey_tabela_orani": 31.7,
               "antrenor_kazanma_orani": 10.1,
               "antrenor_tabela_orani": 37.8,
@@ -7602,7 +7544,7 @@
                 "babaTop3Pct": 30,
                 "babaRuns": 0,
                 "kisrakBabasiWinPct": 13.7,
-                "kisrakBabasiRuns": 296,
+                "kisrakBabasiRuns": 295,
                 "pist": "kum"
               },
               "elo_rating": {
@@ -7761,11 +7703,11 @@
                 "score": 56
               },
               "jokey_upgrade": {
-                "delta": -4.2,
+                "delta": -4.1,
                 "isUpgrade": false,
                 "isDowngrade": true,
                 "curWinPct": 8.5,
-                "prevWinPct": 12.7,
+                "prevWinPct": 12.6,
                 "prevJokey": "E.CANKAYA"
               },
               "mesafe_bandi_stats": {
@@ -7859,8 +7801,8 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 76,
-              "jokey_kazanma_orani": 14.3,
-              "jokey_tabela_orani": 41.8,
+              "jokey_kazanma_orani": 14.4,
+              "jokey_tabela_orani": 42.2,
               "antrenor_kazanma_orani": 11.2,
               "antrenor_tabela_orani": 35.8,
               "jt_synergy": {
@@ -7897,24 +7839,24 @@
                 "avgStretchGain": -6.5
               },
               "pedigree_db": {
-                "score": 70,
-                "babaWinPct": 10,
-                "babaTop3Pct": 30,
-                "babaRuns": 10,
+                "score": 69,
+                "babaWinPct": 9.6,
+                "babaTop3Pct": 28.7,
+                "babaRuns": 11,
                 "kisrakBabasiWinPct": 6.8,
                 "kisrakBabasiRuns": 50,
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1489.7,
+                "elo": 1489.4,
                 "score": 62
               },
               "jokey_upgrade": {
-                "delta": 7.6,
+                "delta": 7.2,
                 "isUpgrade": true,
                 "isDowngrade": false,
-                "curWinPct": 14.3,
-                "prevWinPct": 6.7,
+                "curWinPct": 14.4,
+                "prevWinPct": 7.2,
                 "prevJokey": "M.KESKIN"
               },
               "mesafe_bandi_stats": {
@@ -8014,8 +7956,8 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 87,
-              "jokey_kazanma_orani": 10.8,
-              "jokey_tabela_orani": 30.2,
+              "jokey_kazanma_orani": 10.7,
+              "jokey_tabela_orani": 30,
               "antrenor_kazanma_orani": 17.6,
               "antrenor_tabela_orani": 41.9,
               "jt_synergy": {
@@ -8054,7 +7996,7 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1479.9,
+                "elo": 1478.3,
                 "score": 60
               },
               "unlucky_loser": {
@@ -8216,12 +8158,12 @@
                 "avgStretchGain": 0
               },
               "pedigree_db": {
-                "score": 67,
+                "score": 70,
                 "babaWinPct": 8.5,
                 "babaTop3Pct": 21.5,
                 "babaRuns": 14,
-                "kisrakBabasiWinPct": 8,
-                "kisrakBabasiRuns": 3,
+                "kisrakBabasiWinPct": 12.2,
+                "kisrakBabasiRuns": 6,
                 "pist": "sentetik"
               },
               "elo_rating": {
@@ -8368,11 +8310,11 @@
                 "reason": "Düzlükte +6 at geçti"
               },
               "jokey_upgrade": {
-                "delta": -5.4,
+                "delta": -5.9,
                 "isUpgrade": false,
                 "isDowngrade": true,
                 "curWinPct": 4.2,
-                "prevWinPct": 9.6,
+                "prevWinPct": 10.1,
                 "prevJokey": "M.G.ARSLAN"
               },
               "mesafe_bandi_stats": {
@@ -8580,10 +8522,16 @@
               "speed_rating": 63,
               "peak_speed_rating": 77,
               "surface_speed_rating": 77,
-              "jokey_kazanma_orani": 10.7,
+              "jokey_kazanma_orani": 10.8,
               "jokey_tabela_orani": 31.7,
-              "antrenor_kazanma_orani": 6.1,
-              "antrenor_tabela_orani": 25.6,
+              "antrenor_kazanma_orani": 8,
+              "antrenor_tabela_orani": 26.1,
+              "jt_synergy": {
+                "win_pct": 16.7,
+                "runs": 2,
+                "wins": 1,
+                "isHotCombo": false
+              },
               "galop_analizi": {
                 "score": 99,
                 "galopPisti": "kaba_kum",
@@ -8605,12 +8553,12 @@
                 "avgStretchGain": 0.5
               },
               "pedigree_db": {
-                "score": 74,
+                "score": 77,
                 "babaWinPct": 10.8,
                 "babaTop3Pct": 36.7,
                 "babaRuns": 36,
-                "kisrakBabasiWinPct": 8,
-                "kisrakBabasiRuns": 3,
+                "kisrakBabasiWinPct": 12.2,
+                "kisrakBabasiRuns": 6,
                 "pist": "sentetik"
               },
               "taki_degisikligi": {
@@ -8708,13 +8656,13 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 66,
-              "jokey_kazanma_orani": 14.3,
-              "jokey_tabela_orani": 41.8,
-              "antrenor_kazanma_orani": 13.6,
-              "antrenor_tabela_orani": 37,
+              "jokey_kazanma_orani": 14.4,
+              "jokey_tabela_orani": 42.2,
+              "antrenor_kazanma_orani": 12.7,
+              "antrenor_tabela_orani": 38,
               "jt_synergy": {
-                "win_pct": 7.1,
-                "runs": 4,
+                "win_pct": 6.7,
+                "runs": 5,
                 "wins": 0,
                 "isHotCombo": false
               },
@@ -8765,15 +8713,15 @@
                 "badge": "🥽 İlk Kez SKG"
               },
               "elo_rating": {
-                "elo": 1532.4,
-                "score": 73
+                "elo": 1542.3,
+                "score": 76
               },
               "jokey_upgrade": {
-                "delta": 3.5,
+                "delta": 3.7,
                 "isUpgrade": false,
                 "isDowngrade": false,
-                "curWinPct": 14.3,
-                "prevWinPct": 10.8,
+                "curWinPct": 14.4,
+                "prevWinPct": 10.7,
                 "prevJokey": "M.BAYIR"
               },
               "mesafe_bandi_stats": {
@@ -8867,8 +8815,8 @@
               "speed_rating": 87,
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
-              "jokey_kazanma_orani": 9.6,
-              "jokey_tabela_orani": 32.4,
+              "jokey_kazanma_orani": 10.1,
+              "jokey_tabela_orani": 32.7,
               "antrenor_kazanma_orani": 14.4,
               "antrenor_tabela_orani": 44.7,
               "jt_synergy": {
@@ -8999,8 +8947,8 @@
               "speed_rating": 98,
               "peak_speed_rating": 98,
               "purse_class_score": 75,
-              "jokey_kazanma_orani": 10.9,
-              "jokey_tabela_orani": 35.1,
+              "jokey_kazanma_orani": 11.1,
+              "jokey_tabela_orani": 35.5,
               "antrenor_kazanma_orani": 12.7,
               "antrenor_tabela_orani": 41.4,
               "jt_synergy": {
@@ -9123,8 +9071,8 @@
               "speed_rating": 98,
               "peak_speed_rating": 98,
               "purse_class_score": 73,
-              "jokey_kazanma_orani": 6.7,
-              "jokey_tabela_orani": 28.5,
+              "jokey_kazanma_orani": 7.2,
+              "jokey_tabela_orani": 29.1,
               "antrenor_kazanma_orani": 10.2,
               "antrenor_tabela_orani": 37.5,
               "wetTrack": {
@@ -9164,7 +9112,7 @@
                 "pist": "sentetik"
               },
               "elo_rating": {
-                "elo": 1496.3,
+                "elo": 1496.5,
                 "score": 64
               },
               "unlucky_loser": {
@@ -9261,8 +9209,8 @@
               "speed_rating": 98,
               "peak_speed_rating": 98,
               "purse_class_score": 68,
-              "jokey_kazanma_orani": 20,
-              "jokey_tabela_orani": 52.2,
+              "jokey_kazanma_orani": 19.8,
+              "jokey_tabela_orani": 52,
               "antrenor_kazanma_orani": 11.2,
               "antrenor_tabela_orani": 35.8,
               "jt_synergy": {
@@ -9396,8 +9344,8 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "jokey_kazanma_orani": 10.8,
-              "jokey_tabela_orani": 30.2,
+              "jokey_kazanma_orani": 10.7,
+              "jokey_tabela_orani": 30,
               "antrenor_kazanma_orani": 13.5,
               "antrenor_tabela_orani": 42.1,
               "galop_analizi": {
@@ -9506,8 +9454,8 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 76,
-              "jokey_kazanma_orani": 21.9,
-              "jokey_tabela_orani": 52.8,
+              "jokey_kazanma_orani": 22.1,
+              "jokey_tabela_orani": 53.3,
               "antrenor_kazanma_orani": 7.9,
               "antrenor_tabela_orani": 25.4,
               "galop_analizi": {
@@ -9531,28 +9479,28 @@
                 "avgStretchGain": 2
               },
               "pedigree_db": {
-                "score": 76,
-                "babaWinPct": 11.2,
-                "babaTop3Pct": 42.4,
-                "babaRuns": 79,
+                "score": 77,
+                "babaWinPct": 12.2,
+                "babaTop3Pct": 43,
+                "babaRuns": 80,
                 "kisrakBabasiWinPct": 8,
                 "kisrakBabasiRuns": 3,
                 "pist": "sentetik"
               },
               "elo_rating": {
-                "elo": 1543,
-                "score": 76
+                "elo": 1532.5,
+                "score": 73
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Düzlükte +4 at geçti"
               },
               "jokey_upgrade": {
-                "delta": 9.2,
+                "delta": 9.5,
                 "isUpgrade": true,
                 "isDowngrade": false,
-                "curWinPct": 21.9,
-                "prevWinPct": 12.7,
+                "curWinPct": 22.1,
+                "prevWinPct": 12.6,
                 "prevJokey": "E.CANKAYA"
               },
               "mesafe_bandi_stats": {
@@ -9645,8 +9593,8 @@
               },
               "speed_rating": 94,
               "peak_speed_rating": 98,
-              "jokey_kazanma_orani": 5.2,
-              "jokey_tabela_orani": 14.5,
+              "jokey_kazanma_orani": 5.1,
+              "jokey_tabela_orani": 14.2,
               "antrenor_kazanma_orani": 13.5,
               "antrenor_tabela_orani": 42.1,
               "galop_analizi": {
@@ -9683,11 +9631,11 @@
                 "score": 59
               },
               "jokey_upgrade": {
-                "delta": -5.5,
+                "delta": -5.7,
                 "isUpgrade": false,
                 "isDowngrade": true,
-                "curWinPct": 5.2,
-                "prevWinPct": 10.7,
+                "curWinPct": 5.1,
+                "prevWinPct": 10.8,
                 "prevJokey": "SAL.CELIK"
               },
               "mesafe_bandi_stats": {
@@ -9781,8 +9729,8 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 49,
-              "jokey_kazanma_orani": 16.2,
-              "jokey_tabela_orani": 44.9,
+              "jokey_kazanma_orani": 16,
+              "jokey_tabela_orani": 44.7,
               "antrenor_kazanma_orani": 4.1,
               "antrenor_tabela_orani": 32.3,
               "jt_synergy": {
@@ -9828,14 +9776,14 @@
                 "pist": "sentetik"
               },
               "elo_rating": {
-                "elo": 1500,
+                "elo": 1499.9,
                 "score": 65
               },
               "jokey_upgrade": {
-                "delta": 5.3,
+                "delta": 5.1,
                 "isUpgrade": true,
                 "isDowngrade": false,
-                "curWinPct": 16.2,
+                "curWinPct": 16,
                 "prevWinPct": 10.9,
                 "prevJokey": "M.A.SOLMAZ"
               },
@@ -10135,7 +10083,7 @@
                 "idmanTarihi": "10.12.2026"
               },
               "closing_sprint": {
-                "score": 40,
+                "score": 39,
                 "samples": 4,
                 "avgStretchGain": 2.5
               },
@@ -10144,12 +10092,12 @@
                 "babaWinPct": 12.8,
                 "babaTop3Pct": 33.2,
                 "babaRuns": 216,
-                "kisrakBabasiWinPct": 12.2,
-                "kisrakBabasiRuns": 104,
+                "kisrakBabasiWinPct": 12.1,
+                "kisrakBabasiRuns": 105,
                 "pist": "sentetik"
               },
               "elo_rating": {
-                "elo": 1416.4,
+                "elo": 1416.5,
                 "score": 44
               },
               "unlucky_loser": {
@@ -10261,8 +10209,8 @@
               "peak_speed_rating": 75,
               "surface_speed_rating": 67,
               "purse_class_score": 79,
-              "jokey_kazanma_orani": 5.2,
-              "jokey_tabela_orani": 14.5,
+              "jokey_kazanma_orani": 5.1,
+              "jokey_tabela_orani": 14.2,
               "antrenor_kazanma_orani": 7.9,
               "antrenor_tabela_orani": 25.4,
               "wetTrack": {
@@ -10398,7 +10346,7 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 59,
-              "peak_speed_rating": 69,
+              "peak_speed_rating": 68,
               "surface_speed_rating": 62,
               "purse_class_score": 85,
               "jokey_kazanma_orani": 2.2,
@@ -10433,16 +10381,16 @@
                 "avgStretchGain": 2
               },
               "pedigree_db": {
-                "score": 68,
-                "babaWinPct": 7,
-                "babaTop3Pct": 38.2,
-                "babaRuns": 76,
+                "score": 69,
+                "babaWinPct": 7.1,
+                "babaTop3Pct": 38.6,
+                "babaRuns": 75,
                 "kisrakBabasiWinPct": 7.3,
                 "kisrakBabasiRuns": 156,
                 "pist": "sentetik"
               },
               "elo_rating": {
-                "elo": 1421,
+                "elo": 1421.4,
                 "score": 45
               },
               "unlucky_loser": {
@@ -10598,20 +10546,12 @@
                 "pist": "sentetik"
               },
               "elo_rating": {
-                "elo": 1464.6,
+                "elo": 1465.2,
                 "score": 56
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (27.14s) ama 4. · Düzlükte +7 at geçti"
-              },
-              "jokey_upgrade": {
-                "delta": 3.6,
-                "isUpgrade": false,
-                "isDowngrade": false,
-                "curWinPct": 13.2,
-                "prevWinPct": 9.6,
-                "prevJokey": "M.G.ARSLAN"
               },
               "mesafe_bandi_stats": {
                 "mesafe": 2200,
@@ -10758,7 +10698,7 @@
                 "pist": "sentetik"
               },
               "elo_rating": {
-                "elo": 1477.1,
+                "elo": 1477.2,
                 "score": 59
               },
               "unlucky_loser": {
@@ -10766,11 +10706,11 @@
                 "reason": "Son 400m #2 (28.25s) ama 3."
               },
               "jokey_upgrade": {
-                "delta": -12.2,
+                "delta": -12,
                 "isUpgrade": false,
                 "isDowngrade": true,
                 "curWinPct": 7.8,
-                "prevWinPct": 20,
+                "prevWinPct": 19.8,
                 "prevJokey": "A.CELIK"
               },
               "mesafe_bandi_stats": {
@@ -10866,8 +10806,8 @@
               "purse_class_score": 88,
               "jokey_kazanma_orani": 8.5,
               "jokey_tabela_orani": 23.2,
-              "antrenor_kazanma_orani": 8.6,
-              "antrenor_tabela_orani": 32,
+              "antrenor_kazanma_orani": 8.4,
+              "antrenor_tabela_orani": 32.1,
               "jt_synergy": {
                 "win_pct": 6.2,
                 "runs": 6,
@@ -10911,7 +10851,7 @@
                 "pist": "sentetik"
               },
               "elo_rating": {
-                "elo": 1549.8,
+                "elo": 1549.9,
                 "score": 77
               },
               "unlucky_loser": {
@@ -10919,11 +10859,11 @@
                 "reason": "Düzlükte +4 at geçti"
               },
               "jokey_upgrade": {
-                "delta": -4.2,
+                "delta": -4.1,
                 "isUpgrade": false,
                 "isDowngrade": true,
                 "curWinPct": 8.5,
-                "prevWinPct": 12.7,
+                "prevWinPct": 12.6,
                 "prevJokey": "E.CANKAYA"
               },
               "mesafe_bandi_stats": {
@@ -11054,8 +10994,8 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 75,
-              "jokey_kazanma_orani": 5.2,
-              "jokey_tabela_orani": 14.5,
+              "jokey_kazanma_orani": 5.1,
+              "jokey_tabela_orani": 14.2,
               "antrenor_kazanma_orani": 8.5,
               "antrenor_tabela_orani": 40.2,
               "wetTrack": {
@@ -11095,18 +11035,18 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1522.8,
-                "score": 71
+                "elo": 1518,
+                "score": 70
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (26.91s) ama 3."
               },
               "jokey_upgrade": {
-                "delta": -6,
+                "delta": -6.1,
                 "isUpgrade": false,
                 "isDowngrade": true,
-                "curWinPct": 5.2,
+                "curWinPct": 5.1,
                 "prevWinPct": 11.2,
                 "prevJokey": "M.OZDEMIR"
               },
@@ -11263,8 +11203,8 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1581.2,
-                "score": 85
+                "elo": 1589.9,
+                "score": 87
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
@@ -11369,8 +11309,8 @@
               "purse_class_score": 78,
               "jokey_kazanma_orani": 5.4,
               "jokey_tabela_orani": 22.5,
-              "antrenor_kazanma_orani": 8.6,
-              "antrenor_tabela_orani": 32,
+              "antrenor_kazanma_orani": 8.4,
+              "antrenor_tabela_orani": 32.1,
               "jt_synergy": {
                 "win_pct": 8.3,
                 "runs": 2,
@@ -11405,16 +11345,16 @@
                 "avgStretchGain": 4
               },
               "pedigree_db": {
-                "score": 76,
-                "babaWinPct": 14.5,
-                "babaTop3Pct": 36.8,
-                "babaRuns": 93,
+                "score": 77,
+                "babaWinPct": 14.6,
+                "babaTop3Pct": 37.1,
+                "babaRuns": 92,
                 "kisrakBabasiWinPct": 10,
                 "kisrakBabasiRuns": 0,
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1524.9,
+                "elo": 1524.5,
                 "score": 71
               },
               "unlucky_loser": {
@@ -11515,14 +11455,14 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 94,
+              "speed_rating": 93,
               "peak_speed_rating": 98,
               "surface_speed_rating": 93,
               "purse_class_score": 70,
               "jokey_kazanma_orani": 7.2,
-              "jokey_tabela_orani": 26.9,
+              "jokey_tabela_orani": 27,
               "antrenor_kazanma_orani": 7.2,
-              "antrenor_tabela_orani": 30.2,
+              "antrenor_tabela_orani": 30.5,
               "jt_synergy": {
                 "win_pct": 9.1,
                 "runs": 1,
@@ -11566,8 +11506,8 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1491.4,
-                "score": 63
+                "elo": 1467.3,
+                "score": 57
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
@@ -11711,7 +11651,7 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1486.8,
+                "elo": 1487,
                 "score": 62
               },
               "unlucky_loser": {
@@ -11809,10 +11749,10 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 80,
-              "jokey_kazanma_orani": 14.3,
-              "jokey_tabela_orani": 41.8,
-              "antrenor_kazanma_orani": 12.4,
-              "antrenor_tabela_orani": 48.9,
+              "jokey_kazanma_orani": 14.4,
+              "jokey_tabela_orani": 42.2,
+              "antrenor_kazanma_orani": 12.5,
+              "antrenor_tabela_orani": 49.5,
               "jt_synergy": {
                 "win_pct": 9.1,
                 "runs": 1,
@@ -11855,7 +11795,7 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1537,
+                "elo": 1534.2,
                 "score": 74
               },
               "unlucky_loser": {
@@ -11863,10 +11803,10 @@
                 "reason": "Son 400m #2 (26.46s) ama 3."
               },
               "jokey_upgrade": {
-                "delta": 5.8,
+                "delta": 5.9,
                 "isUpgrade": true,
                 "isDowngrade": false,
-                "curWinPct": 14.3,
+                "curWinPct": 14.4,
                 "prevWinPct": 8.5,
                 "prevJokey": "M.UYAR"
               },
@@ -11962,10 +11902,10 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 71,
-              "jokey_kazanma_orani": 10.7,
+              "jokey_kazanma_orani": 10.8,
               "jokey_tabela_orani": 31.7,
-              "antrenor_kazanma_orani": 8.6,
-              "antrenor_tabela_orani": 32,
+              "antrenor_kazanma_orani": 8.4,
+              "antrenor_tabela_orani": 32.1,
               "jt_synergy": {
                 "win_pct": 9.8,
                 "runs": 41,
@@ -12004,12 +11944,12 @@
                 "babaWinPct": 12.7,
                 "babaTop3Pct": 42.2,
                 "babaRuns": 186,
-                "kisrakBabasiWinPct": 11.6,
-                "kisrakBabasiRuns": 551,
+                "kisrakBabasiWinPct": 11.7,
+                "kisrakBabasiRuns": 552,
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1366,
+                "elo": 1363.5,
                 "score": 38
               },
               "mesafe_bandi_stats": {
@@ -12103,10 +12043,10 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 88,
               "purse_class_score": 78,
-              "jokey_kazanma_orani": 21.9,
-              "jokey_tabela_orani": 52.8,
-              "antrenor_kazanma_orani": 11.4,
-              "antrenor_tabela_orani": 30.7,
+              "jokey_kazanma_orani": 22.1,
+              "jokey_tabela_orani": 53.3,
+              "antrenor_kazanma_orani": 12.9,
+              "antrenor_tabela_orani": 31.9,
               "wetTrack": {
                 "runs": 5,
                 "wins": 0,
@@ -12144,14 +12084,14 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1482.7,
+                "elo": 1485.8,
                 "score": 61
               },
               "jokey_upgrade": {
-                "delta": 17.7,
+                "delta": 17.9,
                 "isUpgrade": true,
                 "isDowngrade": false,
-                "curWinPct": 21.9,
+                "curWinPct": 22.1,
                 "prevWinPct": 4.2,
                 "prevJokey": "T.BALI"
               },
@@ -12283,8 +12223,8 @@
               "speed_rating": 90,
               "peak_speed_rating": 98,
               "purse_class_score": 77,
-              "jokey_kazanma_orani": 14.3,
-              "jokey_tabela_orani": 41.8,
+              "jokey_kazanma_orani": 14.4,
+              "jokey_tabela_orani": 42.2,
               "antrenor_kazanma_orani": 11.5,
               "antrenor_tabela_orani": 42.3,
               "jt_synergy": {
@@ -12331,11 +12271,11 @@
                 "reason": "Son 400m #2 (26.96s) ama 3."
               },
               "jokey_upgrade": {
-                "delta": 4.4,
+                "delta": 4.6,
                 "isUpgrade": true,
                 "isDowngrade": false,
-                "curWinPct": 14.3,
-                "prevWinPct": 9.9,
+                "curWinPct": 14.4,
+                "prevWinPct": 9.8,
                 "prevJokey": "F.CETINBAS"
               },
               "mesafe_bandi_stats": {
@@ -12560,8 +12500,8 @@
               "speed_rating": 98,
               "peak_speed_rating": 98,
               "purse_class_score": 84,
-              "jokey_kazanma_orani": 20,
-              "jokey_tabela_orani": 52.2,
+              "jokey_kazanma_orani": 19.8,
+              "jokey_tabela_orani": 52,
               "antrenor_kazanma_orani": 7.9,
               "antrenor_tabela_orani": 25.4,
               "jt_synergy": {
@@ -12591,12 +12531,12 @@
                 "avgStretchGain": -1.5
               },
               "pedigree_db": {
-                "score": 70,
+                "score": 69,
                 "babaWinPct": 10,
                 "babaTop3Pct": 30,
                 "babaRuns": 0,
-                "kisrakBabasiWinPct": 13.6,
-                "kisrakBabasiRuns": 41,
+                "kisrakBabasiWinPct": 12.4,
+                "kisrakBabasiRuns": 38,
                 "pist": "sentetik"
               },
               "taki_degisikligi": {
@@ -12608,14 +12548,14 @@
                 "badge": "🥽 SK Eklendi"
               },
               "elo_rating": {
-                "elo": 1508.2,
-                "score": 67
+                "elo": 1501.3,
+                "score": 65
               },
               "jokey_upgrade": {
-                "delta": 9.1,
+                "delta": 8.9,
                 "isUpgrade": true,
                 "isDowngrade": false,
-                "curWinPct": 20,
+                "curWinPct": 19.8,
                 "prevWinPct": 10.9,
                 "prevJokey": "M.A.SOLMAZ"
               },
@@ -12744,7 +12684,7 @@
                 "pist": "sentetik"
               },
               "elo_rating": {
-                "elo": 1476.7,
+                "elo": 1476.6,
                 "score": 59
               },
               "jokey_upgrade": {
@@ -12848,9 +12788,9 @@
               "surface_speed_rating": 83,
               "purse_class_score": 88,
               "jokey_kazanma_orani": 7.8,
-              "jokey_tabela_orani": 25.3,
-              "antrenor_kazanma_orani": 8.6,
-              "antrenor_tabela_orani": 32,
+              "jokey_tabela_orani": 25.5,
+              "antrenor_kazanma_orani": 8.4,
+              "antrenor_tabela_orani": 32.1,
               "jt_synergy": {
                 "win_pct": 6.1,
                 "runs": 23,
@@ -12917,11 +12857,11 @@
                 "bonus": 1.5
               },
               "jokey_upgrade": {
-                "delta": -12,
+                "delta": -11.9,
                 "isUpgrade": false,
                 "isDowngrade": true,
                 "curWinPct": 7.8,
-                "prevWinPct": 19.8,
+                "prevWinPct": 19.7,
                 "prevJokey": "I.AKYAVUZ"
               },
               "mesafe_bandi_stats": {
@@ -13039,10 +12979,10 @@
                 "avgStretchGain": -4
               },
               "pedigree_db": {
-                "score": 82,
-                "babaWinPct": 16.4,
-                "babaTop3Pct": 45.2,
-                "babaRuns": 38,
+                "score": 83,
+                "babaWinPct": 17.7,
+                "babaTop3Pct": 45.4,
+                "babaRuns": 40,
                 "kisrakBabasiWinPct": 8,
                 "kisrakBabasiRuns": 3,
                 "pist": "sentetik"
@@ -13137,12 +13077,18 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 98,
+              "speed_rating": 97,
               "peak_speed_rating": 98,
-              "jokey_kazanma_orani": 12.1,
-              "jokey_tabela_orani": 41,
-              "antrenor_kazanma_orani": 20.5,
-              "antrenor_tabela_orani": 45.5,
+              "jokey_kazanma_orani": 12,
+              "jokey_tabela_orani": 41.1,
+              "antrenor_kazanma_orani": 20.9,
+              "antrenor_tabela_orani": 46.6,
+              "jt_synergy": {
+                "win_pct": 8.3,
+                "runs": 2,
+                "wins": 0,
+                "isHotCombo": false
+              },
               "wetTrack": {
                 "runs": 1,
                 "wins": 0,
@@ -13172,9 +13118,9 @@
               },
               "pedigree_db": {
                 "score": 81,
-                "babaWinPct": 12,
-                "babaTop3Pct": 46.3,
-                "babaRuns": 106,
+                "babaWinPct": 11.9,
+                "babaTop3Pct": 46.7,
+                "babaRuns": 107,
                 "kisrakBabasiWinPct": 10.8,
                 "kisrakBabasiRuns": 27,
                 "pist": "sentetik"
@@ -13270,8 +13216,8 @@
               "peak_speed_rating": 94,
               "jokey_kazanma_orani": 5.3,
               "jokey_tabela_orani": 27.7,
-              "antrenor_kazanma_orani": 11.4,
-              "antrenor_tabela_orani": 30.7,
+              "antrenor_kazanma_orani": 12.9,
+              "antrenor_tabela_orani": 31.9,
               "galop_analizi": {
                 "score": 89,
                 "galopPisti": "kaba_kum",
@@ -13417,7 +13363,7 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 71,
-              "jokey_kazanma_orani": 10.7,
+              "jokey_kazanma_orani": 10.8,
               "jokey_tabela_orani": 31.7,
               "antrenor_kazanma_orani": 12.7,
               "antrenor_tabela_orani": 45.5,
@@ -13549,10 +13495,10 @@
               },
               "speed_rating": 98,
               "peak_speed_rating": 98,
-              "jokey_kazanma_orani": 21.9,
-              "jokey_tabela_orani": 52.8,
-              "antrenor_kazanma_orani": 25,
-              "antrenor_tabela_orani": 52.3,
+              "jokey_kazanma_orani": 22.1,
+              "jokey_tabela_orani": 53.3,
+              "antrenor_kazanma_orani": 27.8,
+              "antrenor_tabela_orani": 53.7,
               "galop_analizi": {
                 "score": 99,
                 "galopPisti": "kaba_kum",
@@ -13591,11 +13537,11 @@
                 "badge": "🥽 SK Eklendi"
               },
               "jokey_upgrade": {
-                "delta": 12.9,
+                "delta": 12.6,
                 "isUpgrade": true,
                 "isDowngrade": false,
-                "curWinPct": 21.9,
-                "prevWinPct": 9,
+                "curWinPct": 22.1,
+                "prevWinPct": 9.5,
                 "prevJokey": "E.AKTUG"
               },
               "mesafe_bandi_stats": {
@@ -13689,12 +13635,12 @@
               "peak_speed_rating": 98,
               "purse_class_score": 82,
               "jokey_kazanma_orani": 10.9,
-              "jokey_tabela_orani": 41.8,
-              "antrenor_kazanma_orani": 12.4,
-              "antrenor_tabela_orani": 48.9,
+              "jokey_tabela_orani": 42,
+              "antrenor_kazanma_orani": 12.5,
+              "antrenor_tabela_orani": 49.5,
               "jt_synergy": {
-                "win_pct": 7.1,
-                "runs": 46,
+                "win_pct": 7.3,
+                "runs": 45,
                 "wins": 3,
                 "isHotCombo": false
               },
@@ -13735,8 +13681,8 @@
                 "pist": "sentetik"
               },
               "elo_rating": {
-                "elo": 1517.9,
-                "score": 69
+                "elo": 1518.1,
+                "score": 70
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1500,
@@ -13831,8 +13777,8 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 67,
-              "jokey_kazanma_orani": 9.6,
-              "jokey_tabela_orani": 32.4,
+              "jokey_kazanma_orani": 10.1,
+              "jokey_tabela_orani": 32.7,
               "antrenor_kazanma_orani": 11.2,
               "antrenor_tabela_orani": 30.2,
               "jt_synergy": {
@@ -13871,7 +13817,7 @@
                 "pist": "sentetik"
               },
               "elo_rating": {
-                "elo": 1466.6,
+                "elo": 1466.5,
                 "score": 57
               },
               "mesafe_bandi_stats": {
@@ -13965,8 +13911,8 @@
               "speed_rating": 98,
               "peak_speed_rating": 98,
               "purse_class_score": 73,
-              "jokey_kazanma_orani": 10.9,
-              "jokey_tabela_orani": 35.1,
+              "jokey_kazanma_orani": 11.1,
+              "jokey_tabela_orani": 35.5,
               "antrenor_kazanma_orani": 14.4,
               "antrenor_tabela_orani": 34.4,
               "wetTrack": {
@@ -14006,8 +13952,8 @@
                 "pist": "sentetik"
               },
               "elo_rating": {
-                "elo": 1490.2,
-                "score": 63
+                "elo": 1489.2,
+                "score": 62
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1500,
@@ -14183,7 +14129,7 @@
               "surface_speed_rating": 98,
               "purse_class_score": 84,
               "jokey_kazanma_orani": 8.8,
-              "jokey_tabela_orani": 37.7,
+              "jokey_tabela_orani": 37.8,
               "antrenor_kazanma_orani": 10.7,
               "antrenor_tabela_orani": 47.4,
               "jt_synergy": {
@@ -14325,7 +14271,7 @@
                 "grup_tabela_sayisi": 1,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (G 3 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 5 kez elit açık/grup (G 3, KV-8/9, KV-7) koşularda boy göstermiştir (1 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 5 kez elit açık/grup (KV-7, G 3, KV-8/9) koşularda boy göstermiştir (1 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
@@ -14336,8 +14282,8 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 86,
-              "jokey_kazanma_orani": 8.9,
-              "jokey_tabela_orani": 29.9,
+              "jokey_kazanma_orani": 9,
+              "jokey_tabela_orani": 30.1,
               "antrenor_kazanma_orani": 13.3,
               "antrenor_tabela_orani": 36,
               "jt_synergy": {
@@ -14383,7 +14329,7 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1573.4,
+                "elo": 1573.2,
                 "score": 83
               },
               "unlucky_loser": {
@@ -14391,10 +14337,10 @@
                 "reason": "Son 400m #1 (25.21s) ama 3. · Düzlükte +6 at geçti"
               },
               "jokey_upgrade": {
-                "delta": -9.7,
+                "delta": -9.6,
                 "isUpgrade": false,
                 "isDowngrade": true,
-                "curWinPct": 8.9,
+                "curWinPct": 9,
                 "prevWinPct": 18.6,
                 "prevJokey": "M.M.BILGIN"
               },
@@ -14504,8 +14450,8 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 88,
               "purse_class_score": 84,
-              "jokey_kazanma_orani": 17.8,
-              "jokey_tabela_orani": 53.8,
+              "jokey_kazanma_orani": 17.7,
+              "jokey_tabela_orani": 53.7,
               "antrenor_kazanma_orani": 14.5,
               "antrenor_tabela_orani": 45.9,
               "jt_synergy": {
@@ -14657,7 +14603,7 @@
                 "grup_tabela_sayisi": 2,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (KV-8/9 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 2 kez elit açık/grup (KV-8/9, KV-7) koşularda boy göstermiştir (2 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 2 kez elit açık/grup (KV-7, KV-8/9) koşularda boy göstermiştir (2 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 68,
@@ -14676,8 +14622,8 @@
               "purse_class_score": 87,
               "jokey_kazanma_orani": 9.6,
               "jokey_tabela_orani": 23,
-              "antrenor_kazanma_orani": 9.7,
-              "antrenor_tabela_orani": 33.1,
+              "antrenor_kazanma_orani": 10.3,
+              "antrenor_tabela_orani": 35.7,
               "wetTrack": {
                 "runs": 4,
                 "wins": 1,
@@ -14715,7 +14661,7 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1579.7,
+                "elo": 1579.6,
                 "score": 85
               },
               "unlucky_loser": {
@@ -14822,8 +14768,8 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 77,
-              "jokey_kazanma_orani": 15.8,
-              "jokey_tabela_orani": 44.3,
+              "jokey_kazanma_orani": 15.9,
+              "jokey_tabela_orani": 44.4,
               "antrenor_kazanma_orani": 6.7,
               "antrenor_tabela_orani": 29.1,
               "jt_synergy": {
@@ -14864,8 +14810,8 @@
                 "babaWinPct": 12.7,
                 "babaTop3Pct": 42.2,
                 "babaRuns": 186,
-                "kisrakBabasiWinPct": 9.2,
-                "kisrakBabasiRuns": 77,
+                "kisrakBabasiWinPct": 9.1,
+                "kisrakBabasiRuns": 78,
                 "pist": "kum"
               },
               "elo_rating": {
@@ -14876,8 +14822,8 @@
                 "delta": 6.9,
                 "isUpgrade": true,
                 "isDowngrade": false,
-                "curWinPct": 15.8,
-                "prevWinPct": 8.9,
+                "curWinPct": 15.9,
+                "prevWinPct": 9,
                 "prevJokey": "Y.GOKCE"
               },
               "mesafe_bandi_stats": {
@@ -14978,8 +14924,8 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 77,
-              "jokey_kazanma_orani": 12,
-              "jokey_tabela_orani": 39.6,
+              "jokey_kazanma_orani": 11.9,
+              "jokey_tabela_orani": 39.8,
               "antrenor_kazanma_orani": 13.5,
               "antrenor_tabela_orani": 36.5,
               "wetTrack": {
@@ -15014,8 +14960,8 @@
                 "babaWinPct": 11.9,
                 "babaTop3Pct": 48.3,
                 "babaRuns": 99,
-                "kisrakBabasiWinPct": 9.2,
-                "kisrakBabasiRuns": 77,
+                "kisrakBabasiWinPct": 9.1,
+                "kisrakBabasiRuns": 78,
                 "pist": "kum"
               },
               "elo_rating": {
@@ -15023,10 +14969,10 @@
                 "score": 74
               },
               "jokey_upgrade": {
-                "delta": -6.6,
+                "delta": -6.7,
                 "isUpgrade": false,
                 "isDowngrade": true,
-                "curWinPct": 12,
+                "curWinPct": 11.9,
                 "prevWinPct": 18.6,
                 "prevJokey": "M.M.BILGIN"
               },
@@ -15323,11 +15269,11 @@
                 "reason": "Son 400m #2 (27.00s) ama 3."
               },
               "jokey_upgrade": {
-                "delta": 9.7,
+                "delta": 9.6,
                 "isUpgrade": true,
                 "isDowngrade": false,
                 "curWinPct": 18.6,
-                "prevWinPct": 8.9,
+                "prevWinPct": 9,
                 "prevJokey": "Y.GOKCE"
               },
               "mesafe_bandi_stats": {
@@ -15762,8 +15708,8 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 76,
-              "jokey_kazanma_orani": 8.9,
-              "jokey_tabela_orani": 29.9,
+              "jokey_kazanma_orani": 9,
+              "jokey_tabela_orani": 30.1,
               "antrenor_kazanma_orani": 11.9,
               "antrenor_tabela_orani": 40.5,
               "galop_analizi": {
@@ -15787,10 +15733,10 @@
                 "avgStretchGain": 1
               },
               "pedigree_db": {
-                "score": 84,
-                "babaWinPct": 13.1,
-                "babaTop3Pct": 42.5,
-                "babaRuns": 20,
+                "score": 88,
+                "babaWinPct": 15.8,
+                "babaTop3Pct": 44.2,
+                "babaRuns": 21,
                 "kisrakBabasiWinPct": 13.8,
                 "kisrakBabasiRuns": 4,
                 "pist": "kum"
@@ -15899,8 +15845,8 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 78,
-              "jokey_kazanma_orani": 15.8,
-              "jokey_tabela_orani": 44.3,
+              "jokey_kazanma_orani": 15.9,
+              "jokey_tabela_orani": 44.4,
               "antrenor_kazanma_orani": 10.7,
               "antrenor_tabela_orani": 34.5,
               "jt_synergy": {
@@ -16047,8 +15993,8 @@
               "purse_class_score": 81,
               "jokey_kazanma_orani": 9.5,
               "jokey_tabela_orani": 33.8,
-              "antrenor_kazanma_orani": 9.7,
-              "antrenor_tabela_orani": 33.1,
+              "antrenor_kazanma_orani": 10.3,
+              "antrenor_tabela_orani": 35.7,
               "jt_synergy": {
                 "win_pct": 16.7,
                 "runs": 2,
@@ -16076,12 +16022,12 @@
                 "avgStretchGain": -0.5
               },
               "pedigree_db": {
-                "score": 84,
+                "score": 83,
                 "babaWinPct": 15.2,
                 "babaTop3Pct": 50.1,
                 "babaRuns": 187,
                 "kisrakBabasiWinPct": 8,
-                "kisrakBabasiRuns": 354,
+                "kisrakBabasiRuns": 355,
                 "pist": "kum"
               },
               "elo_rating": {
@@ -16262,14 +16208,14 @@
               "pedigree_db": {
                 "score": 74,
                 "babaWinPct": 11.8,
-                "babaTop3Pct": 39,
-                "babaRuns": 379,
+                "babaTop3Pct": 38.9,
+                "babaRuns": 380,
                 "kisrakBabasiWinPct": 10,
                 "kisrakBabasiRuns": 0,
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1528.9,
+                "elo": 1529,
                 "score": 72
               },
               "unlucky_loser": {
@@ -16368,8 +16314,8 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 75,
-              "jokey_kazanma_orani": 12.7,
-              "jokey_tabela_orani": 36.5,
+              "jokey_kazanma_orani": 12.6,
+              "jokey_tabela_orani": 36.4,
               "antrenor_kazanma_orani": 15.5,
               "antrenor_tabela_orani": 29.3,
               "jt_synergy": {
@@ -16552,16 +16498,16 @@
                 "avgStretchGain": 0.5
               },
               "pedigree_db": {
-                "score": 77,
-                "babaWinPct": 9.6,
-                "babaTop3Pct": 30.1,
-                "babaRuns": 136,
+                "score": 78,
+                "babaWinPct": 10.1,
+                "babaTop3Pct": 30.4,
+                "babaRuns": 138,
                 "kisrakBabasiWinPct": 13.7,
-                "kisrakBabasiRuns": 296,
+                "kisrakBabasiRuns": 295,
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1541.6,
+                "elo": 1541.7,
                 "score": 75
               },
               "unlucky_loser": {
@@ -16828,8 +16774,8 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 85,
-              "jokey_kazanma_orani": 8.1,
-              "jokey_tabela_orani": 33.4,
+              "jokey_kazanma_orani": 7.4,
+              "jokey_tabela_orani": 31.4,
               "antrenor_kazanma_orani": 18.1,
               "antrenor_tabela_orani": 43.1,
               "jt_synergy": {
@@ -16883,11 +16829,11 @@
                 "reason": "Son 400m #2 (24.53s) ama 7. · Düzlükte +6 at geçti"
               },
               "jokey_upgrade": {
-                "delta": -7.7,
+                "delta": -8.5,
                 "isUpgrade": false,
                 "isDowngrade": true,
-                "curWinPct": 8.1,
-                "prevWinPct": 15.8,
+                "curWinPct": 7.4,
+                "prevWinPct": 15.9,
                 "prevJokey": "M.CICEK"
               },
               "mesafe_bandi_stats": {
@@ -16984,8 +16930,8 @@
               "purse_class_score": 84,
               "jokey_kazanma_orani": 22.2,
               "jokey_tabela_orani": 52.6,
-              "antrenor_kazanma_orani": 16.5,
-              "antrenor_tabela_orani": 40.1,
+              "antrenor_kazanma_orani": 16.8,
+              "antrenor_tabela_orani": 40.9,
               "jt_synergy": {
                 "win_pct": 25,
                 "runs": 14,
@@ -17022,10 +16968,10 @@
               "pedigree_db": {
                 "score": 82,
                 "babaWinPct": 11.8,
-                "babaTop3Pct": 39,
-                "babaRuns": 379,
+                "babaTop3Pct": 38.9,
+                "babaRuns": 380,
                 "kisrakBabasiWinPct": 13.7,
-                "kisrakBabasiRuns": 296,
+                "kisrakBabasiRuns": 295,
                 "pist": "kum"
               },
               "elo_rating": {
@@ -17134,8 +17080,8 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 73,
-              "jokey_kazanma_orani": 8.9,
-              "jokey_tabela_orani": 29.9,
+              "jokey_kazanma_orani": 9,
+              "jokey_tabela_orani": 30.1,
               "antrenor_kazanma_orani": 6.7,
               "antrenor_tabela_orani": 29.1,
               "jt_synergy": {
@@ -17280,8 +17226,8 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 76,
-              "jokey_kazanma_orani": 12,
-              "jokey_tabela_orani": 39.6,
+              "jokey_kazanma_orani": 11.9,
+              "jokey_tabela_orani": 39.8,
               "wetTrack": {
                 "runs": 2,
                 "wins": 0,
@@ -17310,10 +17256,10 @@
                 "avgStretchGain": -2
               },
               "pedigree_db": {
-                "score": 81,
-                "babaWinPct": 11.9,
-                "babaTop3Pct": 34.1,
-                "babaRuns": 192,
+                "score": 82,
+                "babaWinPct": 12.2,
+                "babaTop3Pct": 34.3,
+                "babaRuns": 194,
                 "kisrakBabasiWinPct": 14,
                 "kisrakBabasiRuns": 118,
                 "pist": "kum"
@@ -17323,11 +17269,11 @@
                 "score": 66
               },
               "jokey_upgrade": {
-                "delta": 3.9,
-                "isUpgrade": false,
+                "delta": 4.5,
+                "isUpgrade": true,
                 "isDowngrade": false,
-                "curWinPct": 12,
-                "prevWinPct": 8.1,
+                "curWinPct": 11.9,
+                "prevWinPct": 7.4,
                 "prevJokey": "R.KETME"
               },
               "mesafe_bandi_stats": {
@@ -17422,8 +17368,8 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 81,
-              "jokey_kazanma_orani": 17.8,
-              "jokey_tabela_orani": 53.8,
+              "jokey_kazanma_orani": 17.7,
+              "jokey_tabela_orani": 53.7,
               "antrenor_kazanma_orani": 11,
               "antrenor_tabela_orani": 36,
               "wetTrack": {
@@ -17471,10 +17417,10 @@
                 "reason": "Son 400m #2 (25.77s) ama 3."
               },
               "jokey_upgrade": {
-                "delta": 7.4,
+                "delta": 7.3,
                 "isUpgrade": true,
                 "isDowngrade": false,
-                "curWinPct": 17.8,
+                "curWinPct": 17.7,
                 "prevWinPct": 10.4,
                 "prevJokey": "E.AKPINAR"
               },
@@ -17625,7 +17571,7 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1460.1,
+                "elo": 1460.2,
                 "score": 55
               },
               "unlucky_loser": {
@@ -17734,7 +17680,7 @@
               "purse_class_score": 76,
               "jokey_kazanma_orani": 8.1,
               "jokey_tabela_orani": 32.1,
-              "antrenor_kazanma_orani": 13.7,
+              "antrenor_kazanma_orani": 13.1,
               "antrenor_tabela_orani": 34.3,
               "jt_synergy": {
                 "win_pct": 12,
@@ -17774,12 +17720,12 @@
                 "babaWinPct": 17.8,
                 "babaTop3Pct": 47.4,
                 "babaRuns": 276,
-                "kisrakBabasiWinPct": 11.6,
-                "kisrakBabasiRuns": 551,
+                "kisrakBabasiWinPct": 11.7,
+                "kisrakBabasiRuns": 552,
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1540.6,
+                "elo": 1540.5,
                 "score": 75
               },
               "mesafe_bandi_stats": {
@@ -18068,8 +18014,8 @@
               "speed_rating": 35,
               "peak_speed_rating": 35,
               "surface_speed_rating": 35,
-              "jokey_kazanma_orani": 8.1,
-              "jokey_tabela_orani": 33.4,
+              "jokey_kazanma_orani": 7.4,
+              "jokey_tabela_orani": 31.4,
               "antrenor_kazanma_orani": 19.6,
               "antrenor_tabela_orani": 37.5,
               "jt_synergy": {
@@ -18113,7 +18059,7 @@
                 "badge": "🥽 İlk Kez SKG"
               },
               "elo_rating": {
-                "elo": 1464,
+                "elo": 1464.1,
                 "score": 56
               },
               "mesafe_bandi_stats": {
@@ -18211,7 +18157,7 @@
               "purse_class_score": 59,
               "jokey_kazanma_orani": 8.1,
               "jokey_tabela_orani": 32.1,
-              "antrenor_kazanma_orani": 13.7,
+              "antrenor_kazanma_orani": 13.1,
               "antrenor_tabela_orani": 34.3,
               "jt_synergy": {
                 "win_pct": 12,
@@ -18240,10 +18186,10 @@
                 "avgStretchGain": 1
               },
               "pedigree_db": {
-                "score": 81,
-                "babaWinPct": 8.8,
-                "babaTop3Pct": 41.7,
-                "babaRuns": 47,
+                "score": 85,
+                "babaWinPct": 11.1,
+                "babaTop3Pct": 45.7,
+                "babaRuns": 44,
                 "kisrakBabasiWinPct": 15.1,
                 "kisrakBabasiRuns": 62,
                 "pist": "kum"
@@ -18342,7 +18288,7 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 40,
+              "speed_rating": 39,
               "peak_speed_rating": 46,
               "surface_speed_rating": 40,
               "purse_class_score": 71,
@@ -18384,10 +18330,10 @@
                 "avgStretchGain": 0
               },
               "pedigree_db": {
-                "score": 67,
-                "babaWinPct": 6.6,
-                "babaTop3Pct": 33.5,
-                "babaRuns": 157,
+                "score": 68,
+                "babaWinPct": 6.7,
+                "babaTop3Pct": 33.9,
+                "babaRuns": 155,
                 "kisrakBabasiWinPct": 7.1,
                 "kisrakBabasiRuns": 33,
                 "pist": "kum"
@@ -18397,11 +18343,11 @@
                 "score": 65
               },
               "jokey_upgrade": {
-                "delta": 6.2,
+                "delta": 6.1,
                 "isUpgrade": true,
                 "isDowngrade": false,
                 "curWinPct": 22.2,
-                "prevWinPct": 16,
+                "prevWinPct": 16.1,
                 "prevJokey": "M.KAYA"
               },
               "mesafe_bandi_stats": {
@@ -18495,13 +18441,13 @@
               "peak_speed_rating": 35,
               "surface_speed_rating": 35,
               "purse_class_score": 59,
-              "jokey_kazanma_orani": 8.9,
-              "jokey_tabela_orani": 29.9,
-              "antrenor_kazanma_orani": 8.9,
-              "antrenor_tabela_orani": 26.7,
+              "jokey_kazanma_orani": 9,
+              "jokey_tabela_orani": 30.1,
+              "antrenor_kazanma_orani": 7,
+              "antrenor_tabela_orani": 22.7,
               "jt_synergy": {
-                "win_pct": 5.9,
-                "runs": 7,
+                "win_pct": 6.7,
+                "runs": 5,
                 "wins": 0,
                 "isHotCombo": false
               },
@@ -18542,7 +18488,7 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1439.6,
+                "elo": 1439.7,
                 "score": 50
               },
               "unlucky_loser": {
@@ -18687,7 +18633,7 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1496.2,
+                "elo": 1496.3,
                 "score": 64
               },
               "mesafe_bandi_stats": {
@@ -18779,8 +18725,8 @@
               },
               "jokey_kazanma_orani": 3.4,
               "jokey_tabela_orani": 19.3,
-              "antrenor_kazanma_orani": 7.4,
-              "antrenor_tabela_orani": 28.2,
+              "antrenor_kazanma_orani": 7.5,
+              "antrenor_tabela_orani": 27.8,
               "jt_synergy": {
                 "win_pct": 9.1,
                 "runs": 1,
@@ -19035,7 +18981,7 @@
                 "badge": "💎 KAZANAN ANNE HATTI (Anne Kardeşleri: SÖZÜ GEÇER (6 Galibiyet))"
               },
               "speed_rating": 39,
-              "peak_speed_rating": 44,
+              "peak_speed_rating": 43,
               "surface_speed_rating": 35,
               "jokey_kazanma_orani": 10.7,
               "jokey_tabela_orani": 37,
@@ -19071,7 +19017,7 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1440.2,
+                "elo": 1440.4,
                 "score": 50
               },
               "jokey_upgrade": {
@@ -19201,8 +19147,8 @@
                 "babaWinPct": 12,
                 "babaTop3Pct": 36.6,
                 "babaRuns": 339,
-                "kisrakBabasiWinPct": 12.5,
-                "kisrakBabasiRuns": 94,
+                "kisrakBabasiWinPct": 12.8,
+                "kisrakBabasiRuns": 91,
                 "pist": "kum"
               },
               "taki_degisikligi": {
@@ -19357,7 +19303,7 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1509.4,
+                "elo": 1509.3,
                 "score": 67
               },
               "early_pace_sim": {
@@ -19608,13 +19554,13 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 36,
-              "peak_speed_rating": 41,
+              "peak_speed_rating": 40,
               "surface_speed_rating": 36,
               "purse_class_score": 65,
-              "jokey_kazanma_orani": 12.7,
-              "jokey_tabela_orani": 36.5,
-              "antrenor_kazanma_orani": 7.4,
-              "antrenor_tabela_orani": 28.2,
+              "jokey_kazanma_orani": 12.6,
+              "jokey_tabela_orani": 36.4,
+              "antrenor_kazanma_orani": 7.5,
+              "antrenor_tabela_orani": 27.8,
               "jt_synergy": {
                 "win_pct": 5.9,
                 "runs": 7,
@@ -19657,7 +19603,7 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1479.5,
+                "elo": 1479.6,
                 "score": 60
               },
               "unlucky_loser": {
@@ -19696,16 +19642,16 @@
             }
           ],
           "tempo_senaryosu": {
-            "tempo_sinifi": "Ağır / Yavaş",
-            "tempo_kodu": "YAVAS",
-            "tempo_skoru": 36.5,
+            "tempo_sinifi": "Dengeli / Normal",
+            "tempo_kodu": "DENGELI",
+            "tempo_skoru": 48.4,
             "liderlik_baskisi_sayisi": 0,
-            "on_grup_baskisi_sayisi": 2,
+            "on_grup_baskisi_sayisi": 3,
             "avantajli_stiller": [
-              "Ön Grup Presçileri (🏹)",
-              "Bariyer Tutanlar"
+              "Tek Doğal Lider (⚡)",
+              "Takipçi Presçi (🏹)"
             ],
-            "senaryo_yorumu": "Yarışta belirgin bir kaçak safkan bulunmuyor. 2 presçi ön grupta yer tutsa da liderlik için sert bir erken hız çekişmesi yok; tempo ilk metrelerden itibaren ağır kalabilir. Koşunun son 400 metrede taktiksel bir sprinte dönüşmesi ve ön grupta yer tutan safkanların virajı yıpranmadan dönmesi beklenir. Taktik kanıtı: 5 at tam (3+ ölçüm), 6 at sınırlı (1-2 ölçüm) ara-pozisyon verisine dayanıyor.",
+            "senaryo_yorumu": "Belirgin kaçak yok; 3 presçi ve 3 orta grup safkan tempo dengesini koruyacak. Büyük bir erken hız çekişmesi beklenmiyor. Taktik kanıtı: 5 at tam (3+ ölçüm), 6 at sınırlı (1-2 ölçüm) ara-pozisyon verisine dayanıyor.",
             "olasi_kacanlar": []
           },
           "atlar": [
@@ -19713,7 +19659,7 @@
               "no": 1,
               "isim": "GÜRSELHAN",
               "yas": 6,
-              "cinsiyet": "6 y  kg",
+              "cinsiyet": "6y k  g",
               "irk": "İngiliz",
               "baba": "TAMERİNOĞLU",
               "anne": "MERCANHANIM",
@@ -19731,7 +19677,7 @@
                 "SK"
               ],
               "isYoungHorse": false,
-              "taktik_durumu": "DEGISKEN",
+              "taktik_durumu": "GUNCEL",
               "kosu_stili": "Düzlük Sprinteri",
               "stil_ikon": "🚀",
               "stil_renk": "#a855f7",
@@ -19754,8 +19700,8 @@
                 "d_200": "",
                 "durum_kodu": "İzmir Kum"
               },
-              "taktik_yorum": "Son 8 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Düzlük Sprinteri (%44.4). Baskın taktik Düzlük Sprinteri kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
-              "tempo_delta": -1,
+              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 5 tanesinde (%69.4) yarış içi ara-pozisyon ölçümleri Düzlük Sprinteri stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
+              "tempo_delta": 0,
               "kulvar_yorumu": "Orta kulvar dengeli",
               "sahip": "DEMET ÇİFTÇİ",
               "antrenor": "A.ATAŞ",
@@ -19766,9 +19712,9 @@
                 "color": "#34d399",
                 "desc": "Her iki zeminde de tabela ve galibiyet başarısı var, ağır kumda da etkili koşması beklenir.",
                 "dirtStats": {
-                  "runs": 45,
+                  "runs": 43,
                   "wins": 1,
-                  "top4": 17
+                  "top4": 16
                 },
                 "synStats": {
                   "runs": 4,
@@ -19787,14 +19733,14 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 58,
+              "speed_rating": 56,
               "peak_speed_rating": 74,
-              "surface_speed_rating": 58,
+              "surface_speed_rating": 57,
               "purse_class_score": 71,
               "jokey_kazanma_orani": 9.5,
               "jokey_tabela_orani": 33.8,
-              "antrenor_kazanma_orani": 7.4,
-              "antrenor_tabela_orani": 28.2,
+              "antrenor_kazanma_orani": 7.5,
+              "antrenor_tabela_orani": 27.8,
               "jt_synergy": {
                 "win_pct": 9.1,
                 "runs": 12,
@@ -19830,16 +19776,16 @@
               },
               "pedigree_db": {
                 "score": 67,
-                "babaWinPct": 9.3,
+                "babaWinPct": 9.4,
                 "babaTop3Pct": 34.3,
-                "babaRuns": 453,
-                "kisrakBabasiWinPct": 2.2,
-                "kisrakBabasiRuns": 86,
+                "babaRuns": 450,
+                "kisrakBabasiWinPct": 2.3,
+                "kisrakBabasiRuns": 84,
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1508.4,
-                "score": 67
+                "elo": 1491.3,
+                "score": 63
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
@@ -19847,10 +19793,10 @@
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1900,
-                "runs": 38,
+                "runs": 37,
                 "wins": 1,
                 "top3": 10,
-                "score": 57,
+                "score": 58,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
               }
@@ -19859,7 +19805,7 @@
               "no": 2,
               "isim": "COŞKUNTAY",
               "yas": 7,
-              "cinsiyet": "7 y  k a",
+              "cinsiyet": "7y k  a",
               "irk": "Arap",
               "baba": "KARAÜZÜM",
               "anne": "COŞKUNKIZ",
@@ -19876,11 +19822,11 @@
               ],
               "isYoungHorse": false,
               "taktik_durumu": "DEGISKEN",
-              "kosu_stili": "Orta Grup",
-              "stil_ikon": "🛡️",
-              "stil_renk": "#3b82f6",
-              "stil_bg": "#3b82f61f",
-              "stil_border": "#3b82f659",
+              "kosu_stili": "Presçi",
+              "stil_ikon": "🏹",
+              "stil_renk": "#f97316",
+              "stil_bg": "#f973161f",
+              "stil_border": "#f9731659",
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
@@ -19898,21 +19844,21 @@
                 "d_200": "",
                 "durum_kodu": "İzmir Kum"
               },
-              "taktik_yorum": "Son 8 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Orta Grup (%36.1). Baskın taktik Orta Grup kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
+              "taktik_yorum": "Son 8 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Presçi (%44.4). Baskın taktik Presçi kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
               "tempo_delta": 1,
               "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
               "sahip": "SADIK EREN",
               "antrenor": "M.KARACA",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🔥 KABA KUM UZMANI (Kumda 2G / 19 Tabela)",
+                "badge": "🔥 KABA KUM UZMANI (Kumda 2G / 18 Tabela)",
                 "delta": 2,
                 "color": "#10b981",
-                "desc": "Kaba kumda 43 koşuda 2 galibiyet, 19 tabela elde etti. Ağır kum ve kickback altında mücadele gücü çok yüksektir.",
+                "desc": "Kaba kumda 42 koşuda 2 galibiyet, 18 tabela elde etti. Ağır kum ve kickback altında mücadele gücü çok yüksektir.",
                 "dirtStats": {
-                  "runs": 43,
+                  "runs": 42,
                   "wins": 2,
-                  "top4": 19
+                  "top4": 18
                 },
                 "synStats": {
                   "runs": 3,
@@ -19931,17 +19877,17 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 58,
+              "speed_rating": 57,
               "peak_speed_rating": 66,
               "surface_speed_rating": 58,
-              "purse_class_score": 66,
-              "jokey_kazanma_orani": 8.9,
-              "jokey_tabela_orani": 29.9,
-              "antrenor_kazanma_orani": 11.5,
-              "antrenor_tabela_orani": 30.2,
+              "purse_class_score": 67,
+              "jokey_kazanma_orani": 9,
+              "jokey_tabela_orani": 30.1,
+              "antrenor_kazanma_orani": 11.7,
+              "antrenor_tabela_orani": 30.9,
               "jt_synergy": {
-                "win_pct": 8.3,
-                "runs": 2,
+                "win_pct": 9.1,
+                "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
               },
@@ -19967,22 +19913,22 @@
                 "idmanTarihi": "26.11.2026"
               },
               "closing_sprint": {
-                "score": 35,
+                "score": 41,
                 "samples": 4,
-                "avgStretchGain": 0.5
+                "avgStretchGain": 1.5
               },
               "pedigree_db": {
                 "score": 78,
-                "babaWinPct": 9.2,
-                "babaTop3Pct": 42.1,
-                "babaRuns": 120,
-                "kisrakBabasiWinPct": 12.3,
-                "kisrakBabasiRuns": 306,
+                "babaWinPct": 9.3,
+                "babaTop3Pct": 42.4,
+                "babaRuns": 119,
+                "kisrakBabasiWinPct": 12.4,
+                "kisrakBabasiRuns": 305,
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1507.5,
-                "score": 67
+                "elo": 1512.2,
+                "score": 68
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
@@ -19990,10 +19936,10 @@
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1900,
-                "runs": 34,
+                "runs": 33,
                 "wins": 2,
                 "top3": 12,
-                "score": 65,
+                "score": 66,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
               }
@@ -20043,7 +19989,7 @@
                 "durum_kodu": "Bursa Kum"
               },
               "taktik_yorum": "Son 8 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Orta Grup (%55.6). Baskın taktik Orta Grup kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
-              "tempo_delta": 1,
+              "tempo_delta": 0,
               "kulvar_yorumu": "Bariyer dibi avantajlı (Erken yer tutma kolaylığı)",
               "sahip": "H.TARIK DİKENCİK",
               "antrenor": "M.ÖZGÜL",
@@ -20088,7 +20034,7 @@
               "jokey_kazanma_orani": 5.6,
               "jokey_tabela_orani": 26.2,
               "antrenor_kazanma_orani": 10.4,
-              "antrenor_tabela_orani": 36.1,
+              "antrenor_tabela_orani": 36.2,
               "jt_synergy": {
                 "win_pct": 8.3,
                 "runs": 2,
@@ -20194,7 +20140,7 @@
                 "durum_kodu": "Bursa Kum"
               },
               "taktik_yorum": "Son 8 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Düzlük Sprinteri (%58.3). Baskın taktik Düzlük Sprinteri kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
-              "tempo_delta": -1,
+              "tempo_delta": 0,
               "kulvar_yorumu": "Orta kulvar dengeli",
               "sahip": "İ.SUAT KUTLU",
               "antrenor": "K.ŞENGEL",
@@ -20232,7 +20178,7 @@
               "purse_class_score": 70,
               "jokey_kazanma_orani": 6.2,
               "jokey_tabela_orani": 18.8,
-              "antrenor_kazanma_orani": 13.7,
+              "antrenor_kazanma_orani": 13.1,
               "antrenor_tabela_orani": 34.3,
               "jt_synergy": {
                 "win_pct": 9.1,
@@ -20277,8 +20223,8 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1564.9,
-                "score": 81
+                "elo": 1556.6,
+                "score": 79
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
@@ -20339,7 +20285,7 @@
                 "durum_kodu": "İzmir Kum"
               },
               "taktik_yorum": "Son 8 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Düzlük Sprinteri (%58.3). Baskın taktik Düzlük Sprinteri kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
-              "tempo_delta": -1,
+              "tempo_delta": 0,
               "kulvar_yorumu": "Orta kulvar dengeli",
               "sahip": "BURAK NİŞANCI",
               "antrenor": "A.ATAŞ",
@@ -20377,8 +20323,8 @@
               "purse_class_score": 68,
               "jokey_kazanma_orani": 2.6,
               "jokey_tabela_orani": 13.2,
-              "antrenor_kazanma_orani": 7.4,
-              "antrenor_tabela_orani": 28.2,
+              "antrenor_kazanma_orani": 7.5,
+              "antrenor_tabela_orani": 27.8,
               "jt_synergy": {
                 "win_pct": 9.1,
                 "runs": 1,
@@ -20422,8 +20368,8 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1417.5,
-                "score": 44
+                "elo": 1418.4,
+                "score": 45
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
@@ -20572,16 +20518,16 @@
                 "avgStretchGain": 1.5
               },
               "pedigree_db": {
-                "score": 75,
-                "babaWinPct": 11.7,
-                "babaTop3Pct": 34.1,
-                "babaRuns": 324,
+                "score": 76,
+                "babaWinPct": 11.9,
+                "babaTop3Pct": 34.4,
+                "babaRuns": 327,
                 "kisrakBabasiWinPct": 9.6,
                 "kisrakBabasiRuns": 63,
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1492,
+                "elo": 1491.9,
                 "score": 63
               },
               "unlucky_loser": {
@@ -20602,7 +20548,7 @@
               "no": 7,
               "isim": "EGE KARTALI",
               "yas": 4,
-              "cinsiyet": "4 y  a a",
+              "cinsiyet": "4y a  a",
               "irk": "Arap",
               "baba": "UÇANBEY",
               "anne": "FİRDEVS HANIM",
@@ -20620,12 +20566,12 @@
                 "SK"
               ],
               "isYoungHorse": false,
-              "taktik_durumu": "GUNCEL",
-              "kosu_stili": "Düzlük Sprinteri",
-              "stil_ikon": "🚀",
-              "stil_renk": "#a855f7",
-              "stil_bg": "#a855f71f",
-              "stil_border": "#a855f759",
+              "taktik_durumu": "DEGISKEN",
+              "kosu_stili": "Orta Grup",
+              "stil_ikon": "🛡️",
+              "stil_renk": "#3b82f6",
+              "stil_bg": "#3b82f61f",
+              "stil_border": "#3b82f659",
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
@@ -20643,31 +20589,31 @@
                 "d_200": "",
                 "durum_kodu": "İzmir Kum"
               },
-              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 4 tanesinde (%63.9) yarış içi ara-pozisyon ölçümleri Düzlük Sprinteri stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
-              "tempo_delta": -2,
+              "taktik_yorum": "Geçmiş ara-pozisyon ölçümü olmadığı için dengeli 'Orta Grup' taktiği atandı.",
+              "tempo_delta": 0,
               "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
               "sahip": "ELVAN KORKMAZ",
               "antrenor": "M.TAMER",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "⚠️ PİST UYARISI: Kaba Kumda 0 Tabela (Sentetik/Çim Atı)",
-                "delta": -2,
-                "color": "#ef4444",
-                "desc": "Kaba kumdaki önceki yarışlarında tabelaya giremedi; safkanın sentetik veya çim performansı kaba kuma göre belirgin şekilde üstündür.",
+                "badge": "🏟️ Kaba Kum Deneyimli (Dengeli Hat)",
+                "delta": 0,
+                "color": "#f3e5ab",
+                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
                 "dirtStats": {
-                  "runs": 3,
+                  "runs": 0,
                   "wins": 0,
                   "top4": 0
                 },
                 "synStats": {
-                  "runs": 1,
+                  "runs": 0,
                   "wins": 0,
                   "top4": 0
                 },
                 "turfStats": {
-                  "runs": 10,
-                  "wins": 1,
-                  "top4": 4
+                  "runs": 0,
+                  "wins": 0,
+                  "top4": 0
                 }
               },
               "sinif_analizi": null,
@@ -20676,21 +20622,10 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 51,
-              "peak_speed_rating": 72,
-              "surface_speed_rating": 48,
-              "purse_class_score": 76,
               "jokey_kazanma_orani": 3.4,
               "jokey_tabela_orani": 19.3,
-              "antrenor_kazanma_orani": 9.7,
-              "antrenor_tabela_orani": 33.1,
-              "wetTrack": {
-                "runs": 1,
-                "wins": 0,
-                "top3": 0,
-                "isMudMonster": false,
-                "isMudHater": false
-              },
+              "antrenor_kazanma_orani": 10.3,
+              "antrenor_tabela_orani": 35.7,
               "galop_analizi": {
                 "score": 36,
                 "galopPisti": "kaba_kum",
@@ -20712,34 +20647,13 @@
                 "avgStretchGain": 0
               },
               "pedigree_db": {
-                "score": 79,
-                "babaWinPct": 11.9,
-                "babaTop3Pct": 32.8,
-                "babaRuns": 133,
-                "kisrakBabasiWinPct": 12.5,
-                "kisrakBabasiRuns": 94,
+                "score": 80,
+                "babaWinPct": 12.1,
+                "babaTop3Pct": 33.5,
+                "babaRuns": 130,
+                "kisrakBabasiWinPct": 12.8,
+                "kisrakBabasiRuns": 91,
                 "pist": "kum"
-              },
-              "elo_rating": {
-                "elo": 1499.4,
-                "score": 65
-              },
-              "jokey_upgrade": {
-                "delta": -7.3,
-                "isUpgrade": false,
-                "isDowngrade": true,
-                "curWinPct": 3.4,
-                "prevWinPct": 10.7,
-                "prevJokey": "O.F.OZEN"
-              },
-              "mesafe_bandi_stats": {
-                "mesafe": 1900,
-                "runs": 3,
-                "wins": 0,
-                "top3": 0,
-                "score": 53,
-                "isMesafeUzman": false,
-                "isMesafeZayif": true
               }
             },
             {
@@ -20788,7 +20702,7 @@
                 "durum_kodu": "İzmir Kum"
               },
               "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 6 tanesinde (%58.3) yarış içi ara-pozisyon ölçümleri Presçi stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
-              "tempo_delta": 2,
+              "tempo_delta": 1,
               "kulvar_yorumu": "👑 Altın Kulvar (Bariyer dibi pususu, viraja en kısa yoldan girer)",
               "sahip": "YAVUZ DENİZASLANI",
               "antrenor": "A.ÖZMÜŞ",
@@ -20824,8 +20738,8 @@
               "peak_speed_rating": 70,
               "surface_speed_rating": 64,
               "purse_class_score": 74,
-              "jokey_kazanma_orani": 8.1,
-              "jokey_tabela_orani": 33.4,
+              "jokey_kazanma_orani": 7.4,
+              "jokey_tabela_orani": 31.4,
               "antrenor_kazanma_orani": 5.2,
               "antrenor_tabela_orani": 30.6,
               "wetTrack": {
@@ -20856,15 +20770,15 @@
               },
               "pedigree_db": {
                 "score": 67,
-                "babaWinPct": 9.3,
+                "babaWinPct": 9.4,
                 "babaTop3Pct": 34.3,
-                "babaRuns": 453,
-                "kisrakBabasiWinPct": 2.2,
-                "kisrakBabasiRuns": 86,
+                "babaRuns": 450,
+                "kisrakBabasiWinPct": 2.3,
+                "kisrakBabasiRuns": 84,
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1515.8,
+                "elo": 1515.9,
                 "score": 69
               },
               "mesafe_bandi_stats": {
@@ -20881,7 +20795,7 @@
               "no": 9,
               "isim": "KIVIRCIK MEMET",
               "yas": 6,
-              "cinsiyet": "6 y  k a",
+              "cinsiyet": "6y k  a",
               "irk": "Arap",
               "baba": "TAMERİNOĞLU",
               "anne": "KALPKIRAN",
@@ -20922,8 +20836,8 @@
                 "d_200": "",
                 "durum_kodu": "İzmir Kum"
               },
-              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 6 tanesinde (%77.8) yarış içi ara-pozisyon ölçümleri Düzlük Sprinteri stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
-              "tempo_delta": -2,
+              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 5 tanesinde (%66.7) yarış içi ara-pozisyon ölçümleri Düzlük Sprinteri stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
+              "tempo_delta": 0,
               "kulvar_yorumu": "Orta kulvar dengeli",
               "sahip": "BAKIR FELHAN",
               "antrenor": "B.ÖZGÜR",
@@ -20934,7 +20848,7 @@
                 "color": "#34d399",
                 "desc": "Her iki zeminde de tabela ve galibiyet başarısı var, ağır kumda da etkili koşması beklenir.",
                 "dirtStats": {
-                  "runs": 39,
+                  "runs": 38,
                   "wins": 1,
                   "top4": 11
                 },
@@ -20955,14 +20869,14 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 53,
+              "speed_rating": 58,
               "peak_speed_rating": 73,
-              "surface_speed_rating": 50,
+              "surface_speed_rating": 57,
               "purse_class_score": 67,
               "jokey_kazanma_orani": 6.6,
               "jokey_tabela_orani": 28.1,
               "antrenor_kazanma_orani": 4.2,
-              "antrenor_tabela_orani": 28,
+              "antrenor_tabela_orani": 28.3,
               "wetTrack": {
                 "runs": 7,
                 "wins": 1,
@@ -20986,17 +20900,17 @@
                 "idmanTarihi": "10.09.2026"
               },
               "closing_sprint": {
-                "score": 35,
+                "score": 36,
                 "samples": 4,
-                "avgStretchGain": 0.5
+                "avgStretchGain": 2
               },
               "pedigree_db": {
-                "score": 68,
-                "babaWinPct": 9.3,
+                "score": 69,
+                "babaWinPct": 9.4,
                 "babaTop3Pct": 34.3,
-                "babaRuns": 453,
-                "kisrakBabasiWinPct": 5.5,
-                "kisrakBabasiRuns": 64,
+                "babaRuns": 450,
+                "kisrakBabasiWinPct": 5.6,
+                "kisrakBabasiRuns": 63,
                 "pist": "kum"
               },
               "taki_degisikligi": {
@@ -21008,27 +20922,27 @@
                 "badge": "🥽 SK Eklendi"
               },
               "elo_rating": {
-                "elo": 1486.2,
-                "score": 62
+                "elo": 1484.3,
+                "score": 61
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (29.35s) ama 5. · Düzlükte +4 at geçti"
               },
               "jokey_upgrade": {
-                "delta": -6.1,
+                "delta": -4.1,
                 "isUpgrade": false,
                 "isDowngrade": true,
                 "curWinPct": 6.6,
-                "prevWinPct": 12.7,
-                "prevJokey": "B.M.MIRIK"
+                "prevWinPct": 10.7,
+                "prevJokey": "O.F.OZEN"
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1900,
-                "runs": 25,
+                "runs": 24,
                 "wins": 1,
                 "top3": 5,
-                "score": 54,
+                "score": 55,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
               }
@@ -21037,7 +20951,7 @@
               "no": 10,
               "isim": "AYBUGA",
               "yas": 4,
-              "cinsiyet": "4 y  ak",
+              "cinsiyet": "4y a k",
               "irk": "Arap",
               "baba": "SERDÜMEN",
               "anne": "SABIKAKIZI",
@@ -21076,19 +20990,19 @@
                 "d_200": "",
                 "durum_kodu": "İzmir Kum"
               },
-              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 6 tanesinde (%77.8) yarış içi ara-pozisyon ölçümleri Düzlük Sprinteri stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
-              "tempo_delta": -2,
+              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 6 tanesinde (%66.7) yarış içi ara-pozisyon ölçümleri Düzlük Sprinteri stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
+              "tempo_delta": 0,
               "kulvar_yorumu": "Bariyer dibi avantajlı (Erken yer tutma kolaylığı)",
               "sahip": "AYSEL BAYDAN",
               "antrenor": "İ.H.BAYDAN",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🏟️ Kaba Kum Deneyimli (23 Koşuda 11 Tabela)",
+                "badge": "🔥 KABA KUM DENEYİMLİ (0G / 11T)",
                 "delta": 1,
-                "color": "#f3e5ab",
-                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
+                "color": "#10b981",
+                "desc": "Kaba kumda 21 koşuda 0G/11T elde etti, zemin şartlarına aşinadır.",
                 "dirtStats": {
-                  "runs": 23,
+                  "runs": 21,
                   "wins": 0,
                   "top4": 11
                 },
@@ -21115,14 +21029,14 @@
                 "text": "Anne Kardeşleri: KINIK BEYİ (1 Galibiyet / 33 Koşu)",
                 "badge": "⭐ Tabela Gören Kardeşler (Anne Kardeşleri: KINIK BEYİ (1 Galibiyet / 33 Koşu))"
               },
-              "speed_rating": 39,
-              "peak_speed_rating": 55,
-              "surface_speed_rating": 39,
+              "speed_rating": 47,
+              "peak_speed_rating": 62,
+              "surface_speed_rating": 46,
               "purse_class_score": 66,
               "jokey_kazanma_orani": 9.6,
               "jokey_tabela_orani": 23,
-              "antrenor_kazanma_orani": 16.5,
-              "antrenor_tabela_orani": 40.1,
+              "antrenor_kazanma_orani": 16.8,
+              "antrenor_tabela_orani": 40.9,
               "wetTrack": {
                 "runs": 9,
                 "wins": 0,
@@ -21146,33 +21060,41 @@
                 "idmanTarihi": "11.12.2026"
               },
               "closing_sprint": {
-                "score": 35,
+                "score": 40,
                 "samples": 4,
-                "avgStretchGain": 0
+                "avgStretchGain": 1
               },
               "pedigree_db": {
                 "score": 70,
-                "babaWinPct": 6.6,
-                "babaTop3Pct": 33.5,
-                "babaRuns": 157,
-                "kisrakBabasiWinPct": 8.7,
-                "kisrakBabasiRuns": 255,
+                "babaWinPct": 6.7,
+                "babaTop3Pct": 33.9,
+                "babaRuns": 155,
+                "kisrakBabasiWinPct": 8.8,
+                "kisrakBabasiRuns": 253,
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1487.2,
-                "score": 62
+                "elo": 1504.9,
+                "score": 66
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #1 (28.98s) ama 3."
               },
+              "jokey_upgrade": {
+                "delta": 4.5,
+                "isUpgrade": true,
+                "isDowngrade": false,
+                "curWinPct": 9.6,
+                "prevWinPct": 5.1,
+                "prevJokey": "S.AKSIN"
+              },
               "mesafe_bandi_stats": {
                 "mesafe": 1900,
-                "runs": 16,
+                "runs": 14,
                 "wins": 0,
                 "top3": 5,
-                "score": 60,
+                "score": 62,
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
               }
@@ -21222,7 +21144,7 @@
                 "durum_kodu": "İzmir Kum"
               },
               "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 5 tanesinde (%80.6) yarış içi ara-pozisyon ölçümleri Orta Grup stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
-              "tempo_delta": 1,
+              "tempo_delta": 0,
               "kulvar_yorumu": "Dış kulvar (Dışarıdan dolanma veya erken sprint riski)",
               "sahip": "S.SÜLEYMAN YILMAZ",
               "antrenor": "A.ÖKSÜZLER",
@@ -21258,8 +21180,8 @@
               "peak_speed_rating": 68,
               "surface_speed_rating": 58,
               "purse_class_score": 71,
-              "jokey_kazanma_orani": 5,
-              "jokey_tabela_orani": 33.8,
+              "jokey_kazanma_orani": 5.1,
+              "jokey_tabela_orani": 33.6,
               "antrenor_kazanma_orani": 5.6,
               "antrenor_tabela_orani": 33.1,
               "jt_synergy": {
@@ -21316,7 +21238,7 @@
                 "badge": "🥽 İlk Kez KG"
               },
               "elo_rating": {
-                "elo": 1424.9,
+                "elo": 1425,
                 "score": 46
               },
               "unlucky_loser": {
@@ -21324,10 +21246,10 @@
                 "reason": "Düzlükte +4 at geçti"
               },
               "jokey_upgrade": {
-                "delta": -4.5,
+                "delta": -4.4,
                 "isUpgrade": false,
                 "isDowngrade": true,
-                "curWinPct": 5,
+                "curWinPct": 5.1,
                 "prevWinPct": 9.5,
                 "prevJokey": "B.BULBUL"
               },
@@ -21372,7 +21294,7 @@
               "Tek Doğal Lider (⚡)",
               "Takipçi Presçi (🏹)"
             ],
-            "senaryo_yorumu": "Belirgin kaçak yok; 4 presçi ve 4 orta grup safkan tempo dengesini koruyacak. Büyük bir erken hız çekişmesi beklenmiyor. Taktik kanıtı: 7 at tam (3+ ölçüm), 4 at sınırlı (1-2 ölçüm) ara-pozisyon verisine dayanıyor.",
+            "senaryo_yorumu": "Belirgin kaçak yok; 4 presçi ve 3 orta grup safkan tempo dengesini koruyacak. Büyük bir erken hız çekişmesi beklenmiyor. Taktik kanıtı: 5 at tam (3+ ölçüm), 6 at sınırlı (1-2 ölçüm) ara-pozisyon verisine dayanıyor.",
             "olasi_kacanlar": []
           },
           "atlar": [
@@ -21380,7 +21302,7 @@
               "no": 1,
               "isim": "ASALETLİ ÇOCUK",
               "yas": 3,
-              "cinsiyet": "3 y  ke",
+              "cinsiyet": "3y k  e",
               "irk": "İngiliz",
               "baba": "BAŞ HÜKÜMDAR",
               "anne": "İREMCİK",
@@ -21396,7 +21318,7 @@
                 "KG"
               ],
               "isYoungHorse": false,
-              "taktik_durumu": "GUNCEL",
+              "taktik_durumu": "TEK_OLCUM",
               "kosu_stili": "Presçi",
               "stil_ikon": "🏹",
               "stil_renk": "#f97316",
@@ -21419,21 +21341,21 @@
                 "d_200": "",
                 "durum_kodu": "Bursa Kum"
               },
-              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 5 tanesinde (%77.8) yarış içi ara-pozisyon ölçümleri Presçi stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
+              "taktik_yorum": "Yalnızca 1 ölçümlü koşuda ara-pozisyonlar Presçi stilini gösterdi. Taktik yön göstergesidir; tempo etkisi yarı ağırlıkla uygulanır. Kaynak: Accurace (resmî olmayan ölçüm).",
               "tempo_delta": 1,
               "kulvar_yorumu": "Orta kulvar dengeli",
               "sahip": "İ.SUAT KUTLU",
               "antrenor": "K.ŞENGEL",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🔥 KABA KUM DENEYİMLİ (2G / 3T)",
-                "delta": 1,
-                "color": "#10b981",
-                "desc": "Kaba kumda 8 koşuda 2G/3T elde etti, zemin şartlarına aşinadır.",
+                "badge": "🏟️ Kaba Kum Deneyimli (2 Koşuda 0 Tabela)",
+                "delta": 0,
+                "color": "#f3e5ab",
+                "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
                 "dirtStats": {
-                  "runs": 8,
-                  "wins": 2,
-                  "top4": 3
+                  "runs": 2,
+                  "wins": 0,
+                  "top4": 0
                 },
                 "synStats": {
                   "runs": 0,
@@ -21441,36 +21363,35 @@
                   "top4": 0
                 },
                 "turfStats": {
-                  "runs": 5,
-                  "wins": 1,
-                  "top4": 3
+                  "runs": 0,
+                  "wins": 0,
+                  "top4": 0
                 }
               },
               "sinif_analizi": {
                 "sinif_dususu": true,
-                "ust_grup_sayisi": 7,
-                "en_ust_grup": "G 1",
-                "grup_tabela_sayisi": 2,
+                "ust_grup_sayisi": 2,
+                "en_ust_grup": "KV-8/9",
+                "grup_tabela_sayisi": 0,
                 "class_bonus": 0,
-                "badge": "💎 ÜST GRUP TECRÜBELİ (G 1 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 7 kez elit açık/grup (G 3, KV-8/9, G 1, G 2, KV-7) koşularda boy göstermiştir (2 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "badge": "💎 ÜST GRUP TECRÜBELİ (KV-8/9 Koşmuş · Puan Nötr)",
+                "aciklama": "Safkan geçmişte 2 kez elit açık/grup (KV-8/9) koşularda boy göstermiştir (0 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 45,
-              "peak_speed_rating": 63,
-              "surface_speed_rating": 46,
-              "purse_class_score": 91,
-              "jokey_kazanma_orani": 15.8,
-              "jokey_tabela_orani": 44.3,
-              "antrenor_kazanma_orani": 13.7,
+              "speed_rating": 44,
+              "peak_speed_rating": 44,
+              "surface_speed_rating": 44,
+              "jokey_kazanma_orani": 15.9,
+              "jokey_tabela_orani": 44.4,
+              "antrenor_kazanma_orani": 13.1,
               "antrenor_tabela_orani": 34.3,
               "jt_synergy": {
-                "win_pct": 16.7,
-                "runs": 14,
+                "win_pct": 18.2,
+                "runs": 12,
                 "wins": 3,
                 "isHotCombo": true
               },
@@ -21495,25 +21416,33 @@
                 "avgStretchGain": -2
               },
               "pedigree_db": {
-                "score": 79,
-                "babaWinPct": 16.1,
-                "babaTop3Pct": 40.4,
-                "babaRuns": 39,
+                "score": 77,
+                "babaWinPct": 13.8,
+                "babaTop3Pct": 41.3,
+                "babaRuns": 33,
                 "kisrakBabasiWinPct": 10,
                 "kisrakBabasiRuns": 0,
                 "pist": "kum"
               },
+              "taki_degisikligi": {
+                "added": [
+                  "KG"
+                ],
+                "removed": [],
+                "delta": 3,
+                "badge": "🥽 İlk Kez KG"
+              },
               "elo_rating": {
-                "elo": 1531.6,
-                "score": 73
+                "elo": 1486.8,
+                "score": 62
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1400,
-                "runs": 11,
-                "wins": 2,
-                "top3": 3,
-                "score": 66,
-                "isMesafeUzman": true,
+                "runs": 2,
+                "wins": 0,
+                "top3": 0,
+                "score": 56,
+                "isMesafeUzman": false,
                 "isMesafeZayif": false
               }
             },
@@ -21612,8 +21541,8 @@
               "peak_speed_rating": 80,
               "surface_speed_rating": 69,
               "purse_class_score": 86,
-              "jokey_kazanma_orani": 12.7,
-              "jokey_tabela_orani": 36.5,
+              "jokey_kazanma_orani": 12.6,
+              "jokey_tabela_orani": 36.4,
               "antrenor_kazanma_orani": 13.3,
               "antrenor_tabela_orani": 36,
               "jt_synergy": {
@@ -21645,7 +21574,7 @@
                 "idmanTarihi": "11.12.2026"
               },
               "closing_sprint": {
-                "score": 68,
+                "score": 67,
                 "samples": 4,
                 "avgStretchGain": 1.5
               },
@@ -21659,7 +21588,7 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1582.2,
+                "elo": 1584.9,
                 "score": 86
               },
               "mesafe_bandi_stats": {
@@ -21809,8 +21738,8 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1564,
-                "score": 81
+                "elo": 1569.2,
+                "score": 82
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
@@ -21963,8 +21892,8 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1601.9,
-                "score": 90
+                "elo": 1625.1,
+                "score": 96
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1400,
@@ -22055,7 +21984,7 @@
                 "grup_tabela_sayisi": 4,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (G 1 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 6 kez elit açık/grup (G 2, KV-8/9, KV-7, G 1) koşularda boy göstermiştir (4 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 6 kez elit açık/grup (G 1, KV-7, G 2, KV-8/9) koşularda boy göstermiştir (4 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 95,
@@ -22072,8 +22001,8 @@
               "peak_speed_rating": 75,
               "surface_speed_rating": 63,
               "purse_class_score": 82,
-              "jokey_kazanma_orani": 20.6,
-              "jokey_tabela_orani": 54.3,
+              "jokey_kazanma_orani": 20.7,
+              "jokey_tabela_orani": 54.6,
               "antrenor_kazanma_orani": 21.8,
               "antrenor_tabela_orani": 50,
               "jt_synergy": {
@@ -22127,8 +22056,8 @@
                 "badge": "🥽 İlk Kez DB"
               },
               "elo_rating": {
-                "elo": 1605.3,
-                "score": 91
+                "elo": 1624.4,
+                "score": 96
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
@@ -22250,8 +22179,8 @@
               "peak_speed_rating": 78,
               "surface_speed_rating": 72,
               "purse_class_score": 91,
-              "jokey_kazanma_orani": 12,
-              "jokey_tabela_orani": 39.6,
+              "jokey_kazanma_orani": 11.9,
+              "jokey_tabela_orani": 39.8,
               "antrenor_kazanma_orani": 16.7,
               "antrenor_tabela_orani": 53.7,
               "jt_synergy": {
@@ -22297,7 +22226,7 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1553.2,
+                "elo": 1553.6,
                 "score": 78
               },
               "mesafe_bandi_stats": {
@@ -22314,7 +22243,7 @@
               "no": 7,
               "isim": "PAMİRALP",
               "yas": 3,
-              "cinsiyet": "3 y  ke",
+              "cinsiyet": "3y k  e",
               "irk": "İngiliz",
               "baba": "BERKSOY",
               "anne": "GÜLRUHSAR",
@@ -22331,7 +22260,7 @@
                 "K"
               ],
               "isYoungHorse": false,
-              "taktik_durumu": "DEGISKEN",
+              "taktik_durumu": "TEK_OLCUM",
               "kosu_stili": "Presçi",
               "stil_ikon": "🏹",
               "stil_renk": "#f97316",
@@ -22354,67 +22283,59 @@
                 "d_200": "",
                 "durum_kodu": "Bursa Kum"
               },
-              "taktik_yorum": "Son 8 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Presçi (%50.0). Baskın taktik Presçi kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
+              "taktik_yorum": "Yalnızca 1 ölçümlü koşuda ara-pozisyonlar Presçi stilini gösterdi. Taktik yön göstergesidir; tempo etkisi yarı ağırlıkla uygulanır. Kaynak: Accurace (resmî olmayan ölçüm).",
               "tempo_delta": 1,
               "kulvar_yorumu": "👑 Altın Kulvar (Bariyer dibi pususu, viraja en kısa yoldan girer)",
               "sahip": "H.TARIK DİKENCİK",
               "antrenor": "M.ÖZGÜL",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🏟️ Kaba Kum Deneyimli (8 Koşuda 2 Tabela)",
-                "delta": 1,
+                "badge": "🏟️ Kaba Kum Deneyimli (2 Koşuda 0 Tabela)",
+                "delta": 0,
                 "color": "#f3e5ab",
                 "desc": "Kaba kum pistte tecrübesi bulunuyor; yarış temposuna göre taktik konum alacaktır.",
                 "dirtStats": {
-                  "runs": 8,
+                  "runs": 2,
                   "wins": 0,
-                  "top4": 2
+                  "top4": 0
                 },
                 "synStats": {
-                  "runs": 3,
+                  "runs": 0,
                   "wins": 0,
-                  "top4": 2
+                  "top4": 0
                 },
                 "turfStats": {
-                  "runs": 11,
-                  "wins": 2,
-                  "top4": 8
+                  "runs": 0,
+                  "wins": 0,
+                  "top4": 0
                 }
               },
               "sinif_analizi": {
                 "sinif_dususu": true,
-                "ust_grup_sayisi": 4,
-                "en_ust_grup": "G 3",
-                "grup_tabela_sayisi": 3,
+                "ust_grup_sayisi": 2,
+                "en_ust_grup": "KV-8/9",
+                "grup_tabela_sayisi": 0,
                 "class_bonus": 0,
-                "badge": "💎 ÜST GRUP TECRÜBELİ (G 3 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 4 kez elit açık/grup (G 3, KV-8/9) koşularda boy göstermiştir (3 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "badge": "💎 ÜST GRUP TECRÜBELİ (KV-8/9 Koşmuş · Puan Nötr)",
+                "aciklama": "Safkan geçmişte 2 kez elit açık/grup (KV-8/9) koşularda boy göstermiştir (0 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 49,
-              "peak_speed_rating": 72,
-              "surface_speed_rating": 48,
-              "purse_class_score": 78,
+              "speed_rating": 35,
+              "peak_speed_rating": 35,
+              "surface_speed_rating": 35,
               "jokey_kazanma_orani": 18.6,
               "jokey_tabela_orani": 48.7,
               "antrenor_kazanma_orani": 10.4,
-              "antrenor_tabela_orani": 36.1,
+              "antrenor_tabela_orani": 36.2,
               "jt_synergy": {
                 "win_pct": 9.1,
                 "runs": 1,
                 "wins": 0,
                 "isHotCombo": false
-              },
-              "wetTrack": {
-                "runs": 7,
-                "wins": 1,
-                "top3": 4,
-                "isMudMonster": true,
-                "isMudHater": false
               },
               "galop_analizi": {
                 "score": 58,
@@ -22437,17 +22358,25 @@
                 "avgStretchGain": 2
               },
               "pedigree_db": {
-                "score": 71,
-                "babaWinPct": 8.8,
-                "babaTop3Pct": 41.7,
-                "babaRuns": 47,
+                "score": 75,
+                "babaWinPct": 11.1,
+                "babaTop3Pct": 45.7,
+                "babaRuns": 44,
                 "kisrakBabasiWinPct": 10,
                 "kisrakBabasiRuns": 0,
                 "pist": "kum"
               },
+              "taki_degisikligi": {
+                "added": [
+                  "KG"
+                ],
+                "removed": [],
+                "delta": 3,
+                "badge": "🥽 İlk Kez KG"
+              },
               "elo_rating": {
-                "elo": 1552.6,
-                "score": 78
+                "elo": 1476.9,
+                "score": 59
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
@@ -22455,11 +22384,11 @@
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1400,
-                "runs": 21,
-                "wins": 2,
-                "top3": 7,
-                "score": 66,
-                "isMesafeUzman": true,
+                "runs": 2,
+                "wins": 0,
+                "top3": 0,
+                "score": 56,
+                "isMesafeUzman": false,
                 "isMesafeZayif": false
               }
             },
@@ -22467,7 +22396,7 @@
               "no": 8,
               "isim": "SALGUR",
               "yas": 3,
-              "cinsiyet": "3 y  ke",
+              "cinsiyet": "3y k  e",
               "irk": "İngiliz",
               "baba": "KURTÇABEY",
               "anne": "NEVRAZİN",
@@ -22484,12 +22413,12 @@
                 "DB"
               ],
               "isYoungHorse": false,
-              "taktik_durumu": "GUNCEL",
-              "kosu_stili": "Orta Grup",
-              "stil_ikon": "🛡️",
-              "stil_renk": "#3b82f6",
-              "stil_bg": "#3b82f61f",
-              "stil_border": "#3b82f659",
+              "taktik_durumu": "TEK_OLCUM",
+              "kosu_stili": "Düzlük Sprinteri",
+              "stil_ikon": "🚀",
+              "stil_renk": "#a855f7",
+              "stil_bg": "#a855f71f",
+              "stil_border": "#a855f759",
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
@@ -22507,26 +22436,26 @@
                 "d_200": "",
                 "durum_kodu": "Antalya Kum-İç"
               },
-              "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 6 tanesinde (%63.9) yarış içi ara-pozisyon ölçümleri Orta Grup stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
+              "taktik_yorum": "Yalnızca 1 ölçümlü koşuda ara-pozisyonlar Düzlük Sprinteri stilini gösterdi. Taktik yön göstergesidir; tempo etkisi yarı ağırlıkla uygulanır. Kaynak: Accurace (resmî olmayan ölçüm).",
               "tempo_delta": 0,
               "kulvar_yorumu": "Bariyer dibi avantajlı (Erken yer tutma kolaylığı)",
               "sahip": "KAYA KAYA",
               "antrenor": "S.AKCI",
               "ekuriGrup": "",
               "pist_aptitude_analizi": {
-                "badge": "🔥 KABA KUM UZMANI (Kumda 3G / 18 Tabela)",
-                "delta": 2,
+                "badge": "🔥 KABA KUM DENEYİMLİ (0G / 2T)",
+                "delta": 1,
                 "color": "#10b981",
-                "desc": "Kaba kumda 22 koşuda 3 galibiyet, 18 tabela elde etti. Ağır kum ve kickback altında mücadele gücü çok yüksektir.",
+                "desc": "Kaba kumda 2 koşuda 0G/2T elde etti, zemin şartlarına aşinadır.",
                 "dirtStats": {
-                  "runs": 22,
-                  "wins": 3,
-                  "top4": 18
+                  "runs": 2,
+                  "wins": 0,
+                  "top4": 2
                 },
                 "synStats": {
-                  "runs": 1,
+                  "runs": 0,
                   "wins": 0,
-                  "top4": 1
+                  "top4": 0
                 },
                 "turfStats": {
                   "runs": 0,
@@ -22536,12 +22465,12 @@
               },
               "sinif_analizi": {
                 "sinif_dususu": true,
-                "ust_grup_sayisi": 7,
-                "en_ust_grup": "G 3",
-                "grup_tabela_sayisi": 5,
+                "ust_grup_sayisi": 2,
+                "en_ust_grup": "KV-8/9",
+                "grup_tabela_sayisi": 2,
                 "class_bonus": 0,
-                "badge": "💎 ÜST GRUP TECRÜBELİ (G 3 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 7 kez elit açık/grup (KV-7, KV-8/9, G 3) koşularda boy göstermiştir (5 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "badge": "💎 ÜST GRUP TECRÜBELİ (KV-8/9 Koşmuş · Puan Nötr)",
+                "aciklama": "Safkan geçmişte 2 kez elit açık/grup (KV-8/9) koşularda boy göstermiştir (2 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 88,
@@ -22554,21 +22483,13 @@
                 "text": "Anne Kardeşleri: ERKURT(6) (6 Galibiyet)",
                 "badge": "💎 KAZANAN ANNE HATTI (Anne Kardeşleri: ERKURT(6) (6 Galibiyet))"
               },
-              "speed_rating": 66,
-              "peak_speed_rating": 76,
-              "surface_speed_rating": 65,
-              "purse_class_score": 84,
+              "speed_rating": 68,
+              "peak_speed_rating": 68,
+              "surface_speed_rating": 68,
               "jokey_kazanma_orani": 22.2,
               "jokey_tabela_orani": 52.6,
-              "antrenor_kazanma_orani": 8.9,
-              "antrenor_tabela_orani": 26.7,
-              "wetTrack": {
-                "runs": 2,
-                "wins": 1,
-                "top3": 2,
-                "isMudMonster": true,
-                "isMudHater": false
-              },
+              "antrenor_kazanma_orani": 7,
+              "antrenor_tabela_orani": 22.7,
               "galop_analizi": {
                 "score": 35,
                 "galopPisti": "kaba_kum",
@@ -22590,28 +22511,37 @@
                 "avgStretchGain": 2.5
               },
               "pedigree_db": {
-                "score": 70,
-                "babaWinPct": 9.5,
-                "babaTop3Pct": 34.1,
-                "babaRuns": 148,
+                "score": 68,
+                "babaWinPct": 8.7,
+                "babaTop3Pct": 29.7,
+                "babaRuns": 128,
                 "kisrakBabasiWinPct": 10,
                 "kisrakBabasiRuns": 0,
                 "pist": "kum"
               },
+              "taki_degisikligi": {
+                "added": [
+                  "DB",
+                  "KG"
+                ],
+                "removed": [],
+                "delta": 4,
+                "badge": "🥽 İlk Kez KG+DB"
+              },
               "elo_rating": {
-                "elo": 1613.5,
-                "score": 93
+                "elo": 1526.8,
+                "score": 72
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
-                "reason": "Son 400m #2 (29.83s) ama 4."
+                "reason": "Son 400m #2 (28.33s) ama 4."
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1400,
-                "runs": 21,
-                "wins": 2,
-                "top3": 14,
-                "score": 86,
+                "runs": 2,
+                "wins": 0,
+                "top3": 2,
+                "score": 77,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
               }
@@ -22698,8 +22628,8 @@
               "purse_class_score": 78,
               "jokey_kazanma_orani": 10.7,
               "jokey_tabela_orani": 37,
-              "antrenor_kazanma_orani": 7.4,
-              "antrenor_tabela_orani": 28.2,
+              "antrenor_kazanma_orani": 7.5,
+              "antrenor_tabela_orani": 27.8,
               "jt_synergy": {
                 "win_pct": 4.8,
                 "runs": 11,
@@ -22729,7 +22659,7 @@
                 "idmanTarihi": "11.12.2026"
               },
               "closing_sprint": {
-                "score": 78,
+                "score": 77,
                 "samples": 4,
                 "avgStretchGain": 3.5
               },
@@ -22743,7 +22673,7 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1552.2,
+                "elo": 1552.1,
                 "score": 78
               },
               "unlucky_loser": {
@@ -22867,7 +22797,7 @@
                 "idmanTarihi": "11.12.2026"
               },
               "closing_sprint": {
-                "score": 52,
+                "score": 51,
                 "samples": 4,
                 "avgStretchGain": 1
               },
@@ -22881,8 +22811,8 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1540.4,
-                "score": 75
+                "elo": 1542,
+                "score": 76
               },
               "jokey_upgrade": {
                 "delta": -12.7,
@@ -22995,11 +22925,11 @@
                 "badge": ""
               },
               "speed_rating": 61,
-              "peak_speed_rating": 76,
+              "peak_speed_rating": 75,
               "surface_speed_rating": 59,
               "purse_class_score": 80,
-              "jokey_kazanma_orani": 17.1,
-              "jokey_tabela_orani": 41.4,
+              "jokey_kazanma_orani": 17,
+              "jokey_tabela_orani": 41.2,
               "antrenor_kazanma_orani": 12.2,
               "antrenor_tabela_orani": 34.4,
               "wetTrack": {
@@ -23034,13 +22964,13 @@
                 "babaWinPct": 12,
                 "babaTop3Pct": 36.6,
                 "babaRuns": 339,
-                "kisrakBabasiWinPct": 12.5,
-                "kisrakBabasiRuns": 94,
+                "kisrakBabasiWinPct": 12.8,
+                "kisrakBabasiRuns": 91,
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1527.6,
-                "score": 72
+                "elo": 1543.1,
+                "score": 76
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
@@ -23220,11 +23150,11 @@
                 "score": 61
               },
               "jokey_upgrade": {
-                "delta": 10.2,
+                "delta": 10.3,
                 "isUpgrade": true,
                 "isDowngrade": false,
                 "curWinPct": 22.2,
-                "prevWinPct": 12,
+                "prevWinPct": 11.9,
                 "prevJokey": "A.YILDIZ"
               },
               "mesafe_bandi_stats": {
@@ -23480,8 +23410,8 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 82,
-              "jokey_kazanma_orani": 17.1,
-              "jokey_tabela_orani": 41.4,
+              "jokey_kazanma_orani": 17,
+              "jokey_tabela_orani": 41.2,
               "antrenor_kazanma_orani": 10.6,
               "antrenor_tabela_orani": 25.8,
               "wetTrack": {
@@ -23521,15 +23451,15 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1489.6,
+                "elo": 1489.9,
                 "score": 62
               },
               "jokey_upgrade": {
-                "delta": 8.2,
+                "delta": 8,
                 "isUpgrade": true,
                 "isDowngrade": false,
-                "curWinPct": 17.1,
-                "prevWinPct": 8.9,
+                "curWinPct": 17,
+                "prevWinPct": 9,
                 "prevJokey": "Y.GOKCE"
               },
               "mesafe_bandi_stats": {
@@ -23768,8 +23698,8 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 70,
-              "jokey_kazanma_orani": 8.1,
-              "jokey_tabela_orani": 33.4,
+              "jokey_kazanma_orani": 7.4,
+              "jokey_tabela_orani": 31.4,
               "antrenor_kazanma_orani": 10.4,
               "antrenor_tabela_orani": 32.2,
               "jt_synergy": {
@@ -23834,11 +23764,11 @@
                 "reason": "Düzlükte +6 at geçti"
               },
               "jokey_upgrade": {
-                "delta": -7.7,
+                "delta": -8.5,
                 "isUpgrade": false,
                 "isDowngrade": true,
-                "curWinPct": 8.1,
-                "prevWinPct": 15.8,
+                "curWinPct": 7.4,
+                "prevWinPct": 15.9,
                 "prevJokey": "M.CICEK"
               },
               "mesafe_bandi_stats": {
@@ -23972,9 +23902,9 @@
               },
               "pedigree_db": {
                 "score": 84,
-                "babaWinPct": 11.9,
-                "babaTop3Pct": 34.1,
-                "babaRuns": 192,
+                "babaWinPct": 12.2,
+                "babaTop3Pct": 34.3,
+                "babaRuns": 194,
                 "kisrakBabasiWinPct": 20,
                 "kisrakBabasiRuns": 4,
                 "pist": "kum"
@@ -24365,7 +24295,7 @@
               "surface_speed_rating": 98,
               "purse_class_score": 68,
               "jokey_kazanma_orani": 8.8,
-              "jokey_tabela_orani": 37.7,
+              "jokey_tabela_orani": 37.8,
               "antrenor_kazanma_orani": 12.7,
               "antrenor_tabela_orani": 43.5,
               "jt_synergy": {
@@ -24406,8 +24336,8 @@
                 "babaWinPct": 10.1,
                 "babaTop3Pct": 33.5,
                 "babaRuns": 148,
-                "kisrakBabasiWinPct": 11.6,
-                "kisrakBabasiRuns": 551,
+                "kisrakBabasiWinPct": 11.7,
+                "kisrakBabasiRuns": 552,
                 "pist": "kum"
               },
               "elo_rating": {
@@ -24509,8 +24439,8 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 87,
               "purse_class_score": 78,
-              "jokey_kazanma_orani": 12.7,
-              "jokey_tabela_orani": 36.5,
+              "jokey_kazanma_orani": 12.6,
+              "jokey_tabela_orani": 36.4,
               "antrenor_kazanma_orani": 4.5,
               "antrenor_tabela_orani": 22.3,
               "jt_synergy": {
@@ -24545,7 +24475,7 @@
                 "babaTop3Pct": 42.2,
                 "babaRuns": 186,
                 "kisrakBabasiWinPct": 13.7,
-                "kisrakBabasiRuns": 296,
+                "kisrakBabasiRuns": 295,
                 "pist": "kum"
               },
               "elo_rating": {
@@ -24553,11 +24483,11 @@
                 "score": 58
               },
               "jokey_upgrade": {
-                "delta": 3.8,
+                "delta": 3.6,
                 "isUpgrade": false,
                 "isDowngrade": false,
-                "curWinPct": 12.7,
-                "prevWinPct": 8.9,
+                "curWinPct": 12.6,
+                "prevWinPct": 9,
                 "prevJokey": "Y.GOKCE"
               },
               "mesafe_bandi_stats": {
@@ -24835,8 +24765,8 @@
               "speed_rating": 42,
               "peak_speed_rating": 50,
               "purse_class_score": 91,
-              "jokey_kazanma_orani": 8.1,
-              "jokey_tabela_orani": 33.4,
+              "jokey_kazanma_orani": 7.4,
+              "jokey_tabela_orani": 31.4,
               "antrenor_kazanma_orani": 10.1,
               "antrenor_tabela_orani": 38.8,
               "jt_synergy": {
@@ -24879,11 +24809,11 @@
                 "score": 70
               },
               "jokey_upgrade": {
-                "delta": -9,
+                "delta": -9.6,
                 "isUpgrade": false,
                 "isDowngrade": true,
-                "curWinPct": 8.1,
-                "prevWinPct": 17.1,
+                "curWinPct": 7.4,
+                "prevWinPct": 17,
                 "prevJokey": "O.YILDIZ"
               },
               "mesafe_bandi_stats": {
@@ -25024,8 +24954,8 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1499.8,
-                "score": 65
+                "elo": 1494.2,
+                "score": 64
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
@@ -25126,11 +25056,11 @@
                 "badge": ""
               },
               "speed_rating": 38,
-              "peak_speed_rating": 48,
+              "peak_speed_rating": 49,
               "surface_speed_rating": 38,
               "purse_class_score": 63,
-              "jokey_kazanma_orani": 8.9,
-              "jokey_tabela_orani": 29.9,
+              "jokey_kazanma_orani": 9,
+              "jokey_tabela_orani": 30.1,
               "antrenor_kazanma_orani": 6.6,
               "antrenor_tabela_orani": 19.7,
               "jt_synergy": {
@@ -25175,14 +25105,14 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1409.4,
-                "score": 42
+                "elo": 1411.7,
+                "score": 43
               },
               "jokey_upgrade": {
-                "delta": 3.5,
+                "delta": 3.6,
                 "isUpgrade": false,
                 "isDowngrade": false,
-                "curWinPct": 8.9,
+                "curWinPct": 9,
                 "prevWinPct": 5.4,
                 "prevJokey": "H.SIMSEK"
               },
@@ -25200,7 +25130,7 @@
               "no": 5,
               "isim": "GÖZTEPELİ KIZ",
               "yas": 3,
-              "cinsiyet": "3y a  d",
+              "cinsiyet": "3 y  ad",
               "irk": "Arap",
               "baba": "OYMAKBEYİ",
               "anne": "AGAFE",
@@ -25281,8 +25211,8 @@
               },
               "jokey_kazanma_orani": 5.4,
               "jokey_tabela_orani": 26.6,
-              "antrenor_kazanma_orani": 11.5,
-              "antrenor_tabela_orani": 30.2,
+              "antrenor_kazanma_orani": 11.7,
+              "antrenor_tabela_orani": 30.9,
               "jt_synergy": {
                 "win_pct": 11.1,
                 "runs": 17,
@@ -25391,7 +25321,7 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "jokey_kazanma_orani": 8.8,
-              "jokey_tabela_orani": 37.7,
+              "jokey_tabela_orani": 37.8,
               "antrenor_kazanma_orani": 8.1,
               "antrenor_tabela_orani": 43.5,
               "galop_analizi": {
@@ -25414,8 +25344,8 @@
                 "babaWinPct": 12.2,
                 "babaTop3Pct": 45.1,
                 "babaRuns": 129,
-                "kisrakBabasiWinPct": 12.3,
-                "kisrakBabasiRuns": 306,
+                "kisrakBabasiWinPct": 12.4,
+                "kisrakBabasiRuns": 305,
                 "pist": "kum"
               }
             },
@@ -25640,8 +25570,8 @@
               "speed_rating": 35,
               "peak_speed_rating": 35,
               "surface_speed_rating": 35,
-              "jokey_kazanma_orani": 7,
-              "jokey_tabela_orani": 26.8,
+              "jokey_kazanma_orani": 7.1,
+              "jokey_tabela_orani": 27.2,
               "antrenor_kazanma_orani": 10.8,
               "antrenor_tabela_orani": 38.7,
               "galop_analizi": {
@@ -25784,8 +25714,8 @@
               "purse_class_score": 62,
               "jokey_kazanma_orani": 5.6,
               "jokey_tabela_orani": 26.2,
-              "antrenor_kazanma_orani": 7.4,
-              "antrenor_tabela_orani": 28.2,
+              "antrenor_kazanma_orani": 7.5,
+              "antrenor_tabela_orani": 27.8,
               "jt_synergy": {
                 "win_pct": 9.1,
                 "runs": 1,
@@ -25822,7 +25752,7 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1412.1,
+                "elo": 1410.8,
                 "score": 43
               },
               "unlucky_loser": {
@@ -26099,9 +26029,9 @@
               },
               "pedigree_db": {
                 "score": 79,
-                "babaWinPct": 14.1,
-                "babaTop3Pct": 38.7,
-                "babaRuns": 217,
+                "babaWinPct": 14.2,
+                "babaTop3Pct": 39.1,
+                "babaRuns": 222,
                 "kisrakBabasiWinPct": 9.2,
                 "kisrakBabasiRuns": 66,
                 "pist": "kum"
