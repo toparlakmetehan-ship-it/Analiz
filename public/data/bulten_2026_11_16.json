@@ -132,10 +132,10 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 15.0,
-              "jokey_tabela_orani": 42.8,
-              "antrenor_kazanma_orani": 10.4,
-              "antrenor_tabela_orani": 31.2,
+              "jokey_kazanma_orani": 15.1,
+              "jokey_tabela_orani": 43.1,
+              "antrenor_kazanma_orani": 10.9,
+              "antrenor_tabela_orani": 32.6,
               "galop_analizi": {
                 "score": 99,
                 "galopPisti": "kaba_kum",
@@ -157,12 +157,12 @@
                 "avgStretchGain": -2.5
               },
               "pedigree_db": {
-                "score": 72,
-                "babaWinPct": 10.8,
+                "score": 73,
+                "babaWinPct": 11.5,
                 "babaTop3Pct": 33.5,
-                "babaRuns": 202,
-                "kisrakBabasiWinPct": 7.0,
-                "kisrakBabasiRuns": 48,
+                "babaRuns": 190,
+                "kisrakBabasiWinPct": 7.1,
+                "kisrakBabasiRuns": 47,
                 "pist": "kum"
               },
               "early_pace_sim": {
@@ -183,15 +183,15 @@
                 "isMudHater": false
               },
               "elo_rating": {
-                "elo": 1498.6,
-                "score": 65
+                "elo": 1503.5,
+                "score": 66
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1300,
-                "runs": 4,
+                "runs": 3,
                 "wins": 0,
                 "top3": 1,
-                "score": 59,
+                "score": 62,
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
               },
@@ -275,8 +275,8 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 11.9,
-              "jokey_tabela_orani": 40.1,
+              "jokey_kazanma_orani": 12.1,
+              "jokey_tabela_orani": 39.7,
               "antrenor_kazanma_orani": 12.1,
               "antrenor_tabela_orani": 36.2,
               "jt_synergy": {
@@ -301,17 +301,17 @@
                 "idmanTarihi": "13.11.2026"
               },
               "closing_sprint": {
-                "score": 66,
+                "score": 65,
                 "samples": 4,
                 "avgStretchGain": -2.5
               },
               "pedigree_db": {
-                "score": 95,
-                "babaWinPct": 22.0,
-                "babaTop3Pct": 49.2,
-                "babaRuns": 107,
-                "kisrakBabasiWinPct": 16.6,
-                "kisrakBabasiRuns": 290,
+                "score": 96,
+                "babaWinPct": 22.2,
+                "babaTop3Pct": 49.7,
+                "babaRuns": 106,
+                "kisrakBabasiWinPct": 17.1,
+                "kisrakBabasiRuns": 276,
                 "pist": "kum"
               }
             },
@@ -389,8 +389,8 @@
                 }
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 18.4,
-              "jokey_tabela_orani": 49.0,
+              "jokey_kazanma_orani": 18.8,
+              "jokey_tabela_orani": 49.1,
               "antrenor_kazanma_orani": 8.4,
               "wetTrack": {
                 "runs": 1,
@@ -432,14 +432,14 @@
                 "babaTop3Pct": 39.3,
                 "babaRuns": 76,
                 "kisrakBabasiWinPct": 7.9,
-                "kisrakBabasiRuns": 343,
+                "kisrakBabasiRuns": 344,
                 "pist": "kum"
               },
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "elo_rating": {
-                "elo": 1496.3,
-                "score": 64
+                "elo": 1499.5,
+                "score": 65
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1300,
@@ -524,9 +524,9 @@
                 }
               },
               "speed_rating": 80,
-              "jokey_kazanma_orani": 16.5,
-              "jokey_tabela_orani": 45.8,
-              "antrenor_kazanma_orani": 13.4,
+              "jokey_kazanma_orani": 16.3,
+              "jokey_tabela_orani": 45.9,
+              "antrenor_kazanma_orani": 13.3,
               "wetTrack": {
                 "runs": 2,
                 "wins": 0,
@@ -534,7 +534,7 @@
                 "isMudMonster": false,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 34.5,
+              "antrenor_tabela_orani": 34.1,
               "jt_synergy": {
                 "win_pct": 14.3,
                 "runs": 11,
@@ -578,14 +578,14 @@
               "surface_speed_rating": 98,
               "purse_class_score": 71,
               "elo_rating": {
-                "elo": 1479.1,
+                "elo": 1478.5,
                 "score": 60
               },
               "jokey_upgrade": {
-                "delta": 7.5,
+                "delta": 7.3,
                 "isUpgrade": true,
                 "isDowngrade": false,
-                "curWinPct": 16.5,
+                "curWinPct": 16.3,
                 "prevWinPct": 9.0,
                 "prevJokey": "E.KADIRLER"
               },
@@ -673,7 +673,7 @@
                 }
               },
               "speed_rating": 85,
-              "jokey_kazanma_orani": 7.3,
+              "jokey_kazanma_orani": 7.5,
               "jokey_tabela_orani": 32.8,
               "antrenor_kazanma_orani": 6.8,
               "wetTrack": {
@@ -718,7 +718,7 @@
                 "idmanTarihi": "14.11.2026"
               },
               "closing_sprint": {
-                "score": 53,
+                "score": 52,
                 "samples": 4,
                 "avgStretchGain": -1
               },
@@ -732,8 +732,8 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1470.9,
-                "score": 58
+                "elo": 1462.6,
+                "score": 56
               }
             },
             {
@@ -808,8 +808,8 @@
                 }
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 10.1,
-              "jokey_tabela_orani": 31.9,
+              "jokey_kazanma_orani": 10.2,
+              "jokey_tabela_orani": 32.4,
               "galop_analizi": {
                 "score": 99,
                 "galopPisti": "kaba_kum",
@@ -831,12 +831,12 @@
                 "avgStretchGain": 2
               },
               "pedigree_db": {
-                "score": 95,
-                "babaWinPct": 22.0,
-                "babaTop3Pct": 49.2,
-                "babaRuns": 107,
-                "kisrakBabasiWinPct": 16.6,
-                "kisrakBabasiRuns": 290,
+                "score": 96,
+                "babaWinPct": 22.2,
+                "babaTop3Pct": 49.7,
+                "babaRuns": 106,
+                "kisrakBabasiWinPct": 17.1,
+                "kisrakBabasiRuns": 276,
                 "pist": "kum"
               },
               "unlucky_loser": {
@@ -847,8 +847,8 @@
               "surface_speed_rating": 98,
               "purse_class_score": 75,
               "elo_rating": {
-                "elo": 1574.4,
-                "score": 84
+                "elo": 1573.8,
+                "score": 83
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1300,
@@ -932,8 +932,8 @@
                   "top4": 3
                 }
               },
-              "jokey_kazanma_orani": 8.6,
-              "jokey_tabela_orani": 32.5,
+              "jokey_kazanma_orani": 8.7,
+              "jokey_tabela_orani": 32.9,
               "antrenor_kazanma_orani": 11.8,
               "antrenor_tabela_orani": 42.7,
               "jt_synergy": {
@@ -963,12 +963,12 @@
                 "avgStretchGain": -1.5
               },
               "pedigree_db": {
-                "score": 83,
-                "babaWinPct": 12.6,
-                "babaTop3Pct": 40.4,
-                "babaRuns": 393,
-                "kisrakBabasiWinPct": 14.4,
-                "kisrakBabasiRuns": 73,
+                "score": 85,
+                "babaWinPct": 12.7,
+                "babaTop3Pct": 40.5,
+                "babaRuns": 392,
+                "kisrakBabasiWinPct": 16.5,
+                "kisrakBabasiRuns": 62,
                 "pist": "kum"
               }
             },
@@ -1046,8 +1046,8 @@
               },
               "jokey_kazanma_orani": 5.2,
               "jokey_tabela_orani": 29.3,
-              "antrenor_kazanma_orani": 12.2,
-              "antrenor_tabela_orani": 25.0,
+              "antrenor_kazanma_orani": 11.7,
+              "antrenor_tabela_orani": 26.1,
               "jt_synergy": {
                 "win_pct": 9.1,
                 "runs": 1,
@@ -1075,12 +1075,12 @@
                 "avgStretchGain": 1
               },
               "pedigree_db": {
-                "score": 76,
-                "babaWinPct": 12.2,
-                "babaTop3Pct": 42.4,
-                "babaRuns": 39,
-                "kisrakBabasiWinPct": 7.0,
-                "kisrakBabasiRuns": 48,
+                "score": 75,
+                "babaWinPct": 11.1,
+                "babaTop3Pct": 41.7,
+                "babaRuns": 35,
+                "kisrakBabasiWinPct": 7.1,
+                "kisrakBabasiRuns": 47,
                 "pist": "kum"
               }
             },
@@ -1158,8 +1158,8 @@
                 }
               },
               "speed_rating": 95,
-              "jokey_kazanma_orani": 7.8,
-              "jokey_tabela_orani": 31.6,
+              "jokey_kazanma_orani": 8.0,
+              "jokey_tabela_orani": 32.2,
               "antrenor_kazanma_orani": 8.4,
               "wetTrack": {
                 "runs": 3,
@@ -1203,21 +1203,21 @@
                 "idmanTarihi": "14.11.2026"
               },
               "closing_sprint": {
-                "score": 65,
+                "score": 64,
                 "samples": 4,
                 "avgStretchGain": 0
               },
               "pedigree_db": {
                 "score": 88,
-                "babaWinPct": 22.0,
-                "babaTop3Pct": 49.2,
-                "babaRuns": 107,
+                "babaWinPct": 22.2,
+                "babaTop3Pct": 49.7,
+                "babaRuns": 106,
                 "kisrakBabasiWinPct": 7.9,
-                "kisrakBabasiRuns": 343,
+                "kisrakBabasiRuns": 344,
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1472.2,
+                "elo": 1471.5,
                 "score": 58
               }
             }
@@ -1331,8 +1331,8 @@
                   "top4": 1
                 }
               },
-              "jokey_kazanma_orani": 18.4,
-              "jokey_tabela_orani": 49.0,
+              "jokey_kazanma_orani": 18.8,
+              "jokey_tabela_orani": 49.1,
               "antrenor_kazanma_orani": 9.4,
               "antrenor_tabela_orani": 28.1,
               "galop_analizi": {
@@ -1351,7 +1351,7 @@
                 "idmanTarihi": "14.11.2026"
               },
               "closing_sprint": {
-                "score": 65,
+                "score": 64,
                 "samples": 4,
                 "avgStretchGain": 0.5
               },
@@ -1361,7 +1361,7 @@
                 "babaTop3Pct": 41.7,
                 "babaRuns": 71,
                 "kisrakBabasiWinPct": 11.3,
-                "kisrakBabasiRuns": 557,
+                "kisrakBabasiRuns": 558,
                 "pist": "kum"
               },
               "unlucky_loser": {
@@ -1442,7 +1442,7 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 7.3,
+              "jokey_kazanma_orani": 7.5,
               "jokey_tabela_orani": 32.8,
               "antrenor_kazanma_orani": 15.0,
               "antrenor_tabela_orani": 45.0,
@@ -1473,37 +1473,45 @@
                 "avgStretchGain": 0.5
               },
               "pedigree_db": {
-                "score": 80,
-                "babaWinPct": 10.8,
+                "score": 81,
+                "babaWinPct": 11.5,
                 "babaTop3Pct": 33.5,
-                "babaRuns": 202,
+                "babaRuns": 190,
                 "kisrakBabasiWinPct": 14.6,
                 "kisrakBabasiRuns": 113,
                 "pist": "kum"
               },
-              "speed_rating": 98,
+              "speed_rating": 97,
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 76,
               "wetTrack": {
-                "runs": 2,
+                "runs": 3,
                 "wins": 0,
                 "top3": 0,
                 "isMudMonster": false,
-                "isMudHater": false
+                "isMudHater": true
               },
               "elo_rating": {
-                "elo": 1501.8,
-                "score": 65
+                "elo": 1487.9,
+                "score": 62
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1400,
-                "runs": 18,
+                "runs": 19,
                 "wins": 2,
                 "top3": 7,
-                "score": 70,
+                "score": 68,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
+              },
+              "jokey_upgrade": {
+                "delta": -4.6,
+                "isUpgrade": false,
+                "isDowngrade": true,
+                "curWinPct": 7.5,
+                "prevWinPct": 12.1,
+                "prevJokey": "A.YILDIZ"
               }
             },
             {
@@ -1579,9 +1587,9 @@
                   "top4": 0
                 }
               },
-              "speed_rating": 65,
-              "jokey_kazanma_orani": 6.5,
-              "jokey_tabela_orani": 26.5,
+              "speed_rating": 66,
+              "jokey_kazanma_orani": 6.4,
+              "jokey_tabela_orani": 26.2,
               "wetTrack": {
                 "runs": 5,
                 "wins": 0,
@@ -1599,7 +1607,7 @@
                 "isMesafeZayif": false
               },
               "peak_speed_rating": 98,
-              "surface_speed_rating": 62,
+              "surface_speed_rating": 63,
               "purse_class_score": 67,
               "galop_analizi": {
                 "score": 65,
@@ -1622,16 +1630,16 @@
                 "avgStretchGain": 3
               },
               "pedigree_db": {
-                "score": 78,
-                "babaWinPct": 12.6,
-                "babaTop3Pct": 40.4,
-                "babaRuns": 393,
+                "score": 79,
+                "babaWinPct": 12.7,
+                "babaTop3Pct": 40.5,
+                "babaRuns": 392,
                 "kisrakBabasiWinPct": 8.6,
                 "kisrakBabasiRuns": 37,
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1499.0,
+                "elo": 1498.3,
                 "score": 65
               },
               "unlucky_loser": {
@@ -1713,17 +1721,17 @@
                 }
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 16.5,
-              "jokey_tabela_orani": 45.8,
-              "antrenor_kazanma_orani": 13.4,
+              "jokey_kazanma_orani": 16.3,
+              "jokey_tabela_orani": 45.9,
+              "antrenor_kazanma_orani": 13.3,
               "wetTrack": {
-                "runs": 4,
+                "runs": 5,
                 "wins": 2,
                 "top3": 3,
                 "isMudMonster": true,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 34.5,
+              "antrenor_tabela_orani": 34.1,
               "jt_synergy": {
                 "win_pct": 14.3,
                 "runs": 11,
@@ -1751,37 +1759,47 @@
                 "avgStretchGain": 4
               },
               "pedigree_db": {
-                "score": 90,
-                "babaWinPct": 18.4,
-                "babaTop3Pct": 47.5,
-                "babaRuns": 305,
+                "score": 89,
+                "babaWinPct": 17.7,
+                "babaTop3Pct": 47.7,
+                "babaRuns": 289,
                 "kisrakBabasiWinPct": 11.3,
-                "kisrakBabasiRuns": 557,
+                "kisrakBabasiRuns": 558,
                 "pist": "kum"
               },
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "purse_class_score": 76,
               "elo_rating": {
-                "elo": 1544.1,
-                "score": 76
+                "elo": 1531.0,
+                "score": 73
               },
               "jokey_upgrade": {
-                "delta": 7.9,
+                "delta": 7.6,
                 "isUpgrade": true,
                 "isDowngrade": false,
-                "curWinPct": 16.5,
-                "prevWinPct": 8.6,
+                "curWinPct": 16.3,
+                "prevWinPct": 8.7,
                 "prevJokey": "O.ATMACA"
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1400,
-                "runs": 18,
+                "runs": 19,
                 "wins": 2,
                 "top3": 9,
-                "score": 76,
+                "score": 75,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
+              },
+              "hedef_kosu": {
+                "count": 3,
+                "signals": [
+                  "Jokey Terfisi",
+                  "Keskin Taze Galop",
+                  "Mesafe Uzmanı"
+                ],
+                "isHedef": true,
+                "bonus": 1.5
               }
             },
             {
@@ -1858,9 +1876,9 @@
                 }
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 11.4,
-              "jokey_tabela_orani": 29.3,
-              "antrenor_kazanma_orani": 13.0,
+              "jokey_kazanma_orani": 11.9,
+              "jokey_tabela_orani": 30.0,
+              "antrenor_kazanma_orani": 13.1,
               "wetTrack": {
                 "runs": 6,
                 "wins": 0,
@@ -1868,7 +1886,7 @@
                 "isMudMonster": false,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 37.4,
+              "antrenor_tabela_orani": 36.2,
               "jt_synergy": {
                 "win_pct": 11.1,
                 "runs": 8,
@@ -1897,18 +1915,18 @@
               },
               "pedigree_db": {
                 "score": 79,
-                "babaWinPct": 9.6,
-                "babaTop3Pct": 34.0,
-                "babaRuns": 187,
-                "kisrakBabasiWinPct": 15.0,
-                "kisrakBabasiRuns": 190,
+                "babaWinPct": 9.9,
+                "babaTop3Pct": 31.5,
+                "babaRuns": 152,
+                "kisrakBabasiWinPct": 14.9,
+                "kisrakBabasiRuns": 191,
                 "pist": "kum"
               },
               "peak_speed_rating": 98,
               "surface_speed_rating": 85,
               "purse_class_score": 70,
               "elo_rating": {
-                "elo": 1468.7,
+                "elo": 1468.9,
                 "score": 57
               },
               "mesafe_bandi_stats": {
@@ -2005,9 +2023,9 @@
                 }
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 11.9,
-              "jokey_tabela_orani": 40.1,
-              "antrenor_kazanma_orani": 7.0,
+              "jokey_kazanma_orani": 12.1,
+              "jokey_tabela_orani": 39.7,
+              "antrenor_kazanma_orani": 8.6,
               "wetTrack": {
                 "runs": 8,
                 "wins": 1,
@@ -2017,8 +2035,8 @@
               },
               "antrenor_tabela_orani": 33.6,
               "jt_synergy": {
-                "win_pct": 7.7,
-                "runs": 3,
+                "win_pct": 8.3,
+                "runs": 2,
                 "wins": 0,
                 "isHotCombo": false
               },
@@ -2043,12 +2061,12 @@
                 "avgStretchGain": 1.5
               },
               "pedigree_db": {
-                "score": 87,
+                "score": 88,
                 "babaWinPct": 17.1,
-                "babaTop3Pct": 39.0,
+                "babaTop3Pct": 38.5,
                 "babaRuns": 200,
-                "kisrakBabasiWinPct": 11.7,
-                "kisrakBabasiRuns": 41,
+                "kisrakBabasiWinPct": 12.2,
+                "kisrakBabasiRuns": 39,
                 "pist": "kum"
               },
               "unlucky_loser": {
@@ -2057,17 +2075,17 @@
               },
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
-              "purse_class_score": 74,
+              "purse_class_score": 71,
               "elo_rating": {
-                "elo": 1496.0,
+                "elo": 1496.2,
                 "score": 64
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1400,
-                "runs": 19,
+                "runs": 18,
                 "wins": 1,
                 "top3": 6,
-                "score": 62,
+                "score": 64,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
               }
@@ -2144,8 +2162,8 @@
                 }
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 10.5,
-              "jokey_tabela_orani": 35.9,
+              "jokey_kazanma_orani": 10.4,
+              "jokey_tabela_orani": 35.8,
               "antrenor_kazanma_orani": 7.1,
               "wetTrack": {
                 "runs": 6,
@@ -2203,8 +2221,8 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1518.3,
-                "score": 70
+                "elo": 1517.6,
+                "score": 69
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
@@ -2283,9 +2301,9 @@
                   "top4": 0
                 }
               },
-              "speed_rating": 81,
-              "jokey_kazanma_orani": 8.6,
-              "jokey_tabela_orani": 32.5,
+              "speed_rating": 82,
+              "jokey_kazanma_orani": 8.7,
+              "jokey_tabela_orani": 32.9,
               "antrenor_kazanma_orani": 5.8,
               "wetTrack": {
                 "runs": 7,
@@ -2323,11 +2341,11 @@
               },
               "pedigree_db": {
                 "score": 92,
-                "babaWinPct": 18.0,
-                "babaTop3Pct": 44.9,
-                "babaRuns": 312,
-                "kisrakBabasiWinPct": 15.0,
-                "kisrakBabasiRuns": 190,
+                "babaWinPct": 18.1,
+                "babaTop3Pct": 45.2,
+                "babaRuns": 310,
+                "kisrakBabasiWinPct": 14.9,
+                "kisrakBabasiRuns": 191,
                 "pist": "kum"
               },
               "unlucky_loser": {
@@ -2338,7 +2356,7 @@
               "surface_speed_rating": 78,
               "purse_class_score": 67,
               "elo_rating": {
-                "elo": 1404.8,
+                "elo": 1404.5,
                 "score": 41
               },
               "mesafe_bandi_stats": {
@@ -2426,8 +2444,8 @@
               },
               "jokey_kazanma_orani": 6.6,
               "jokey_tabela_orani": 27.6,
-              "antrenor_kazanma_orani": 7.9,
-              "antrenor_tabela_orani": 25.9,
+              "antrenor_kazanma_orani": 8.3,
+              "antrenor_tabela_orani": 28.2,
               "jt_synergy": {
                 "win_pct": 7.7,
                 "runs": 3,
@@ -2455,12 +2473,12 @@
                 "avgStretchGain": -4.5
               },
               "pedigree_db": {
-                "score": 90,
-                "babaWinPct": 14.8,
-                "babaTop3Pct": 48.2,
+                "score": 92,
+                "babaWinPct": 15.5,
+                "babaTop3Pct": 48.8,
                 "babaRuns": 151,
-                "kisrakBabasiWinPct": 16.6,
-                "kisrakBabasiRuns": 290,
+                "kisrakBabasiWinPct": 17.1,
+                "kisrakBabasiRuns": 276,
                 "pist": "kum"
               },
               "early_pace_sim": {
@@ -2543,8 +2561,8 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 6.2,
-              "jokey_tabela_orani": 22.9,
+              "jokey_kazanma_orani": 6.5,
+              "jokey_tabela_orani": 23.9,
               "antrenor_kazanma_orani": 7.4,
               "antrenor_tabela_orani": 28.7,
               "galop_analizi": {
@@ -2568,11 +2586,11 @@
                 "avgStretchGain": 0
               },
               "pedigree_db": {
-                "score": 79,
+                "score": 78,
                 "babaWinPct": 11.3,
                 "babaTop3Pct": 43.0,
                 "babaRuns": 87,
-                "kisrakBabasiWinPct": 11.6,
+                "kisrakBabasiWinPct": 10.0,
                 "kisrakBabasiRuns": 50,
                 "pist": "kum"
               }
@@ -2650,13 +2668,13 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 5.8,
-              "jokey_tabela_orani": 19.0,
-              "antrenor_kazanma_orani": 7.9,
-              "antrenor_tabela_orani": 25.9,
+              "jokey_kazanma_orani": 6.0,
+              "jokey_tabela_orani": 20.2,
+              "antrenor_kazanma_orani": 8.3,
+              "antrenor_tabela_orani": 28.2,
               "jt_synergy": {
-                "win_pct": 7.7,
-                "runs": 3,
+                "win_pct": 8.3,
+                "runs": 2,
                 "wins": 0,
                 "isHotCombo": false
               },
@@ -2682,9 +2700,9 @@
               },
               "pedigree_db": {
                 "score": 84,
-                "babaWinPct": 15.5,
-                "babaTop3Pct": 37.2,
-                "babaRuns": 73,
+                "babaWinPct": 15.7,
+                "babaTop3Pct": 37.6,
+                "babaRuns": 72,
                 "kisrakBabasiWinPct": 13.1,
                 "kisrakBabasiRuns": 43,
                 "pist": "kum"
@@ -2798,8 +2816,8 @@
                   "top4": 3
                 }
               },
-              "jokey_kazanma_orani": 15.0,
-              "jokey_tabela_orani": 42.8,
+              "jokey_kazanma_orani": 15.1,
+              "jokey_tabela_orani": 43.1,
               "antrenor_kazanma_orani": 11.8,
               "antrenor_tabela_orani": 42.7,
               "jt_synergy": {
@@ -2824,15 +2842,15 @@
                 "idmanTarihi": "14.11.2026"
               },
               "closing_sprint": {
-                "score": 83,
+                "score": 82,
                 "samples": 4,
                 "avgStretchGain": 1
               },
               "pedigree_db": {
                 "score": 78,
-                "babaWinPct": 9.3,
-                "babaTop3Pct": 36.8,
-                "babaRuns": 44,
+                "babaWinPct": 9.1,
+                "babaTop3Pct": 36.1,
+                "babaRuns": 45,
                 "kisrakBabasiWinPct": 12.2,
                 "kisrakBabasiRuns": 6,
                 "pist": "kum"
@@ -2914,13 +2932,13 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 5.8,
-              "jokey_tabela_orani": 19.0,
-              "antrenor_kazanma_orani": 13.4,
-              "antrenor_tabela_orani": 34.5,
+              "jokey_kazanma_orani": 6.0,
+              "jokey_tabela_orani": 20.2,
+              "antrenor_kazanma_orani": 13.3,
+              "antrenor_tabela_orani": 34.1,
               "jt_synergy": {
-                "win_pct": 8.3,
-                "runs": 14,
+                "win_pct": 8.0,
+                "runs": 15,
                 "wins": 1,
                 "isHotCombo": false
               },
@@ -3030,14 +3048,14 @@
                   "top4": 2
                 }
               },
-              "jokey_kazanma_orani": 10.5,
-              "jokey_tabela_orani": 35.9,
-              "antrenor_kazanma_orani": 12.2,
-              "antrenor_tabela_orani": 25.0,
+              "jokey_kazanma_orani": 10.4,
+              "jokey_tabela_orani": 35.8,
+              "antrenor_kazanma_orani": 11.7,
+              "antrenor_tabela_orani": 26.1,
               "jt_synergy": {
-                "win_pct": 14.3,
-                "runs": 4,
-                "wins": 1,
+                "win_pct": 7.7,
+                "runs": 3,
+                "wins": 0,
                 "isHotCombo": false
               },
               "galop_analizi": {
@@ -3061,18 +3079,18 @@
                 "avgStretchGain": 1.5
               },
               "pedigree_db": {
-                "score": 82,
-                "babaWinPct": 10.1,
-                "babaTop3Pct": 42.4,
-                "babaRuns": 119,
-                "kisrakBabasiWinPct": 16.8,
-                "kisrakBabasiRuns": 13,
+                "score": 79,
+                "babaWinPct": 9.4,
+                "babaTop3Pct": 42.0,
+                "babaRuns": 118,
+                "kisrakBabasiWinPct": 13.3,
+                "kisrakBabasiRuns": 12,
                 "pist": "kum"
               },
-              "speed_rating": 54,
+              "speed_rating": 50,
               "peak_speed_rating": 70,
-              "surface_speed_rating": 58,
-              "purse_class_score": 82,
+              "surface_speed_rating": 57,
+              "purse_class_score": 80,
               "wetTrack": {
                 "runs": 1,
                 "wins": 0,
@@ -3081,15 +3099,15 @@
                 "isMudHater": false
               },
               "elo_rating": {
-                "elo": 1523.2,
-                "score": 71
+                "elo": 1528.3,
+                "score": 72
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1400,
-                "runs": 15,
-                "wins": 3,
-                "top3": 7,
-                "score": 78,
+                "runs": 14,
+                "wins": 2,
+                "top3": 6,
+                "score": 73,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
               }
@@ -3166,10 +3184,10 @@
                   "top4": 1
                 }
               },
-              "speed_rating": 49,
-              "jokey_kazanma_orani": 11.9,
-              "jokey_tabela_orani": 40.1,
-              "antrenor_kazanma_orani": 12.1,
+              "speed_rating": 45,
+              "jokey_kazanma_orani": 12.1,
+              "jokey_tabela_orani": 39.7,
+              "antrenor_kazanma_orani": 11.5,
               "wetTrack": {
                 "runs": 1,
                 "wins": 0,
@@ -3177,18 +3195,18 @@
                 "isMudMonster": false,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 34.7,
+              "antrenor_tabela_orani": 34.6,
               "mesafe_bandi_stats": {
                 "mesafe": 1400,
-                "runs": 12,
+                "runs": 13,
                 "wins": 1,
                 "top3": 3,
-                "score": 61,
+                "score": 59,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
               },
-              "peak_speed_rating": 66,
-              "surface_speed_rating": 50,
+              "peak_speed_rating": 67,
+              "surface_speed_rating": 45,
               "purse_class_score": 73,
               "jt_synergy": {
                 "win_pct": 14.3,
@@ -3217,16 +3235,16 @@
                 "avgStretchGain": 0
               },
               "pedigree_db": {
-                "score": 88,
-                "babaWinPct": 16.8,
-                "babaTop3Pct": 42.2,
-                "babaRuns": 25,
-                "kisrakBabasiWinPct": 13.3,
-                "kisrakBabasiRuns": 110,
+                "score": 90,
+                "babaWinPct": 18.0,
+                "babaTop3Pct": 44.0,
+                "babaRuns": 28,
+                "kisrakBabasiWinPct": 13.8,
+                "kisrakBabasiRuns": 120,
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1516.5,
+                "elo": 1515.6,
                 "score": 69
               },
               "unlucky_loser": {
@@ -3234,14 +3252,33 @@
                 "reason": "Düzlükte +4 at geçti"
               },
               "hedef_kosu": {
-                "count": 3,
+                "count": 4,
                 "signals": [
                   "Keskin Taze Galop",
+                  "🥽 İlk Kez KG",
                   "Mesafe Uzmanı",
                   "Optimum Dinlenme"
                 ],
                 "isHedef": true,
-                "bonus": 1.5
+                "bonus": 2.5
+              },
+              "taki_degisikligi": {
+                "added": [
+                  "KG"
+                ],
+                "removed": [
+                  "SKG"
+                ],
+                "delta": 3,
+                "badge": "🥽 İlk Kez KG"
+              },
+              "jokey_upgrade": {
+                "delta": 5.7,
+                "isUpgrade": true,
+                "isDowngrade": false,
+                "curWinPct": 12.1,
+                "prevWinPct": 6.4,
+                "prevJokey": "M.BAG"
               }
             },
             {
@@ -3316,8 +3353,8 @@
                 }
               },
               "speed_rating": 59,
-              "jokey_kazanma_orani": 11.4,
-              "jokey_tabela_orani": 29.3,
+              "jokey_kazanma_orani": 11.9,
+              "jokey_tabela_orani": 30.0,
               "antrenor_kazanma_orani": 7.3,
               "antrenor_tabela_orani": 25.0,
               "mesafe_bandi_stats": {
@@ -3362,8 +3399,8 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1476.0,
-                "score": 59
+                "elo": 1473.8,
+                "score": 58
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
@@ -3453,9 +3490,9 @@
                 }
               },
               "speed_rating": 55,
-              "jokey_kazanma_orani": 10.1,
-              "jokey_tabela_orani": 34.0,
-              "antrenor_kazanma_orani": 13.4,
+              "jokey_kazanma_orani": 10.4,
+              "jokey_tabela_orani": 34.2,
+              "antrenor_kazanma_orani": 13.3,
               "wetTrack": {
                 "runs": 2,
                 "wins": 1,
@@ -3463,7 +3500,7 @@
                 "isMudMonster": true,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 34.5,
+              "antrenor_tabela_orani": 34.1,
               "jt_synergy": {
                 "win_pct": 15.0,
                 "runs": 10,
@@ -3507,7 +3544,7 @@
               "surface_speed_rating": 56,
               "purse_class_score": 78,
               "elo_rating": {
-                "elo": 1516.3,
+                "elo": 1515.6,
                 "score": 69
               },
               "mesafe_bandi_stats": {
@@ -3594,23 +3631,23 @@
                   "top4": 0
                 }
               },
-              "speed_rating": 48,
-              "jokey_kazanma_orani": 7.3,
+              "speed_rating": 62,
+              "jokey_kazanma_orani": 7.5,
               "jokey_tabela_orani": 32.8,
-              "antrenor_kazanma_orani": 12.1,
-              "antrenor_tabela_orani": 34.7,
+              "antrenor_kazanma_orani": 11.5,
+              "antrenor_tabela_orani": 34.6,
               "mesafe_bandi_stats": {
                 "mesafe": 1400,
-                "runs": 12,
+                "runs": 14,
                 "wins": 1,
-                "top3": 2,
-                "score": 56,
+                "top3": 3,
+                "score": 58,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
               },
-              "peak_speed_rating": 68,
-              "surface_speed_rating": 51,
-              "purse_class_score": 70,
+              "peak_speed_rating": 76,
+              "surface_speed_rating": 66,
+              "purse_class_score": 73,
               "galop_analizi": {
                 "score": 98,
                 "galopPisti": "kaba_kum",
@@ -3632,16 +3669,16 @@
                 "avgStretchGain": 1
               },
               "pedigree_db": {
-                "score": 94,
-                "babaWinPct": 16.1,
-                "babaTop3Pct": 47.4,
-                "babaRuns": 120,
-                "kisrakBabasiWinPct": 20.4,
-                "kisrakBabasiRuns": 43,
+                "score": 95,
+                "babaWinPct": 17.1,
+                "babaTop3Pct": 48.0,
+                "babaRuns": 106,
+                "kisrakBabasiWinPct": 19.6,
+                "kisrakBabasiRuns": 45,
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1509.5,
+                "elo": 1509.2,
                 "score": 67
               },
               "unlucky_loser": {
@@ -3657,6 +3694,12 @@
                 ],
                 "isHedef": true,
                 "bonus": 1.5
+              },
+              "jt_synergy": {
+                "win_pct": 8.3,
+                "runs": 2,
+                "wins": 0,
+                "isHotCombo": false
               }
             },
             {
@@ -3733,10 +3776,10 @@
                 }
               },
               "speed_rating": 55,
-              "jokey_kazanma_orani": 16.5,
-              "jokey_tabela_orani": 45.8,
-              "antrenor_kazanma_orani": 21.6,
-              "antrenor_tabela_orani": 55.7,
+              "jokey_kazanma_orani": 16.3,
+              "jokey_tabela_orani": 45.9,
+              "antrenor_kazanma_orani": 21.1,
+              "antrenor_tabela_orani": 54.4,
               "mesafe_bandi_stats": {
                 "mesafe": 1400,
                 "runs": 6,
@@ -3777,9 +3820,9 @@
               },
               "pedigree_db": {
                 "score": 77,
-                "babaWinPct": 11.7,
-                "babaTop3Pct": 33.9,
-                "babaRuns": 323,
+                "babaWinPct": 11.8,
+                "babaTop3Pct": 33.5,
+                "babaRuns": 321,
                 "kisrakBabasiWinPct": 13.3,
                 "kisrakBabasiRuns": 12,
                 "pist": "kum"
@@ -3879,8 +3922,8 @@
                 }
               },
               "speed_rating": 48,
-              "jokey_kazanma_orani": 15.6,
-              "jokey_tabela_orani": 41.2,
+              "jokey_kazanma_orani": 15.2,
+              "jokey_tabela_orani": 40.1,
               "antrenor_kazanma_orani": 8.1,
               "wetTrack": {
                 "runs": 1,
@@ -3929,11 +3972,11 @@
                 "badge": "🕵️ Şanssız",
                 "reason": "Düzlükte +5 at geçti"
               },
-              "peak_speed_rating": 65,
+              "peak_speed_rating": 64,
               "surface_speed_rating": 48,
               "purse_class_score": 77,
               "elo_rating": {
-                "elo": 1504.5,
+                "elo": 1503.5,
                 "score": 66
               },
               "mesafe_bandi_stats": {
@@ -4021,8 +4064,8 @@
                 }
               },
               "speed_rating": 46,
-              "jokey_kazanma_orani": 18.4,
-              "jokey_tabela_orani": 49.0,
+              "jokey_kazanma_orani": 18.8,
+              "jokey_tabela_orani": 49.1,
               "antrenor_kazanma_orani": 12.5,
               "wetTrack": {
                 "runs": 1,
@@ -4066,21 +4109,21 @@
                 "idmanTarihi": "13.11.2026"
               },
               "closing_sprint": {
-                "score": 44,
+                "score": 43,
                 "samples": 4,
                 "avgStretchGain": 2.5
               },
               "pedigree_db": {
                 "score": 65,
-                "babaWinPct": 7.8,
-                "babaTop3Pct": 25.2,
-                "babaRuns": 157,
+                "babaWinPct": 8.2,
+                "babaTop3Pct": 24.0,
+                "babaRuns": 149,
                 "kisrakBabasiWinPct": 6.3,
                 "kisrakBabasiRuns": 39,
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1522.6,
+                "elo": 1522.3,
                 "score": 71
               }
             },
@@ -4158,8 +4201,8 @@
                 }
               },
               "speed_rating": 48,
-              "jokey_kazanma_orani": 7.8,
-              "jokey_tabela_orani": 31.6,
+              "jokey_kazanma_orani": 8.0,
+              "jokey_tabela_orani": 32.2,
               "antrenor_kazanma_orani": 9.9,
               "wetTrack": {
                 "runs": 1,
@@ -4203,7 +4246,7 @@
                 "idmanTarihi": "13.11.2026"
               },
               "closing_sprint": {
-                "score": 39,
+                "score": 38,
                 "samples": 4,
                 "avgStretchGain": 3
               },
@@ -4217,8 +4260,8 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1535.1,
-                "score": 74
+                "elo": 1532.3,
+                "score": 73
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
@@ -4297,8 +4340,8 @@
                 }
               },
               "speed_rating": 35,
-              "jokey_kazanma_orani": 6.5,
-              "jokey_tabela_orani": 26.5,
+              "jokey_kazanma_orani": 6.4,
+              "jokey_tabela_orani": 26.2,
               "antrenor_kazanma_orani": 9.4,
               "wetTrack": {
                 "runs": 2,
@@ -4336,9 +4379,9 @@
               },
               "pedigree_db": {
                 "score": 87,
-                "babaWinPct": 15.5,
-                "babaTop3Pct": 44.1,
-                "babaRuns": 164,
+                "babaWinPct": 15.3,
+                "babaTop3Pct": 43.6,
+                "babaRuns": 166,
                 "kisrakBabasiWinPct": 13.7,
                 "kisrakBabasiRuns": 524,
                 "pist": "kum"
@@ -4347,7 +4390,7 @@
               "surface_speed_rating": 35,
               "purse_class_score": 99,
               "elo_rating": {
-                "elo": 1460.2,
+                "elo": 1460.0,
                 "score": 55
               },
               "mesafe_bandi_stats": {
@@ -4428,10 +4471,10 @@
                   "top4": 1
                 }
               },
-              "jokey_kazanma_orani": 8.6,
-              "jokey_tabela_orani": 32.5,
-              "antrenor_kazanma_orani": 7.7,
-              "antrenor_tabela_orani": 27.2,
+              "jokey_kazanma_orani": 8.7,
+              "jokey_tabela_orani": 32.9,
+              "antrenor_kazanma_orani": 7.9,
+              "antrenor_tabela_orani": 27.7,
               "galop_analizi": {
                 "score": 35,
                 "galopPisti": "kaba_kum",
@@ -4454,9 +4497,9 @@
               },
               "pedigree_db": {
                 "score": 73,
-                "babaWinPct": 7.8,
-                "babaTop3Pct": 25.2,
-                "babaRuns": 157,
+                "babaWinPct": 8.2,
+                "babaTop3Pct": 24.0,
+                "babaRuns": 149,
                 "kisrakBabasiWinPct": 13.3,
                 "kisrakBabasiRuns": 80,
                 "pist": "kum"
@@ -4534,10 +4577,10 @@
                   "top4": 0
                 }
               },
-              "speed_rating": 47,
-              "jokey_kazanma_orani": 7.1,
-              "jokey_tabela_orani": 26.2,
-              "antrenor_kazanma_orani": 7.9,
+              "speed_rating": 45,
+              "jokey_kazanma_orani": 7.3,
+              "jokey_tabela_orani": 26.6,
+              "antrenor_kazanma_orani": 8.3,
               "wetTrack": {
                 "runs": 1,
                 "wins": 0,
@@ -4545,10 +4588,10 @@
                 "isMudMonster": false,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 25.9,
+              "antrenor_tabela_orani": 28.2,
               "jt_synergy": {
-                "win_pct": 5.9,
-                "runs": 7,
+                "win_pct": 6.2,
+                "runs": 6,
                 "wins": 0,
                 "isHotCombo": false
               },
@@ -4575,10 +4618,10 @@
               "pedigree_db": {
                 "score": 75,
                 "babaWinPct": 12.5,
-                "babaTop3Pct": 35.9,
-                "babaRuns": 157,
-                "kisrakBabasiWinPct": 5.7,
-                "kisrakBabasiRuns": 44,
+                "babaTop3Pct": 35.6,
+                "babaRuns": 158,
+                "kisrakBabasiWinPct": 5.6,
+                "kisrakBabasiRuns": 45,
                 "pist": "kum"
               },
               "unlucky_loser": {
@@ -4586,7 +4629,7 @@
                 "reason": "Son 400m #1 (27.53s) ama 7."
               },
               "peak_speed_rating": 70,
-              "surface_speed_rating": 49,
+              "surface_speed_rating": 46,
               "purse_class_score": 99,
               "taki_degisikligi": {
                 "added": [
@@ -4597,15 +4640,15 @@
                 "badge": "🥽 SK Eklendi"
               },
               "elo_rating": {
-                "elo": 1458.2,
-                "score": 55
+                "elo": 1444.1,
+                "score": 51
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1400,
-                "runs": 7,
+                "runs": 8,
                 "wins": 1,
                 "top3": 1,
-                "score": 59,
+                "score": 57,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
               }
@@ -4716,7 +4759,7 @@
               },
               "speed_rating": 96,
               "jokey_kazanma_orani": 3.3,
-              "jokey_tabela_orani": 23.0,
+              "jokey_tabela_orani": 23.3,
               "antrenor_kazanma_orani": 11.5,
               "wetTrack": {
                 "runs": 3,
@@ -4769,8 +4812,8 @@
               "surface_speed_rating": 98,
               "purse_class_score": 68,
               "elo_rating": {
-                "elo": 1540.6,
-                "score": 75
+                "elo": 1526.8,
+                "score": 72
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1300,
@@ -4856,9 +4899,9 @@
                 }
               },
               "speed_rating": 91,
-              "jokey_kazanma_orani": 6.5,
-              "jokey_tabela_orani": 26.5,
-              "antrenor_kazanma_orani": 7.0,
+              "jokey_kazanma_orani": 6.4,
+              "jokey_tabela_orani": 26.2,
+              "antrenor_kazanma_orani": 8.6,
               "wetTrack": {
                 "runs": 1,
                 "wins": 0,
@@ -4889,7 +4932,7 @@
                 "idmanTarihi": "13.11.2026"
               },
               "closing_sprint": {
-                "score": 75,
+                "score": 74,
                 "samples": 2,
                 "avgStretchGain": -1
               },
@@ -4905,7 +4948,7 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "elo_rating": {
-                "elo": 1466.7,
+                "elo": 1466.8,
                 "score": 57
               },
               "mesafe_bandi_stats": {
@@ -4991,8 +5034,8 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 18.4,
-              "jokey_tabela_orani": 49.0,
+              "jokey_kazanma_orani": 18.8,
+              "jokey_tabela_orani": 49.1,
               "antrenor_kazanma_orani": 7.4,
               "antrenor_tabela_orani": 28.7,
               "jt_synergy": {
@@ -5017,7 +5060,7 @@
                 "idmanTarihi": "13.11.2026"
               },
               "closing_sprint": {
-                "score": 82,
+                "score": 81,
                 "samples": 4,
                 "avgStretchGain": -1
               },
@@ -5027,7 +5070,7 @@
                 "babaTop3Pct": 30.6,
                 "babaRuns": 39,
                 "kisrakBabasiWinPct": 11.3,
-                "kisrakBabasiRuns": 557,
+                "kisrakBabasiRuns": 558,
                 "pist": "kum"
               }
             },
@@ -5104,9 +5147,9 @@
                 }
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 15.0,
-              "jokey_tabela_orani": 42.8,
-              "antrenor_kazanma_orani": 12.5,
+              "jokey_kazanma_orani": 15.1,
+              "jokey_tabela_orani": 43.1,
+              "antrenor_kazanma_orani": 15.0,
               "wetTrack": {
                 "runs": 1,
                 "wins": 0,
@@ -5114,7 +5157,7 @@
                 "isMudMonster": false,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 34.2,
+              "antrenor_tabela_orani": 35.0,
               "jt_synergy": {
                 "win_pct": 8.3,
                 "runs": 2,
@@ -5160,7 +5203,7 @@
               "surface_speed_rating": 98,
               "purse_class_score": 61,
               "elo_rating": {
-                "elo": 1472.8,
+                "elo": 1472.9,
                 "score": 58
               },
               "mesafe_bandi_stats": {
@@ -5247,8 +5290,8 @@
                 }
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 10.1,
-              "jokey_tabela_orani": 34.0,
+              "jokey_kazanma_orani": 10.4,
+              "jokey_tabela_orani": 34.2,
               "antrenor_kazanma_orani": 6.8,
               "antrenor_tabela_orani": 20.5,
               "jt_synergy": {
@@ -5272,10 +5315,10 @@
                 "idmanTarihi": "14.11.2026"
               },
               "pedigree_db": {
-                "score": 86,
-                "babaWinPct": 13.1,
-                "babaTop3Pct": 31.5,
-                "babaRuns": 66,
+                "score": 87,
+                "babaWinPct": 13.2,
+                "babaTop3Pct": 31.9,
+                "babaRuns": 65,
                 "kisrakBabasiWinPct": 20.4,
                 "kisrakBabasiRuns": 195,
                 "pist": "kum"
@@ -5283,7 +5326,7 @@
               "peak_speed_rating": 98,
               "surface_speed_rating": 98,
               "elo_rating": {
-                "elo": 1486.2,
+                "elo": 1486.1,
                 "score": 62
               },
               "mesafe_bandi_stats": {
@@ -5370,8 +5413,8 @@
                 }
               },
               "speed_rating": 93,
-              "jokey_kazanma_orani": 10.1,
-              "jokey_tabela_orani": 31.9,
+              "jokey_kazanma_orani": 10.2,
+              "jokey_tabela_orani": 32.4,
               "antrenor_kazanma_orani": 7.1,
               "wetTrack": {
                 "runs": 2,
@@ -5403,15 +5446,15 @@
                 "idmanTarihi": "8.11.2026"
               },
               "closing_sprint": {
-                "score": 49,
+                "score": 48,
                 "samples": 4,
                 "avgStretchGain": -2.5
               },
               "pedigree_db": {
                 "score": 85,
-                "babaWinPct": 12.6,
-                "babaTop3Pct": 40.4,
-                "babaRuns": 393,
+                "babaWinPct": 12.7,
+                "babaTop3Pct": 40.5,
+                "babaRuns": 392,
                 "kisrakBabasiWinPct": 18.4,
                 "kisrakBabasiRuns": 65,
                 "pist": "kum"
@@ -5420,8 +5463,8 @@
               "surface_speed_rating": 98,
               "purse_class_score": 71,
               "elo_rating": {
-                "elo": 1518.4,
-                "score": 70
+                "elo": 1507.9,
+                "score": 67
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1300,
@@ -5506,8 +5549,8 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 7.8,
-              "jokey_tabela_orani": 31.6,
+              "jokey_kazanma_orani": 8.0,
+              "jokey_tabela_orani": 32.2,
               "antrenor_kazanma_orani": 8.5,
               "speed_rating": 96,
               "wetTrack": {
@@ -5562,7 +5605,7 @@
                 "babaTop3Pct": 41.7,
                 "babaRuns": 71,
                 "kisrakBabasiWinPct": 7.9,
-                "kisrakBabasiRuns": 343,
+                "kisrakBabasiRuns": 344,
                 "pist": "kum"
               },
               "elo_rating": {
@@ -5646,10 +5689,10 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 8.6,
-              "jokey_tabela_orani": 32.5,
-              "antrenor_kazanma_orani": 13.0,
-              "antrenor_tabela_orani": 37.4,
+              "jokey_kazanma_orani": 8.7,
+              "jokey_tabela_orani": 32.9,
+              "antrenor_kazanma_orani": 13.1,
+              "antrenor_tabela_orani": 36.2,
               "jt_synergy": {
                 "win_pct": 8.3,
                 "runs": 2,
@@ -5757,8 +5800,8 @@
                   "top4": 1
                 }
               },
-              "jokey_kazanma_orani": 10.5,
-              "jokey_tabela_orani": 35.9,
+              "jokey_kazanma_orani": 10.4,
+              "jokey_tabela_orani": 35.8,
               "antrenor_kazanma_orani": 19.4,
               "antrenor_tabela_orani": 36.1,
               "jt_synergy": {
@@ -5792,8 +5835,8 @@
                 "babaWinPct": 12.2,
                 "babaTop3Pct": 30.6,
                 "babaRuns": 39,
-                "kisrakBabasiWinPct": 23.6,
-                "kisrakBabasiRuns": 78,
+                "kisrakBabasiWinPct": 23.8,
+                "kisrakBabasiRuns": 77,
                 "pist": "kum"
               }
             },
@@ -5869,8 +5912,8 @@
                 }
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 12.6,
-              "jokey_tabela_orani": 36.5,
+              "jokey_kazanma_orani": 12.8,
+              "jokey_tabela_orani": 36.3,
               "antrenor_kazanma_orani": 15.0,
               "wetTrack": {
                 "runs": 2,
@@ -5902,7 +5945,7 @@
                 "idmanTarihi": "12.11.2026"
               },
               "closing_sprint": {
-                "score": 46,
+                "score": 45,
                 "samples": 4,
                 "avgStretchGain": -3
               },
@@ -6050,9 +6093,9 @@
                 }
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 15.6,
-              "jokey_tabela_orani": 41.2,
-              "antrenor_kazanma_orani": 10.3,
+              "jokey_kazanma_orani": 15.2,
+              "jokey_tabela_orani": 40.1,
+              "antrenor_kazanma_orani": 10.2,
               "wetTrack": {
                 "runs": 6,
                 "wins": 0,
@@ -6060,7 +6103,7 @@
                 "isMudMonster": true,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 33.8,
+              "antrenor_tabela_orani": 34.0,
               "mesafe_bandi_stats": {
                 "mesafe": 1300,
                 "runs": 15,
@@ -6109,7 +6152,7 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1541.0,
+                "elo": 1540.4,
                 "score": 75
               },
               "unlucky_loser": {
@@ -6191,9 +6234,9 @@
                 }
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 12.6,
-              "jokey_tabela_orani": 36.5,
-              "antrenor_kazanma_orani": 10.8,
+              "jokey_kazanma_orani": 12.8,
+              "jokey_tabela_orani": 36.3,
+              "antrenor_kazanma_orani": 13.3,
               "wetTrack": {
                 "runs": 6,
                 "wins": 2,
@@ -6201,10 +6244,10 @@
                 "isMudMonster": true,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 35.4,
+              "antrenor_tabela_orani": 38.6,
               "jt_synergy": {
-                "win_pct": 6.9,
-                "runs": 19,
+                "win_pct": 9.5,
+                "runs": 11,
                 "wins": 1,
                 "isHotCombo": false
               },
@@ -6330,8 +6373,8 @@
                   "top4": 1
                 }
               },
-              "jokey_kazanma_orani": 16.5,
-              "jokey_tabela_orani": 45.8,
+              "jokey_kazanma_orani": 16.3,
+              "jokey_tabela_orani": 45.9,
               "antrenor_kazanma_orani": 19.4,
               "speed_rating": 98,
               "wetTrack": {
@@ -6471,8 +6514,8 @@
                   "top4": 3
                 }
               },
-              "jokey_kazanma_orani": 11.9,
-              "jokey_tabela_orani": 40.1,
+              "jokey_kazanma_orani": 12.1,
+              "jokey_tabela_orani": 39.7,
               "antrenor_kazanma_orani": 15.0,
               "speed_rating": 98,
               "wetTrack": {
@@ -6523,11 +6566,11 @@
               },
               "pedigree_db": {
                 "score": 82,
-                "babaWinPct": 14.5,
-                "babaTop3Pct": 38.7,
-                "babaRuns": 403,
-                "kisrakBabasiWinPct": 12.6,
-                "kisrakBabasiRuns": 53,
+                "babaWinPct": 14.4,
+                "babaTop3Pct": 38.3,
+                "babaRuns": 392,
+                "kisrakBabasiWinPct": 13.8,
+                "kisrakBabasiRuns": 40,
                 "pist": "kum"
               },
               "elo_rating": {
@@ -6608,10 +6651,10 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 18.4,
-              "jokey_tabela_orani": 49.0,
-              "antrenor_kazanma_orani": 13.4,
-              "antrenor_tabela_orani": 34.5,
+              "jokey_kazanma_orani": 18.8,
+              "jokey_tabela_orani": 49.1,
+              "antrenor_kazanma_orani": 13.3,
+              "antrenor_tabela_orani": 34.1,
               "jt_synergy": {
                 "win_pct": 25.0,
                 "runs": 14,
@@ -6643,8 +6686,8 @@
                 "babaWinPct": 22.8,
                 "babaTop3Pct": 54.5,
                 "babaRuns": 46,
-                "kisrakBabasiWinPct": 23.5,
-                "kisrakBabasiRuns": 172,
+                "kisrakBabasiWinPct": 25.6,
+                "kisrakBabasiRuns": 149,
                 "pist": "kum"
               },
               "unlucky_loser": {
@@ -6726,8 +6769,8 @@
                 }
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 15.0,
-              "jokey_tabela_orani": 42.8,
+              "jokey_kazanma_orani": 15.1,
+              "jokey_tabela_orani": 43.1,
               "antrenor_kazanma_orani": 3.8,
               "wetTrack": {
                 "runs": 11,
@@ -6736,7 +6779,7 @@
                 "isMudMonster": false,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 26.3,
+              "antrenor_tabela_orani": 26.6,
               "jt_synergy": {
                 "win_pct": 9.1,
                 "runs": 1,
@@ -6780,7 +6823,7 @@
               "surface_speed_rating": 98,
               "purse_class_score": 71,
               "elo_rating": {
-                "elo": 1551.8,
+                "elo": 1552.0,
                 "score": 78
               },
               "mesafe_bandi_stats": {
@@ -6913,8 +6956,8 @@
                 }
               },
               "speed_rating": 72,
-              "jokey_kazanma_orani": 15.0,
-              "jokey_tabela_orani": 42.8,
+              "jokey_kazanma_orani": 15.1,
+              "jokey_tabela_orani": 43.1,
               "antrenor_kazanma_orani": 15.7,
               "wetTrack": {
                 "runs": 2,
@@ -6933,7 +6976,7 @@
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
               },
-              "peak_speed_rating": 92,
+              "peak_speed_rating": 93,
               "surface_speed_rating": 72,
               "purse_class_score": 81,
               "jt_synergy": {
@@ -6957,7 +7000,7 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1570.6,
+                "elo": 1570.8,
                 "score": 83
               }
             },
@@ -7034,7 +7077,7 @@
               },
               "speed_rating": 60,
               "jokey_kazanma_orani": 8.8,
-              "jokey_tabela_orani": 30.0,
+              "jokey_tabela_orani": 30.3,
               "antrenor_kazanma_orani": 6.6,
               "wetTrack": {
                 "runs": 7,
@@ -7054,7 +7097,7 @@
                 "isMesafeZayif": false
               },
               "peak_speed_rating": 71,
-              "surface_speed_rating": 59,
+              "surface_speed_rating": 60,
               "purse_class_score": 78,
               "jt_synergy": {
                 "win_pct": 6.7,
@@ -7092,7 +7135,7 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1459.5,
+                "elo": 1458.7,
                 "score": 55
               },
               "unlucky_loser": {
@@ -7174,8 +7217,8 @@
                 }
               },
               "speed_rating": 71,
-              "jokey_kazanma_orani": 10.1,
-              "jokey_tabela_orani": 34.0,
+              "jokey_kazanma_orani": 10.4,
+              "jokey_tabela_orani": 34.2,
               "antrenor_kazanma_orani": 7.1,
               "wetTrack": {
                 "runs": 9,
@@ -7212,12 +7255,12 @@
                 "avgStretchGain": -2.5
               },
               "pedigree_db": {
-                "score": 93,
-                "babaWinPct": 16.7,
-                "babaTop3Pct": 41.9,
-                "babaRuns": 73,
-                "kisrakBabasiWinPct": 20.4,
-                "kisrakBabasiRuns": 43,
+                "score": 97,
+                "babaWinPct": 20.6,
+                "babaTop3Pct": 44.7,
+                "babaRuns": 52,
+                "kisrakBabasiWinPct": 19.6,
+                "kisrakBabasiRuns": 45,
                 "pist": "kum"
               },
               "unlucky_loser": {
@@ -7228,8 +7271,8 @@
               "surface_speed_rating": 76,
               "purse_class_score": 86,
               "elo_rating": {
-                "elo": 1545.5,
-                "score": 76
+                "elo": 1537.5,
+                "score": 74
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1200,
@@ -7241,11 +7284,11 @@
                 "isMesafeZayif": false
               },
               "jokey_upgrade": {
-                "delta": -4.8,
+                "delta": -4.2,
                 "isUpgrade": false,
                 "isDowngrade": true,
-                "curWinPct": 10.1,
-                "prevWinPct": 14.9,
+                "curWinPct": 10.4,
+                "prevWinPct": 14.6,
                 "prevJokey": "C.PASO"
               }
             },
@@ -7321,9 +7364,9 @@
                 }
               },
               "speed_rating": 40,
-              "jokey_kazanma_orani": 7.1,
-              "jokey_tabela_orani": 26.2,
-              "antrenor_kazanma_orani": 7.9,
+              "jokey_kazanma_orani": 7.3,
+              "jokey_tabela_orani": 26.6,
+              "antrenor_kazanma_orani": 8.3,
               "wetTrack": {
                 "runs": 11,
                 "wins": 1,
@@ -7331,7 +7374,7 @@
                 "isMudMonster": true,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 25.9,
+              "antrenor_tabela_orani": 28.2,
               "mesafe_bandi_stats": {
                 "mesafe": 1200,
                 "runs": 29,
@@ -7345,8 +7388,8 @@
               "surface_speed_rating": 41,
               "purse_class_score": 70,
               "jt_synergy": {
-                "win_pct": 5.9,
-                "runs": 7,
+                "win_pct": 6.2,
+                "runs": 6,
                 "wins": 0,
                 "isHotCombo": false
               },
@@ -7375,13 +7418,13 @@
                 "babaWinPct": 14.1,
                 "babaTop3Pct": 46.1,
                 "babaRuns": 89,
-                "kisrakBabasiWinPct": 5.7,
-                "kisrakBabasiRuns": 44,
+                "kisrakBabasiWinPct": 5.6,
+                "kisrakBabasiRuns": 45,
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1431.4,
-                "score": 48
+                "elo": 1439.0,
+                "score": 50
               }
             },
             {
@@ -7457,8 +7500,8 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 10.5,
-              "jokey_tabela_orani": 35.9,
+              "jokey_kazanma_orani": 10.4,
+              "jokey_tabela_orani": 35.8,
               "antrenor_kazanma_orani": 7.3,
               "speed_rating": 68,
               "wetTrack": {
@@ -7496,10 +7539,10 @@
                 "avgStretchGain": 0
               },
               "pedigree_db": {
-                "score": 81,
-                "babaWinPct": 13.2,
-                "babaTop3Pct": 37.6,
-                "babaRuns": 405,
+                "score": 80,
+                "babaWinPct": 12.8,
+                "babaTop3Pct": 36.9,
+                "babaRuns": 366,
                 "kisrakBabasiWinPct": 9.6,
                 "kisrakBabasiRuns": 11,
                 "pist": "kum"
@@ -7728,9 +7771,9 @@
                   "top4": 1
                 }
               },
-              "speed_rating": 47,
-              "jokey_kazanma_orani": 5.8,
-              "jokey_tabela_orani": 19.0,
+              "speed_rating": 48,
+              "jokey_kazanma_orani": 6.0,
+              "jokey_tabela_orani": 20.2,
               "antrenor_kazanma_orani": 14.5,
               "wetTrack": {
                 "runs": 4,
@@ -7749,8 +7792,8 @@
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
               },
-              "peak_speed_rating": 69,
-              "surface_speed_rating": 48,
+              "peak_speed_rating": 70,
+              "surface_speed_rating": 49,
               "purse_class_score": 79,
               "jt_synergy": {
                 "win_pct": 8.3,
@@ -7788,8 +7831,8 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1422.0,
-                "score": 46
+                "elo": 1420.6,
+                "score": 45
               }
             },
             {
@@ -7865,8 +7908,8 @@
                   "top4": 10
                 }
               },
-              "jokey_kazanma_orani": 8.6,
-              "jokey_tabela_orani": 32.5,
+              "jokey_kazanma_orani": 8.7,
+              "jokey_tabela_orani": 32.9,
               "antrenor_kazanma_orani": 9.4,
               "antrenor_tabela_orani": 34.2,
               "jt_synergy": {
@@ -7978,8 +8021,8 @@
                   "top4": 14
                 }
               },
-              "speed_rating": 48,
-              "jokey_kazanma_orani": 7.3,
+              "speed_rating": 44,
+              "jokey_kazanma_orani": 7.5,
               "jokey_tabela_orani": 32.8,
               "antrenor_kazanma_orani": 11.9,
               "wetTrack": {
@@ -7999,8 +8042,8 @@
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
               },
-              "peak_speed_rating": 58,
-              "surface_speed_rating": 49,
+              "peak_speed_rating": 69,
+              "surface_speed_rating": 42,
               "purse_class_score": 81,
               "jt_synergy": {
                 "win_pct": 8.3,
@@ -8029,16 +8072,16 @@
                 "avgStretchGain": 0
               },
               "pedigree_db": {
-                "score": 79,
-                "babaWinPct": 12.5,
-                "babaTop3Pct": 34.2,
-                "babaRuns": 165,
-                "kisrakBabasiWinPct": 11.6,
-                "kisrakBabasiRuns": 325,
+                "score": 77,
+                "babaWinPct": 11.9,
+                "babaTop3Pct": 32.8,
+                "babaRuns": 133,
+                "kisrakBabasiWinPct": 11.7,
+                "kisrakBabasiRuns": 324,
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1448.9,
+                "elo": 1450.0,
                 "score": 52
               }
             },
@@ -8114,8 +8157,8 @@
                 }
               },
               "speed_rating": 51,
-              "jokey_kazanma_orani": 10.1,
-              "jokey_tabela_orani": 31.9,
+              "jokey_kazanma_orani": 10.2,
+              "jokey_tabela_orani": 32.4,
               "antrenor_kazanma_orani": 7.1,
               "wetTrack": {
                 "runs": 5,
@@ -8152,20 +8195,20 @@
                 "avgStretchGain": -2
               },
               "pedigree_db": {
-                "score": 74,
-                "babaWinPct": 13.2,
-                "babaTop3Pct": 37.6,
-                "babaRuns": 405,
+                "score": 73,
+                "babaWinPct": 12.8,
+                "babaTop3Pct": 36.9,
+                "babaRuns": 366,
                 "kisrakBabasiWinPct": 5.0,
                 "kisrakBabasiRuns": 32,
                 "pist": "kum"
               },
-              "peak_speed_rating": 75,
+              "peak_speed_rating": 74,
               "surface_speed_rating": 52,
               "purse_class_score": 73,
               "elo_rating": {
-                "elo": 1506.3,
-                "score": 67
+                "elo": 1505.3,
+                "score": 66
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1200,
@@ -8287,7 +8330,7 @@
                   "top4": 5
                 }
               },
-              "jokey_kazanma_orani": 7.3,
+              "jokey_kazanma_orani": 7.5,
               "jokey_tabela_orani": 32.8,
               "antrenor_kazanma_orani": 8.6,
               "speed_rating": 67,
@@ -8326,12 +8369,12 @@
                 "avgStretchGain": -2.5
               },
               "pedigree_db": {
-                "score": 82,
+                "score": 83,
                 "babaWinPct": 15.6,
                 "babaTop3Pct": 35.6,
                 "babaRuns": 15,
-                "kisrakBabasiWinPct": 11.6,
-                "kisrakBabasiRuns": 325,
+                "kisrakBabasiWinPct": 11.7,
+                "kisrakBabasiRuns": 324,
                 "pist": "kum"
               }
             },
@@ -8409,8 +8452,8 @@
                 }
               },
               "speed_rating": 64,
-              "jokey_kazanma_orani": 5.8,
-              "jokey_tabela_orani": 19.0,
+              "jokey_kazanma_orani": 6.0,
+              "jokey_tabela_orani": 20.2,
               "antrenor_kazanma_orani": 9.9,
               "wetTrack": {
                 "runs": 9,
@@ -8421,11 +8464,11 @@
               },
               "antrenor_tabela_orani": 39.1,
               "jokey_upgrade": {
-                "delta": -9.4,
+                "delta": -9.1,
                 "isUpgrade": false,
                 "isDowngrade": true,
-                "curWinPct": 5.8,
-                "prevWinPct": 15.2,
+                "curWinPct": 6.0,
+                "prevWinPct": 15.1,
                 "prevJokey": "M.CICEK"
               },
               "mesafe_bandi_stats": {
@@ -8467,16 +8510,16 @@
                 "avgStretchGain": 0
               },
               "pedigree_db": {
-                "score": 75,
+                "score": 74,
                 "babaWinPct": 9.4,
                 "babaTop3Pct": 34.5,
                 "babaRuns": 450,
-                "kisrakBabasiWinPct": 11.5,
-                "kisrakBabasiRuns": 277,
+                "kisrakBabasiWinPct": 11.0,
+                "kisrakBabasiRuns": 245,
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1532.2,
+                "elo": 1533.2,
                 "score": 73
               },
               "unlucky_loser": {
@@ -8558,8 +8601,8 @@
                 }
               },
               "speed_rating": 63,
-              "jokey_kazanma_orani": 11.4,
-              "jokey_tabela_orani": 29.3,
+              "jokey_kazanma_orani": 11.9,
+              "jokey_tabela_orani": 30.0,
               "antrenor_kazanma_orani": 7.1,
               "wetTrack": {
                 "runs": 8,
@@ -8578,7 +8621,7 @@
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
               },
-              "peak_speed_rating": 76,
+              "peak_speed_rating": 77,
               "surface_speed_rating": 64,
               "purse_class_score": 72,
               "galop_analizi": {
@@ -8611,7 +8654,7 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1416.9,
+                "elo": 1417.1,
                 "score": 44
               },
               "jt_synergy": {
@@ -8619,14 +8662,6 @@
                 "runs": 2,
                 "wins": 0,
                 "isHotCombo": false
-              },
-              "jokey_upgrade": {
-                "delta": -3.5,
-                "isUpgrade": false,
-                "isDowngrade": false,
-                "curWinPct": 11.4,
-                "prevWinPct": 14.9,
-                "prevJokey": "C.PASO"
               }
             },
             {
@@ -8702,9 +8737,9 @@
                   "top4": 4
                 }
               },
-              "speed_rating": 50,
-              "jokey_kazanma_orani": 10.5,
-              "jokey_tabela_orani": 35.9,
+              "speed_rating": 51,
+              "jokey_kazanma_orani": 10.4,
+              "jokey_tabela_orani": 35.8,
               "antrenor_kazanma_orani": 9.4,
               "wetTrack": {
                 "runs": 4,
@@ -8762,7 +8797,7 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1543.0,
+                "elo": 1544.8,
                 "score": 76
               }
             },
@@ -8839,9 +8874,9 @@
                 }
               },
               "speed_rating": 35,
-              "jokey_kazanma_orani": 6.5,
-              "jokey_tabela_orani": 26.5,
-              "antrenor_kazanma_orani": 10.3,
+              "jokey_kazanma_orani": 6.4,
+              "jokey_tabela_orani": 26.2,
+              "antrenor_kazanma_orani": 10.2,
               "wetTrack": {
                 "runs": 12,
                 "wins": 2,
@@ -8849,7 +8884,7 @@
                 "isMudMonster": true,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 33.8,
+              "antrenor_tabela_orani": 34.0,
               "mesafe_bandi_stats": {
                 "mesafe": 1900,
                 "runs": 36,
@@ -8898,7 +8933,7 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1407.9,
+                "elo": 1408.8,
                 "score": 42
               }
             },
@@ -8977,8 +9012,8 @@
               },
               "speed_rating": 57,
               "jokey_kazanma_orani": 16.3,
-              "jokey_tabela_orani": 41.1,
-              "antrenor_kazanma_orani": 9.6,
+              "jokey_tabela_orani": 40.0,
+              "antrenor_kazanma_orani": 10.4,
               "wetTrack": {
                 "runs": 1,
                 "wins": 0,
@@ -8986,7 +9021,7 @@
                 "isMudMonster": false,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 32.7,
+              "antrenor_tabela_orani": 35.4,
               "jt_synergy": {
                 "win_pct": 16.7,
                 "runs": 2,
@@ -9009,7 +9044,7 @@
                 "idmanTarihi": "13.11.2026"
               },
               "closing_sprint": {
-                "score": 54,
+                "score": 53,
                 "samples": 4,
                 "avgStretchGain": 2.5
               },
@@ -9024,13 +9059,13 @@
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
-                "reason": "Son 400m #2 (29.46s) ama 3."
+                "reason": "Son 400m #2 (26.83s) ama 3. · Düzlükte +5 at geçti"
               },
-              "peak_speed_rating": 65,
-              "surface_speed_rating": 57,
+              "peak_speed_rating": 66,
+              "surface_speed_rating": 58,
               "purse_class_score": 80,
               "elo_rating": {
-                "elo": 1560.4,
+                "elo": 1560.8,
                 "score": 80
               },
               "mesafe_bandi_stats": {
@@ -9115,8 +9150,8 @@
                 }
               },
               "speed_rating": 61,
-              "jokey_kazanma_orani": 10.1,
-              "jokey_tabela_orani": 34.0,
+              "jokey_kazanma_orani": 10.4,
+              "jokey_tabela_orani": 34.2,
               "antrenor_kazanma_orani": 6.6,
               "wetTrack": {
                 "runs": 1,
@@ -9169,13 +9204,13 @@
                 "babaWinPct": 9.8,
                 "babaTop3Pct": 36.5,
                 "babaRuns": 214,
-                "kisrakBabasiWinPct": 11.6,
-                "kisrakBabasiRuns": 325,
+                "kisrakBabasiWinPct": 11.7,
+                "kisrakBabasiRuns": 324,
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1524.7,
-                "score": 71
+                "elo": 1526.1,
+                "score": 72
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
@@ -9255,8 +9290,8 @@
                 }
               },
               "speed_rating": 60,
-              "jokey_kazanma_orani": 7.8,
-              "jokey_tabela_orani": 31.6,
+              "jokey_kazanma_orani": 8.0,
+              "jokey_tabela_orani": 32.2,
               "antrenor_kazanma_orani": 11.3,
               "wetTrack": {
                 "runs": 4,
@@ -9297,15 +9332,15 @@
                 "babaWinPct": 9.4,
                 "babaTop3Pct": 39.7,
                 "babaRuns": 118,
-                "kisrakBabasiWinPct": 13.9,
-                "kisrakBabasiRuns": 285,
+                "kisrakBabasiWinPct": 13.8,
+                "kisrakBabasiRuns": 286,
                 "pist": "kum"
               },
               "peak_speed_rating": 78,
-              "surface_speed_rating": 61,
+              "surface_speed_rating": 60,
               "purse_class_score": 68,
               "elo_rating": {
-                "elo": 1528.7,
+                "elo": 1527.4,
                 "score": 72
               },
               "mesafe_bandi_stats": {
@@ -9436,7 +9471,7 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1463.9,
+                "elo": 1465.3,
                 "score": 56
               },
               "unlucky_loser": {
@@ -9514,10 +9549,10 @@
                   "top4": 0
                 }
               },
-              "speed_rating": 51,
-              "jokey_kazanma_orani": 6.2,
-              "jokey_tabela_orani": 22.9,
-              "antrenor_kazanma_orani": 14.4,
+              "speed_rating": 52,
+              "jokey_kazanma_orani": 6.5,
+              "jokey_tabela_orani": 23.9,
+              "antrenor_kazanma_orani": 15.1,
               "wetTrack": {
                 "runs": 1,
                 "wins": 0,
@@ -9525,7 +9560,7 @@
                 "isMudMonster": false,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 39.4,
+              "antrenor_tabela_orani": 37.3,
               "mesafe_bandi_stats": {
                 "mesafe": 1900,
                 "runs": 15,
@@ -9560,7 +9595,7 @@
                 "idmanTarihi": "14.11.2026"
               },
               "closing_sprint": {
-                "score": 42,
+                "score": 41,
                 "samples": 4,
                 "avgStretchGain": 0
               },
@@ -9574,7 +9609,7 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1467.4,
+                "elo": 1468.3,
                 "score": 57
               },
               "unlucky_loser": {
@@ -9655,7 +9690,7 @@
                   "top4": 0
                 }
               },
-              "antrenor_kazanma_orani": 12.2,
+              "antrenor_kazanma_orani": 11.7,
               "jokey_kazanma_orani": 9.4,
               "jokey_tabela_orani": 34.4,
               "speed_rating": 49,
@@ -9666,7 +9701,7 @@
                 "isMudMonster": true,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 25.0,
+              "antrenor_tabela_orani": 26.1,
               "mesafe_bandi_stats": {
                 "mesafe": 1900,
                 "runs": 18,
@@ -9795,8 +9830,8 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 5.1,
-              "jokey_tabela_orani": 19.6,
+              "jokey_kazanma_orani": 5.4,
+              "jokey_tabela_orani": 17.7,
               "antrenor_kazanma_orani": 9.4,
               "antrenor_tabela_orani": 34.2,
               "jt_synergy": {
@@ -9964,14 +9999,14 @@
               "pedigree_db": {
                 "score": 72,
                 "babaWinPct": 12.5,
-                "babaTop3Pct": 35.9,
-                "babaRuns": 157,
+                "babaTop3Pct": 35.6,
+                "babaRuns": 158,
                 "kisrakBabasiWinPct": 4.3,
                 "kisrakBabasiRuns": 16,
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1437.7,
+                "elo": 1437.5,
                 "score": 49
               },
               "purse_class_score": 78,
@@ -10056,10 +10091,10 @@
                   "top4": 1
                 }
               },
-              "speed_rating": 42,
+              "speed_rating": 43,
               "jokey_kazanma_orani": 6.6,
               "jokey_tabela_orani": 27.6,
-              "antrenor_kazanma_orani": 5.3,
+              "antrenor_kazanma_orani": 5.6,
               "wetTrack": {
                 "runs": 2,
                 "wins": 0,
@@ -10067,7 +10102,7 @@
                 "isMudMonster": false,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 27.3,
+              "antrenor_tabela_orani": 29.1,
               "mesafe_bandi_stats": {
                 "mesafe": 1900,
                 "runs": 5,
@@ -10077,7 +10112,7 @@
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
               },
-              "peak_speed_rating": 57,
+              "peak_speed_rating": 58,
               "surface_speed_rating": 47,
               "purse_class_score": 78,
               "jt_synergy": {
@@ -10110,13 +10145,13 @@
                 "babaWinPct": 14.1,
                 "babaTop3Pct": 35.2,
                 "babaRuns": 331,
-                "kisrakBabasiWinPct": 11.2,
-                "kisrakBabasiRuns": 97,
+                "kisrakBabasiWinPct": 11.3,
+                "kisrakBabasiRuns": 96,
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1489.5,
-                "score": 62
+                "elo": 1490.4,
+                "score": 63
               }
             }
           ]
@@ -10255,13 +10290,13 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 20.8,
-              "jokey_tabela_orani": 48.7,
-              "antrenor_kazanma_orani": 13.2,
-              "antrenor_tabela_orani": 34.2,
+              "jokey_kazanma_orani": 20.6,
+              "jokey_tabela_orani": 48.8,
+              "antrenor_kazanma_orani": 13.9,
+              "antrenor_tabela_orani": 36.1,
               "jt_synergy": {
-                "win_pct": 7.7,
-                "runs": 3,
+                "win_pct": 8.3,
+                "runs": 2,
                 "wins": 0,
                 "isHotCombo": false
               },
@@ -10286,18 +10321,18 @@
                 "avgStretchGain": 2
               },
               "pedigree_db": {
-                "score": 91,
-                "babaWinPct": 14.8,
-                "babaTop3Pct": 48.2,
+                "score": 92,
+                "babaWinPct": 15.5,
+                "babaTop3Pct": 48.8,
                 "babaRuns": 151,
-                "kisrakBabasiWinPct": 17.2,
-                "kisrakBabasiRuns": 140,
+                "kisrakBabasiWinPct": 17.6,
+                "kisrakBabasiRuns": 137,
                 "pist": "kum"
               },
-              "speed_rating": 62,
-              "peak_speed_rating": 81,
-              "surface_speed_rating": 57,
-              "purse_class_score": 73,
+              "speed_rating": 72,
+              "peak_speed_rating": 83,
+              "surface_speed_rating": 66,
+              "purse_class_score": 86,
               "wetTrack": {
                 "runs": 2,
                 "wins": 1,
@@ -10306,28 +10341,35 @@
                 "isMudHater": false
               },
               "elo_rating": {
-                "elo": 1537.4,
-                "score": 74
+                "elo": 1522.0,
+                "score": 70
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1400,
-                "runs": 5,
+                "runs": 4,
                 "wins": 1,
                 "top3": 2,
-                "score": 71,
+                "score": 75,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
               },
               "hedef_kosu": {
-                "count": 4,
+                "count": 3,
                 "signals": [
-                  "Jokey Terfisi",
                   "Keskin Taze Galop",
                   "Mesafe Uzmanı",
                   "Optimum Dinlenme"
                 ],
                 "isHedef": true,
-                "bonus": 2.5
+                "bonus": 1.5
+              },
+              "jokey_upgrade": {
+                "delta": 7.6,
+                "isUpgrade": true,
+                "isDowngrade": false,
+                "curWinPct": 20.6,
+                "prevWinPct": 13.0,
+                "prevJokey": "N.ALTIN"
               }
             },
             {
@@ -10403,10 +10445,10 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 19.8,
-              "jokey_tabela_orani": 56.3,
+              "jokey_kazanma_orani": 19.7,
+              "jokey_tabela_orani": 56.0,
               "antrenor_kazanma_orani": 5.4,
-              "antrenor_tabela_orani": 28.9,
+              "antrenor_tabela_orani": 29.2,
               "jt_synergy": {
                 "win_pct": 12.5,
                 "runs": 14,
@@ -10434,16 +10476,16 @@
                 "avgStretchGain": -0.5
               },
               "pedigree_db": {
-                "score": 97,
-                "babaWinPct": 18.4,
-                "babaTop3Pct": 47.5,
-                "babaRuns": 305,
+                "score": 96,
+                "babaWinPct": 17.7,
+                "babaTop3Pct": 47.7,
+                "babaRuns": 289,
                 "kisrakBabasiWinPct": 24.9,
                 "kisrakBabasiRuns": 37,
                 "pist": "kum"
               },
-              "speed_rating": 65,
-              "peak_speed_rating": 82,
+              "speed_rating": 66,
+              "peak_speed_rating": 84,
               "surface_speed_rating": 61,
               "purse_class_score": 70,
               "wetTrack": {
@@ -10454,7 +10496,7 @@
                 "isMudHater": false
               },
               "elo_rating": {
-                "elo": 1513.3,
+                "elo": 1513.4,
                 "score": 68
               },
               "mesafe_bandi_stats": {
@@ -10570,10 +10612,10 @@
                 "avgStretchGain": -0.5
               },
               "pedigree_db": {
-                "score": 73,
-                "babaWinPct": 10.8,
+                "score": 74,
+                "babaWinPct": 11.5,
                 "babaTop3Pct": 33.5,
-                "babaRuns": 202,
+                "babaRuns": 190,
                 "kisrakBabasiWinPct": 8.9,
                 "kisrakBabasiRuns": 35,
                 "pist": "kum"
@@ -10684,8 +10726,8 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 7.1,
-              "jokey_tabela_orani": 22.6,
+              "jokey_kazanma_orani": 7.2,
+              "jokey_tabela_orani": 22.8,
               "galop_analizi": {
                 "score": 72,
                 "galopPisti": "kaba_kum",
@@ -10826,19 +10868,19 @@
                 "avgStretchGain": -1
               },
               "pedigree_db": {
-                "score": 89,
-                "babaWinPct": 14.5,
-                "babaTop3Pct": 38.7,
-                "babaRuns": 403,
-                "kisrakBabasiWinPct": 18.6,
-                "kisrakBabasiRuns": 59,
+                "score": 88,
+                "babaWinPct": 14.4,
+                "babaTop3Pct": 38.3,
+                "babaRuns": 392,
+                "kisrakBabasiWinPct": 18.3,
+                "kisrakBabasiRuns": 60,
                 "pist": "kum"
               },
               "peak_speed_rating": 86,
               "surface_speed_rating": 58,
               "purse_class_score": 71,
               "elo_rating": {
-                "elo": 1476.6,
+                "elo": 1477.8,
                 "score": 59
               },
               "mesafe_bandi_stats": {
@@ -10923,11 +10965,11 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 11.4,
-              "jokey_tabela_orani": 34.8,
-              "antrenor_kazanma_orani": 12.2,
+              "jokey_kazanma_orani": 11.1,
+              "jokey_tabela_orani": 34.6,
+              "antrenor_kazanma_orani": 12.4,
               "speed_rating": 53,
-              "antrenor_tabela_orani": 37.8,
+              "antrenor_tabela_orani": 37.2,
               "mesafe_bandi_stats": {
                 "mesafe": 1400,
                 "runs": 5,
@@ -10941,8 +10983,8 @@
               "surface_speed_rating": 52,
               "purse_class_score": 77,
               "jt_synergy": {
-                "win_pct": 5.0,
-                "runs": 10,
+                "win_pct": 5.6,
+                "runs": 8,
                 "wins": 0,
                 "isHotCombo": false
               },
@@ -10971,8 +11013,8 @@
                 "babaWinPct": 14.9,
                 "babaTop3Pct": 36.0,
                 "babaRuns": 23,
-                "kisrakBabasiWinPct": 13.5,
-                "kisrakBabasiRuns": 293,
+                "kisrakBabasiWinPct": 13.6,
+                "kisrakBabasiRuns": 290,
                 "pist": "kum"
               },
               "elo_rating": {
@@ -11052,15 +11094,15 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 9.2,
-              "jokey_tabela_orani": 30.2,
-              "antrenor_kazanma_orani": 12.2,
-              "antrenor_tabela_orani": 37.8,
+              "jokey_kazanma_orani": 9.1,
+              "jokey_tabela_orani": 29.7,
+              "antrenor_kazanma_orani": 12.4,
+              "antrenor_tabela_orani": 37.2,
               "jt_synergy": {
-                "win_pct": 15.0,
-                "runs": 10,
+                "win_pct": 16.7,
+                "runs": 8,
                 "wins": 2,
-                "isHotCombo": false
+                "isHotCombo": true
               },
               "galop_analizi": {
                 "score": 94,
@@ -11083,12 +11125,12 @@
                 "avgStretchGain": -1
               },
               "pedigree_db": {
-                "score": 81,
+                "score": 80,
                 "babaWinPct": 14.2,
                 "babaTop3Pct": 33.0,
                 "babaRuns": 123,
-                "kisrakBabasiWinPct": 10.6,
-                "kisrakBabasiRuns": 273,
+                "kisrakBabasiWinPct": 9.7,
+                "kisrakBabasiRuns": 257,
                 "pist": "kum"
               }
             },
@@ -11165,10 +11207,10 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 10.8,
-              "jokey_tabela_orani": 39.6,
-              "antrenor_kazanma_orani": 8.7,
-              "antrenor_tabela_orani": 35.2,
+              "jokey_kazanma_orani": 10.9,
+              "jokey_tabela_orani": 40.1,
+              "antrenor_kazanma_orani": 8.6,
+              "antrenor_tabela_orani": 34.8,
               "jt_synergy": {
                 "win_pct": 6.7,
                 "runs": 5,
@@ -11195,8 +11237,8 @@
                 "babaWinPct": 14.2,
                 "babaTop3Pct": 33.0,
                 "babaRuns": 123,
-                "kisrakBabasiWinPct": 17.2,
-                "kisrakBabasiRuns": 140,
+                "kisrakBabasiWinPct": 17.6,
+                "kisrakBabasiRuns": 137,
                 "pist": "kum"
               }
             },
@@ -11273,11 +11315,11 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 6.2,
-              "jokey_tabela_orani": 25.2,
-              "antrenor_kazanma_orani": 8.6,
+              "jokey_kazanma_orani": 6.4,
+              "jokey_tabela_orani": 25.0,
+              "antrenor_kazanma_orani": 6.2,
               "speed_rating": 35,
-              "antrenor_tabela_orani": 27.0,
+              "antrenor_tabela_orani": 25.7,
               "jt_synergy": {
                 "win_pct": 15.4,
                 "runs": 3,
@@ -11381,9 +11423,9 @@
                   "top4": 0
                 }
               },
-              "speed_rating": 60,
+              "speed_rating": 61,
               "jokey_kazanma_orani": 2.2,
-              "jokey_tabela_orani": 17.2,
+              "jokey_tabela_orani": 15.7,
               "antrenor_kazanma_orani": 11.7,
               "wetTrack": {
                 "runs": 1,
@@ -11419,22 +11461,22 @@
                 "babaWinPct": 12.4,
                 "babaTop3Pct": 39.2,
                 "babaRuns": 38,
-                "kisrakBabasiWinPct": 13.5,
-                "kisrakBabasiRuns": 293,
+                "kisrakBabasiWinPct": 13.6,
+                "kisrakBabasiRuns": 290,
                 "pist": "kum"
               },
               "peak_speed_rating": 81,
               "surface_speed_rating": 61,
               "elo_rating": {
-                "elo": 1483.1,
+                "elo": 1483.4,
                 "score": 61
               },
               "jokey_upgrade": {
-                "delta": -4.9,
+                "delta": -5.0,
                 "isUpgrade": false,
                 "isDowngrade": true,
                 "curWinPct": 2.2,
-                "prevWinPct": 7.1,
+                "prevWinPct": 7.2,
                 "prevJokey": "A.CANKAYA"
               },
               "mesafe_bandi_stats": {
@@ -11551,8 +11593,8 @@
                 }
               },
               "speed_rating": 35,
-              "jokey_kazanma_orani": 7.6,
-              "jokey_tabela_orani": 29.4,
+              "jokey_kazanma_orani": 7.8,
+              "jokey_tabela_orani": 28.7,
               "antrenor_kazanma_orani": 11.9,
               "wetTrack": {
                 "runs": 1,
@@ -11586,15 +11628,15 @@
               "surface_speed_rating": 35,
               "purse_class_score": 67,
               "elo_rating": {
-                "elo": 1577.9,
+                "elo": 1577.8,
                 "score": 84
               },
               "jokey_upgrade": {
-                "delta": -12.2,
+                "delta": -11.9,
                 "isUpgrade": false,
                 "isDowngrade": true,
-                "curWinPct": 7.6,
-                "prevWinPct": 19.8,
+                "curWinPct": 7.8,
+                "prevWinPct": 19.7,
                 "prevJokey": "I.AKYAVUZ"
               },
               "mesafe_bandi_stats": {
@@ -11681,13 +11723,13 @@
                 }
               },
               "speed_rating": 35,
-              "jokey_kazanma_orani": 11.4,
-              "jokey_tabela_orani": 34.8,
-              "antrenor_kazanma_orani": 12.2,
-              "antrenor_tabela_orani": 37.8,
+              "jokey_kazanma_orani": 11.1,
+              "jokey_tabela_orani": 34.6,
+              "antrenor_kazanma_orani": 12.4,
+              "antrenor_tabela_orani": 37.2,
               "jt_synergy": {
-                "win_pct": 5.0,
-                "runs": 10,
+                "win_pct": 5.6,
+                "runs": 8,
                 "wins": 0,
                 "isHotCombo": false
               },
@@ -11707,12 +11749,12 @@
                 "idmanTarihi": "14.11.2026"
               },
               "pedigree_db": {
-                "score": 69,
+                "score": 70,
                 "babaWinPct": 7.6,
                 "babaTop3Pct": 22.8,
                 "babaRuns": 17,
-                "kisrakBabasiWinPct": 11.6,
-                "kisrakBabasiRuns": 325,
+                "kisrakBabasiWinPct": 11.7,
+                "kisrakBabasiRuns": 324,
                 "pist": "kum"
               },
               "peak_speed_rating": 35,
@@ -11820,10 +11862,10 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 9.2,
-              "jokey_tabela_orani": 30.2,
+              "jokey_kazanma_orani": 9.1,
+              "jokey_tabela_orani": 29.7,
               "antrenor_kazanma_orani": 9.4,
-              "antrenor_tabela_orani": 31.1,
+              "antrenor_tabela_orani": 31.5,
               "jt_synergy": {
                 "win_pct": 5.3,
                 "runs": 47,
@@ -11933,8 +11975,8 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 7.1,
-              "jokey_tabela_orani": 22.6,
+              "jokey_kazanma_orani": 7.2,
+              "jokey_tabela_orani": 22.8,
               "antrenor_kazanma_orani": 10.5,
               "speed_rating": 35,
               "wetTrack": {
@@ -12051,9 +12093,9 @@
               },
               "speed_rating": 35,
               "jokey_kazanma_orani": 6.2,
-              "jokey_tabela_orani": 21.1,
-              "antrenor_kazanma_orani": 8.7,
-              "antrenor_tabela_orani": 35.2,
+              "jokey_tabela_orani": 21.2,
+              "antrenor_kazanma_orani": 8.6,
+              "antrenor_tabela_orani": 34.8,
               "jt_synergy": {
                 "win_pct": 6.7,
                 "runs": 5,
@@ -12081,19 +12123,19 @@
                 "avgStretchGain": 0.0
               },
               "pedigree_db": {
-                "score": 79,
-                "babaWinPct": 11.4,
-                "babaTop3Pct": 34.1,
-                "babaRuns": 25,
-                "kisrakBabasiWinPct": 13.3,
-                "kisrakBabasiRuns": 110,
+                "score": 82,
+                "babaWinPct": 13.5,
+                "babaTop3Pct": 33.9,
+                "babaRuns": 34,
+                "kisrakBabasiWinPct": 13.8,
+                "kisrakBabasiRuns": 120,
                 "pist": "kum"
               },
               "peak_speed_rating": 35,
               "surface_speed_rating": 35,
               "purse_class_score": 78,
               "elo_rating": {
-                "elo": 1500.2,
+                "elo": 1500.1,
                 "score": 65
               },
               "mesafe_bandi_stats": {
@@ -12180,8 +12222,8 @@
                 }
               },
               "speed_rating": 35,
-              "jokey_kazanma_orani": 6.2,
-              "jokey_tabela_orani": 25.2,
+              "jokey_kazanma_orani": 6.4,
+              "jokey_tabela_orani": 25.0,
               "antrenor_kazanma_orani": 6.5,
               "wetTrack": {
                 "runs": 4,
@@ -12315,8 +12357,8 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 10.8,
-              "jokey_tabela_orani": 39.6,
+              "jokey_kazanma_orani": 10.9,
+              "jokey_tabela_orani": 40.1,
               "antrenor_kazanma_orani": 8.3,
               "antrenor_tabela_orani": 25.0,
               "jt_synergy": {
@@ -12341,12 +12383,12 @@
                 "idmanTarihi": "14.11.2026"
               },
               "pedigree_db": {
-                "score": 75,
+                "score": 76,
                 "babaWinPct": 9.9,
                 "babaTop3Pct": 27.2,
                 "babaRuns": 71,
-                "kisrakBabasiWinPct": 13.3,
-                "kisrakBabasiRuns": 110,
+                "kisrakBabasiWinPct": 13.8,
+                "kisrakBabasiRuns": 120,
                 "pist": "kum"
               }
             },
@@ -12424,7 +12466,7 @@
                 }
               },
               "jokey_kazanma_orani": 8.4,
-              "jokey_tabela_orani": 27.0,
+              "jokey_tabela_orani": 27.2,
               "antrenor_kazanma_orani": 9.3,
               "speed_rating": 51,
               "wetTrack": {
@@ -12571,9 +12613,9 @@
                 }
               },
               "speed_rating": 35,
-              "jokey_kazanma_orani": 20.8,
-              "jokey_tabela_orani": 48.7,
-              "antrenor_kazanma_orani": 9.1,
+              "jokey_kazanma_orani": 20.6,
+              "jokey_tabela_orani": 48.8,
+              "antrenor_kazanma_orani": 7.7,
               "wetTrack": {
                 "runs": 1,
                 "wins": 0,
@@ -12581,7 +12623,7 @@
                 "isMudMonster": false,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 31.0,
+              "antrenor_tabela_orani": 28.6,
               "jt_synergy": {
                 "win_pct": 9.1,
                 "runs": 1,
@@ -12708,7 +12750,7 @@
                 }
               },
               "jokey_kazanma_orani": 2.2,
-              "jokey_tabela_orani": 17.2,
+              "jokey_tabela_orani": 15.7,
               "antrenor_kazanma_orani": 10.4,
               "antrenor_tabela_orani": 27.1,
               "jt_synergy": {
@@ -12820,10 +12862,10 @@
                 }
               },
               "speed_rating": 36,
-              "jokey_kazanma_orani": 13.1,
-              "jokey_tabela_orani": 40.8,
-              "antrenor_kazanma_orani": 9.5,
-              "antrenor_tabela_orani": 31.1,
+              "jokey_kazanma_orani": 13.0,
+              "jokey_tabela_orani": 40.4,
+              "antrenor_kazanma_orani": 11.8,
+              "antrenor_tabela_orani": 32.9,
               "jt_synergy": {
                 "win_pct": 9.1,
                 "runs": 1,
@@ -12955,7 +12997,7 @@
               "jokey_kazanma_orani": 8.4,
               "jokey_tabela_orani": 29.8,
               "antrenor_kazanma_orani": 9.4,
-              "antrenor_tabela_orani": 31.1,
+              "antrenor_tabela_orani": 31.5,
               "jt_synergy": {
                 "win_pct": 8.0,
                 "runs": 15,
@@ -12972,8 +13014,8 @@
                 "babaWinPct": 7.1,
                 "babaTop3Pct": 21.2,
                 "babaRuns": 5,
-                "kisrakBabasiWinPct": 11.8,
-                "kisrakBabasiRuns": 235,
+                "kisrakBabasiWinPct": 12.1,
+                "kisrakBabasiRuns": 237,
                 "pist": "kum"
               },
               "early_pace_sim": {
@@ -13056,9 +13098,9 @@
                 }
               },
               "speed_rating": 35,
-              "jokey_kazanma_orani": 7.9,
-              "jokey_tabela_orani": 28.5,
-              "antrenor_kazanma_orani": 12.2,
+              "jokey_kazanma_orani": 7.7,
+              "jokey_tabela_orani": 26.3,
+              "antrenor_kazanma_orani": 12.4,
               "wetTrack": {
                 "runs": 1,
                 "wins": 0,
@@ -13066,10 +13108,10 @@
                 "isMudMonster": false,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 37.8,
+              "antrenor_tabela_orani": 37.2,
               "jt_synergy": {
-                "win_pct": 5.6,
-                "runs": 8,
+                "win_pct": 6.2,
+                "runs": 6,
                 "wins": 0,
                 "isHotCombo": false
               },
@@ -13098,8 +13140,8 @@
                 "babaWinPct": 9.8,
                 "babaTop3Pct": 36.5,
                 "babaRuns": 214,
-                "kisrakBabasiWinPct": 12.4,
-                "kisrakBabasiRuns": 362,
+                "kisrakBabasiWinPct": 12.3,
+                "kisrakBabasiRuns": 306,
                 "pist": "kum"
               },
               "peak_speed_rating": 35,
@@ -13192,10 +13234,10 @@
                 }
               },
               "speed_rating": 35,
-              "jokey_kazanma_orani": 7.7,
-              "jokey_tabela_orani": 23.0,
-              "antrenor_kazanma_orani": 8.6,
-              "antrenor_tabela_orani": 27.0,
+              "jokey_kazanma_orani": 7.0,
+              "jokey_tabela_orani": 22.7,
+              "antrenor_kazanma_orani": 6.2,
+              "antrenor_tabela_orani": 25.7,
               "jt_synergy": {
                 "win_pct": 7.7,
                 "runs": 3,
@@ -13315,8 +13357,8 @@
                 }
               },
               "speed_rating": 35,
-              "jokey_kazanma_orani": 19.8,
-              "jokey_tabela_orani": 56.3,
+              "jokey_kazanma_orani": 19.7,
+              "jokey_tabela_orani": 56.0,
               "antrenor_kazanma_orani": 14.6,
               "antrenor_tabela_orani": 33.2,
               "jt_synergy": {
@@ -13491,8 +13533,8 @@
                 }
               },
               "speed_rating": 75,
-              "jokey_kazanma_orani": 9.2,
-              "jokey_tabela_orani": 30.2,
+              "jokey_kazanma_orani": 9.1,
+              "jokey_tabela_orani": 29.7,
               "antrenor_kazanma_orani": 10.7,
               "wetTrack": {
                 "runs": 14,
@@ -13546,12 +13588,12 @@
                 "babaTop3Pct": 41.2,
                 "babaRuns": 123,
                 "kisrakBabasiWinPct": 11.3,
-                "kisrakBabasiRuns": 557,
+                "kisrakBabasiRuns": 558,
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1518.1,
-                "score": 70
+                "elo": 1524.0,
+                "score": 71
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
@@ -13631,7 +13673,7 @@
                 }
               },
               "jokey_kazanma_orani": 2.2,
-              "jokey_tabela_orani": 17.2,
+              "jokey_tabela_orani": 15.7,
               "galop_analizi": {
                 "score": 39,
                 "galopPisti": "kaba_kum",
@@ -13654,9 +13696,9 @@
               },
               "pedigree_db": {
                 "score": 86,
-                "babaWinPct": 17.0,
-                "babaTop3Pct": 44.8,
-                "babaRuns": 54,
+                "babaWinPct": 16.7,
+                "babaTop3Pct": 45.7,
+                "babaRuns": 55,
                 "kisrakBabasiWinPct": 8.8,
                 "kisrakBabasiRuns": 36,
                 "pist": "kum"
@@ -13738,8 +13780,8 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 13.1,
-              "jokey_tabela_orani": 40.8,
+              "jokey_kazanma_orani": 13.0,
+              "jokey_tabela_orani": 40.4,
               "antrenor_kazanma_orani": 9.3,
               "speed_rating": 80,
               "wetTrack": {
@@ -13777,10 +13819,10 @@
                 "avgStretchGain": -0.5
               },
               "pedigree_db": {
-                "score": 83,
-                "babaWinPct": 12.2,
-                "babaTop3Pct": 42.4,
-                "babaRuns": 39,
+                "score": 82,
+                "babaWinPct": 11.1,
+                "babaTop3Pct": 41.7,
+                "babaRuns": 35,
                 "kisrakBabasiWinPct": 14.6,
                 "kisrakBabasiRuns": 243,
                 "pist": "kum"
@@ -13862,9 +13904,9 @@
                   "top4": 3
                 }
               },
-              "jokey_kazanma_orani": 7.1,
-              "jokey_tabela_orani": 22.6,
-              "antrenor_kazanma_orani": 12.2,
+              "jokey_kazanma_orani": 7.2,
+              "jokey_tabela_orani": 22.8,
+              "antrenor_kazanma_orani": 12.3,
               "speed_rating": 75,
               "wetTrack": {
                 "runs": 9,
@@ -13873,7 +13915,7 @@
                 "isMudMonster": true,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 35.2,
+              "antrenor_tabela_orani": 35.4,
               "jt_synergy": {
                 "win_pct": 9.1,
                 "runs": 1,
@@ -13982,8 +14024,8 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 20.8,
-              "jokey_tabela_orani": 48.7,
+              "jokey_kazanma_orani": 20.6,
+              "jokey_tabela_orani": 48.8,
               "antrenor_kazanma_orani": 5.4,
               "speed_rating": 56,
               "wetTrack": {
@@ -13993,7 +14035,7 @@
                 "isMudMonster": false,
                 "isMudHater": true
               },
-              "antrenor_tabela_orani": 28.9,
+              "antrenor_tabela_orani": 29.2,
               "jt_synergy": {
                 "win_pct": 6.7,
                 "runs": 5,
@@ -14026,7 +14068,7 @@
                 "babaTop3Pct": 32.8,
                 "babaRuns": 60,
                 "kisrakBabasiWinPct": 11.3,
-                "kisrakBabasiRuns": 557,
+                "kisrakBabasiRuns": 558,
                 "pist": "kum"
               },
               "unlucky_loser": {
@@ -14106,9 +14148,9 @@
                 }
               },
               "jokey_kazanma_orani": 7.8,
-              "jokey_tabela_orani": 23.8,
-              "antrenor_kazanma_orani": 8.7,
-              "antrenor_tabela_orani": 35.2,
+              "jokey_tabela_orani": 23.9,
+              "antrenor_kazanma_orani": 8.6,
+              "antrenor_tabela_orani": 34.8,
               "jt_synergy": {
                 "win_pct": 9.1,
                 "runs": 1,
@@ -14137,11 +14179,11 @@
               },
               "pedigree_db": {
                 "score": 88,
-                "babaWinPct": 14.5,
-                "babaTop3Pct": 38.7,
-                "babaRuns": 403,
-                "kisrakBabasiWinPct": 17.2,
-                "kisrakBabasiRuns": 140,
+                "babaWinPct": 14.4,
+                "babaTop3Pct": 38.3,
+                "babaRuns": 392,
+                "kisrakBabasiWinPct": 17.6,
+                "kisrakBabasiRuns": 137,
                 "pist": "kum"
               }
             },
@@ -14218,8 +14260,8 @@
                   "top4": 1
                 }
               },
-              "jokey_kazanma_orani": 7.9,
-              "jokey_tabela_orani": 28.5,
+              "jokey_kazanma_orani": 7.7,
+              "jokey_tabela_orani": 26.3,
               "antrenor_kazanma_orani": 13.9,
               "antrenor_tabela_orani": 37.8,
               "galop_analizi": {
@@ -14243,10 +14285,10 @@
                 "avgStretchGain": 0
               },
               "pedigree_db": {
-                "score": 83,
-                "babaWinPct": 9.6,
-                "babaTop3Pct": 34.0,
-                "babaRuns": 187,
+                "score": 82,
+                "babaWinPct": 9.9,
+                "babaTop3Pct": 31.5,
+                "babaRuns": 152,
                 "kisrakBabasiWinPct": 19.6,
                 "kisrakBabasiRuns": 35,
                 "pist": "kum"
@@ -14329,10 +14371,10 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 19.8,
-              "jokey_tabela_orani": 56.3,
-              "antrenor_kazanma_orani": 17.2,
-              "antrenor_tabela_orani": 39.6,
+              "jokey_kazanma_orani": 19.7,
+              "jokey_tabela_orani": 56.0,
+              "antrenor_kazanma_orani": 14.4,
+              "antrenor_tabela_orani": 36.4,
               "jt_synergy": {
                 "win_pct": 8.3,
                 "runs": 2,
@@ -14359,12 +14401,12 @@
                 "avgStretchGain": 0.5
               },
               "pedigree_db": {
-                "score": 89,
+                "score": 90,
                 "babaWinPct": 15.2,
                 "babaTop3Pct": 50.5,
                 "babaRuns": 9,
-                "kisrakBabasiWinPct": 13.5,
-                "kisrakBabasiRuns": 293,
+                "kisrakBabasiWinPct": 13.6,
+                "kisrakBabasiRuns": 290,
                 "pist": "kum"
               },
               "unlucky_loser": {
@@ -14445,8 +14487,8 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 6.2,
-              "jokey_tabela_orani": 25.2,
+              "jokey_kazanma_orani": 6.4,
+              "jokey_tabela_orani": 25.0,
               "antrenor_kazanma_orani": 8.4,
               "antrenor_tabela_orani": 34.2,
               "jt_synergy": {
@@ -14560,7 +14602,7 @@
               "speed_rating": 56,
               "jokey_kazanma_orani": 10.6,
               "jokey_tabela_orani": 31.2,
-              "antrenor_kazanma_orani": 9.7,
+              "antrenor_kazanma_orani": 9.6,
               "wetTrack": {
                 "runs": 10,
                 "wins": 0,
@@ -14568,7 +14610,7 @@
                 "isMudMonster": false,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 33.4,
+              "antrenor_tabela_orani": 32.1,
               "jt_synergy": {
                 "win_pct": 6.2,
                 "runs": 6,
@@ -14608,7 +14650,7 @@
               "surface_speed_rating": 54,
               "purse_class_score": 70,
               "elo_rating": {
-                "elo": 1355.9,
+                "elo": 1356.2,
                 "score": 38
               },
               "mesafe_bandi_stats": {
@@ -14695,8 +14737,8 @@
                 }
               },
               "speed_rating": 67,
-              "jokey_kazanma_orani": 7.6,
-              "jokey_tabela_orani": 29.4,
+              "jokey_kazanma_orani": 7.8,
+              "jokey_tabela_orani": 28.7,
               "antrenor_kazanma_orani": 10.4,
               "wetTrack": {
                 "runs": 2,
@@ -14751,14 +14793,14 @@
               "surface_speed_rating": 71,
               "purse_class_score": 78,
               "elo_rating": {
-                "elo": 1480.9,
+                "elo": 1481.1,
                 "score": 60
               },
               "jokey_upgrade": {
-                "delta": -4.9,
+                "delta": -4.7,
                 "isUpgrade": false,
                 "isDowngrade": true,
-                "curWinPct": 7.6,
+                "curWinPct": 7.8,
                 "prevWinPct": 12.5,
                 "prevJokey": "S.CELIK"
               },
@@ -14845,7 +14887,7 @@
                 }
               },
               "jokey_kazanma_orani": 6.2,
-              "jokey_tabela_orani": 21.1,
+              "jokey_tabela_orani": 21.2,
               "galop_analizi": {
                 "score": 89,
                 "galopPisti": "kaba_kum",
@@ -14949,8 +14991,8 @@
                 }
               },
               "speed_rating": 97,
-              "jokey_kazanma_orani": 10.8,
-              "jokey_tabela_orani": 39.6,
+              "jokey_kazanma_orani": 10.9,
+              "jokey_tabela_orani": 40.1,
               "antrenor_kazanma_orani": 9.4,
               "wetTrack": {
                 "runs": 2,
@@ -14959,7 +15001,7 @@
                 "isMudMonster": true,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 31.1,
+              "antrenor_tabela_orani": 31.5,
               "mesafe_bandi_stats": {
                 "mesafe": 1400,
                 "runs": 9,
@@ -14973,8 +15015,8 @@
               "surface_speed_rating": 98,
               "purse_class_score": 69,
               "jt_synergy": {
-                "win_pct": 11.1,
-                "runs": 44,
+                "win_pct": 11.3,
+                "runs": 43,
                 "wins": 5,
                 "isHotCombo": false
               },
@@ -15008,8 +15050,8 @@
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1480.2,
-                "score": 60
+                "elo": 1499.5,
+                "score": 65
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
@@ -15159,7 +15201,7 @@
                 "badge": "🥽 İlk Kez SKG"
               },
               "elo_rating": {
-                "elo": 1427.7,
+                "elo": 1428.1,
                 "score": 47
               },
               "unlucky_loser": {
@@ -15275,9 +15317,9 @@
               },
               "pedigree_db": {
                 "score": 86,
-                "babaWinPct": 17.9,
-                "babaTop3Pct": 40.6,
-                "babaRuns": 56,
+                "babaWinPct": 17.7,
+                "babaTop3Pct": 40.0,
+                "babaRuns": 57,
                 "kisrakBabasiWinPct": 11.0,
                 "kisrakBabasiRuns": 8,
                 "pist": "kum"
@@ -15388,8 +15430,8 @@
               },
               "jokey_kazanma_orani": 7.9,
               "jokey_tabela_orani": 39.5,
-              "antrenor_kazanma_orani": 6.2,
-              "antrenor_tabela_orani": 22.9,
+              "antrenor_kazanma_orani": 6.5,
+              "antrenor_tabela_orani": 19.6,
               "galop_analizi": {
                 "score": 35,
                 "galopPisti": "kaba_kum",
@@ -15529,9 +15571,9 @@
                 }
               },
               "speed_rating": 35,
-              "jokey_kazanma_orani": 9.2,
-              "jokey_tabela_orani": 30.2,
-              "antrenor_kazanma_orani": 6.2,
+              "jokey_kazanma_orani": 9.1,
+              "jokey_tabela_orani": 29.7,
+              "antrenor_kazanma_orani": 6.5,
               "wetTrack": {
                 "runs": 1,
                 "wins": 0,
@@ -15539,10 +15581,10 @@
                 "isMudMonster": false,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 22.9,
+              "antrenor_tabela_orani": 19.6,
               "jt_synergy": {
-                "win_pct": 6.7,
-                "runs": 5,
+                "win_pct": 7.1,
+                "runs": 4,
                 "wins": 0,
                 "isHotCombo": false
               },
@@ -15670,7 +15712,7 @@
                 }
               },
               "jokey_kazanma_orani": 7.8,
-              "jokey_tabela_orani": 23.8,
+              "jokey_tabela_orani": 23.9,
               "antrenor_kazanma_orani": 8.4,
               "speed_rating": 35,
               "antrenor_tabela_orani": 34.2,
@@ -15697,9 +15739,9 @@
               },
               "pedigree_db": {
                 "score": 69,
-                "babaWinPct": 7.8,
-                "babaTop3Pct": 25.2,
-                "babaRuns": 157,
+                "babaWinPct": 8.2,
+                "babaTop3Pct": 24.0,
+                "babaRuns": 149,
                 "kisrakBabasiWinPct": 8.3,
                 "kisrakBabasiRuns": 255,
                 "pist": "kum"
@@ -15804,9 +15846,9 @@
               },
               "pedigree_db": {
                 "score": 74,
-                "babaWinPct": 7.8,
-                "babaTop3Pct": 25.2,
-                "babaRuns": 157,
+                "babaWinPct": 8.2,
+                "babaTop3Pct": 24.0,
+                "babaRuns": 149,
                 "kisrakBabasiWinPct": 14.6,
                 "kisrakBabasiRuns": 470,
                 "pist": "kum"
@@ -15900,9 +15942,9 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 11.4,
-              "jokey_tabela_orani": 34.8,
-              "antrenor_kazanma_orani": 15.0,
+              "jokey_kazanma_orani": 11.1,
+              "jokey_tabela_orani": 34.6,
+              "antrenor_kazanma_orani": 14.6,
               "speed_rating": 38,
               "wetTrack": {
                 "runs": 1,
@@ -15911,7 +15953,7 @@
                 "isMudMonster": false,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 35.3,
+              "antrenor_tabela_orani": 35.0,
               "mesafe_bandi_stats": {
                 "mesafe": 1400,
                 "runs": 10,
@@ -16044,9 +16086,9 @@
                   "top4": 0
                 }
               },
-              "speed_rating": 35,
-              "jokey_kazanma_orani": 20.8,
-              "jokey_tabela_orani": 48.7,
+              "speed_rating": 36,
+              "jokey_kazanma_orani": 20.6,
+              "jokey_tabela_orani": 48.8,
               "antrenor_kazanma_orani": 10.5,
               "antrenor_tabela_orani": 28.2,
               "jt_synergy": {
@@ -16076,12 +16118,12 @@
                 "avgStretchGain": 0
               },
               "pedigree_db": {
-                "score": 69,
+                "score": 67,
                 "babaWinPct": 6.1,
                 "babaTop3Pct": 29.4,
                 "babaRuns": 24,
-                "kisrakBabasiWinPct": 10.5,
-                "kisrakBabasiRuns": 104,
+                "kisrakBabasiWinPct": 8.2,
+                "kisrakBabasiRuns": 88,
                 "pist": "kum"
               },
               "early_pace_sim": {
@@ -16091,7 +16133,7 @@
                 "avgPos400": 2
               },
               "peak_speed_rating": 37,
-              "surface_speed_rating": 35,
+              "surface_speed_rating": 36,
               "purse_class_score": 62,
               "elo_rating": {
                 "elo": 1528.8,
@@ -16195,10 +16237,10 @@
                 }
               },
               "speed_rating": 35,
-              "jokey_kazanma_orani": 10.8,
-              "jokey_tabela_orani": 39.6,
-              "antrenor_kazanma_orani": 12.2,
-              "antrenor_tabela_orani": 37.8,
+              "jokey_kazanma_orani": 10.9,
+              "jokey_tabela_orani": 40.1,
+              "antrenor_kazanma_orani": 12.4,
+              "antrenor_tabela_orani": 37.2,
               "jt_synergy": {
                 "win_pct": 10.5,
                 "runs": 9,
@@ -16331,13 +16373,13 @@
                 }
               },
               "speed_rating": 35,
-              "jokey_kazanma_orani": 7.1,
-              "jokey_tabela_orani": 22.6,
-              "antrenor_kazanma_orani": 9.1,
-              "antrenor_tabela_orani": 31.0,
+              "jokey_kazanma_orani": 7.2,
+              "jokey_tabela_orani": 22.8,
+              "antrenor_kazanma_orani": 7.7,
+              "antrenor_tabela_orani": 28.6,
               "jt_synergy": {
-                "win_pct": 7.1,
-                "runs": 4,
+                "win_pct": 7.7,
+                "runs": 3,
                 "wins": 0,
                 "isHotCombo": false
               },
@@ -16397,11 +16439,11 @@
                 "badge": "🥽 İlk Kez DB"
               },
               "jokey_upgrade": {
-                "delta": -4.3,
+                "delta": -3.9,
                 "isUpgrade": false,
-                "isDowngrade": true,
-                "curWinPct": 7.1,
-                "prevWinPct": 11.4,
+                "isDowngrade": false,
+                "curWinPct": 7.2,
+                "prevWinPct": 11.1,
                 "prevJokey": "A.AKDEMIR"
               }
             },
@@ -16478,10 +16520,10 @@
                 }
               },
               "jokey_kazanma_orani": 8.4,
-              "jokey_tabela_orani": 27.0,
-              "antrenor_kazanma_orani": 15.0,
+              "jokey_tabela_orani": 27.2,
+              "antrenor_kazanma_orani": 14.6,
               "speed_rating": 35,
-              "antrenor_tabela_orani": 35.3,
+              "antrenor_tabela_orani": 35.0,
               "mesafe_bandi_stats": {
                 "mesafe": 1400,
                 "runs": 5,
@@ -16524,8 +16566,8 @@
                 "babaWinPct": 6.8,
                 "babaTop3Pct": 31.4,
                 "babaRuns": 168,
-                "kisrakBabasiWinPct": 13.9,
-                "kisrakBabasiRuns": 285,
+                "kisrakBabasiWinPct": 13.8,
+                "kisrakBabasiRuns": 286,
                 "pist": "kum"
               },
               "elo_rating": {
@@ -16605,14 +16647,14 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 7.6,
-              "jokey_tabela_orani": 29.4,
-              "antrenor_kazanma_orani": 9.5,
-              "antrenor_tabela_orani": 31.1,
+              "jokey_kazanma_orani": 7.8,
+              "jokey_tabela_orani": 28.7,
+              "antrenor_kazanma_orani": 11.8,
+              "antrenor_tabela_orani": 32.9,
               "jt_synergy": {
-                "win_pct": 6.7,
-                "runs": 5,
-                "wins": 0,
+                "win_pct": 12.5,
+                "runs": 6,
+                "wins": 1,
                 "isHotCombo": false
               },
               "galop_analizi": {
@@ -16741,10 +16783,10 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 6.2,
-              "jokey_tabela_orani": 25.2,
-              "antrenor_kazanma_orani": 6.2,
-              "antrenor_tabela_orani": 22.9,
+              "jokey_kazanma_orani": 6.4,
+              "jokey_tabela_orani": 25.0,
+              "antrenor_kazanma_orani": 6.5,
+              "antrenor_tabela_orani": 19.6,
               "jt_synergy": {
                 "win_pct": 9.1,
                 "runs": 1,
@@ -16766,10 +16808,10 @@
                 "idmanTarihi": "29.08.2026"
               },
               "pedigree_db": {
-                "score": 72,
-                "babaWinPct": 11.4,
-                "babaTop3Pct": 34.1,
-                "babaRuns": 25,
+                "score": 74,
+                "babaWinPct": 13.5,
+                "babaTop3Pct": 33.9,
+                "babaRuns": 34,
                 "kisrakBabasiWinPct": 10.0,
                 "kisrakBabasiRuns": 0,
                 "pist": "kum"
@@ -16847,13 +16889,13 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 7.9,
-              "jokey_tabela_orani": 28.5,
-              "antrenor_kazanma_orani": 8.3,
-              "antrenor_tabela_orani": 27.3,
+              "jokey_kazanma_orani": 7.7,
+              "jokey_tabela_orani": 26.3,
+              "antrenor_kazanma_orani": 8.2,
+              "antrenor_tabela_orani": 26.4,
               "jt_synergy": {
-                "win_pct": 15.4,
-                "runs": 3,
+                "win_pct": 16.7,
+                "runs": 2,
                 "wins": 1,
                 "isHotCombo": false
               },
@@ -16873,7 +16915,7 @@
                 "idmanTarihi": "13.11.2026"
               },
               "closing_sprint": {
-                "score": 58,
+                "score": 57,
                 "samples": 4,
                 "avgStretchGain": 0
               },
@@ -16882,8 +16924,8 @@
                 "babaWinPct": 15.0,
                 "babaTop3Pct": 32.5,
                 "babaRuns": 36,
-                "kisrakBabasiWinPct": 12.4,
-                "kisrakBabasiRuns": 362,
+                "kisrakBabasiWinPct": 12.3,
+                "kisrakBabasiRuns": 306,
                 "pist": "kum"
               }
             },
@@ -16957,10 +16999,10 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 19.8,
-              "jokey_tabela_orani": 56.3,
+              "jokey_kazanma_orani": 19.7,
+              "jokey_tabela_orani": 56.0,
               "antrenor_kazanma_orani": 9.4,
-              "antrenor_tabela_orani": 31.1,
+              "antrenor_tabela_orani": 31.5,
               "jt_synergy": {
                 "win_pct": 21.7,
                 "runs": 13,
@@ -16988,10 +17030,10 @@
                 "avgStretchGain": 3.5
               },
               "pedigree_db": {
-                "score": 78,
-                "babaWinPct": 10.1,
-                "babaTop3Pct": 42.4,
-                "babaRuns": 119,
+                "score": 77,
+                "babaWinPct": 9.4,
+                "babaTop3Pct": 42.0,
+                "babaRuns": 118,
                 "kisrakBabasiWinPct": 9.9,
                 "kisrakBabasiRuns": 121,
                 "pist": "kum"
@@ -17074,7 +17116,7 @@
               },
               "speed_rating": 35,
               "jokey_kazanma_orani": 2.2,
-              "jokey_tabela_orani": 17.2,
+              "jokey_tabela_orani": 15.7,
               "antrenor_kazanma_orani": 9.3,
               "antrenor_tabela_orani": 28.3,
               "jt_synergy": {
@@ -17196,8 +17238,8 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 13.1,
-              "jokey_tabela_orani": 40.8,
+              "jokey_kazanma_orani": 13.0,
+              "jokey_tabela_orani": 40.4,
               "antrenor_kazanma_orani": 8.4,
               "antrenor_tabela_orani": 34.2,
               "jt_synergy": {
@@ -17227,10 +17269,10 @@
                 "avgStretchGain": -1
               },
               "pedigree_db": {
-                "score": 77,
-                "babaWinPct": 11.4,
-                "babaTop3Pct": 34.1,
-                "babaRuns": 25,
+                "score": 80,
+                "babaWinPct": 13.5,
+                "babaTop3Pct": 33.9,
+                "babaRuns": 34,
                 "kisrakBabasiWinPct": 9.5,
                 "kisrakBabasiRuns": 64,
                 "pist": "kum"
@@ -17312,10 +17354,10 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 7.7,
-              "jokey_tabela_orani": 23.0,
-              "antrenor_kazanma_orani": 12.5,
-              "antrenor_tabela_orani": 36.9,
+              "jokey_kazanma_orani": 7.0,
+              "jokey_tabela_orani": 22.7,
+              "antrenor_kazanma_orani": 12.7,
+              "antrenor_tabela_orani": 36.3,
               "jt_synergy": {
                 "win_pct": 9.1,
                 "runs": 1,
@@ -17466,8 +17508,8 @@
                   "top4": 1
                 }
               },
-              "jokey_kazanma_orani": 19.8,
-              "jokey_tabela_orani": 56.3,
+              "jokey_kazanma_orani": 19.7,
+              "jokey_tabela_orani": 56.0,
               "antrenor_kazanma_orani": 16.3,
               "antrenor_tabela_orani": 41.3,
               "jt_synergy": {
@@ -17500,8 +17542,8 @@
                 "babaWinPct": 15.1,
                 "babaTop3Pct": 40.3,
                 "babaRuns": 49,
-                "kisrakBabasiWinPct": 13.9,
-                "kisrakBabasiRuns": 285,
+                "kisrakBabasiWinPct": 13.8,
+                "kisrakBabasiRuns": 286,
                 "pist": "kum"
               },
               "early_pace_sim": {
@@ -17585,8 +17627,8 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 13.1,
-              "jokey_tabela_orani": 40.8,
+              "jokey_kazanma_orani": 13.0,
+              "jokey_tabela_orani": 40.4,
               "antrenor_kazanma_orani": 11.9,
               "speed_rating": 57,
               "wetTrack": {
@@ -17733,10 +17775,10 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 11.4,
-              "jokey_tabela_orani": 34.8,
-              "antrenor_kazanma_orani": 6.2,
-              "antrenor_tabela_orani": 22.9,
+              "jokey_kazanma_orani": 11.1,
+              "jokey_tabela_orani": 34.6,
+              "antrenor_kazanma_orani": 6.5,
+              "antrenor_tabela_orani": 19.6,
               "jt_synergy": {
                 "win_pct": 8.3,
                 "runs": 2,
@@ -17851,8 +17893,8 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 9.2,
-              "jokey_tabela_orani": 30.2,
+              "jokey_kazanma_orani": 9.1,
+              "jokey_tabela_orani": 29.7,
               "antrenor_kazanma_orani": 8.4,
               "speed_rating": 35,
               "wetTrack": {
@@ -18031,12 +18073,12 @@
                 "avgStretchGain": 4.7
               },
               "pedigree_db": {
-                "score": 87,
+                "score": 88,
                 "babaWinPct": 18.1,
                 "babaTop3Pct": 42.7,
                 "babaRuns": 83,
-                "kisrakBabasiWinPct": 11.6,
-                "kisrakBabasiRuns": 325,
+                "kisrakBabasiWinPct": 11.7,
+                "kisrakBabasiRuns": 324,
                 "pist": "kum"
               },
               "early_pace_sim": {
@@ -18124,9 +18166,9 @@
                 }
               },
               "jokey_kazanma_orani": 8.4,
-              "jokey_tabela_orani": 27.0,
-              "antrenor_kazanma_orani": 9.7,
-              "antrenor_tabela_orani": 33.4,
+              "jokey_tabela_orani": 27.2,
+              "antrenor_kazanma_orani": 9.6,
+              "antrenor_tabela_orani": 32.1,
               "jt_synergy": {
                 "win_pct": 6.5,
                 "runs": 21,
@@ -18241,9 +18283,9 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 7.6,
-              "jokey_tabela_orani": 29.4,
-              "antrenor_kazanma_orani": 12.5,
+              "jokey_kazanma_orani": 7.8,
+              "jokey_tabela_orani": 28.7,
+              "antrenor_kazanma_orani": 12.7,
               "speed_rating": 35,
               "wetTrack": {
                 "runs": 4,
@@ -18252,7 +18294,7 @@
                 "isMudMonster": true,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 36.9,
+              "antrenor_tabela_orani": 36.3,
               "mesafe_bandi_stats": {
                 "mesafe": 2000,
                 "runs": 23,
@@ -18388,9 +18430,9 @@
                   "top4": 9
                 }
               },
-              "speed_rating": 53,
-              "jokey_kazanma_orani": 7.1,
-              "jokey_tabela_orani": 22.6,
+              "speed_rating": 57,
+              "jokey_kazanma_orani": 7.2,
+              "jokey_tabela_orani": 22.8,
               "antrenor_kazanma_orani": 9.4,
               "wetTrack": {
                 "runs": 5,
@@ -18399,7 +18441,7 @@
                 "isMudMonster": true,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 31.1,
+              "antrenor_tabela_orani": 31.5,
               "jt_synergy": {
                 "win_pct": 7.7,
                 "runs": 16,
@@ -18422,7 +18464,7 @@
                 "idmanTarihi": "14.11.2026"
               },
               "closing_sprint": {
-                "score": 69,
+                "score": 68,
                 "samples": 4,
                 "avgStretchGain": -2.5
               },
@@ -18439,28 +18481,28 @@
                 "badge": "🕵️ Şanssız",
                 "reason": "Düzlükte +4 at geçti"
               },
-              "peak_speed_rating": 78,
+              "peak_speed_rating": 77,
               "surface_speed_rating": 35,
-              "purse_class_score": 81,
+              "purse_class_score": 82,
               "elo_rating": {
-                "elo": 1514.7,
-                "score": 69
+                "elo": 1529.0,
+                "score": 72
               },
               "mesafe_bandi_stats": {
                 "mesafe": 2000,
-                "runs": 7,
+                "runs": 8,
                 "wins": 1,
-                "top3": 3,
-                "score": 71,
+                "top3": 4,
+                "score": 74,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
               },
               "jokey_upgrade": {
-                "delta": -9.2,
+                "delta": -9.0,
                 "isUpgrade": false,
                 "isDowngrade": true,
-                "curWinPct": 7.1,
-                "prevWinPct": 16.3,
+                "curWinPct": 7.2,
+                "prevWinPct": 16.2,
                 "prevJokey": "M.AKYAVUZ"
               }
             },
@@ -18537,10 +18579,10 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 7.7,
-              "jokey_tabela_orani": 23.0,
+              "jokey_kazanma_orani": 7.0,
+              "jokey_tabela_orani": 22.7,
               "antrenor_kazanma_orani": 5.4,
-              "antrenor_tabela_orani": 28.9,
+              "antrenor_tabela_orani": 29.2,
               "jt_synergy": {
                 "win_pct": 7.7,
                 "runs": 3,
@@ -18571,8 +18613,8 @@
                 "babaWinPct": 9.8,
                 "babaTop3Pct": 36.5,
                 "babaRuns": 214,
-                "kisrakBabasiWinPct": 12.4,
-                "kisrakBabasiRuns": 362,
+                "kisrakBabasiWinPct": 12.3,
+                "kisrakBabasiRuns": 306,
                 "pist": "kum"
               },
               "early_pace_sim": {
@@ -18661,7 +18703,7 @@
               },
               "speed_rating": 35,
               "jokey_kazanma_orani": 6.2,
-              "jokey_tabela_orani": 21.1,
+              "jokey_tabela_orani": 21.2,
               "antrenor_kazanma_orani": 9.4,
               "wetTrack": {
                 "runs": 3,
@@ -18670,7 +18712,7 @@
                 "isMudMonster": false,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 31.1,
+              "antrenor_tabela_orani": 31.5,
               "jt_synergy": {
                 "win_pct": 12.5,
                 "runs": 14,
@@ -18705,8 +18747,8 @@
               "surface_speed_rating": 35,
               "purse_class_score": 67,
               "elo_rating": {
-                "elo": 1480.9,
-                "score": 60
+                "elo": 1484.5,
+                "score": 61
               },
               "mesafe_bandi_stats": {
                 "mesafe": 2000,
@@ -18792,12 +18834,12 @@
                 }
               },
               "jokey_kazanma_orani": 7.8,
-              "jokey_tabela_orani": 23.8,
-              "antrenor_kazanma_orani": 8.3,
-              "antrenor_tabela_orani": 27.3,
+              "jokey_tabela_orani": 23.9,
+              "antrenor_kazanma_orani": 8.2,
+              "antrenor_tabela_orani": 26.4,
               "jt_synergy": {
-                "win_pct": 9.1,
-                "runs": 1,
+                "win_pct": 8.3,
+                "runs": 2,
                 "wins": 0,
                 "isHotCombo": false
               },
@@ -18913,8 +18955,8 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 6.2,
-              "jokey_tabela_orani": 25.2,
+              "jokey_kazanma_orani": 6.4,
+              "jokey_tabela_orani": 25.0,
               "antrenor_kazanma_orani": 11.7,
               "antrenor_tabela_orani": 32.0,
               "jt_synergy": {
@@ -18948,8 +18990,8 @@
                 "babaWinPct": 8.7,
                 "babaTop3Pct": 35.7,
                 "babaRuns": 208,
-                "kisrakBabasiWinPct": 11.2,
-                "kisrakBabasiRuns": 97,
+                "kisrakBabasiWinPct": 11.3,
+                "kisrakBabasiRuns": 96,
                 "pist": "kum"
               }
             },
@@ -19025,8 +19067,8 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 20.8,
-              "jokey_tabela_orani": 48.7,
+              "jokey_kazanma_orani": 20.6,
+              "jokey_tabela_orani": 48.8,
               "antrenor_kazanma_orani": 12.5,
               "antrenor_tabela_orani": 37.5,
               "galop_analizi": {
@@ -19141,7 +19183,7 @@
               "jokey_kazanma_orani": 10.5,
               "jokey_tabela_orani": 24.4,
               "antrenor_kazanma_orani": 9.4,
-              "antrenor_tabela_orani": 31.1,
+              "antrenor_tabela_orani": 31.5,
               "jt_synergy": {
                 "win_pct": 10.8,
                 "runs": 27,
@@ -19245,8 +19287,8 @@
                 }
               },
               "speed_rating": 36,
-              "jokey_kazanma_orani": 7.9,
-              "jokey_tabela_orani": 28.5,
+              "jokey_kazanma_orani": 7.7,
+              "jokey_tabela_orani": 26.3,
               "antrenor_kazanma_orani": 9.6,
               "wetTrack": {
                 "runs": 10,
@@ -19269,9 +19311,9 @@
               },
               "pedigree_db": {
                 "score": 72,
-                "babaWinPct": 11.7,
-                "babaTop3Pct": 33.9,
-                "babaRuns": 323,
+                "babaWinPct": 11.8,
+                "babaTop3Pct": 33.5,
+                "babaRuns": 321,
                 "kisrakBabasiWinPct": 6.6,
                 "kisrakBabasiRuns": 158,
                 "pist": "kum"
@@ -19290,8 +19332,8 @@
               "surface_speed_rating": 35,
               "purse_class_score": 63,
               "elo_rating": {
-                "elo": 1495.9,
-                "score": 64
+                "elo": 1500.0,
+                "score": 65
               },
               "mesafe_bandi_stats": {
                 "mesafe": 2000,
@@ -19375,9 +19417,9 @@
                 }
               },
               "speed_rating": 37,
-              "jokey_kazanma_orani": 10.8,
-              "jokey_tabela_orani": 39.6,
-              "antrenor_kazanma_orani": 12.5,
+              "jokey_kazanma_orani": 10.9,
+              "jokey_tabela_orani": 40.1,
+              "antrenor_kazanma_orani": 12.7,
               "wetTrack": {
                 "runs": 7,
                 "wins": 0,
@@ -19385,7 +19427,7 @@
                 "isMudMonster": false,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 36.9,
+              "antrenor_tabela_orani": 36.3,
               "jt_synergy": {
                 "win_pct": 5.3,
                 "runs": 9,
@@ -19427,12 +19469,12 @@
                 "frontCount": 3,
                 "avgPos400": 7.75
               },
-              "peak_speed_rating": 49,
+              "peak_speed_rating": 48,
               "surface_speed_rating": 35,
               "purse_class_score": 66,
               "elo_rating": {
-                "elo": 1592.7,
-                "score": 88
+                "elo": 1597.2,
+                "score": 89
               },
               "mesafe_bandi_stats": {
                 "mesafe": 2000,
@@ -19557,10 +19599,10 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 20.8,
-              "jokey_tabela_orani": 48.7,
-              "antrenor_kazanma_orani": 12.5,
-              "antrenor_tabela_orani": 36.9,
+              "jokey_kazanma_orani": 20.6,
+              "jokey_tabela_orani": 48.8,
+              "antrenor_kazanma_orani": 12.7,
+              "antrenor_tabela_orani": 36.3,
               "jt_synergy": {
                 "win_pct": 23.1,
                 "runs": 16,
@@ -19590,10 +19632,10 @@
               "pedigree_db": {
                 "score": 88,
                 "babaWinPct": 17.1,
-                "babaTop3Pct": 39.0,
+                "babaTop3Pct": 38.5,
                 "babaRuns": 200,
-                "kisrakBabasiWinPct": 13.5,
-                "kisrakBabasiRuns": 293,
+                "kisrakBabasiWinPct": 13.6,
+                "kisrakBabasiRuns": 290,
                 "pist": "kum"
               }
             },
@@ -19670,10 +19712,10 @@
                   "top4": 1
                 }
               },
-              "jokey_kazanma_orani": 7.6,
-              "jokey_tabela_orani": 29.4,
-              "antrenor_kazanma_orani": 17.2,
-              "antrenor_tabela_orani": 39.6,
+              "jokey_kazanma_orani": 7.8,
+              "jokey_tabela_orani": 28.7,
+              "antrenor_kazanma_orani": 14.4,
+              "antrenor_tabela_orani": 36.4,
               "jt_synergy": {
                 "win_pct": 10.5,
                 "runs": 9,
@@ -19706,7 +19748,7 @@
                 "babaTop3Pct": 30.9,
                 "babaRuns": 45,
                 "kisrakBabasiWinPct": 11.3,
-                "kisrakBabasiRuns": 557,
+                "kisrakBabasiRuns": 558,
                 "pist": "kum"
               },
               "unlucky_loser": {
@@ -19725,7 +19767,7 @@
                 "isMudHater": false
               },
               "elo_rating": {
-                "elo": 1485.2,
+                "elo": 1485.3,
                 "score": 61
               },
               "mesafe_bandi_stats": {
@@ -19811,8 +19853,8 @@
                 }
               },
               "speed_rating": 98,
-              "jokey_kazanma_orani": 7.1,
-              "jokey_tabela_orani": 22.6,
+              "jokey_kazanma_orani": 7.2,
+              "jokey_tabela_orani": 22.8,
               "antrenor_kazanma_orani": 9.3,
               "wetTrack": {
                 "runs": 4,
@@ -19954,9 +19996,9 @@
                 }
               },
               "jokey_kazanma_orani": 8.4,
-              "jokey_tabela_orani": 27.0,
-              "antrenor_kazanma_orani": 15.0,
-              "antrenor_tabela_orani": 35.3,
+              "jokey_tabela_orani": 27.2,
+              "antrenor_kazanma_orani": 14.6,
+              "antrenor_tabela_orani": 35.0,
               "jt_synergy": {
                 "win_pct": 20.0,
                 "runs": 40,
@@ -20211,8 +20253,8 @@
               },
               "jokey_kazanma_orani": 8.4,
               "jokey_tabela_orani": 29.8,
-              "antrenor_kazanma_orani": 8.7,
-              "antrenor_tabela_orani": 35.2,
+              "antrenor_kazanma_orani": 8.6,
+              "antrenor_tabela_orani": 34.8,
               "jt_synergy": {
                 "win_pct": 9.1,
                 "runs": 1,
@@ -20240,12 +20282,12 @@
                 "avgStretchGain": 0
               },
               "pedigree_db": {
-                "score": 83,
+                "score": 82,
                 "babaWinPct": 17.1,
-                "babaTop3Pct": 39.0,
+                "babaTop3Pct": 38.5,
                 "babaRuns": 200,
                 "kisrakBabasiWinPct": 7.9,
-                "kisrakBabasiRuns": 343,
+                "kisrakBabasiRuns": 344,
                 "pist": "kum"
               }
             },
@@ -20321,10 +20363,10 @@
                   "top4": 1
                 }
               },
-              "jokey_kazanma_orani": 9.2,
-              "jokey_tabela_orani": 30.2,
-              "antrenor_kazanma_orani": 9.5,
-              "antrenor_tabela_orani": 31.1,
+              "jokey_kazanma_orani": 9.1,
+              "jokey_tabela_orani": 29.7,
+              "antrenor_kazanma_orani": 11.8,
+              "antrenor_tabela_orani": 32.9,
               "jt_synergy": {
                 "win_pct": 15.4,
                 "runs": 3,
@@ -20351,10 +20393,10 @@
                 "avgStretchGain": -0.5
               },
               "pedigree_db": {
-                "score": 86,
-                "babaWinPct": 14.5,
-                "babaTop3Pct": 38.7,
-                "babaRuns": 403,
+                "score": 85,
+                "babaWinPct": 14.4,
+                "babaTop3Pct": 38.3,
+                "babaRuns": 392,
                 "kisrakBabasiWinPct": 14.8,
                 "kisrakBabasiRuns": 50,
                 "pist": "kum"
@@ -20371,7 +20413,7 @@
                 "isMudHater": false
               },
               "elo_rating": {
-                "elo": 1529.6,
+                "elo": 1529.7,
                 "score": 72
               },
               "mesafe_bandi_stats": {
@@ -20456,10 +20498,10 @@
                   "top4": 1
                 }
               },
-              "jokey_kazanma_orani": 7.7,
-              "jokey_tabela_orani": 23.0,
-              "antrenor_kazanma_orani": 9.7,
-              "antrenor_tabela_orani": 33.4,
+              "jokey_kazanma_orani": 7.0,
+              "jokey_tabela_orani": 22.7,
+              "antrenor_kazanma_orani": 9.6,
+              "antrenor_tabela_orani": 32.1,
               "jt_synergy": {
                 "win_pct": 9.1,
                 "runs": 12,
@@ -20482,7 +20524,7 @@
                 "idmanTarihi": "27.08.2026"
               },
               "closing_sprint": {
-                "score": 63,
+                "score": 62,
                 "samples": 4,
                 "avgStretchGain": -2.5
               },
@@ -20491,8 +20533,8 @@
                 "babaWinPct": 5.6,
                 "babaTop3Pct": 32.9,
                 "babaRuns": 151,
-                "kisrakBabasiWinPct": 10.4,
-                "kisrakBabasiRuns": 105,
+                "kisrakBabasiWinPct": 10.3,
+                "kisrakBabasiRuns": 106,
                 "pist": "kum"
               }
             },
@@ -20569,13 +20611,13 @@
                   "top4": 2
                 }
               },
-              "jokey_kazanma_orani": 11.4,
-              "jokey_tabela_orani": 34.8,
-              "antrenor_kazanma_orani": 12.2,
-              "antrenor_tabela_orani": 35.2,
+              "jokey_kazanma_orani": 11.1,
+              "jokey_tabela_orani": 34.6,
+              "antrenor_kazanma_orani": 12.3,
+              "antrenor_tabela_orani": 35.4,
               "jt_synergy": {
-                "win_pct": 18.8,
-                "runs": 6,
+                "win_pct": 20.0,
+                "runs": 5,
                 "wins": 2,
                 "isHotCombo": true
               },
@@ -20600,32 +20642,32 @@
                 "avgStretchGain": 0
               },
               "pedigree_db": {
-                "score": 87,
-                "babaWinPct": 15.5,
-                "babaTop3Pct": 37.2,
-                "babaRuns": 73,
-                "kisrakBabasiWinPct": 16.7,
-                "kisrakBabasiRuns": 73,
+                "score": 88,
+                "babaWinPct": 15.7,
+                "babaTop3Pct": 37.6,
+                "babaRuns": 72,
+                "kisrakBabasiWinPct": 16.9,
+                "kisrakBabasiRuns": 72,
                 "pist": "kum"
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (28.89s) ama 6. · Düzlükte +5 at geçti"
               },
-              "speed_rating": 71,
+              "speed_rating": 60,
               "peak_speed_rating": 98,
-              "surface_speed_rating": 74,
+              "surface_speed_rating": 57,
               "purse_class_score": 81,
               "elo_rating": {
-                "elo": 1515.2,
+                "elo": 1515.3,
                 "score": 69
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1200,
-                "runs": 15,
+                "runs": 14,
                 "wins": 4,
                 "top3": 6,
-                "score": 78,
+                "score": 80,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
               }
@@ -20704,9 +20746,9 @@
                 }
               },
               "jokey_kazanma_orani": 6.2,
-              "jokey_tabela_orani": 21.1,
-              "antrenor_kazanma_orani": 9.1,
-              "antrenor_tabela_orani": 31.0,
+              "jokey_tabela_orani": 21.2,
+              "antrenor_kazanma_orani": 7.7,
+              "antrenor_tabela_orani": 28.6,
               "jt_synergy": {
                 "win_pct": 8.3,
                 "runs": 2,
@@ -20734,10 +20776,10 @@
                 "avgStretchGain": 0
               },
               "pedigree_db": {
-                "score": 89,
-                "babaWinPct": 17.9,
-                "babaTop3Pct": 40.6,
-                "babaRuns": 56,
+                "score": 88,
+                "babaWinPct": 17.7,
+                "babaTop3Pct": 40.0,
+                "babaRuns": 57,
                 "kisrakBabasiWinPct": 12.7,
                 "kisrakBabasiRuns": 21,
                 "pist": "kum"
@@ -20816,10 +20858,10 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 7.9,
-              "jokey_tabela_orani": 28.5,
+              "jokey_kazanma_orani": 7.7,
+              "jokey_tabela_orani": 26.3,
               "antrenor_kazanma_orani": 5.4,
-              "antrenor_tabela_orani": 28.9,
+              "antrenor_tabela_orani": 29.2,
               "jt_synergy": {
                 "win_pct": 8.3,
                 "runs": 2,
@@ -20848,9 +20890,9 @@
               },
               "pedigree_db": {
                 "score": 85,
-                "babaWinPct": 14.5,
-                "babaTop3Pct": 38.7,
-                "babaRuns": 403,
+                "babaWinPct": 14.4,
+                "babaTop3Pct": 38.3,
+                "babaRuns": 392,
                 "kisrakBabasiWinPct": 14.6,
                 "kisrakBabasiRuns": 243,
                 "pist": "kum"
@@ -20929,14 +20971,14 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 13.1,
-              "jokey_tabela_orani": 40.8,
-              "antrenor_kazanma_orani": 15.0,
-              "antrenor_tabela_orani": 35.3,
+              "jokey_kazanma_orani": 13.0,
+              "jokey_tabela_orani": 40.4,
+              "antrenor_kazanma_orani": 14.6,
+              "antrenor_tabela_orani": 35.0,
               "jt_synergy": {
-                "win_pct": 14.3,
-                "runs": 4,
-                "wins": 1,
+                "win_pct": 7.7,
+                "runs": 3,
+                "wins": 0,
                 "isHotCombo": false
               },
               "galop_analizi": {
@@ -20960,22 +21002,22 @@
                 "avgStretchGain": -1
               },
               "pedigree_db": {
-                "score": 94,
-                "babaWinPct": 18.4,
-                "babaTop3Pct": 47.5,
-                "babaRuns": 305,
-                "kisrakBabasiWinPct": 16.7,
-                "kisrakBabasiRuns": 61,
+                "score": 92,
+                "babaWinPct": 17.7,
+                "babaTop3Pct": 47.7,
+                "babaRuns": 289,
+                "kisrakBabasiWinPct": 15.6,
+                "kisrakBabasiRuns": 60,
                 "pist": "kum"
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
                 "reason": "Son 400m #2 (25.69s) ama 4. · Düzlükte +5 at geçti"
               },
-              "speed_rating": 96,
+              "speed_rating": 94,
               "peak_speed_rating": 98,
-              "surface_speed_rating": 96,
-              "purse_class_score": 76,
+              "surface_speed_rating": 95,
+              "purse_class_score": 74,
               "wetTrack": {
                 "runs": 1,
                 "wins": 0,
@@ -20989,12 +21031,40 @@
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1200,
-                "runs": 35,
-                "wins": 8,
-                "top3": 16,
-                "score": 82,
+                "runs": 34,
+                "wins": 7,
+                "top3": 15,
+                "score": 79,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
+              },
+              "taki_degisikligi": {
+                "added": [
+                  "KG"
+                ],
+                "removed": [
+                  "SKG"
+                ],
+                "delta": 3,
+                "badge": "🥽 İlk Kez KG"
+              },
+              "hedef_kosu": {
+                "count": 3,
+                "signals": [
+                  "Keskin Taze Galop",
+                  "🥽 İlk Kez KG",
+                  "Mesafe Uzmanı"
+                ],
+                "isHedef": true,
+                "bonus": 1.5
+              },
+              "jokey_upgrade": {
+                "delta": 6.6,
+                "isUpgrade": true,
+                "isDowngrade": false,
+                "curWinPct": 13.0,
+                "prevWinPct": 6.4,
+                "prevJokey": "R.DOGAN"
               }
             },
             {
@@ -21070,7 +21140,7 @@
                 }
               },
               "jokey_kazanma_orani": 7.8,
-              "jokey_tabela_orani": 23.8,
+              "jokey_tabela_orani": 23.9,
               "antrenor_kazanma_orani": 10.7,
               "antrenor_tabela_orani": 34.1,
               "jt_synergy": {
@@ -21102,10 +21172,10 @@
               "pedigree_db": {
                 "score": 93,
                 "babaWinPct": 17.1,
-                "babaTop3Pct": 39.0,
+                "babaTop3Pct": 38.5,
                 "babaRuns": 200,
-                "kisrakBabasiWinPct": 20.3,
-                "kisrakBabasiRuns": 53,
+                "kisrakBabasiWinPct": 20.0,
+                "kisrakBabasiRuns": 54,
                 "pist": "kum"
               },
               "speed_rating": 74,
@@ -21120,15 +21190,15 @@
                 "isMudHater": false
               },
               "elo_rating": {
-                "elo": 1493.4,
+                "elo": 1493.3,
                 "score": 63
               },
               "jokey_upgrade": {
-                "delta": -13.0,
+                "delta": -12.8,
                 "isUpgrade": false,
                 "isDowngrade": true,
                 "curWinPct": 7.8,
-                "prevWinPct": 20.8,
+                "prevWinPct": 20.6,
                 "prevJokey": "F.YARDIMCI"
               },
               "mesafe_bandi_stats": {
@@ -21214,10 +21284,10 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 10.8,
-              "jokey_tabela_orani": 39.6,
+              "jokey_kazanma_orani": 10.9,
+              "jokey_tabela_orani": 40.1,
               "antrenor_kazanma_orani": 9.4,
-              "speed_rating": 94,
+              "speed_rating": 85,
               "wetTrack": {
                 "runs": 4,
                 "wins": 1,
@@ -21225,22 +21295,22 @@
                 "isMudMonster": true,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 31.1,
+              "antrenor_tabela_orani": 31.5,
               "mesafe_bandi_stats": {
                 "mesafe": 1200,
-                "runs": 39,
+                "runs": 37,
                 "wins": 6,
                 "top3": 11,
-                "score": 66,
+                "score": 67,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
               },
               "peak_speed_rating": 98,
-              "surface_speed_rating": 94,
+              "surface_speed_rating": 87,
               "purse_class_score": 75,
               "jt_synergy": {
-                "win_pct": 11.1,
-                "runs": 44,
+                "win_pct": 11.3,
+                "runs": 43,
                 "wins": 5,
                 "isHotCombo": false
               },
@@ -21265,15 +21335,15 @@
               },
               "pedigree_db": {
                 "score": 94,
-                "babaWinPct": 18.0,
-                "babaTop3Pct": 44.9,
-                "babaRuns": 312,
-                "kisrakBabasiWinPct": 17.2,
-                "kisrakBabasiRuns": 140,
+                "babaWinPct": 18.1,
+                "babaTop3Pct": 45.2,
+                "babaRuns": 310,
+                "kisrakBabasiWinPct": 17.6,
+                "kisrakBabasiRuns": 137,
                 "pist": "kum"
               },
               "elo_rating": {
-                "elo": 1493.9,
+                "elo": 1493.7,
                 "score": 63
               },
               "hedef_kosu": {
@@ -21399,12 +21469,12 @@
                 "avgStretchGain": -1
               },
               "pedigree_db": {
-                "score": 80,
-                "babaWinPct": 10.8,
+                "score": 81,
+                "babaWinPct": 11.5,
                 "babaTop3Pct": 33.5,
-                "babaRuns": 202,
-                "kisrakBabasiWinPct": 15.0,
-                "kisrakBabasiRuns": 190,
+                "babaRuns": 190,
+                "kisrakBabasiWinPct": 14.9,
+                "kisrakBabasiRuns": 191,
                 "pist": "kum"
               },
               "peak_speed_rating": 97,
@@ -21425,11 +21495,11 @@
                 "score": 64
               },
               "jokey_upgrade": {
-                "delta": 4.3,
+                "delta": 4.1,
                 "isUpgrade": true,
                 "isDowngrade": false,
                 "curWinPct": 10.5,
-                "prevWinPct": 6.2,
+                "prevWinPct": 6.4,
                 "prevJokey": "R.DOGAN"
               },
               "mesafe_bandi_stats": {
@@ -21527,8 +21597,8 @@
                 }
               },
               "speed_rating": 77,
-              "jokey_kazanma_orani": 6.2,
-              "jokey_tabela_orani": 25.2,
+              "jokey_kazanma_orani": 6.4,
+              "jokey_tabela_orani": 25.0,
               "antrenor_kazanma_orani": 11.7,
               "wetTrack": {
                 "runs": 4,
@@ -21567,7 +21637,7 @@
               "pedigree_db": {
                 "score": 92,
                 "babaWinPct": 17.1,
-                "babaTop3Pct": 39.0,
+                "babaTop3Pct": 38.5,
                 "babaRuns": 200,
                 "kisrakBabasiWinPct": 18.5,
                 "kisrakBabasiRuns": 54,
@@ -21577,8 +21647,8 @@
               "surface_speed_rating": 79,
               "purse_class_score": 64,
               "elo_rating": {
-                "elo": 1461.5,
-                "score": 55
+                "elo": 1478.3,
+                "score": 60
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1200,
@@ -21700,8 +21770,8 @@
                 }
               },
               "speed_rating": 35,
-              "jokey_kazanma_orani": 20.8,
-              "jokey_tabela_orani": 48.7,
+              "jokey_kazanma_orani": 20.6,
+              "jokey_tabela_orani": 48.8,
               "antrenor_kazanma_orani": 11.9,
               "antrenor_tabela_orani": 39.4,
               "mesafe_bandi_stats": {
@@ -21743,10 +21813,10 @@
                 "avgStretchGain": 3
               },
               "pedigree_db": {
-                "score": 81,
-                "babaWinPct": 16.8,
-                "babaTop3Pct": 42.2,
-                "babaRuns": 25,
+                "score": 83,
+                "babaWinPct": 18.0,
+                "babaTop3Pct": 44.0,
+                "babaRuns": 28,
                 "kisrakBabasiWinPct": 6.3,
                 "kisrakBabasiRuns": 87,
                 "pist": "kum"
@@ -21829,8 +21899,8 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 6.2,
-              "jokey_tabela_orani": 25.2,
+              "jokey_kazanma_orani": 6.4,
+              "jokey_tabela_orani": 25.0,
               "antrenor_kazanma_orani": 14.6,
               "antrenor_tabela_orani": 33.2,
               "jt_synergy": {
@@ -21946,21 +22016,21 @@
                 }
               },
               "speed_rating": 35,
-              "jokey_kazanma_orani": 19.8,
-              "jokey_tabela_orani": 56.3,
-              "antrenor_kazanma_orani": 9.1,
-              "antrenor_tabela_orani": 31.0,
+              "jokey_kazanma_orani": 19.7,
+              "jokey_tabela_orani": 56.0,
+              "antrenor_kazanma_orani": 7.7,
+              "antrenor_tabela_orani": 28.6,
               "jt_synergy": {
-                "win_pct": 4.3,
-                "runs": 13,
+                "win_pct": 4.5,
+                "runs": 12,
                 "wins": 0,
                 "isHotCombo": false
               },
               "pedigree_db": {
                 "score": 82,
-                "babaWinPct": 9.3,
-                "babaTop3Pct": 36.8,
-                "babaRuns": 44,
+                "babaWinPct": 9.1,
+                "babaTop3Pct": 36.1,
+                "babaRuns": 45,
                 "kisrakBabasiWinPct": 17.8,
                 "kisrakBabasiRuns": 79,
                 "pist": "kum"
@@ -22056,10 +22126,10 @@
                 }
               },
               "speed_rating": 35,
-              "jokey_kazanma_orani": 13.1,
-              "jokey_tabela_orani": 40.8,
+              "jokey_kazanma_orani": 13.0,
+              "jokey_tabela_orani": 40.4,
               "antrenor_kazanma_orani": 9.4,
-              "antrenor_tabela_orani": 31.1,
+              "antrenor_tabela_orani": 31.5,
               "jt_synergy": {
                 "win_pct": 5.0,
                 "runs": 10,
@@ -22113,11 +22183,11 @@
                 "score": 71
               },
               "jokey_upgrade": {
-                "delta": -7.7,
+                "delta": -7.6,
                 "isUpgrade": false,
                 "isDowngrade": true,
-                "curWinPct": 13.1,
-                "prevWinPct": 20.8,
+                "curWinPct": 13.0,
+                "prevWinPct": 20.6,
                 "prevJokey": "F.YARDIMCI"
               },
               "mesafe_bandi_stats": {
@@ -22229,10 +22299,10 @@
                 "idmanTarihi": "14.11.2026"
               },
               "pedigree_db": {
-                "score": 74,
-                "babaWinPct": 10.1,
-                "babaTop3Pct": 42.4,
-                "babaRuns": 119,
+                "score": 73,
+                "babaWinPct": 9.4,
+                "babaTop3Pct": 42.0,
+                "babaRuns": 118,
                 "kisrakBabasiWinPct": 8.0,
                 "kisrakBabasiRuns": 3,
                 "pist": "kum"
@@ -22326,8 +22396,8 @@
                 }
               },
               "speed_rating": 35,
-              "jokey_kazanma_orani": 9.2,
-              "jokey_tabela_orani": 30.2,
+              "jokey_kazanma_orani": 9.1,
+              "jokey_tabela_orani": 29.7,
               "antrenor_kazanma_orani": 11.2,
               "antrenor_tabela_orani": 29.9,
               "jt_synergy": {
@@ -22456,8 +22526,8 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 7.1,
-              "jokey_tabela_orani": 22.6,
+              "jokey_kazanma_orani": 7.2,
+              "jokey_tabela_orani": 22.8,
               "antrenor_kazanma_orani": 6.5,
               "speed_rating": 45,
               "wetTrack": {
@@ -22507,10 +22577,10 @@
                 "avgStretchGain": 0.0
               },
               "pedigree_db": {
-                "score": 78,
-                "babaWinPct": 11.4,
-                "babaTop3Pct": 34.1,
-                "babaRuns": 25,
+                "score": 80,
+                "babaWinPct": 13.5,
+                "babaTop3Pct": 33.9,
+                "babaRuns": 34,
                 "kisrakBabasiWinPct": 12.0,
                 "kisrakBabasiRuns": 157,
                 "pist": "kum"
@@ -22592,8 +22662,8 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 7.6,
-              "jokey_tabela_orani": 29.4,
+              "jokey_kazanma_orani": 7.8,
+              "jokey_tabela_orani": 28.7,
               "antrenor_kazanma_orani": 9.3,
               "antrenor_tabela_orani": 28.3,
               "jt_synergy": {
@@ -22630,7 +22700,7 @@
               "peak_speed_rating": 35,
               "surface_speed_rating": 35,
               "elo_rating": {
-                "elo": 1499.5,
+                "elo": 1499.4,
                 "score": 65
               },
               "mesafe_bandi_stats": {
@@ -22716,13 +22786,13 @@
                 }
               },
               "speed_rating": 35,
-              "jokey_kazanma_orani": 7.9,
-              "jokey_tabela_orani": 28.5,
-              "antrenor_kazanma_orani": 8.3,
-              "antrenor_tabela_orani": 27.3,
+              "jokey_kazanma_orani": 7.7,
+              "jokey_tabela_orani": 26.3,
+              "antrenor_kazanma_orani": 8.2,
+              "antrenor_tabela_orani": 26.4,
               "jt_synergy": {
-                "win_pct": 15.4,
-                "runs": 3,
+                "win_pct": 16.7,
+                "runs": 2,
                 "wins": 1,
                 "isHotCombo": false
               },
@@ -22839,8 +22909,8 @@
                 }
               },
               "speed_rating": 35,
-              "jokey_kazanma_orani": 11.4,
-              "jokey_tabela_orani": 34.8,
+              "jokey_kazanma_orani": 11.1,
+              "jokey_tabela_orani": 34.6,
               "antrenor_kazanma_orani": 12.5,
               "wetTrack": {
                 "runs": 1,
@@ -22973,8 +23043,8 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 7.7,
-              "jokey_tabela_orani": 23.0,
+              "jokey_kazanma_orani": 7.0,
+              "jokey_tabela_orani": 22.7,
               "antrenor_kazanma_orani": 10.7,
               "antrenor_tabela_orani": 34.1,
               "jt_synergy": {
@@ -23084,8 +23154,8 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 10.8,
-              "jokey_tabela_orani": 39.6,
+              "jokey_kazanma_orani": 10.9,
+              "jokey_tabela_orani": 40.1,
               "antrenor_kazanma_orani": 8.3,
               "antrenor_tabela_orani": 25.0,
               "jt_synergy": {
@@ -23294,8 +23364,8 @@
               },
               "speed_rating": 35,
               "jokey_kazanma_orani": 6.2,
-              "jokey_tabela_orani": 21.1,
-              "antrenor_kazanma_orani": 12.2,
+              "jokey_tabela_orani": 21.2,
+              "antrenor_kazanma_orani": 12.4,
               "wetTrack": {
                 "runs": 2,
                 "wins": 0,
@@ -23303,7 +23373,7 @@
                 "isMudMonster": false,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 37.8,
+              "antrenor_tabela_orani": 37.2,
               "jt_synergy": {
                 "win_pct": 16.7,
                 "runs": 14,
@@ -23332,9 +23402,9 @@
               },
               "pedigree_db": {
                 "score": 76,
-                "babaWinPct": 9.3,
-                "babaTop3Pct": 36.8,
-                "babaRuns": 44,
+                "babaWinPct": 9.1,
+                "babaTop3Pct": 36.1,
+                "babaRuns": 45,
                 "kisrakBabasiWinPct": 11.9,
                 "kisrakBabasiRuns": 74,
                 "pist": "kum"
@@ -23343,7 +23413,7 @@
               "surface_speed_rating": 35,
               "purse_class_score": 60,
               "elo_rating": {
-                "elo": 1481.8,
+                "elo": 1481.7,
                 "score": 60
               },
               "mesafe_bandi_stats": {
@@ -23430,9 +23500,9 @@
               },
               "speed_rating": 35,
               "jokey_kazanma_orani": 8.4,
-              "jokey_tabela_orani": 27.0,
-              "antrenor_kazanma_orani": 15.0,
-              "antrenor_tabela_orani": 35.3,
+              "jokey_tabela_orani": 27.2,
+              "antrenor_kazanma_orani": 14.6,
+              "antrenor_tabela_orani": 35.0,
               "jt_synergy": {
                 "win_pct": 20.0,
                 "runs": 40,
@@ -23455,12 +23525,12 @@
                 "idmanTarihi": "14.11.2026"
               },
               "pedigree_db": {
-                "score": 76,
-                "babaWinPct": 11.4,
-                "babaTop3Pct": 34.1,
-                "babaRuns": 25,
-                "kisrakBabasiWinPct": 10.5,
-                "kisrakBabasiRuns": 104,
+                "score": 77,
+                "babaWinPct": 13.5,
+                "babaTop3Pct": 33.9,
+                "babaRuns": 34,
+                "kisrakBabasiWinPct": 8.2,
+                "kisrakBabasiRuns": 88,
                 "pist": "kum"
               },
               "peak_speed_rating": 35,
@@ -23593,9 +23663,9 @@
                   "top4": 0
                 }
               },
-              "speed_rating": 86,
-              "jokey_kazanma_orani": 13.1,
-              "jokey_tabela_orani": 40.8,
+              "speed_rating": 87,
+              "jokey_kazanma_orani": 13.0,
+              "jokey_tabela_orani": 40.4,
               "antrenor_kazanma_orani": 5.4,
               "wetTrack": {
                 "runs": 1,
@@ -23604,7 +23674,7 @@
                 "isMudMonster": false,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 28.9,
+              "antrenor_tabela_orani": 29.2,
               "jt_synergy": {
                 "win_pct": 11.8,
                 "runs": 7,
@@ -23632,19 +23702,19 @@
                 "avgStretchGain": -1
               },
               "pedigree_db": {
-                "score": 75,
-                "babaWinPct": 8.7,
-                "babaTop3Pct": 31.5,
-                "babaRuns": 152,
-                "kisrakBabasiWinPct": 13.3,
-                "kisrakBabasiRuns": 177,
+                "score": 76,
+                "babaWinPct": 9.1,
+                "babaTop3Pct": 32.4,
+                "babaRuns": 144,
+                "kisrakBabasiWinPct": 12.9,
+                "kisrakBabasiRuns": 176,
                 "pist": "kum"
               },
               "peak_speed_rating": 98,
               "surface_speed_rating": 85,
               "purse_class_score": 75,
               "elo_rating": {
-                "elo": 1508.8,
+                "elo": 1509.1,
                 "score": 67
               },
               "mesafe_bandi_stats": {
@@ -23732,8 +23802,8 @@
               },
               "speed_rating": 71,
               "jokey_kazanma_orani": 6.2,
-              "jokey_tabela_orani": 21.1,
-              "antrenor_kazanma_orani": 12.2,
+              "jokey_tabela_orani": 21.2,
+              "antrenor_kazanma_orani": 12.4,
               "wetTrack": {
                 "runs": 1,
                 "wins": 0,
@@ -23741,7 +23811,7 @@
                 "isMudMonster": false,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 37.8,
+              "antrenor_tabela_orani": 37.2,
               "jt_synergy": {
                 "win_pct": 16.7,
                 "runs": 14,
@@ -23769,9 +23839,9 @@
                 "avgStretchGain": 0
               },
               "pedigree_db": {
-                "score": 93,
-                "babaWinPct": 14.8,
-                "babaTop3Pct": 48.2,
+                "score": 94,
+                "babaWinPct": 15.5,
+                "babaTop3Pct": 48.8,
                 "babaRuns": 151,
                 "kisrakBabasiWinPct": 27.4,
                 "kisrakBabasiRuns": 7,
@@ -23787,7 +23857,7 @@
               "surface_speed_rating": 73,
               "purse_class_score": 83,
               "elo_rating": {
-                "elo": 1515.5,
+                "elo": 1515.9,
                 "score": 69
               },
               "mesafe_bandi_stats": {
@@ -23873,8 +23943,8 @@
                   "top4": 2
                 }
               },
-              "jokey_kazanma_orani": 7.1,
-              "jokey_tabela_orani": 22.6,
+              "jokey_kazanma_orani": 7.2,
+              "jokey_tabela_orani": 22.8,
               "antrenor_kazanma_orani": 8.4,
               "antrenor_tabela_orani": 34.2,
               "jt_synergy": {
@@ -23906,10 +23976,10 @@
               "pedigree_db": {
                 "score": 82,
                 "babaWinPct": 15.2,
-                "babaTop3Pct": 46.1,
-                "babaRuns": 232,
+                "babaTop3Pct": 46.0,
+                "babaRuns": 233,
                 "kisrakBabasiWinPct": 7.9,
-                "kisrakBabasiRuns": 343,
+                "kisrakBabasiRuns": 344,
                 "pist": "kum"
               },
               "early_pace_sim": {
@@ -23992,8 +24062,8 @@
                 }
               },
               "jokey_kazanma_orani": 8.4,
-              "jokey_tabela_orani": 27.0,
-              "antrenor_kazanma_orani": 8.7,
+              "jokey_tabela_orani": 27.2,
+              "antrenor_kazanma_orani": 8.6,
               "speed_rating": 92,
               "wetTrack": {
                 "runs": 4,
@@ -24002,7 +24072,7 @@
                 "isMudMonster": true,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 35.2,
+              "antrenor_tabela_orani": 34.8,
               "jt_synergy": {
                 "win_pct": 16.7,
                 "runs": 2,
@@ -24120,13 +24190,13 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 11.4,
-              "jokey_tabela_orani": 34.8,
-              "antrenor_kazanma_orani": 12.2,
-              "antrenor_tabela_orani": 35.2,
+              "jokey_kazanma_orani": 11.1,
+              "jokey_tabela_orani": 34.6,
+              "antrenor_kazanma_orani": 12.3,
+              "antrenor_tabela_orani": 35.4,
               "jt_synergy": {
-                "win_pct": 18.8,
-                "runs": 6,
+                "win_pct": 20.0,
+                "runs": 5,
                 "wins": 2,
                 "isHotCombo": true
               },
@@ -24239,8 +24309,8 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 6.2,
-              "jokey_tabela_orani": 25.2,
+              "jokey_kazanma_orani": 6.4,
+              "jokey_tabela_orani": 25.0,
               "antrenor_kazanma_orani": 9.3,
               "speed_rating": 83,
               "wetTrack": {
@@ -24279,11 +24349,11 @@
               },
               "pedigree_db": {
                 "score": 77,
-                "babaWinPct": 10.8,
+                "babaWinPct": 11.5,
                 "babaTop3Pct": 33.5,
-                "babaRuns": 202,
-                "kisrakBabasiWinPct": 10.6,
-                "kisrakBabasiRuns": 273,
+                "babaRuns": 190,
+                "kisrakBabasiWinPct": 9.7,
+                "kisrakBabasiRuns": 257,
                 "pist": "kum"
               },
               "early_pace_sim": {
@@ -24366,8 +24436,8 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 20.8,
-              "jokey_tabela_orani": 48.7,
+              "jokey_kazanma_orani": 20.6,
+              "jokey_tabela_orani": 48.8,
               "antrenor_kazanma_orani": 10.5,
               "antrenor_tabela_orani": 28.2,
               "jt_synergy": {
@@ -24401,8 +24471,8 @@
                 "babaWinPct": 14.2,
                 "babaTop3Pct": 33.0,
                 "babaRuns": 123,
-                "kisrakBabasiWinPct": 13.3,
-                "kisrakBabasiRuns": 177,
+                "kisrakBabasiWinPct": 12.9,
+                "kisrakBabasiRuns": 176,
                 "pist": "kum"
               }
             },
@@ -24479,8 +24549,8 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 9.2,
-              "jokey_tabela_orani": 30.2,
+              "jokey_kazanma_orani": 9.1,
+              "jokey_tabela_orani": 29.7,
               "antrenor_kazanma_orani": 10.1,
               "antrenor_tabela_orani": 33.5,
               "jt_synergy": {
@@ -24515,7 +24585,7 @@
                 "babaTop3Pct": 26.9,
                 "babaRuns": 20,
                 "kisrakBabasiWinPct": 11.3,
-                "kisrakBabasiRuns": 557,
+                "kisrakBabasiRuns": 558,
                 "pist": "kum"
               }
             },
@@ -24631,12 +24701,12 @@
                 "avgStretchGain": -2
               },
               "pedigree_db": {
-                "score": 78,
+                "score": 80,
                 "babaWinPct": 9.7,
                 "babaTop3Pct": 33.5,
                 "babaRuns": 124,
-                "kisrakBabasiWinPct": 14.4,
-                "kisrakBabasiRuns": 73,
+                "kisrakBabasiWinPct": 16.5,
+                "kisrakBabasiRuns": 62,
                 "pist": "kum"
               },
               "early_pace_sim": {
@@ -24722,10 +24792,10 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 19.8,
-              "jokey_tabela_orani": 56.3,
-              "antrenor_kazanma_orani": 12.2,
-              "speed_rating": 81,
+              "jokey_kazanma_orani": 19.7,
+              "jokey_tabela_orani": 56.0,
+              "antrenor_kazanma_orani": 12.3,
+              "speed_rating": 90,
               "wetTrack": {
                 "runs": 7,
                 "wins": 1,
@@ -24733,7 +24803,7 @@
                 "isMudMonster": true,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 35.2,
+              "antrenor_tabela_orani": 35.4,
               "jt_synergy": {
                 "win_pct": 21.1,
                 "runs": 28,
@@ -24762,26 +24832,26 @@
               },
               "pedigree_db": {
                 "score": 73,
-                "babaWinPct": 9.3,
-                "babaTop3Pct": 37.7,
-                "babaRuns": 130,
+                "babaWinPct": 9.2,
+                "babaTop3Pct": 37.5,
+                "babaRuns": 131,
                 "kisrakBabasiWinPct": 7.9,
-                "kisrakBabasiRuns": 343,
+                "kisrakBabasiRuns": 344,
                 "pist": "kum"
               },
               "peak_speed_rating": 98,
-              "surface_speed_rating": 85,
+              "surface_speed_rating": 93,
               "purse_class_score": 67,
               "elo_rating": {
-                "elo": 1444.3,
+                "elo": 1445.0,
                 "score": 51
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1200,
-                "runs": 9,
+                "runs": 10,
                 "wins": 1,
                 "top3": 2,
-                "score": 61,
+                "score": 59,
                 "isMesafeUzman": true,
                 "isMesafeZayif": false
               },
@@ -24794,6 +24864,14 @@
                 ],
                 "isHedef": true,
                 "bonus": 1.5
+              },
+              "jokey_upgrade": {
+                "delta": 11.9,
+                "isUpgrade": true,
+                "isDowngrade": false,
+                "curWinPct": 19.7,
+                "prevWinPct": 7.8,
+                "prevJokey": "Y.CENGIZ"
               }
             },
             {
@@ -24869,11 +24947,11 @@
                   "top4": 3
                 }
               },
-              "jokey_kazanma_orani": 7.6,
-              "jokey_tabela_orani": 29.4,
-              "antrenor_kazanma_orani": 12.2,
+              "jokey_kazanma_orani": 7.8,
+              "jokey_tabela_orani": 28.7,
+              "antrenor_kazanma_orani": 12.4,
               "speed_rating": 67,
-              "antrenor_tabela_orani": 37.8,
+              "antrenor_tabela_orani": 37.2,
               "jt_synergy": {
                 "win_pct": 7.1,
                 "runs": 4,
@@ -24903,7 +24981,7 @@
               "pedigree_db": {
                 "score": 79,
                 "babaWinPct": 17.1,
-                "babaTop3Pct": 39.0,
+                "babaTop3Pct": 38.5,
                 "babaRuns": 200,
                 "kisrakBabasiWinPct": 6.7,
                 "kisrakBabasiRuns": 6,
@@ -24985,7 +25063,7 @@
               "jokey_kazanma_orani": 8.4,
               "jokey_tabela_orani": 29.8,
               "antrenor_kazanma_orani": 9.4,
-              "antrenor_tabela_orani": 31.1,
+              "antrenor_tabela_orani": 31.5,
               "jt_synergy": {
                 "win_pct": 8.0,
                 "runs": 15,
@@ -25008,7 +25086,7 @@
                 "idmanTarihi": "14.11.2026"
               },
               "closing_sprint": {
-                "score": 38,
+                "score": 37,
                 "samples": 4,
                 "avgStretchGain": -3.5
               },
@@ -25101,10 +25179,10 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 7.9,
-              "jokey_tabela_orani": 28.5,
+              "jokey_kazanma_orani": 7.7,
+              "jokey_tabela_orani": 26.3,
               "antrenor_kazanma_orani": 5.4,
-              "antrenor_tabela_orani": 28.9,
+              "antrenor_tabela_orani": 29.2,
               "jt_synergy": {
                 "win_pct": 8.3,
                 "runs": 2,
@@ -25133,10 +25211,10 @@
               "pedigree_db": {
                 "score": 86,
                 "babaWinPct": 17.1,
-                "babaTop3Pct": 39.0,
+                "babaTop3Pct": 38.5,
                 "babaRuns": 200,
                 "kisrakBabasiWinPct": 11.3,
-                "kisrakBabasiRuns": 557,
+                "kisrakBabasiRuns": 558,
                 "pist": "kum"
               },
               "early_pace_sim": {
@@ -25259,9 +25337,9 @@
               },
               "pedigree_db": {
                 "score": 70,
-                "babaWinPct": 9.6,
-                "babaTop3Pct": 34.0,
-                "babaRuns": 187,
+                "babaWinPct": 9.9,
+                "babaTop3Pct": 31.5,
+                "babaRuns": 152,
                 "kisrakBabasiWinPct": 7.5,
                 "kisrakBabasiRuns": 4,
                 "pist": "kum"
@@ -25344,8 +25422,8 @@
                   "top4": 1
                 }
               },
-              "jokey_kazanma_orani": 7.7,
-              "jokey_tabela_orani": 23.0,
+              "jokey_kazanma_orani": 7.0,
+              "jokey_tabela_orani": 22.7,
               "antrenor_kazanma_orani": 9.4,
               "antrenor_tabela_orani": 28.1,
               "galop_analizi": {
@@ -25369,12 +25447,12 @@
                 "avgStretchGain": -0.5
               },
               "pedigree_db": {
-                "score": 85,
-                "babaWinPct": 18.0,
-                "babaTop3Pct": 44.9,
-                "babaRuns": 312,
+                "score": 86,
+                "babaWinPct": 18.1,
+                "babaTop3Pct": 45.2,
+                "babaRuns": 310,
                 "kisrakBabasiWinPct": 7.9,
-                "kisrakBabasiRuns": 343,
+                "kisrakBabasiRuns": 344,
                 "pist": "kum"
               },
               "unlucky_loser": {
@@ -25455,7 +25533,7 @@
               },
               "jokey_kazanma_orani": 7.9,
               "jokey_tabela_orani": 39.5,
-              "antrenor_kazanma_orani": 8.3,
+              "antrenor_kazanma_orani": 8.2,
               "speed_rating": 62,
               "wetTrack": {
                 "runs": 6,
@@ -25464,7 +25542,7 @@
                 "isMudMonster": false,
                 "isMudHater": true
               },
-              "antrenor_tabela_orani": 27.3,
+              "antrenor_tabela_orani": 26.4,
               "galop_analizi": {
                 "score": 99,
                 "galopPisti": "kaba_kum",
@@ -25486,12 +25564,12 @@
                 "avgStretchGain": 7
               },
               "pedigree_db": {
-                "score": 79,
+                "score": 80,
                 "babaWinPct": 9.7,
                 "babaTop3Pct": 30.5,
                 "babaRuns": 134,
-                "kisrakBabasiWinPct": 16.6,
-                "kisrakBabasiRuns": 290,
+                "kisrakBabasiWinPct": 17.1,
+                "kisrakBabasiRuns": 276,
                 "pist": "kum"
               },
               "early_pace_sim": {
@@ -25574,14 +25652,14 @@
                   "top4": 0
                 }
               },
-              "jokey_kazanma_orani": 10.8,
-              "jokey_tabela_orani": 39.6,
+              "jokey_kazanma_orani": 10.9,
+              "jokey_tabela_orani": 40.1,
               "antrenor_kazanma_orani": 9.4,
-              "speed_rating": 92,
-              "antrenor_tabela_orani": 31.1,
+              "speed_rating": 93,
+              "antrenor_tabela_orani": 31.5,
               "jt_synergy": {
-                "win_pct": 11.1,
-                "runs": 44,
+                "win_pct": 11.3,
+                "runs": 43,
                 "wins": 5,
                 "isHotCombo": false
               },
@@ -25607,9 +25685,9 @@
               },
               "pedigree_db": {
                 "score": 76,
-                "babaWinPct": 13.1,
-                "babaTop3Pct": 31.5,
-                "babaRuns": 66,
+                "babaWinPct": 13.2,
+                "babaTop3Pct": 31.9,
+                "babaRuns": 65,
                 "kisrakBabasiWinPct": 6.0,
                 "kisrakBabasiRuns": 8,
                 "pist": "kum"
@@ -25628,7 +25706,7 @@
               "surface_speed_rating": 95,
               "purse_class_score": 70,
               "elo_rating": {
-                "elo": 1542.0,
+                "elo": 1545.3,
                 "score": 76
               },
               "mesafe_bandi_stats": {
@@ -25730,7 +25808,7 @@
                 }
               },
               "jokey_kazanma_orani": 2.2,
-              "jokey_tabela_orani": 17.2,
+              "jokey_tabela_orani": 15.7,
               "antrenor_kazanma_orani": 9.6,
               "antrenor_tabela_orani": 36.5,
               "galop_analizi": {
@@ -25754,10 +25832,10 @@
                 "avgStretchGain": -1
               },
               "pedigree_db": {
-                "score": 97,
-                "babaWinPct": 18.4,
-                "babaTop3Pct": 47.5,
-                "babaRuns": 305,
+                "score": 96,
+                "babaWinPct": 17.7,
+                "babaTop3Pct": 47.7,
+                "babaRuns": 289,
                 "kisrakBabasiWinPct": 20.4,
                 "kisrakBabasiRuns": 195,
                 "pist": "kum"
