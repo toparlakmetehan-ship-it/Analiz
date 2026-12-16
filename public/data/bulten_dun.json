@@ -323,11 +323,11 @@
                 "isMesafeZayif": false
               },
               "jokey_upgrade": {
-                "delta": -3.9,
+                "delta": -4,
                 "isUpgrade": false,
-                "isDowngrade": false,
+                "isDowngrade": true,
                 "curWinPct": 5.4,
-                "prevWinPct": 9.3,
+                "prevWinPct": 9.4,
                 "prevJokey": "I.KATAR"
               }
             },
@@ -1500,8 +1500,8 @@
               },
               "jokey_kazanma_orani": 17.7,
               "jokey_tabela_orani": 48.4,
-              "antrenor_kazanma_orani": 8.8,
-              "antrenor_tabela_orani": 32.4,
+              "antrenor_kazanma_orani": 9,
+              "antrenor_tabela_orani": 33.2,
               "jt_synergy": {
                 "win_pct": 14.3,
                 "runs": 32,
@@ -1885,8 +1885,8 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "jokey_kazanma_orani": 9.3,
-              "jokey_tabela_orani": 33.8,
+              "jokey_kazanma_orani": 9.4,
+              "jokey_tabela_orani": 33.9,
               "antrenor_kazanma_orani": 7.1,
               "antrenor_tabela_orani": 32.5,
               "jt_synergy": {
@@ -2448,7 +2448,7 @@
               },
               "jokey_kazanma_orani": 10.2,
               "jokey_tabela_orani": 32.7,
-              "antrenor_kazanma_orani": 8.8,
+              "antrenor_kazanma_orani": 9,
               "speed_rating": 75,
               "wetTrack": {
                 "runs": 2,
@@ -2457,7 +2457,7 @@
                 "isMudMonster": true,
                 "isMudHater": false
               },
-              "antrenor_tabela_orani": 32.4,
+              "antrenor_tabela_orani": 33.2,
               "jt_synergy": {
                 "win_pct": 11.1,
                 "runs": 8,
@@ -2480,7 +2480,7 @@
                 "idmanTarihi": "9.11.2026"
               },
               "closing_sprint": {
-                "score": 39,
+                "score": 40,
                 "samples": 4,
                 "avgStretchGain": -1
               },
@@ -2728,8 +2728,8 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "jokey_kazanma_orani": 9.3,
-              "jokey_tabela_orani": 33.8,
+              "jokey_kazanma_orani": 9.4,
+              "jokey_tabela_orani": 33.9,
               "antrenor_kazanma_orani": 4.9,
               "antrenor_tabela_orani": 26.7,
               "jt_synergy": {
@@ -3158,8 +3158,8 @@
               },
               "jokey_kazanma_orani": 4.7,
               "jokey_tabela_orani": 26.6,
-              "antrenor_kazanma_orani": 8.8,
-              "antrenor_tabela_orani": 32.4,
+              "antrenor_kazanma_orani": 9,
+              "antrenor_tabela_orani": 33.2,
               "galop_analizi": {
                 "score": 42,
                 "galopPisti": "kaba_kum",
@@ -3317,7 +3317,7 @@
               },
               "lgbm_5y_prob": 21.2,
               "lgbm_5y_score": 79,
-              "speed_rating": 86,
+              "speed_rating": 85,
               "peak_speed_rating": 98,
               "surface_speed_rating": 90,
               "purse_class_score": 64,
@@ -3348,6 +3348,16 @@
                 "curWinPct": 6.6,
                 "prevWinPct": 17.7,
                 "prevJokey": "F.YARDIMCI"
+              },
+              "hedef_kosu": {
+                "count": 3,
+                "signals": [
+                  "Keskin Taze Galop",
+                  "Mesafe Uzmanı",
+                  "Optimum Dinlenme"
+                ],
+                "isHedef": true,
+                "bonus": 1.5
               }
             },
             {
@@ -3483,7 +3493,7 @@
               "lgbm_5y_prob": 3.7,
               "lgbm_5y_score": 50,
               "peak_speed_rating": 73,
-              "surface_speed_rating": 56,
+              "surface_speed_rating": 55,
               "purse_class_score": 54,
               "elo_rating": {
                 "elo": 1435.5,
@@ -4182,7 +4192,7 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "speed_rating": 91,
+              "speed_rating": 90,
               "jokey_kazanma_orani": 10.2,
               "jokey_tabela_orani": 32.7,
               "antrenor_kazanma_orani": 7.4,
@@ -5237,7 +5247,7 @@
                 "idmanTarihi": "21.11.2026"
               },
               "closing_sprint": {
-                "score": 66,
+                "score": 67,
                 "samples": 4,
                 "avgStretchGain": 0.5
               },
@@ -6415,11 +6425,11 @@
                 "isMesafeZayif": false
               },
               "jokey_upgrade": {
-                "delta": -4.6,
+                "delta": -5.1,
                 "isUpgrade": false,
                 "isDowngrade": true,
                 "curWinPct": 7.9,
-                "prevWinPct": 12.5,
+                "prevWinPct": 13,
                 "prevJokey": "S.CELIK"
               }
             },
@@ -6920,8 +6930,8 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "jokey_kazanma_orani": 9.3,
-              "jokey_tabela_orani": 33.8,
+              "jokey_kazanma_orani": 9.4,
+              "jokey_tabela_orani": 33.9,
               "antrenor_kazanma_orani": 4.2,
               "speed_rating": 68,
               "wetTrack": {
@@ -7606,8 +7616,8 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "jokey_kazanma_orani": 7.5,
-              "jokey_tabela_orani": 26.8,
+              "jokey_kazanma_orani": 7.6,
+              "jokey_tabela_orani": 26.3,
               "antrenor_kazanma_orani": 8.9,
               "antrenor_tabela_orani": 30.7,
               "jt_synergy": {
@@ -7790,7 +7800,7 @@
                 "isMudHater": false
               },
               "elo_rating": {
-                "elo": 1520.8,
+                "elo": 1520.2,
                 "score": 70
               },
               "mesafe_bandi_stats": {
@@ -7923,8 +7933,8 @@
                 "isMudHater": false
               },
               "elo_rating": {
-                "elo": 1479.5,
-                "score": 60
+                "elo": 1497.2,
+                "score": 64
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1500,
@@ -8333,8 +8343,8 @@
                 "isMudHater": false
               },
               "elo_rating": {
-                "elo": 1542.2,
-                "score": 76
+                "elo": 1540.9,
+                "score": 75
               },
               "mesafe_bandi_stats": {
                 "mesafe": 1500,
@@ -8352,6 +8362,16 @@
                 "curWinPct": 19.9,
                 "prevWinPct": 5.6,
                 "prevJokey": "A.CANKAYA"
+              },
+              "hedef_kosu": {
+                "count": 3,
+                "signals": [
+                  "Jokey Terfisi",
+                  "Mesafe Uzmanı",
+                  "Optimum Dinlenme"
+                ],
+                "isHedef": true,
+                "bonus": 1.5
               }
             },
             {
@@ -9430,8 +9450,8 @@
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
               "speed_rating": 88,
-              "jokey_kazanma_orani": 9.3,
-              "jokey_tabela_orani": 33.8,
+              "jokey_kazanma_orani": 9.4,
+              "jokey_tabela_orani": 33.9,
               "antrenor_kazanma_orani": 11.4,
               "wetTrack": {
                 "runs": 7,
@@ -10701,8 +10721,8 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "jokey_kazanma_orani": 9.3,
-              "jokey_tabela_orani": 33.8,
+              "jokey_kazanma_orani": 9.4,
+              "jokey_tabela_orani": 33.9,
               "antrenor_kazanma_orani": 4.9,
               "speed_rating": 67,
               "wetTrack": {
@@ -10987,7 +11007,7 @@
               },
               "lgbm_5y_prob": 11.7,
               "lgbm_5y_score": 70,
-              "peak_speed_rating": 98,
+              "peak_speed_rating": 97,
               "surface_speed_rating": 84,
               "purse_class_score": 66,
               "elo_rating": {
@@ -11239,8 +11259,8 @@
               },
               "jokey_kazanma_orani": 17.7,
               "jokey_tabela_orani": 48.4,
-              "antrenor_kazanma_orani": 8.8,
-              "antrenor_tabela_orani": 32.4,
+              "antrenor_kazanma_orani": 9,
+              "antrenor_tabela_orani": 33.2,
               "jt_synergy": {
                 "win_pct": 14.3,
                 "runs": 32,
@@ -11831,8 +11851,8 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "jokey_kazanma_orani": 7.5,
-              "jokey_tabela_orani": 26.8,
+              "jokey_kazanma_orani": 7.6,
+              "jokey_tabela_orani": 26.3,
               "antrenor_kazanma_orani": 4.9,
               "antrenor_tabela_orani": 26.7,
               "jt_synergy": {
@@ -12085,8 +12105,8 @@
                 "text": "Anne Kardeşleri: SEYRAN ABLA (1 Galibiyet / 10 Koşu)",
                 "badge": "⭐ Tabela Gören Kardeşler (Anne Kardeşleri: SEYRAN ABLA (1 Galibiyet / 10 Koşu))"
               },
-              "jokey_kazanma_orani": 9.3,
-              "jokey_tabela_orani": 33.8,
+              "jokey_kazanma_orani": 9.4,
+              "jokey_tabela_orani": 33.9,
               "antrenor_kazanma_orani": 4.2,
               "antrenor_tabela_orani": 26.4,
               "jt_synergy": {
@@ -13087,8 +13107,8 @@
                 "babaWinPct": 12.5,
                 "babaTop3Pct": 37.8,
                 "babaRuns": 302,
-                "kisrakBabasiWinPct": 12.4,
-                "kisrakBabasiRuns": 288,
+                "kisrakBabasiWinPct": 12.5,
+                "kisrakBabasiRuns": 286,
                 "pist": "kum"
               },
               "lgbm_5y_prob": 2.5,
@@ -13387,10 +13407,10 @@
                 "avgStretchGain": 4
               },
               "pedigree_db": {
-                "score": 75,
-                "babaWinPct": 9.9,
-                "babaTop3Pct": 34.8,
-                "babaRuns": 142,
+                "score": 76,
+                "babaWinPct": 10,
+                "babaTop3Pct": 35.3,
+                "babaRuns": 140,
                 "kisrakBabasiWinPct": 10.4,
                 "kisrakBabasiRuns": 240,
                 "pist": "kum"
@@ -13847,7 +13867,7 @@
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
               },
-              "peak_speed_rating": 67,
+              "peak_speed_rating": 66,
               "surface_speed_rating": 51,
               "jt_synergy": {
                 "win_pct": 6.7,
@@ -14711,7 +14731,7 @@
               "surface_speed_rating": 49,
               "purse_class_score": 75,
               "elo_rating": {
-                "elo": 1525.2,
+                "elo": 1524,
                 "score": 71
               },
               "mesafe_bandi_stats": {
@@ -15195,9 +15215,9 @@
               },
               "pedigree_db": {
                 "score": 67,
-                "babaWinPct": 6.8,
-                "babaTop3Pct": 30.6,
-                "babaRuns": 65,
+                "babaWinPct": 6.9,
+                "babaTop3Pct": 31.5,
+                "babaRuns": 63,
                 "kisrakBabasiWinPct": 7.1,
                 "kisrakBabasiRuns": 19,
                 "pist": "sentetik"
@@ -15323,7 +15343,7 @@
                 "babaTop3Pct": 40.3,
                 "babaRuns": 168,
                 "kisrakBabasiWinPct": 12.1,
-                "kisrakBabasiRuns": 180,
+                "kisrakBabasiRuns": 179,
                 "pist": "sentetik"
               },
               "lgbm_5y_prob": 30.3,
@@ -15437,8 +15457,8 @@
                 "text": "Anne Kardeşleri: BAKA BABA (0 Koşu tecrübesi)",
                 "badge": ""
               },
-              "jokey_kazanma_orani": 21.5,
-              "jokey_tabela_orani": 52.9,
+              "jokey_kazanma_orani": 21.6,
+              "jokey_tabela_orani": 53.2,
               "antrenor_kazanma_orani": 18.8,
               "antrenor_tabela_orani": 49.3,
               "jt_synergy": {
@@ -16223,7 +16243,7 @@
                 "badge": "🥽 SK Eklendi"
               },
               "elo_rating": {
-                "elo": 1565,
+                "elo": 1564.9,
                 "score": 81
               },
               "unlucky_loser": {
@@ -16503,7 +16523,7 @@
                 "babaTop3Pct": 38.9,
                 "babaRuns": 23,
                 "kisrakBabasiWinPct": 12.1,
-                "kisrakBabasiRuns": 180,
+                "kisrakBabasiRuns": 179,
                 "pist": "sentetik"
               },
               "lgbm_5y_prob": 0.9,
@@ -20338,8 +20358,8 @@
                 "badge": "🥽 İlk Kez KG"
               },
               "elo_rating": {
-                "elo": 1479.9,
-                "score": 60
+                "elo": 1477.3,
+                "score": 59
               },
               "unlucky_loser": {
                 "badge": "🕵️ Şanssız",
@@ -21536,8 +21556,8 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "jokey_kazanma_orani": 21.5,
-              "jokey_tabela_orani": 52.9,
+              "jokey_kazanma_orani": 21.6,
+              "jokey_tabela_orani": 53.2,
               "antrenor_kazanma_orani": 12.2,
               "antrenor_tabela_orani": 38.9,
               "closing_sprint": {
@@ -22624,8 +22644,8 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "jokey_kazanma_orani": 21.5,
-              "jokey_tabela_orani": 52.9,
+              "jokey_kazanma_orani": 21.6,
+              "jokey_tabela_orani": 53.2,
               "antrenor_kazanma_orani": 18.8,
               "antrenor_tabela_orani": 49.3,
               "jt_synergy": {
@@ -23593,7 +23613,7 @@
                 "pist": "sentetik"
               },
               "elo_rating": {
-                "elo": 1546.7,
+                "elo": 1546.6,
                 "score": 77
               },
               "unlucky_loser": {
@@ -26279,8 +26299,8 @@
                 "hasSiblings": false,
                 "text": "Arşivde koşan anne kardeşi kaydı yok"
               },
-              "jokey_kazanma_orani": 21.5,
-              "jokey_tabela_orani": 52.9,
+              "jokey_kazanma_orani": 21.6,
+              "jokey_tabela_orani": 53.2,
               "antrenor_kazanma_orani": 9.6,
               "antrenor_tabela_orani": 51.9,
               "galop_analizi": {
