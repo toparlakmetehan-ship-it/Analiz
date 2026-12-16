@@ -7585,15 +7585,14 @@
                 "isMesafeZayif": false
               },
               "hedef_kosu": {
-                "count": 4,
+                "count": 3,
                 "signals": [
-                  "Jokey Terfisi",
                   "Keskin Taze Galop",
                   "Mesafe Uzmanı",
                   "Optimum Dinlenme"
                 ],
                 "isHedef": true,
-                "bonus": 2.5
+                "bonus": 1.5
               }
             },
             {
@@ -8928,17 +8927,7 @@
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
               },
-              "surface_speed_rating": 98,
-              "hedef_kosu": {
-                "count": 3,
-                "signals": [
-                  "Keskin Taze Galop",
-                  "Mesafe Uzmanı",
-                  "Optimum Dinlenme"
-                ],
-                "isHedef": true,
-                "bonus": 1.5
-              }
+              "surface_speed_rating": 98
             },
             {
               "no": 7,
@@ -11280,6 +11269,16 @@
                 "curWinPct": 19.0,
                 "prevWinPct": 5.6,
                 "prevJokey": "L.TAPTIK"
+              },
+              "hedef_kosu": {
+                "count": 3,
+                "signals": [
+                  "Jokey Terfisi",
+                  "Mesafe Uzmanı",
+                  "Optimum Dinlenme"
+                ],
+                "isHedef": true,
+                "bonus": 1.5
               }
             },
             {

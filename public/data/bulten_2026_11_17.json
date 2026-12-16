@@ -16207,6 +16207,16 @@
                 "curWinPct": 8.3,
                 "prevWinPct": 3.2,
                 "prevJokey": "GOK.BEKTAS"
+              },
+              "hedef_kosu": {
+                "count": 3,
+                "signals": [
+                  "Jokey Terfisi",
+                  "Keskin Taze Galop",
+                  "Optimum Dinlenme"
+                ],
+                "isHedef": true,
+                "bonus": 1.5
               }
             },
             {
@@ -19081,17 +19091,6 @@
                 "score": 60,
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
-              },
-              "hedef_kosu": {
-                "count": 4,
-                "signals": [
-                  "Jokey Terfisi",
-                  "Keskin Taze Galop",
-                  "Mesafe Uzmanı",
-                  "Optimum Dinlenme"
-                ],
-                "isHedef": true,
-                "bonus": 2.5
               }
             },
             {
@@ -19603,12 +19602,11 @@
                 "badge": "🥽 İlk Kez DB"
               },
               "hedef_kosu": {
-                "count": 5,
+                "count": 4,
                 "signals": [
                   "Jokey Terfisi",
                   "Keskin Taze Galop",
                   "🥽 İlk Kez DB",
-                  "Mesafe Uzmanı",
                   "Optimum Dinlenme"
                 ],
                 "isHedef": true,

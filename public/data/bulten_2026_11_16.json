@@ -3665,15 +3665,14 @@
                 "reason": "Son 400m #2 (28.78s) ama 4."
               },
               "hedef_kosu": {
-                "count": 4,
+                "count": 3,
                 "signals": [
-                  "Jokey Terfisi",
                   "Keskin Taze Galop",
                   "Mesafe Uzmanı",
                   "Optimum Dinlenme"
                 ],
                 "isHedef": true,
-                "bonus": 2.5
+                "bonus": 1.5
               },
               "jt_synergy": {
                 "win_pct": 8.3,
@@ -24858,6 +24857,16 @@
                 "curWinPct": 10.4,
                 "prevWinPct": 3.1,
                 "prevJokey": "M.T.COSKUN"
+              },
+              "hedef_kosu": {
+                "count": 3,
+                "signals": [
+                  "Jokey Terfisi",
+                  "Keskin Taze Galop",
+                  "Mesafe Uzmanı"
+                ],
+                "isHedef": true,
+                "bonus": 1.5
               }
             },
             {

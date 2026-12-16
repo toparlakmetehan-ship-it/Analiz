@@ -6,8 +6,8 @@
     "Antalya",
     "İzmir"
   ],
-  "guncellemeZamani": "2026-12-16T04:22:34.601519",
-  "sonSenkronizasyon": "04:22:34",
+  "guncellemeZamani": "2026-12-16T05:04:47.399070",
+  "sonSenkronizasyon": "05:04:47",
   "kaynak": "TJK Resmî Yarış Programı ve İstatistik Veritabanı (Canlı Resmî Veri Akışı)",
   "hipodromlar": [
     {
@@ -3628,7 +3628,7 @@
                 "grup_tabela_sayisi": 0,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (G 3 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 2 kez elit açık/grup (KV-7, G 3) koşularda boy göstermiştir (0 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 2 kez elit açık/grup (G 3, KV-7) koşularda boy göstermiştir (0 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
@@ -3778,7 +3778,7 @@
                 "grup_tabela_sayisi": 3,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (G 3 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 5 kez elit açık/grup (KV-7, KV-8/9, G 3) koşularda boy göstermiştir (3 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 5 kez elit açık/grup (G 3, KV-7, KV-8/9) koşularda boy göstermiştir (3 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
@@ -4931,19 +4931,19 @@
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
-                "tarih": "",
-                "pist": "",
-                "sehir": "",
-                "tur": "Resmî Galop Yok",
-                "derece": "Resmî Galop Kaydı Yok",
-                "son400hiz": null,
+                "tarih": "29.11.2026",
+                "pist": "Kum",
+                "sehir": "Adana",
+                "tur": "Sprint",
+                "derece": "400: 0.26.80",
+                "son400hiz": 53.7,
                 "d_1200": "",
                 "d_1000": "",
                 "d_800": "",
                 "d_600": "",
-                "d_400": "",
+                "d_400": "0.26.80",
                 "d_200": "",
-                "durum_kodu": "Kayıtsız"
+                "durum_kodu": "Adana Kum"
               },
               "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 6 tanesinde (%72.2) yarış içi ara-pozisyon ölçümleri Orta Grup stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
               "tempo_delta": 1,
@@ -5014,19 +5014,18 @@
                 "isMudHater": true
               },
               "galop_analizi": {
-                "score": 38,
+                "score": 80,
                 "galopPisti": "kaba_kum",
                 "pistRaw": "Kum",
-                "hipodrom": "ANKARA",
-                "splitCount": 2,
+                "hipodrom": "ADANA",
+                "splitCount": 1,
                 "splits": {
-                  "400": 28.5,
-                  "800": 57.5
+                  "400": 26.8
                 },
                 "kickBonus": 0,
-                "pistUyum": "Yavaş Kaba Kum Galobu (-2.0)",
-                "daysAgo": 49,
-                "idmanTarihi": "29.10.2026"
+                "pistUyum": "İyi Kaba Kum Galobu (+4.0)",
+                "daysAgo": 18,
+                "idmanTarihi": "29.11.2026"
               },
               "closing_sprint": {
                 "score": 54,
@@ -5098,19 +5097,19 @@
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
-                "tarih": "",
-                "pist": "",
-                "sehir": "",
-                "tur": "Resmî Galop Yok",
-                "derece": "Resmî Galop Kaydı Yok",
-                "son400hiz": null,
+                "tarih": "12.12.2026",
+                "pist": "Kum",
+                "sehir": "Adana",
+                "tur": "Galop",
+                "derece": "1000: 1.11.50 / 400: 0.29.20",
+                "son400hiz": 49.3,
                 "d_1200": "",
-                "d_1000": "",
+                "d_1000": "1.11.50",
                 "d_800": "",
                 "d_600": "",
-                "d_400": "",
+                "d_400": "0.29.20",
                 "d_200": "",
-                "durum_kodu": "Kayıtsız"
+                "durum_kodu": "Adana Kum"
               },
               "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 5 tanesinde (%63.9) yarış içi ara-pozisyon ölçümleri Düzlük Sprinteri stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
               "tempo_delta": 1,
@@ -5175,19 +5174,19 @@
                 "isMudHater": false
               },
               "galop_analizi": {
-                "score": 63,
+                "score": 35,
                 "galopPisti": "kaba_kum",
                 "pistRaw": "Kum",
                 "hipodrom": "ADANA",
                 "splitCount": 2,
                 "splits": {
-                  "400": 27.5,
-                  "600": 41.4
+                  "400": 29.2,
+                  "1000": 71.5
                 },
                 "kickBonus": 0,
-                "pistUyum": "Sıradan Kaba Kum Galobu (0)",
-                "daysAgo": 28,
-                "idmanTarihi": "19.11.2026"
+                "pistUyum": "Yavaş Kaba Kum Galobu (-2.0)",
+                "daysAgo": 5,
+                "idmanTarihi": "12.12.2026"
               },
               "closing_sprint": {
                 "score": 49,
@@ -5432,19 +5431,19 @@
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
-                "tarih": "",
-                "pist": "",
-                "sehir": "",
-                "tur": "Resmî Galop Yok",
-                "derece": "Resmî Galop Kaydı Yok",
-                "son400hiz": null,
+                "tarih": "13.12.2026",
+                "pist": "Kum",
+                "sehir": "İzmir",
+                "tur": "Galop",
+                "derece": "1000: 1.13.00 / 400: 0.29.00",
+                "son400hiz": 49.7,
                 "d_1200": "",
-                "d_1000": "",
+                "d_1000": "1.13.00",
                 "d_800": "",
                 "d_600": "",
-                "d_400": "",
+                "d_400": "0.29.00",
                 "d_200": "",
-                "durum_kodu": "Kayıtsız"
+                "durum_kodu": "İzmir Kum"
               },
               "taktik_yorum": "Son 8 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Düzlük Sprinteri (%55.6). Baskın taktik Düzlük Sprinteri kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
               "tempo_delta": 1,
@@ -5493,6 +5492,21 @@
                 "top3": 5,
                 "isMudMonster": true,
                 "isMudHater": false
+              },
+              "galop_analizi": {
+                "score": 35,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum",
+                "hipodrom": "IZMIR",
+                "splitCount": 2,
+                "splits": {
+                  "400": 29,
+                  "1000": 73
+                },
+                "kickBonus": 0,
+                "pistUyum": "Yavaş Kaba Kum Galobu (-2.0)",
+                "daysAgo": 4,
+                "idmanTarihi": "13.12.2026"
               },
               "closing_sprint": {
                 "score": 93,
@@ -5571,19 +5585,19 @@
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
-                "tarih": "",
-                "pist": "",
-                "sehir": "",
-                "tur": "Resmî Galop Yok",
-                "derece": "Resmî Galop Kaydı Yok",
-                "son400hiz": null,
+                "tarih": "15.12.2026",
+                "pist": "Kum",
+                "sehir": "Adana",
+                "tur": "Sprint",
+                "derece": "400: 0.28.20",
+                "son400hiz": 51.1,
                 "d_1200": "",
                 "d_1000": "",
                 "d_800": "",
                 "d_600": "",
-                "d_400": "",
+                "d_400": "0.28.20",
                 "d_200": "",
-                "durum_kodu": "Kayıtsız"
+                "durum_kodu": "Adana Kum"
               },
               "taktik_yorum": "Son 8 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Kaçak / Lider (%44.4). Baskın taktik Kaçak / Lider kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
               "tempo_delta": -1,
@@ -5642,19 +5656,18 @@
                 "isMudHater": false
               },
               "galop_analizi": {
-                "score": 57,
+                "score": 43,
                 "galopPisti": "kaba_kum",
                 "pistRaw": "Kum",
                 "hipodrom": "ADANA",
-                "splitCount": 2,
+                "splitCount": 1,
                 "splits": {
-                  "400": 27.8,
-                  "600": 41.8
+                  "400": 28.2
                 },
                 "kickBonus": 0,
-                "pistUyum": "Sıradan Kaba Kum Galobu (0)",
-                "daysAgo": 37,
-                "idmanTarihi": "10.11.2026"
+                "pistUyum": "Yavaş Kaba Kum Galobu (-2.0)",
+                "daysAgo": 2,
+                "idmanTarihi": "15.12.2026"
               },
               "closing_sprint": {
                 "score": 35,
@@ -5727,19 +5740,19 @@
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
-                "tarih": "",
-                "pist": "",
-                "sehir": "",
-                "tur": "Resmî Galop Yok",
-                "derece": "Resmî Galop Kaydı Yok",
-                "son400hiz": null,
+                "tarih": "6.12.2026",
+                "pist": "Kum-İç",
+                "sehir": "Antalya",
+                "tur": "Galop",
+                "derece": "1000: 1.13.00 / 400: 0.29.00",
+                "son400hiz": 49.7,
                 "d_1200": "",
-                "d_1000": "",
+                "d_1000": "1.13.00",
                 "d_800": "",
                 "d_600": "",
-                "d_400": "",
+                "d_400": "0.29.00",
                 "d_200": "",
-                "durum_kodu": "Kayıtsız"
+                "durum_kodu": "Antalya Kum-İç"
               },
               "taktik_yorum": "Son 8 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Orta Grup (%55.6). Baskın taktik Orta Grup kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
               "tempo_delta": 1,
@@ -5891,19 +5904,19 @@
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
-                "tarih": "",
-                "pist": "",
-                "sehir": "",
-                "tur": "Resmî Galop Yok",
-                "derece": "Resmî Galop Kaydı Yok",
-                "son400hiz": null,
+                "tarih": "15.12.2026",
+                "pist": "Kum-İç",
+                "sehir": "Antalya",
+                "tur": "Galop",
+                "derece": "600: 0.43.50 / 400: 0.28.50",
+                "son400hiz": 50.5,
                 "d_1200": "",
                 "d_1000": "",
                 "d_800": "",
-                "d_600": "",
-                "d_400": "",
+                "d_600": "0.43.50",
+                "d_400": "0.28.50",
                 "d_200": "",
-                "durum_kodu": "Kayıtsız"
+                "durum_kodu": "Antalya Kum-İç"
               },
               "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 7 tanesinde (%80.6) yarış içi ara-pozisyon ölçümleri Kaçak / Lider stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
               "tempo_delta": -1,
@@ -5952,6 +5965,21 @@
                 "top3": 0,
                 "isMudMonster": false,
                 "isMudHater": true
+              },
+              "galop_analizi": {
+                "score": 36,
+                "galopPisti": "kaba_kum",
+                "pistRaw": "Kum-İç",
+                "hipodrom": "ANTALYA",
+                "splitCount": 2,
+                "splits": {
+                  "400": 28.5,
+                  "600": 43.5
+                },
+                "kickBonus": 0,
+                "pistUyum": "Yavaş Kaba Kum Galobu (-2.0)",
+                "daysAgo": 2,
+                "idmanTarihi": "15.12.2026"
               },
               "closing_sprint": {
                 "score": 36,
@@ -6017,19 +6045,19 @@
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
-                "tarih": "",
-                "pist": "",
-                "sehir": "",
-                "tur": "Resmî Galop Yok",
-                "derece": "Resmî Galop Kaydı Yok",
-                "son400hiz": null,
+                "tarih": "11.12.2026",
+                "pist": "Kum-İç",
+                "sehir": "Antalya",
+                "tur": "Galop",
+                "derece": "800: 0.55.40 / 400: 0.27.50",
+                "son400hiz": 52.4,
                 "d_1200": "",
                 "d_1000": "",
-                "d_800": "",
+                "d_800": "0.55.40",
                 "d_600": "",
-                "d_400": "",
+                "d_400": "0.27.50",
                 "d_200": "",
-                "durum_kodu": "Kayıtsız"
+                "durum_kodu": "Antalya Kum-İç"
               },
               "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 5 tanesinde (%77.8) yarış içi ara-pozisyon ölçümleri Presçi stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
               "tempo_delta": 1,
@@ -6065,7 +6093,7 @@
                 "grup_tabela_sayisi": 3,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (G 1 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 5 kez elit açık/grup (KV-7, G 1, G 3) koşularda boy göstermiştir (3 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 5 kez elit açık/grup (G 3, KV-7, G 1) koşularda boy göstermiştir (3 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
@@ -6094,19 +6122,19 @@
                 "isMudHater": false
               },
               "galop_analizi": {
-                "score": 46,
+                "score": 65,
                 "galopPisti": "kaba_kum",
                 "pistRaw": "Kum-İç",
                 "hipodrom": "ANTALYA",
                 "splitCount": 2,
                 "splits": {
-                  "400": 28.6,
-                  "800": 56
+                  "400": 27.5,
+                  "800": 55.4
                 },
                 "kickBonus": 0,
-                "pistUyum": "Yavaş Kaba Kum Galobu (-2.0)",
-                "daysAgo": 25,
-                "idmanTarihi": "22.11.2026"
+                "pistUyum": "Sıradan Kaba Kum Galobu (0)",
+                "daysAgo": 6,
+                "idmanTarihi": "11.12.2026"
               },
               "closing_sprint": {
                 "score": 49,
@@ -6166,19 +6194,19 @@
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
-                "tarih": "",
-                "pist": "",
-                "sehir": "",
-                "tur": "Resmî Galop Yok",
-                "derece": "Resmî Galop Kaydı Yok",
-                "son400hiz": null,
+                "tarih": "12.12.2026",
+                "pist": "Kum-İç",
+                "sehir": "Antalya",
+                "tur": "Galop",
+                "derece": "800: 0.59.00 / 400: 0.30.00",
+                "son400hiz": 48,
                 "d_1200": "",
                 "d_1000": "",
-                "d_800": "",
+                "d_800": "0.59.00",
                 "d_600": "",
-                "d_400": "",
+                "d_400": "0.30.00",
                 "d_200": "",
-                "durum_kodu": "Kayıtsız"
+                "durum_kodu": "Antalya Kum-İç"
               },
               "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 6 tanesinde (%80.6) yarış içi ara-pozisyon ölçümleri Orta Grup stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
               "tempo_delta": 1,
@@ -6256,12 +6284,12 @@
                 "splitCount": 2,
                 "splits": {
                   "400": 30,
-                  "800": 59.9
+                  "800": 59
                 },
                 "kickBonus": 0,
                 "pistUyum": "Yavaş Kaba Kum Galobu (-2.0)",
-                "daysAgo": 32,
-                "idmanTarihi": "15.11.2026"
+                "daysAgo": 5,
+                "idmanTarihi": "12.12.2026"
               },
               "closing_sprint": {
                 "score": 53,
@@ -6332,19 +6360,19 @@
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
-                "tarih": "",
-                "pist": "",
-                "sehir": "",
-                "tur": "Resmî Galop Yok",
-                "derece": "Resmî Galop Kaydı Yok",
-                "son400hiz": null,
+                "tarih": "9.12.2026",
+                "pist": "Kum",
+                "sehir": "Bursa",
+                "tur": "Galop",
+                "derece": "600: 0.43.40 / 400: 0.28.70",
+                "son400hiz": 50.2,
                 "d_1200": "",
                 "d_1000": "",
                 "d_800": "",
-                "d_600": "",
-                "d_400": "",
+                "d_600": "0.43.40",
+                "d_400": "0.28.70",
                 "d_200": "",
-                "durum_kodu": "Kayıtsız"
+                "durum_kodu": "Bursa Kum"
               },
               "taktik_yorum": "Son 8 ölçümlü koşuda stiller değişkenlik gösterdi; en sık görülen stil Orta Grup (%52.8). Baskın taktik Orta Grup kabul edildi, tempo etkisi sınırlandırıldı. Kaynak: Accurace (resmî olmayan ölçüm).",
               "tempo_delta": 1,
@@ -7896,7 +7924,7 @@
                 "grup_tabela_sayisi": 3,
                 "class_bonus": 0,
                 "badge": "💎 ÜST GRUP TECRÜBELİ (G 1 Koşmuş · Puan Nötr)",
-                "aciklama": "Safkan geçmişte 5 kez elit açık/grup (KV-7, KV-8/9, G 1) koşularda boy göstermiştir (3 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
+                "aciklama": "Safkan geçmişte 5 kez elit açık/grup (KV-7, G 1, KV-8/9) koşularda boy göstermiştir (3 kez ilk 5'te bitirdi). Kural gereği üst grupta koşmuş olmak tek başına puan avantajı sağlamaz; safkanın gerçek form ve tabela performansı esas alınır (Puan Nötr)."
               },
               "anne_kardesleri": {
                 "score": 65,
@@ -19957,19 +19985,19 @@
               "agf_orani": null,
               "ganyan": null,
               "son_galop": {
-                "tarih": "9.12.2026",
-                "pist": "Kum",
-                "sehir": "İzmir",
-                "tur": "Galop",
-                "derece": "600: 0.38.50 / 400: 0.25.00",
-                "son400hiz": 57.6,
+                "tarih": "",
+                "pist": "",
+                "sehir": "",
+                "tur": "Resmî Galop Yok",
+                "derece": "Resmî Galop Kaydı Yok",
+                "son400hiz": null,
                 "d_1200": "",
                 "d_1000": "",
                 "d_800": "",
-                "d_600": "0.38.50",
-                "d_400": "0.25.00",
+                "d_600": "",
+                "d_400": "",
                 "d_200": "",
-                "durum_kodu": "İzmir Kum"
+                "durum_kodu": "Kayıtsız"
               },
               "taktik_yorum": "Son 8 sınıflandırılabilir geçmiş koşunun 5 tanesinde (%52.8) yarış içi ara-pozisyon ölçümleri Presçi stilini gösterdi. Kaynak: Accurace, resmî olmayan 100 m ara-pozisyon ölçümleri; TJK yarış kaydıyla tarih, şehir, koşu, at adı ve bitiriş sırası üzerinden eşleştirildi.",
               "tempo_delta": 1,
