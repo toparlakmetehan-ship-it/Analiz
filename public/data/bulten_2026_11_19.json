@@ -361,6 +361,16 @@
                 "curWinPct": 17.5,
                 "prevWinPct": 8.5,
                 "prevJokey": "F.CETINBAS"
+              },
+              "hedef_kosu": {
+                "count": 3,
+                "signals": [
+                  "Jokey Terfisi",
+                  "Keskin Taze Galop",
+                  "Mesafe Uzmanı"
+                ],
+                "isHedef": true,
+                "bonus": 1.5
               }
             },
             {
@@ -494,17 +504,6 @@
                 "score": 72,
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
-              },
-              "hedef_kosu": {
-                "count": 4,
-                "signals": [
-                  "Jokey Terfisi",
-                  "Keskin Taze Galop",
-                  "Mesafe Uzmanı",
-                  "Optimum Dinlenme"
-                ],
-                "isHedef": true,
-                "bonus": 2.5
               },
               "elo_rating": {
                 "elo": 1506.3,
@@ -3901,6 +3900,16 @@
                 "curWinPct": 16.7,
                 "prevWinPct": 11.8,
                 "prevJokey": "E.CIZIK"
+              },
+              "hedef_kosu": {
+                "count": 3,
+                "signals": [
+                  "Jokey Terfisi",
+                  "🥽 İlk Kez SKG",
+                  "Mesafe Uzmanı"
+                ],
+                "isHedef": true,
+                "bonus": 1.5
               }
             },
             {
@@ -6769,6 +6778,16 @@
                 "curWinPct": 12.5,
                 "prevWinPct": 8.3,
                 "prevJokey": "M.UYAR"
+              },
+              "hedef_kosu": {
+                "count": 3,
+                "signals": [
+                  "Jokey Terfisi",
+                  "Keskin Taze Galop",
+                  "Mesafe Uzmanı"
+                ],
+                "isHedef": true,
+                "bonus": 1.5
               }
             },
             {
@@ -7655,6 +7674,16 @@
                 "curWinPct": 14.1,
                 "prevWinPct": 5.3,
                 "prevJokey": "SERH.CELIK"
+              },
+              "hedef_kosu": {
+                "count": 3,
+                "signals": [
+                  "Jokey Terfisi",
+                  "Mesafe Uzmanı",
+                  "Optimum Dinlenme"
+                ],
+                "isHedef": true,
+                "bonus": 1.5
               }
             },
             {
@@ -10833,16 +10862,6 @@
               "elo_rating": {
                 "elo": 1533.0,
                 "score": 73
-              },
-              "hedef_kosu": {
-                "count": 3,
-                "signals": [
-                  "Jokey Terfisi",
-                  "Keskin Taze Galop",
-                  "Mesafe Uzmanı"
-                ],
-                "isHedef": true,
-                "bonus": 1.5
               }
             },
             {
@@ -19505,14 +19524,15 @@
                 "badge": "🥽 İlk Kez KG"
               },
               "hedef_kosu": {
-                "count": 3,
+                "count": 4,
                 "signals": [
+                  "Jokey Terfisi",
                   "Keskin Taze Galop",
                   "🥽 İlk Kez KG",
                   "Mesafe Uzmanı"
                 ],
                 "isHedef": true,
-                "bonus": 1.5
+                "bonus": 2.5
               },
               "jokey_upgrade": {
                 "delta": 6.2,

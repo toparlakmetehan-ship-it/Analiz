@@ -11697,16 +11697,6 @@
                 "curWinPct": 8.1,
                 "prevWinPct": 4.5,
                 "prevJokey": "T.BALI"
-              },
-              "hedef_kosu": {
-                "count": 3,
-                "signals": [
-                  "Jokey Terfisi",
-                  "🥽 İlk Kez KG",
-                  "Mesafe Uzmanı"
-                ],
-                "isHedef": true,
-                "bonus": 1.5
               }
             },
             {
@@ -12714,15 +12704,14 @@
                 "badge": "🥽 İlk Kez KG"
               },
               "hedef_kosu": {
-                "count": 4,
+                "count": 3,
                 "signals": [
-                  "Jokey Terfisi",
                   "Keskin Taze Galop",
                   "🥽 İlk Kez KG",
                   "Optimum Dinlenme"
                 ],
                 "isHedef": true,
-                "bonus": 2.5
+                "bonus": 1.5
               }
             },
             {
@@ -14193,17 +14182,7 @@
                 "elo": 1439.9,
                 "score": 50
               },
-              "purse_class_score": 59,
-              "hedef_kosu": {
-                "count": 3,
-                "signals": [
-                  "Jokey Terfisi",
-                  "Keskin Taze Galop",
-                  "Optimum Dinlenme"
-                ],
-                "isHedef": true,
-                "bonus": 1.5
-              }
+              "purse_class_score": 59
             }
           ]
         },
@@ -16328,16 +16307,6 @@
                 "score": 66,
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
-              },
-              "hedef_kosu": {
-                "count": 3,
-                "signals": [
-                  "Jokey Terfisi",
-                  "Keskin Taze Galop",
-                  "Optimum Dinlenme"
-                ],
-                "isHedef": true,
-                "bonus": 1.5
               }
             },
             {
@@ -19218,17 +19187,6 @@
                 "score": 60,
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
-              },
-              "hedef_kosu": {
-                "count": 4,
-                "signals": [
-                  "Jokey Terfisi",
-                  "Keskin Taze Galop",
-                  "Mesafe Uzmanı",
-                  "Optimum Dinlenme"
-                ],
-                "isHedef": true,
-                "bonus": 2.5
               }
             },
             {

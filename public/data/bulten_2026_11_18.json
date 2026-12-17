@@ -7460,14 +7460,15 @@
                 "reason": "Son 400m #1 (27.85s) ama 3. · Düzlükte +4 at geçti"
               },
               "hedef_kosu": {
-                "count": 3,
+                "count": 4,
                 "signals": [
+                  "Jokey Terfisi",
                   "Keskin Taze Galop",
                   "Mesafe Uzmanı",
                   "Optimum Dinlenme"
                 ],
                 "isHedef": true,
-                "bonus": 1.5
+                "bonus": 2.5
               },
               "jokey_upgrade": {
                 "delta": 4.2,
@@ -8953,17 +8954,7 @@
                 "isMesafeUzman": false,
                 "isMesafeZayif": false
               },
-              "surface_speed_rating": 98,
-              "hedef_kosu": {
-                "count": 3,
-                "signals": [
-                  "Keskin Taze Galop",
-                  "Mesafe Uzmanı",
-                  "Optimum Dinlenme"
-                ],
-                "isHedef": true,
-                "bonus": 1.5
-              }
+              "surface_speed_rating": 98
             },
             {
               "no": 7,

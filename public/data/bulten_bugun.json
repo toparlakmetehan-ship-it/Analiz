@@ -15405,6 +15405,16 @@
                 "badge": "💥 Kaçak İntiharı",
                 "frontCount": 3,
                 "avgPos400": 1.75
+              },
+              "hedef_kosu": {
+                "count": 3,
+                "signals": [
+                  "Jokey Terfisi",
+                  "Mesafe Uzmanı",
+                  "Optimum Dinlenme"
+                ],
+                "isHedef": true,
+                "bonus": 1.5
               }
             },
             {
